@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200" role="img" aria-labelledby="title desc">
+  <title id="title">《灼华》神州九域与域外地区关系图</title>
+  <desc id="desc">示意神州九域与朔原王庭、瀚西诸邦、百嶂诸国、栖岚国、照海国、海东列国、天渊荒带、南溟暖海和东海的相邻关系。九域内部按合欢宗迁入江南域西北后的新版方位绘制。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f0dd"/>
+      <stop offset="1" stop-color="#e9d8b8"/>
+    </linearGradient>
+    <linearGradient id="cold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#aebdc6"/>
+      <stop offset="1" stop-color="#d6e0e1"/>
+    </linearGradient>
+    <linearGradient id="warm-sea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9dcbd0"/>
+      <stop offset="1" stop-color="#6faab6"/>
+    </linearGradient>
+    <pattern id="waves" width="40" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 10 Q10 3 20 10 T40 10" fill="none" stroke="#3d7f90" stroke-width="1.4" opacity="0.32"/>
+    </pattern>
+    <pattern id="steppe" width="34" height="26" patternUnits="userSpaceOnUse">
+      <path d="M6 22 Q9 12 8 5 M17 22 Q16 12 21 7 M28 22 Q24 14 29 9" fill="none" stroke="#756646" stroke-width="1.1" opacity="0.24"/>
+    </pattern>
+    <pattern id="mountains" width="46" height="32" patternUnits="userSpaceOnUse">
+      <path d="M2 29 L14 10 L24 29 M18 29 L32 4 L44 29" fill="none" stroke="#67543e" stroke-width="1.4" opacity="0.28"/>
+    </pattern>
+    <pattern id="dunes" width="44" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 18 Q11 7 22 18 T44 18" fill="none" stroke="#92744a" stroke-width="1.2" opacity="0.25"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#493827" flood-opacity="0.2"/>
+    </filter>
+    <marker id="trade-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#9d4a37"/>
+    </marker>
+    <marker id="moist-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#2e8794"/>
+    </marker>
+    <style>
+      .title{font-family:"Noto Serif CJK SC","Source Han Serif SC","Microsoft YaHei",serif;font-size:46px;font-weight:700;fill:#302820;letter-spacing:3px}
+      .subtitle{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:19px;fill:#6a5947}
+      .region{stroke:#594b3b;stroke-width:3;stroke-linejoin:round}
+      .foreign{stroke:#725e46;stroke-width:3;stroke-linejoin:round}
+      .realm-label{font-family:"Noto Serif CJK SC","Source Han Serif SC","Microsoft YaHei",serif;font-size:30px;font-weight:700;fill:#322a23;letter-spacing:3px}
+      .domain-label{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:20px;font-weight:700;fill:#332c25}
+      .small{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:16px;fill:#4f4236}
+      .tiny{font-family:"Noto Sans CJK SC","Microsoft YaHei",sans-serif;font-size:14px;fill:#594a3c}
+      .sea-label{font-family:"Noto Serif CJK SC","Source Han Serif SC","Microsoft YaHei",serif;font-size:29px;font-weight:700;fill:#1f6372;letter-spacing:4px;paint-order:stroke;stroke:#d8ecea;stroke-width:2.5px}
+      .border-land{fill:none;stroke:#8a3f32;stroke-width:5;stroke-linecap:round}
+      .border-soft{fill:none;stroke:#8a3f32;stroke-width:4;stroke-dasharray:10 8;stroke-linecap:round}
+      .trade{fill:none;stroke:#9d4a37;stroke-width:3;stroke-dasharray:9 7;marker-end:url(#trade-arrow);opacity:.82}
+      .moist{fill:none;stroke:#2e8794;stroke-width:5;stroke-dasharray:13 8;marker-end:url(#moist-arrow);opacity:.8}
+      .note{fill:#fff8e9;fill-opacity:.86;stroke:#a38b69;stroke-width:1.7}
+    </style>
+  </defs>
+
+  <rect width="1800" height="1200" fill="url(#paper)"/>
+  <text x="60" y="70" class="title">神州九域与域外地区关系图</text>
+  <text x="62" y="104" class="subtitle">九域是王朝核心疆域，不是整片大陆；边界表示实际控制关系，不按图上像素量取里程</text>
+
+  <!-- 外围地区底图 -->
+  <path class="foreign" fill="url(#cold)" d="M515 130 L1210 125 L1345 235 L1215 305 L930 270 L680 285 L500 225 Z"/>
+  <path d="M515 130 L1210 125 L1345 235 L1215 305 L930 270 L680 285 L500 225 Z" fill="url(#mountains)" opacity=".62"/>
+  <text x="830" y="190" class="realm-label">极北·天渊荒带</text>
+  <text x="805" y="222" class="small">无人寒原、旧封地与镇守遗迹；不属于任何国家</text>
+
+  <path class="foreign" fill="#cbb47b" d="M185 170 L515 130 L500 225 L605 310 L560 430 L405 470 L210 380 L120 260 Z"/>
+  <path d="M185 170 L515 130 L500 225 L605 310 L560 430 L405 470 L210 380 L120 260 Z" fill="url(#steppe)"/>
+  <text x="240" y="285" class="realm-label">朔原王庭</text>
+  <text x="238" y="320" class="small">牧地联盟／互市与边战并存</text>
+
+  <path class="foreign" fill="#d8b86e" d="M55 335 L210 380 L405 470 L420 720 L300 845 L105 800 L45 620 Z"/>
+  <path d="M55 335 L210 380 L405 470 L420 720 L300 845 L105 800 L45 620 Z" fill="url(#dunes)"/>
+  <text x="95" y="555" class="realm-label">瀚西诸邦</text>
+  <text x="110" y="590" class="small">绿洲城国与高原河谷</text>
+  <circle cx="250" cy="665" r="9" fill="#9d4a37" stroke="#fff5df" stroke-width="3"/>
+  <text x="270" y="671" class="domain-label">赤泉国</text>
+
+  <path class="foreign" fill="#8faa78" d="M160 790 L300 845 L500 840 L705 925 L760 1085 L520 1140 L260 1090 L95 970 Z"/>
+  <path d="M160 790 L300 845 L500 840 L705 925 L760 1085 L520 1140 L260 1090 L95 970 Z" fill="url(#mountains)" opacity=".75"/>
+  <text x="250" y="960" class="realm-label">百嶂诸国</text>
+  <text x="270" y="995" class="small">山间盆地、河谷小国与边外密林</text>
+  <circle cx="555" cy="1018" r="9" fill="#9d4a37" stroke="#fff5df" stroke-width="3"/>
+  <text x="575" y="1024" class="domain-label">栖岚国</text>
+
+  <!-- 海域 -->
+  <path class="foreign" fill="url(#warm-sea)" d="M705 925 L1020 900 L1270 845 L1515 875 L1735 1010 L1715 1160 L760 1160 Z"/>
+  <path d="M705 925 L1020 900 L1270 845 L1515 875 L1735 1010 L1715 1160 L760 1160 Z" fill="url(#waves)"/>
+  <text x="1010" y="1095" class="sea-label">南溟暖海</text>
+
+  <path class="foreign" fill="#d9c385" d="M1190 985 Q1280 945 1375 995 L1405 1080 Q1315 1125 1215 1080 Z"/>
+  <path d="M1190 985 Q1280 945 1375 995 L1405 1080 Q1315 1125 1215 1080 Z" fill="url(#mountains)" opacity=".55"/>
+  <text x="1250" y="1045" class="realm-label">照海国</text>
+
+  <path class="foreign" fill="#8bb8c3" d="M1220 230 L1605 165 L1760 255 L1760 1010 L1515 875 L1270 845 L1190 655 L1255 470 Z"/>
+  <path d="M1220 230 L1605 165 L1760 255 L1760 1010 L1515 875 L1270 845 L1190 655 L1255 470 Z" fill="url(#waves)"/>
+  <text x="1595" y="535" class="sea-label" transform="rotate(90 1595 535)">东海</text>
+
+  <!-- 神州九域 -->
+  <g id="shenzhou" filter="url(#shadow)">
+    <path class="region" fill="#d8e3e5" d="M575 312 L715 237 L1135 245 L1373 320 L1324 395 L1170 418 L995 402 L820 418 L659 395 Z"/>
+    <path class="region" fill="#d4ba7f" d="M404 395 L575 312 L659 395 L666 545 L575 628 L449 605 Z"/>
+    <path class="region" fill="#e6d49d" d="M659 395 L820 418 L995 402 L1030 515 L960 575 L799 560 L666 545 Z"/>
+    <path class="region" fill="#d59e8c" d="M449 605 L575 628 L666 545 L715 658 L659 785 L533 808 L435 718 Z"/>
+    <path class="region" fill="#a8bea3" d="M995 402 L1170 418 L1324 395 L1401 493 L1380 643 L1268 688 L1114 635 L1030 515 Z"/>
+    <path class="region" fill="#a6c7b4" d="M799 560 L960 575 L1030 515 L1114 635 L1065 740 L911 733 L785 673 Z"/>
+    <path class="region" fill="#bdd29e" d="M666 545 L799 560 L785 673 L911 733 L1065 740 L1268 688 L1380 643 L1422 770 L1373 913 L1212 980 L995 958 L820 898 L659 785 L715 658 Z"/>
+    <path class="region" fill="#7eaa8b" d="M533 808 L659 785 L820 898 L995 958 L1212 980 L1072 1051 L869 1036 L701 988 L575 913 Z"/>
+  </g>
+
+  <text x="875" y="335" class="domain-label">北境域</text>
+  <text x="480" y="500" class="domain-label">西陲域</text>
+  <text x="790" y="485" class="domain-label">中畿域</text>
+  <text x="520" y="720" class="domain-label">绯山域</text>
+  <text x="1180" y="515" class="domain-label">中州域</text>
+  <text x="875" y="660" class="domain-label">云梦域</text>
+  <text x="1040" y="850" class="domain-label">江南域</text>
+  <text x="775" y="965" class="domain-label">南疆域</text>
+  <text x="1320" y="610" class="domain-label" transform="rotate(90 1320 610)">东海域</text>
+  <text x="830" y="610" class="realm-label">神州九域</text>
+  <text x="850" y="638" class="small">王朝核心疆域</text>
+
+  <!-- 东海岛链与域外国 -->
+  <g fill="#b8c99e" stroke="#5f715f" stroke-width="2.5">
+    <path d="M1275 430 q35 -20 62 8 q-15 35 -48 31 q-31 -9 -14 -39z"/>
+    <path d="M1325 525 q25 -18 47 5 q-9 29 -36 29 q-25 -8 -11 -34z"/>
+    <path d="M1360 650 q32 -22 55 7 q-12 31 -42 30 q-27 -9 -13 -37z"/>
+  </g>
+  <text x="1305" y="475" class="small">沧溟岛盟</text>
+  <text x="1305" y="497" class="tiny">神州势力，不是外国</text>
+
+  <g fill="#d5c17d" stroke="#756043" stroke-width="2.5">
+    <path d="M1470 315 q48 -30 82 9 q-15 43 -60 41 q-40 -11 -22 -50z"/>
+    <path d="M1555 420 q33 -23 59 7 q-11 34 -44 33 q-30 -9 -15 -40z"/>
+    <path d="M1485 555 q38 -25 64 9 q-12 37 -47 34 q-33 -8 -17 -43z"/>
+    <path d="M1565 680 q34 -22 58 8 q-12 34 -42 32 q-30 -8 -16 -40z"/>
+  </g>
+  <text x="1430" y="765" class="realm-label">海东列国</text>
+  <text x="1450" y="797" class="small">港市国与岛屿王国</text>
+
+  <!-- 国境性质 -->
+  <path class="border-land" d="M405 470 C420 510 420 560 420 605"/>
+  <path class="border-soft" d="M460 760 C500 820 560 855 620 900"/>
+  <path class="border-land" d="M535 300 C600 275 650 260 690 250"/>
+  <text x="330" y="735" class="small">深山边界：控制模糊</text>
+  <text x="585" y="275" class="small">雪山关口</text>
+
+  <!-- 贸易与季风 -->
+  <path class="trade" d="M390 320 C500 365 565 390 650 440"/>
+  <text x="430" y="350" class="tiny">马匹、皮毛 ↔ 盐茶、器物</text>
+  <path class="trade" d="M280 665 C390 640 485 610 595 555"/>
+  <text x="315" y="625" class="tiny">西方商路</text>
+  <path class="trade" d="M555 1018 C640 960 690 910 745 840"/>
+  <text x="580" y="970" class="tiny">南方谷道</text>
+  <path class="trade" d="M1260 1015 C1190 930 1160 860 1120 805"/>
+  <text x="1220" y="940" class="tiny">南溟航路</text>
+
+  <path class="moist" d="M1240 1045 C1110 995 965 900 860 810 C790 750 735 705 690 675"/>
+  <text x="1025" y="970" class="small" fill="#1d6f7b">东南季风</text>
+  <text x="705" y="765" class="small" fill="#1d6f7b">江南平原—芜山东麓</text>
+
+  <!-- 说明 -->
+  <g transform="translate(70 1060)">
+    <rect x="0" y="0" width="385" height="92" rx="8" class="note"/>
+    <line x1="22" y1="26" x2="92" y2="26" class="border-land"/>
+    <text x="110" y="32" class="tiny">关口、平原上的明确国境</text>
+    <line x1="22" y1="60" x2="92" y2="60" class="border-soft"/>
+    <text x="110" y="66" class="tiny">草原、密林与深山中的模糊边界</text>
+  </g>
+</svg>

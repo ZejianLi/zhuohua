@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img" aria-labelledby="map-title map-desc">
+  <title id="map-title">神州十三域地理示意图</title>
+  <desc id="map-desc">以纯矢量方式绘制的神州十三域、主要山脉、水系、域府、宗门与关键城镇示意图，不含人物行程。</desc>
+
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f0df"/>
+      <stop offset="1" stop-color="#eee1c5"/>
+    </linearGradient>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dcecf0"/>
+      <stop offset="1" stop-color="#bdd8df"/>
+    </linearGradient>
+    <pattern id="paper-grain" width="31" height="31" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="8" r=".8" fill="#8a6f4d" opacity=".08"/>
+      <circle cx="23" cy="17" r=".6" fill="#8a6f4d" opacity=".06"/>
+      <path d="M2 28 Q10 25 17 28 T31 27" fill="none" stroke="#8a6f4d" stroke-width=".6" opacity=".05"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#4d3927" flood-opacity=".22"/>
+    </filter>
+    <filter id="label-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="1" stdDeviation=".8" flood-color="#fff8e8" flood-opacity=".95"/>
+    </filter>
+
+    <path id="continent" d="M132 188
+      C170 145 217 145 255 112 C318 72 386 92 448 61
+      C523 31 603 73 683 65 C770 50 852 75 925 65
+      C1002 52 1084 75 1152 118 C1213 144 1249 188 1232 237
+      C1270 258 1240 287 1278 309 C1257 337 1297 359 1262 389
+      C1306 415 1276 446 1320 471 C1284 502 1325 531 1287 558
+      C1328 584 1296 616 1336 641 C1300 672 1327 706 1280 733
+      C1313 765 1262 795 1236 820 C1204 853 1160 852 1110 878
+      C1042 916 969 902 900 933 C819 970 754 958 681 986
+      C601 1012 524 972 449 966 C363 960 300 912 246 881
+      C193 851 160 792 150 730 C109 682 101 624 121 569
+      C81 511 90 453 115 399 C81 346 94 291 131 251
+      C99 227 111 205 132 188 Z"/>
+    <clipPath id="clip-continent"><use href="#continent"/></clipPath>
+
+    <g id="mountain">
+      <path d="M-13 9 L0 -13 L13 9 Z" fill="#8a765b" stroke="#584937" stroke-width="1.2"/>
+      <path d="M0 -13 L5 -3 L1 -5 L-4 2 Z" fill="#efe7d4" opacity=".9"/>
+    </g>
+    <g id="mountain-dark">
+      <path d="M-15 10 L0 -16 L15 10 Z" fill="#665f59" stroke="#3f3934" stroke-width="1.3"/>
+      <path d="M0 -16 L5 -5 L0 -7 L-5 2 Z" fill="#c9c4ba" opacity=".75"/>
+    </g>
+    <g id="capital-mark">
+      <circle r="6" fill="#f8e9c8" stroke="#8c3125" stroke-width="2.5"/>
+      <circle r="2" fill="#8c3125"/>
+    </g>
+    <g id="city-mark"><circle r="4.2" fill="#f8edcf" stroke="#4b4034" stroke-width="1.8"/></g>
+    <g id="sect-mark"><path d="M0 -7 L7 0 L0 7 L-7 0 Z" fill="#efe2f1" stroke="#714d77" stroke-width="2"/></g>
+    <g id="oldtown-mark"><rect x="-5" y="-5" width="10" height="10" fill="#f7e2cb" stroke="#a34d34" stroke-width="2" stroke-dasharray="3 2"/></g>
+
+    <style><![CDATA[
+      text { font-family: "Noto Sans CJK SC", "Source Han Sans SC", sans-serif; fill: #342b23; }
+      .title { font-family: "Noto Serif CJK SC", serif; font-size: 34px; font-weight: 700; letter-spacing: 8px; fill: #4e3024; }
+      .subtitle { font-size: 13px; letter-spacing: 2px; fill: #7b6650; }
+      .domain-name { font-family: "Noto Serif CJK SC", serif; font-size: 26px; font-weight: 700; letter-spacing: 4px; fill: #6f392d; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 5px; }
+      .capital-label { font-size: 14px; font-weight: 700; fill: #7f2e24; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 4px; }
+      .place-label { font-size: 12px; font-weight: 600; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 3.5px; }
+      .small-label { font-size: 11px; font-weight: 600; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 3px; }
+      .sect-label { font-size: 12px; font-weight: 700; fill: #604064; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 3.5px; }
+      .old-label { font-size: 11px; font-weight: 700; fill: #963c2c; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 3.5px; }
+      .river-label { font-family: "Noto Serif CJK SC", serif; font-size: 15px; font-weight: 700; letter-spacing: 3px; fill: #266d89; paint-order: stroke fill; stroke: #eef8f7; stroke-width: 4px; }
+      .terrain-label { font-size: 13px; font-weight: 700; letter-spacing: 2px; fill: #6a5845; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 4px; }
+      .external-label { font-size: 16px; font-weight: 700; letter-spacing: 2px; fill: #645b4f; paint-order: stroke fill; stroke: #f8efd9; stroke-width: 4px; }
+      .region { stroke: #9f604c; stroke-width: 2.4; stroke-linejoin: round; }
+      .river-under { fill: none; stroke: #edf7f7; stroke-linecap: round; stroke-linejoin: round; }
+      .river { fill: none; stroke: #5b9eb7; stroke-linecap: round; stroke-linejoin: round; }
+      .minor-river { fill: none; stroke: #78aec0; stroke-width: 4.5; stroke-linecap: round; }
+      .leader { fill: none; stroke: #675544; stroke-width: 1.3; stroke-dasharray: 3 3; }
+    ]]></style>
+  </defs>
+
+  <!-- 纸张与海域 -->
+  <rect width="1600" height="1100" fill="url(#paper)"/>
+  <rect x="45" y="65" width="1510" height="980" rx="5" fill="url(#ocean)" stroke="#876c4d" stroke-width="2"/>
+  <rect x="45" y="65" width="1510" height="980" rx="5" fill="url(#paper-grain)"/>
+
+  <!-- 大陆底色 -->
+  <use href="#continent" fill="#e7dbbd" filter="url(#shadow)"/>
+
+  <!-- 十三域：所有域界与地名共用本图坐标 -->
+  <g clip-path="url(#clip-continent)">
+    <path class="region" fill="#dfe8ee" d="M132 188 C170 145 217 145 255 112 C318 72 386 92 448 61 C523 31 603 73 683 65 C770 50 852 75 925 65 L882 205 L900 300 L720 290 L600 295 L480 310 L350 290 L300 250 L131 251 C99 227 111 205 132 188 Z"/>
+    <path class="region" fill="#d1e3e8" d="M925 65 C1002 52 1084 75 1152 118 C1213 144 1249 188 1232 237 C1270 258 1240 287 1278 309 C1257 337 1297 359 1262 389 L1110 360 L1000 340 L900 300 L882 205 Z"/>
+    <path class="region" fill="#ead9b9" d="M131 251 L300 250 L350 290 L330 420 L340 520 L260 780 L150 730 C109 682 101 624 121 569 C81 511 90 453 115 399 C81 346 94 291 131 251 Z"/>
+    <path class="region" fill="#dce4c0" d="M350 290 L480 310 L600 295 L610 410 L600 540 L520 510 L340 520 L330 420 Z"/>
+    <path class="region" fill="#eadfb8" d="M600 295 L720 290 L780 390 L820 520 L700 540 L600 540 L610 410 Z"/>
+    <path class="region" fill="#d7dec4" d="M720 290 L900 300 L1000 340 L1110 360 L1120 600 L1000 620 L820 600 L820 520 L780 390 Z"/>
+    <path class="region" fill="#e2b9a8" d="M121 569 L340 520 L520 510 L600 540 L550 680 L600 740 L450 770 L300 800 L260 780 L150 730 C109 682 101 624 121 569 Z"/>
+    <path class="region" fill="#d1e5c4" d="M520 510 L600 540 L700 540 L820 520 L820 600 L830 720 L600 740 L550 680 Z"/>
+    <path class="region" fill="#c6dfd4" d="M820 600 L1000 620 L1120 600 L1100 760 L830 720 Z"/>
+    <path class="region" fill="#d9dfc5" d="M1110 360 L1262 389 C1306 415 1276 446 1320 471 C1284 502 1325 531 1287 558 C1328 584 1296 616 1336 641 C1300 672 1327 706 1280 733 C1313 765 1262 795 1236 820 L1100 760 L1120 600 Z"/>
+    <path class="region" fill="#d8d3b8" d="M300 800 L450 770 L600 740 L830 720 L1100 760 L1236 820 C1204 853 1160 852 1110 878 C1042 916 969 902 900 933 L760 900 L600 870 L450 850 Z"/>
+    <path class="region" fill="#bfd6b4" d="M246 881 L300 800 L450 850 L600 870 L760 900 L900 933 C819 970 754 958 681 986 C601 1012 524 972 449 966 C363 960 300 912 246 881 Z"/>
+  </g>
+  <use href="#continent" fill="none" stroke="#754c3c" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- 东海域海上辖区与岛链 -->
+  <path d="M1348 245 C1435 205 1520 244 1535 350 L1535 820 C1480 870 1380 850 1325 786 C1360 690 1355 590 1340 500 C1370 410 1368 330 1348 245 Z"
+        fill="#bcdbe4" fill-opacity=".34" stroke="#5f8fa2" stroke-width="2" stroke-dasharray="8 6"/>
+  <g fill="#d6d7b8" stroke="#6d6652" stroke-width="1.7">
+    <path d="M1428 278 l25 -15 31 7 12 22 -20 18 -35 -3 -20 -14 Z"/>
+    <path d="M1488 340 l18 -10 20 9 4 18 -17 11 -23 -7 Z"/>
+    <path d="M1405 390 l23 -12 25 10 8 24 -21 16 -27 -8 Z"/>
+    <path d="M1472 465 l30 -17 27 10 9 29 -24 18 -34 -8 Z"/>
+    <path d="M1385 515 l21 -9 19 11 -2 22 -24 8 -18 -13 Z"/>
+    <path d="M1442 585 l34 -16 28 15 2 31 -32 14 -29 -16 Z"/>
+    <path d="M1510 676 l16 -8 13 11 -5 20 -18 4 -12 -14 Z"/>
+    <path d="M1400 720 l27 -15 26 13 4 25 -26 13 -28 -12 Z"/>
+  </g>
+
+  <!-- 山系 -->
+  <g opacity=".92">
+    <!-- 寒脊山脉 -->
+    <use href="#mountain" transform="translate(345 175) scale(1.25)"/><use href="#mountain" transform="translate(383 162) scale(1.45)"/>
+    <use href="#mountain" transform="translate(426 170) scale(1.2)"/><use href="#mountain" transform="translate(470 154) scale(1.55)"/>
+    <use href="#mountain" transform="translate(516 169) scale(1.3)"/><use href="#mountain" transform="translate(563 151) scale(1.55)"/>
+    <use href="#mountain" transform="translate(610 168) scale(1.25)"/><use href="#mountain" transform="translate(657 155) scale(1.5)"/>
+    <use href="#mountain" transform="translate(706 171) scale(1.2)"/><use href="#mountain" transform="translate(754 160) scale(1.45)"/>
+    <use href="#mountain" transform="translate(804 176) scale(1.2)"/><use href="#mountain" transform="translate(851 164) scale(1.35)"/>
+    <!-- 十万大山 -->
+    <use href="#mountain" transform="translate(245 312) scale(1.45)"/><use href="#mountain" transform="translate(270 350) scale(1.3)"/>
+    <use href="#mountain" transform="translate(250 390) scale(1.55)"/><use href="#mountain" transform="translate(282 430) scale(1.25)"/>
+    <use href="#mountain" transform="translate(260 475) scale(1.5)"/><use href="#mountain" transform="translate(286 520) scale(1.25)"/>
+    <use href="#mountain" transform="translate(250 560) scale(1.45)"/>
+    <!-- 绯山山脉 -->
+    <use href="#mountain" transform="translate(250 625) scale(1.25)"/><use href="#mountain" transform="translate(290 612) scale(1.45)"/>
+    <use href="#mountain" transform="translate(335 625) scale(1.2)"/><use href="#mountain" transform="translate(380 610) scale(1.4)"/>
+    <use href="#mountain" transform="translate(425 622) scale(1.2)"/><use href="#mountain" transform="translate(470 609) scale(1.35)"/>
+    <use href="#mountain" transform="translate(515 620) scale(1.15)"/>
+    <!-- 玄岳群山与烬岳 -->
+    <use href="#mountain-dark" transform="translate(900 435) scale(1.35)"/><use href="#mountain-dark" transform="translate(932 420) scale(1.6)"/>
+    <use href="#mountain-dark" transform="translate(965 440) scale(1.3)"/><use href="#mountain" transform="translate(994 468) scale(1.45)"/>
+    <use href="#mountain" transform="translate(1026 448) scale(1.55)"/><use href="#mountain" transform="translate(1058 475) scale(1.25)"/>
+    <use href="#mountain" transform="translate(988 508) scale(1.35)"/><use href="#mountain" transform="translate(1040 520) scale(1.2)"/>
+    <!-- 芜山 -->
+    <use href="#mountain" transform="translate(535 650) scale(1.1)"/><use href="#mountain" transform="translate(570 640) scale(1.25)"/>
+    <use href="#mountain" transform="translate(607 652) scale(1.05)"/>
+    <!-- 南屏山系 -->
+    <use href="#mountain" transform="translate(500 815) scale(1.15)"/><use href="#mountain" transform="translate(545 802) scale(1.35)"/>
+    <use href="#mountain" transform="translate(590 817) scale(1.15)"/><use href="#mountain" transform="translate(640 803) scale(1.4)"/>
+    <use href="#mountain" transform="translate(690 818) scale(1.15)"/><use href="#mountain" transform="translate(742 803) scale(1.4)"/>
+    <use href="#mountain" transform="translate(795 817) scale(1.15)"/><use href="#mountain" transform="translate(850 801) scale(1.35)"/>
+    <use href="#mountain" transform="translate(905 815) scale(1.1)"/><use href="#mountain" transform="translate(960 800) scale(1.3)"/>
+    <use href="#mountain" transform="translate(1015 813) scale(1.1)"/><use href="#mountain" transform="translate(1070 800) scale(1.25)"/>
+  </g>
+
+  <!-- 云梦泽与主要水系 -->
+  <path d="M846 658 C879 627 932 635 957 650 C990 636 1040 650 1052 683 C1062 712 1022 735 987 728 C954 746 903 738 879 721 C844 718 824 690 846 658 Z"
+        fill="#9fcbd4" stroke="#4f8fa7" stroke-width="3"/>
+  <path class="river-under" stroke-width="16" d="M319 457 C405 468 474 502 548 519 C628 535 717 516 801 545 C899 568 987 563 1081 584 C1162 596 1235 612 1315 626"/>
+  <path class="river" stroke-width="9" d="M319 457 C405 468 474 502 548 519 C628 535 717 516 801 545 C899 568 987 563 1081 584 C1162 596 1235 612 1315 626"/>
+  <path class="minor-river" d="M274 688 C360 640 446 580 548 519"/>
+  <path class="minor-river" d="M635 675 C714 676 775 682 846 680"/>
+  <path class="minor-river" d="M912 812 C914 771 925 748 932 728"/>
+  <path class="minor-river" d="M1047 696 C1070 661 1095 620 1120 590"/>
+  <path class="minor-river" d="M1006 407 C1015 454 1023 516 1052 575"/>
+  <path class="minor-river" d="M723 425 C742 468 765 505 801 545"/>
+  <path class="river-under" stroke-width="11" d="M590 208 C693 216 786 206 873 218 C964 225 1048 229 1168 254"/>
+  <path class="river" stroke-width="6" d="M590 208 C693 216 786 206 873 218 C964 225 1048 229 1168 254"/>
+  <path class="minor-river" d="M548 808 C568 842 594 876 618 944"/>
+  <path class="minor-river" d="M515 810 C548 821 579 838 615 853"/>
+
+  <!-- 地形标签 -->
+  <g text-anchor="middle" filter="url(#label-shadow)">
+    <text x="600" y="132" class="terrain-label">寒脊山脉</text>
+    <text x="365" y="152" class="terrain-label">雪阙山</text>
+    <text x="255" y="434" class="terrain-label" transform="rotate(-76 255 434)">十万大山</text>
+    <text x="385" y="586" class="terrain-label">绯山山脉</text>
+    <text x="574" y="618" class="terrain-label">芜山</text>
+    <text x="1005" y="397" class="terrain-label">玄岳群山</text>
+    <text x="913" y="398" class="terrain-label">烬岳荒山</text>
+    <text x="790" y="782" class="terrain-label">南屏山系</text>
+    <text x="921" y="684" class="river-label">云梦泽</text>
+    <text x="747" y="508" class="river-label">云澜江</text>
+    <text x="390" y="622" class="river-label">沙河</text>
+    <text x="731" y="665" class="river-label">罗水</text>
+    <text x="916" y="768" class="river-label">屏水</text>
+    <text x="1077" y="658" class="river-label">梦川</text>
+    <text x="1017" y="486" class="river-label" transform="rotate(74 1017 486)">青泷江</text>
+    <text x="859" y="204" class="river-label">朔川</text>
+    <text x="748" y="455" class="river-label" transform="rotate(60 748 455)">凤水</text>
+    <text x="566" y="836" class="river-label">鹭回河</text>
+    <text x="606" y="910" class="river-label" transform="rotate(66 606 910)">南溟江</text>
+  </g>
+
+  <!-- 域名 -->
+  <g text-anchor="middle" filter="url(#label-shadow)">
+    <text x="590" y="260" class="domain-name">北境域</text>
+    <text x="1060" y="190" class="domain-name">朔海域</text>
+    <text x="190" y="360" class="domain-name">西陲域</text>
+    <text x="470" y="380" class="domain-name">川原域</text>
+    <text x="785" y="350" class="domain-name">中畿域</text>
+    <text x="370" y="700" class="domain-name">绯山域</text>
+    <text x="970" y="370" class="domain-name">中州域</text>
+    <text x="685" y="625" class="domain-name">江南域</text>
+    <text x="949" y="625" class="domain-name">云梦域</text>
+    <text x="1240" y="560" class="domain-name">海门域</text>
+    <text x="790" y="860" class="domain-name">南屏域</text>
+    <text x="560" y="930" class="domain-name">南疆域</text>
+    <text x="1445" y="520" class="domain-name">东海域</text>
+  </g>
+
+  <!-- 十三域首府 -->
+  <g filter="url(#label-shadow)">
+    <g transform="translate(610 286)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">寒霄城</text></g>
+    <g transform="translate(1110 225)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">朔宁城</text></g>
+    <g transform="translate(180 420)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">凉川城</text></g>
+    <g transform="translate(478 438)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">广原城</text></g>
+    <g transform="translate(724 385)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">云京</text></g>
+    <g transform="translate(432 724)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">锦陵城</text></g>
+    <g transform="translate(1067 510)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">玄川城</text></g>
+    <g transform="translate(710 690)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">清浦城</text></g>
+    <g transform="translate(954 716)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">泽安城</text></g>
+    <g transform="translate(1232 624)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">临潮城</text></g>
+    <g transform="translate(822 878)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">安屏城</text></g>
+    <g transform="translate(616 958)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">岚江城</text></g>
+    <g transform="translate(1440 640)"><use href="#capital-mark"/><text x="10" y="5" class="capital-label">靖海城</text></g>
+  </g>
+
+  <!-- 宗门与主要剧情地点 -->
+  <g filter="url(#label-shadow)">
+    <!-- 江南—中畿 -->
+    <g transform="translate(580 650)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">合欢宗</text></g>
+    <g transform="translate(620 600)"><use href="#city-mark"/><text x="9" y="4" class="small-label">平芜镇</text></g>
+    <g transform="translate(647 555)"><use href="#city-mark"/><text x="9" y="4" class="small-label">汉广镇</text></g>
+    <g transform="translate(650 526)"><use href="#city-mark"/><text x="9" y="4" class="small-label">武阳镇</text></g>
+    <text x="651" y="543" class="small-label" text-anchor="middle">汉广渡</text>
+    <g transform="translate(700 582)"><use href="#city-mark"/><text x="9" y="4" class="small-label">鹤背岭</text></g>
+    <g transform="translate(760 650)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">镜水宫</text></g>
+    <g transform="translate(664 472)"><use href="#city-mark"/><text x="9" y="4" class="place-label">离州城</text></g>
+    <g transform="translate(628 455)"><use href="#city-mark"/><text x="-9" y="4" text-anchor="end" class="small-label">废桑庄</text></g>
+    <g transform="translate(667 324)"><use href="#sect-mark"/><text x="-10" y="4" text-anchor="end" class="sect-label">太华门·承象山</text></g>
+    <g transform="translate(751 399)"><use href="#sect-mark"/><text x="10" y="4" class="small-label">云京道院</text></g>
+    <g transform="translate(739 418)"><use href="#city-mark"/><text x="9" y="4" class="small-label">司玄台</text></g>
+    <g transform="translate(808 470)"><use href="#city-mark"/><text x="9" y="4" class="place-label">凤笙村</text></g>
+    <g transform="translate(455 918)"><use href="#oldtown-mark"/><text x="-9" y="4" text-anchor="end" class="old-label">镜原县临水镇</text></g>
+
+    <!-- 中州 -->
+    <g transform="translate(918 454)"><use href="#city-mark"/><text x="-9" y="4" text-anchor="end" class="place-label">断剑崖</text></g>
+    <g transform="translate(983 548)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">青玄剑宗·青玄山</text></g>
+    <g transform="translate(1135 515)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">青云宗</text></g>
+    <g transform="translate(1210 450)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">天衍城</text></g>
+    <g transform="translate(1042 582)"><use href="#city-mark"/><text x="10" y="4" class="place-label">鸣锋城</text></g>
+    <g transform="translate(1004 642)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">千机门</text></g>
+
+    <!-- 云梦、海门、南屏 -->
+    <g transform="translate(886 770)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">草治谷</text></g>
+    <g transform="translate(865 663)"><use href="#sect-mark"/><text x="-10" y="4" text-anchor="end" class="sect-label">云泽书院</text></g>
+    <g transform="translate(1100 640)"><use href="#city-mark"/><text x="9" y="4" class="place-label">百川城·散修盟</text></g>
+    <g transform="translate(1160 680)"><use href="#city-mark"/><text x="9" y="4" class="small-label">澄河空镇</text></g>
+    <g transform="translate(1198 716)"><use href="#city-mark"/><text x="9" y="4" class="place-label">潮生港</text></g>
+    <g transform="translate(1220 772)"><use href="#oldtown-mark"/><text x="9" y="4" class="old-label">沧口县临水镇</text></g>
+    <g transform="translate(606 830)"><use href="#city-mark"/><text x="9" y="4" class="place-label">丽州城</text></g>
+    <g transform="translate(548 803)"><use href="#oldtown-mark"/><text x="-9" y="4" text-anchor="end" class="old-label">丽州青麓县临水镇</text></g>
+    <text x="543" y="780" class="terrain-label" text-anchor="middle">双岫</text>
+    <g transform="translate(712 892)"><use href="#city-mark"/><text x="9" y="4" class="small-label">归雁集</text></g>
+
+    <!-- 西陲、绯山、朔海、东海 -->
+    <g transform="translate(310 430)"><use href="#sect-mark"/><text x="10" y="4" class="sect-label">万兽山诸分院</text></g>
+    <g transform="translate(240 690)"><use href="#city-mark"/><text x="9" y="4" class="place-label">赤门关</text></g>
+    <g transform="translate(265 640)"><use href="#oldtown-mark"/><text x="9" y="4" class="old-label">丹崖县临水镇</text></g>
+    <g transform="translate(1148 260)"><use href="#city-mark"/><text x="9" y="4" class="place-label">凝潮港</text></g>
+    <g transform="translate(1175 300)"><use href="#oldtown-mark"/><text x="9" y="4" class="old-label">寒汀县临水镇</text></g>
+    <g transform="translate(1490 710)"><use href="#sect-mark"/><text x="-10" y="4" text-anchor="end" class="sect-label">沧溟岛盟</text></g>
+    <g transform="translate(518 304)"><use href="#city-mark"/><text x="9" y="4" class="place-label">望朔关</text></g>
+  </g>
+
+  <!-- 域外邻接 -->
+  <g text-anchor="middle" filter="url(#label-shadow)">
+    <text x="190" y="100" class="external-label">朔原王庭</text>
+    <text x="755" y="96" class="external-label">天渊荒带</text>
+    <text x="76" y="338" class="external-label" transform="rotate(-78 76 338)">瀚西诸邦</text>
+    <text x="78" y="485" class="external-label" transform="rotate(-78 78 485)">赤泉国</text>
+    <text x="89" y="790" class="external-label" transform="rotate(-64 89 790)">百嶂诸国</text>
+    <text x="238" y="938" class="external-label">栖岚国</text>
+    <text x="1110" y="1020" class="external-label">照海国</text>
+    <text x="1510" y="390" class="external-label" transform="rotate(88 1510 390)">海东列国</text>
+    <text x="1390" y="120" class="river-label">北寒海</text>
+    <text x="968" y="1027" class="river-label">南溟暖海</text>
+  </g>
+
+  <!-- 标题与图例 -->
+  <g filter="url(#shadow)">
+    <path d="M515 20 H1085 V86 H515 Z" fill="#f6ecd4" fill-opacity=".96" stroke="#8b6547" stroke-width="1.6"/>
+    <text x="800" y="55" text-anchor="middle" class="title">神州十三域地理示意图</text>
+    <text x="800" y="77" text-anchor="middle" class="subtitle">纯矢量地理底图 · 域界、山河与地名共用同一坐标 · 不含剧情路线</text>
+  </g>
+  <g transform="translate(1265 890)" filter="url(#shadow)">
+    <rect width="272" height="128" rx="4" fill="#f6ecd4" fill-opacity=".95" stroke="#8b6547" stroke-width="1.5"/>
+    <text x="16" y="24" class="place-label">图例</text>
+    <g transform="translate(24 48)"><use href="#capital-mark"/><text x="14" y="4" class="small-label">域府</text></g>
+    <g transform="translate(105 48)"><use href="#city-mark"/><text x="12" y="4" class="small-label">城镇／关港</text></g>
+    <g transform="translate(24 76)"><use href="#sect-mark"/><text x="14" y="4" class="small-label">宗门／修行势力</text></g>
+    <g transform="translate(153 76)"><use href="#oldtown-mark"/><text x="14" y="4" class="small-label">撤销临水镇</text></g>
+    <path d="M18 102 H78" class="river" stroke-width="6"/><text x="88" y="106" class="small-label">主要水系</text>
+    <path d="M166 103 H224" stroke="#9f604c" stroke-width="2.4"/><text x="232" y="106" class="small-label">域界</text>
+  </g>
+
+  <text x="62" y="1072" class="subtitle">说明：本图用于统一相邻关系与大致方位，不作为精确测绘图；实际路程仍以设定文件中的道路里程为准。</text>
+</svg>

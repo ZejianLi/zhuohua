@@ -182,16 +182,26 @@
     "num": "13",
     "name": "心虚装坦然",
     "detail": "Concealing guilt by deliberately appearing innocent and composed: unusually direct steady eye contact, carefully neutral mouth with a tiny strained polite smile. One hand fidgets with the edge of her white collar below the neck, fingers adjusting an already neat fold. Keep the hand below the face; the hand reveals nervousness while the face tries to look calm. Same gesture in every view.",
-    "prompt": "Use case: identity-preserve. Create one expression turnaround sheet by editing the supplied V15 character reference. The reference is the SOLE identity, anatomy, makeup, hair and rendering reference. This is Wen Leyao, an adult 19-year-old woman. Preserve her exact individual face: skull outline, cheek volume, jaw/chin, nose, eye spacing, iris color, eyebrow structure, mouth proportions. Only natural expression muscle movements may change facial contours. Preserve the existing V15 LIGHT peach eyelid makeup and translucent light-red lips; do not strengthen makeup or add cosmetic cheek blush. Keep her rich black hair, low bun, ivory cloth ribbon, loose temple wisps and white crossed-collar garment exactly identifiable. No earrings or new jewelry. Keep the same semi-realistic finely painted style and soft neutral lighting.\n\nLAYOUT: change the reference's four-view layout into EXACTLY THREE large shoulder-up portraits in a SINGLE HORIZONTAL ROW on a white landscape sheet (roughly 3:2). Left: frontal view, center: three-quarter view facing left, right: true side profile facing left. NO rear view, NO fourth portrait, NO extra face. Each head should be large, complete and uncropped, with enough lower room for any requested hand. Three views show the SAME expression at the SAME moment and consistent anatomy. A small down/up/sideways head inclination is allowed without losing the specified camera angles. If a hand is requested, render natural anatomy and five fingers, do not cover essential facial features. If no hand is requested, omit hands. No speech balloons, emoji or effect symbols.\n\nEXPRESSION: Concealing guilt by deliberately appearing innocent and composed: unusually direct steady eye contact, carefully neutral mouth with a tiny strained polite smile. One hand fidgets with the edge of her white collar below the neck, fingers adjusting an already neat fold. Keep the hand below the face; the hand reveals nervousness while the face tries to look calm. Same gesture in every view.\n\nTEXT: centered title exactly “温乐瑶 · 心虚装坦然” with small subtitle “V15淡妆 · 表情13”. Three captions exactly “正面”, “四分之三侧面”, “正侧面”. Only this one expression on this sheet.",
+    "prompt": "Use case: identity-preserve. Edit the provided expression three-view sheet directly. Preserve the exact same adult Wen Leyao face, facial anatomy, skull shape, nose, eye spacing, iris color, lips' underlying size, hairline, black low bun, ivory ribbon and white garment. Keep V15 light peach eye makeup and translucent pale-red lips, the same fine semi-realistic illustration and lighting. Only adjust expression and specifically requested pose/physiological flushing. Preserve a single landscape sheet with exactly THREE large head-and-shoulder views: frontal, left-facing three-quarter, and left-facing true profile. A lowered chin is allowed without losing these viewing angles. No back view. All three portraits show the same emotion and gesture coherently. Preserve hand anatomy where present and don't obscure face features. Keep the white background, title and three captions unchanged. Make the requested expression change clear enough to see rather than a near-identical copy.\n\nThe user wants nervous, flickering eyes, possibly squeezing the eyelids. Interpret \"眼睛闪烁\" as a shifty/faltering gaze, NOT glowing eyes or added sparkles. She is trying to appear composed while concealing guilt, but the eyes betray her. Let the gaze slip slightly sideways, and catch her in a brief awkward nervous half-blink / reflex squint: one eyelid drawn a bit lower than the other, both eyes still partly open. This is an involuntary tense blink, NOT a playful seductive wink. Add slight tension around the eyebrows and eye corners. Retain a small strained polite mouth expression rather than a confident broad smile. Keep her fidgeting hand at the white collar. Face and makeup unchanged; no new cheek blush. Update small subtitle to “V15淡妆 · 表情13修订”.",
     "ref": "/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
-    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.png",
-    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.prompt.txt",
+    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.png",
+    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.prompt.txt",
     "status": "reviewed",
-    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-7e833522-a1bd-4245-be78-6767deb145b8.png",
-    "qa": "已检查三视图、人物辨识度、表情、文字和可见手部；未发现需要继续修复的明显问题。",
+    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-b3fa9835-64e9-410f-8808-3e077ebcfd5a.png",
+    "qa": "修订版已检查：用户要求的表情变化可辨，人物、三视图、文字和可见手部未见明显问题。",
     "width": 1536,
     "height": 1024,
-    "sha256": "c5a86d6569a0e460e4d2c906a69bb3e16d6cd66cd5ae25389b9fa10694c47c3e"
+    "sha256": "1db8d6488aa41c9f545719ae44a26d135a80e430c0a5895178d68b48bffa857f",
+    "previousVersions": [
+      {
+        "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.png",
+        "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.prompt.txt",
+        "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-7e833522-a1bd-4245-be78-6767deb145b8.png",
+        "sha256": "c5a86d6569a0e460e4d2c906a69bb3e16d6cd66cd5ae25389b9fa10694c47c3e"
+      }
+    ],
+    "revision": 2,
+    "revisionNotes": "目光闪躲、眼睑轻挤，保留理衣襟动作。"
   },
   {
     "id": 14,
@@ -246,32 +256,52 @@
     "num": "17",
     "name": "嘴硬害羞",
     "detail": "Embarrassed but trying to maintain her bold joking facade: a small brave smile, lips just beginning a retort, eyes momentarily slipping aside, subtle tension. One hand tucks a loose strand behind her ear. Do not add cosmetic blush; any physiological warmth is extremely slight. Face remains fully visible.",
-    "prompt": "Use case: identity-preserve. Create one expression turnaround sheet by editing the supplied V15 character reference. The reference is the SOLE identity, anatomy, makeup, hair and rendering reference. This is Wen Leyao, an adult 19-year-old woman. Preserve her exact individual face: skull outline, cheek volume, jaw/chin, nose, eye spacing, iris color, eyebrow structure, mouth proportions. Only natural expression muscle movements may change facial contours. Preserve the existing V15 LIGHT peach eyelid makeup and translucent light-red lips; do not strengthen makeup or add cosmetic cheek blush. Keep her rich black hair, low bun, ivory cloth ribbon, loose temple wisps and white crossed-collar garment exactly identifiable. No earrings or new jewelry. Keep the same semi-realistic finely painted style and soft neutral lighting.\n\nLAYOUT: change the reference's four-view layout into EXACTLY THREE large shoulder-up portraits in a SINGLE HORIZONTAL ROW on a white landscape sheet (roughly 3:2). Left: frontal view, center: three-quarter view facing left, right: true side profile facing left. NO rear view, NO fourth portrait, NO extra face. Each head should be large, complete and uncropped, with enough lower room for any requested hand. Three views show the SAME expression at the SAME moment and consistent anatomy. A small down/up/sideways head inclination is allowed without losing the specified camera angles. If a hand is requested, render natural anatomy and five fingers, do not cover essential facial features. If no hand is requested, omit hands. No speech balloons, emoji or effect symbols.\n\nEXPRESSION: Embarrassed but trying to maintain her bold joking facade: a small brave smile, lips just beginning a retort, eyes momentarily slipping aside, subtle tension. One hand tucks a loose strand behind her ear. Do not add cosmetic blush; any physiological warmth is extremely slight. Face remains fully visible.\n\nTEXT: centered title exactly “温乐瑶 · 嘴硬害羞” with small subtitle “V15淡妆 · 表情17”. Three captions exactly “正面”, “四分之三侧面”, “正侧面”. Only this one expression on this sheet.",
+    "prompt": "Use case: identity-preserve. Edit the provided expression three-view sheet directly. Preserve the exact same adult Wen Leyao face, facial anatomy, skull shape, nose, eye spacing, iris color, lips' underlying size, hairline, black low bun, ivory ribbon and white garment. Keep V15 light peach eye makeup and translucent pale-red lips, the same fine semi-realistic illustration and lighting. Only adjust expression and specifically requested pose/physiological flushing. Preserve a single landscape sheet with exactly THREE large head-and-shoulder views: frontal, left-facing three-quarter, and left-facing true profile. A lowered chin is allowed without losing these viewing angles. No back view. All three portraits show the same emotion and gesture coherently. Preserve hand anatomy where present and don't obscure face features. Keep the white background, title and three captions unchanged. Make the requested expression change clear enough to see rather than a near-identical copy.\n\nThe user wants a visible blush, lowered head, and pressed lips. In ALL THREE VIEWS, lower her chin modestly (around 10 degrees), let her gaze drop and shyly slip aside, and press her lips together in an embarrassed restrained line. Remove the previous easy upturned smile; the mouth should visibly be closed and lightly tucked inward from pressing, not a kissing pout. Add a natural soft pink physiological flush to BOTH cheeks, visible yet gentle, perhaps faint warmth at the ears. This is embarrassed blushing, not heavier cosmetic makeup; keep V15 eye/lip makeup intensity. Preserve the hand tucking hair by her ear, adjust its placement naturally with the lowered head. She tries to maintain composure but clearly feels shy. Keep all facial features readable despite the head inclination. Update small subtitle to “V15淡妆 · 表情17修订”.",
     "ref": "/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
-    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞.png",
-    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞.prompt.txt",
+    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞_v2.png",
+    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞_v2.prompt.txt",
     "status": "reviewed",
-    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-1b2a0e06-a9d8-4e5d-8b6f-9b574306e208.png",
-    "qa": "已检查三视图、人物辨识度、表情、文字和可见手部；未发现需要继续修复的明显问题。",
+    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-ae9412ae-6afa-430a-8f1a-e5719b91b7e9.png",
+    "qa": "修订版已检查：用户要求的表情变化可辨，人物、三视图、文字和可见手部未见明显问题。",
     "width": 1536,
     "height": 1024,
-    "sha256": "159f0e91971eca0a41de5897c381fec6608cd405fbd6c26bc022d3a71f655517"
+    "sha256": "bc95b0543a9a40154b837a46a6f7334f9085110f886c1b7b163b2d835aecbb2d",
+    "previousVersions": [
+      {
+        "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞.png",
+        "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞.prompt.txt",
+        "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-1b2a0e06-a9d8-4e5d-8b6f-9b574306e208.png",
+        "sha256": "159f0e91971eca0a41de5897c381fec6608cd405fbd6c26bc022d3a71f655517"
+      }
+    ],
+    "revision": 2,
+    "revisionNotes": "双颊红晕、低头垂目、收紧嘴唇，保留耳边理发动作。"
   },
   {
     "id": 18,
     "num": "18",
     "name": "心动偷看",
     "detail": "A shy affectionate stolen glance: head slightly turned away while the eyes glance back toward a person of interest, mouth softens with a tiny unconscious smile. Tender curiosity, not a deliberate seductive stare. Keep distinct frontal / three-quarter / profile camera views; shift gaze within them. No hands.",
-    "prompt": "Use case: identity-preserve. Create one expression turnaround sheet by editing the supplied V15 character reference. The reference is the SOLE identity, anatomy, makeup, hair and rendering reference. This is Wen Leyao, an adult 19-year-old woman. Preserve her exact individual face: skull outline, cheek volume, jaw/chin, nose, eye spacing, iris color, eyebrow structure, mouth proportions. Only natural expression muscle movements may change facial contours. Preserve the existing V15 LIGHT peach eyelid makeup and translucent light-red lips; do not strengthen makeup or add cosmetic cheek blush. Keep her rich black hair, low bun, ivory cloth ribbon, loose temple wisps and white crossed-collar garment exactly identifiable. No earrings or new jewelry. Keep the same semi-realistic finely painted style and soft neutral lighting.\n\nLAYOUT: change the reference's four-view layout into EXACTLY THREE large shoulder-up portraits in a SINGLE HORIZONTAL ROW on a white landscape sheet (roughly 3:2). Left: frontal view, center: three-quarter view facing left, right: true side profile facing left. NO rear view, NO fourth portrait, NO extra face. Each head should be large, complete and uncropped, with enough lower room for any requested hand. Three views show the SAME expression at the SAME moment and consistent anatomy. A small down/up/sideways head inclination is allowed without losing the specified camera angles. If a hand is requested, render natural anatomy and five fingers, do not cover essential facial features. If no hand is requested, omit hands. No speech balloons, emoji or effect symbols.\n\nEXPRESSION: A shy affectionate stolen glance: head slightly turned away while the eyes glance back toward a person of interest, mouth softens with a tiny unconscious smile. Tender curiosity, not a deliberate seductive stare. Keep distinct frontal / three-quarter / profile camera views; shift gaze within them. No hands.\n\nTEXT: centered title exactly “温乐瑶 · 心动偷看” with small subtitle “V15淡妆 · 表情18”. Three captions exactly “正面”, “四分之三侧面”, “正侧面”. Only this one expression on this sheet.",
+    "prompt": "Use case: identity-preserve. Edit the provided expression three-view sheet directly. Preserve the exact same adult Wen Leyao face, facial anatomy, skull shape, nose, eye spacing, iris color, lips' underlying size, hairline, black low bun, ivory ribbon and white garment. Keep V15 light peach eye makeup and translucent pale-red lips, the same fine semi-realistic illustration and lighting. Only adjust expression and specifically requested pose/physiological flushing. Preserve a single landscape sheet with exactly THREE large head-and-shoulder views: frontal, left-facing three-quarter, and left-facing true profile. A lowered chin is allowed without losing these viewing angles. No back view. All three portraits show the same emotion and gesture coherently. Preserve hand anatomy where present and don't obscure face features. Keep the white background, title and three captions unchanged. Make the requested expression change clear enough to see rather than a near-identical copy.\n\nThe user wants the stolen glance to feel slightly nervous, with NO SMILE at the mouth. Remove every upturned mouth corner in ALL THREE VIEWS. Lips stay naturally closed, corners level or barely drawn inward, with a little tension from holding her breath; no smirk, no soft smile, no glossy flirting pose. Keep the stolen sideways/backward glance but make it tentative and alert: subtle raised/drawn inner brow, a hint of uncertainty in the eyes, a small chin tuck. She wants to look but is nervous about being noticed. Distinguish nervous interest from fear, anger or sadness. No hands, no new cheek blush. Keep V15 light makeup and the exact face anatomy. Update small subtitle to “V15淡妆 · 表情18修订”.",
     "ref": "/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
-    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看.png",
-    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看.prompt.txt",
+    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看_v2.png",
+    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看_v2.prompt.txt",
     "status": "reviewed",
-    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c11e0747-d7ee-4dd9-86a2-b59ba0a96f6e.png",
-    "qa": "已检查三视图、人物辨识度、表情、文字和可见手部；未发现需要继续修复的明显问题。",
+    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-f3997b8f-cfd3-4800-93f5-45c68d003d24.png",
+    "qa": "修订版已检查：用户要求的表情变化可辨，人物、三视图、文字和可见手部未见明显问题。",
     "width": 1536,
     "height": 1024,
-    "sha256": "381b980552510da2bdde9eb9f217a40d785d809b18ead6b01fa50f3948b5e8f0"
+    "sha256": "3cb4ebee412fca134dd20934cac672fe1d6e7a5cf5f39f0da4f9a0373f869766",
+    "previousVersions": [
+      {
+        "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看.png",
+        "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看.prompt.txt",
+        "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c11e0747-d7ee-4dd9-86a2-b59ba0a96f6e.png",
+        "sha256": "381b980552510da2bdde9eb9f217a40d785d809b18ead6b01fa50f3948b5e8f0"
+      }
+    ],
+    "revision": 2,
+    "revisionNotes": "去掉嘴角微笑，表现略紧张的偷看。"
   },
   {
     "id": 19,

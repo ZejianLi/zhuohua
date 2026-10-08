@@ -1,0 +1,14 @@
+Use case: identity-preserve.
+Edit target: the supplied 温乐瑶 · 头部设定 v7 sheet. Create v8 from this exact character, preserving the personalized face established in v7.
+The user requests: "去掉嘴角的小痣，嘴变小一点。表情可以平静一些，不用微笑。眼睛改成杏眼。"
+
+Make these FOUR precise changes coherently in all THREE visible face portraits:
+1. REMOVE THE MOLE: completely remove the small beauty mark beside/below the mouth in the front, three-quarter and profile views. Replace it with the surrounding natural skin. Leave no dot, scar or residual mark.
+2. SLIGHTLY SMALLER MOUTH: reduce the visible mouth width and overall lip scale modestly, around 10–15 percent relative to v7, keeping it naturally proportioned to her face. Keep soft natural lips, their existing healthy rosy color and gentle moisture. Do not make a tiny dot mouth, change the nose, or reshape the whole jaw.
+3. CALM NEUTRAL EXPRESSION: lips relaxed and gently closed, BOTH mouth corners resting level, with NO smile or upturned corners. Relax the smile-related cheek lift. The expression is peaceful and attentive, neither sad, stern, pouty nor blank. Keep the brows naturally relaxed. This neutral expression must match across front, three-quarter and side profile.
+4. ALMOND EYES / 杏眼: reshape the current rounder eye openings into clear, soft almond-shaped eyes. Use a gently full curved middle with softly tapered inner and outer corners and slightly elongated outer ends. They remain bright, naturally open and youthful, with balanced upper/lower lid curves. Reduce excessive roundness; do not simply enlarge the eyes. Do not turn them into narrow fox eyes, sharp aggressive slits or strongly upturned cat eyes. Keep v7's eye placement, spacing and dark brown irises, with coherent perspective in the rotated views.
+
+Preserve everything else from v7: the recognizable personalized face and nose proportions, soft cheek and jaw contour, nineteen-year-old young adult character design, existing fair skin and faint natural cheek warmth, natural brow texture, smooth glossy abundant black hair, soft part and temple strands, low coiled bun, plain off-white cloth ribbon, moon-white shirt and neckline. No earrings, necklace, hair accessories or new marks. Keep the rear portrait unchanged.
+Use the same 2 by 2 four-view composition and head-to-shoulder crop, identical head scale, front / three-quarter / exact 90-degree profile / rear viewpoints, fine 2D illustration linework, soft shading, neutral light and white background. No extra expression panels.
+Update the title exactly to "温乐瑶 · 头部设定 v8". Keep labels exactly "正面", "四分之三侧面", "正侧面", "背面".
+Do not revert to the generic earlier v6 face. The changes are removal of the mole, a slightly smaller relaxed unsmiling mouth, and almond eyes on the v7 face.

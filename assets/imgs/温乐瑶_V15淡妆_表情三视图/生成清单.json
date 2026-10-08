@@ -308,16 +308,26 @@
     "num": "19",
     "name": "被逗得忍笑",
     "detail": "Trying to suppress laughter: lips pressed together to hold back a smile, cheeks lift, eyes already crinkle with amusement, a small contained breath. Clearly on the verge of laughing, not smug or angry. Slight chin tuck, no hands.",
-    "prompt": "Use case: identity-preserve. Create one expression turnaround sheet by editing the supplied V15 character reference. The reference is the SOLE identity, anatomy, makeup, hair and rendering reference. This is Wen Leyao, an adult 19-year-old woman. Preserve her exact individual face: skull outline, cheek volume, jaw/chin, nose, eye spacing, iris color, eyebrow structure, mouth proportions. Only natural expression muscle movements may change facial contours. Preserve the existing V15 LIGHT peach eyelid makeup and translucent light-red lips; do not strengthen makeup or add cosmetic cheek blush. Keep her rich black hair, low bun, ivory cloth ribbon, loose temple wisps and white crossed-collar garment exactly identifiable. No earrings or new jewelry. Keep the same semi-realistic finely painted style and soft neutral lighting.\n\nLAYOUT: change the reference's four-view layout into EXACTLY THREE large shoulder-up portraits in a SINGLE HORIZONTAL ROW on a white landscape sheet (roughly 3:2). Left: frontal view, center: three-quarter view facing left, right: true side profile facing left. NO rear view, NO fourth portrait, NO extra face. Each head should be large, complete and uncropped, with enough lower room for any requested hand. Three views show the SAME expression at the SAME moment and consistent anatomy. A small down/up/sideways head inclination is allowed without losing the specified camera angles. If a hand is requested, render natural anatomy and five fingers, do not cover essential facial features. If no hand is requested, omit hands. No speech balloons, emoji or effect symbols.\n\nEXPRESSION: Trying to suppress laughter: lips pressed together to hold back a smile, cheeks lift, eyes already crinkle with amusement, a small contained breath. Clearly on the verge of laughing, not smug or angry. Slight chin tuck, no hands.\n\nTEXT: centered title exactly “温乐瑶 · 被逗得忍笑” with small subtitle “V15淡妆 · 表情19”. Three captions exactly “正面”, “四分之三侧面”, “正侧面”. Only this one expression on this sheet.",
+    "prompt": "以提供的「温乐瑶·被逗得忍笑」表情19三视图为唯一编辑底图，做一次局部姿态修订。用户要求：“表情19肩应该耸起来，毕竟在憋笑。”\n核心修改：三个视图中的温乐瑶都正在努力憋笑，双肩要明显而自然地向上耸起、略向前收，上臂贴近身体，颈部随姿态稍稍收进肩膀之间，下巴很轻微地往里收。让肩线比底图明显升高，前视和3/4视角两肩都有上提感，正侧面能看出靠镜头的肩头抬起、略前拢以及颈部稍收。肩膀上抬造成衣领及肩部衣料自然聚拢和少量褶皱。肩颈姿势表现忍不住想笑却努力憋住的一瞬间，而不是困惑摊手或僵硬驼背。不改变真实颈长、头身比例或骨骼结构，不遮住面部。\n面部保留原图已经有的闭口抿笑、略上翘但努力克制的嘴角、眼睛先笑起来的轻微弯眯感；可以因肩颈收起而有极轻微脸颊紧绷，但不能张嘴大笑、露牙或改变脸型。保持原图人物身份、五官结构、鼻唇下巴轮廓、眼睛大小、V15淡桃眼妆与浅红唇、黑发低髻、白布带和白色交领。不要增加腮红、手或道具。\n仍为1536×1024横向白底设定图，保留三幅等比例头肩像一排的布局，左侧正脸，中间向画面左方的四分之三侧脸，右侧向画面左方的真正正侧脸，确保每幅完整展示抬起的肩线；保持底图精细柔和的半写实插画风格与一致光线。大标题保留“温乐瑶 · 被逗得忍笑”，副标题改为“V15淡妆 · 表情19修订”，三幅下方标签依次为“正面”“四分之三侧面”“正侧面”。\n",
     "ref": "/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
-    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑.png",
-    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑.prompt.txt",
+    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑_v2.png",
+    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑_v2.prompt.txt",
     "status": "reviewed",
-    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c68bf9c9-83eb-495a-bad6-387286c0290d.png",
-    "qa": "已检查三视图、人物辨识度、表情、文字和可见手部；未发现需要继续修复的明显问题。",
+    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c201e4f5-c19b-473b-b541-142e49cd1b9c.png",
+    "qa": "已查看修订图：三视图耸肩与颈部稍收清楚，保留抿嘴忍笑，人物、淡妆及文字未见明显问题。",
     "width": 1536,
     "height": 1024,
-    "sha256": "e7ca001a0d9384ba70db1a5945d7852e6fc231cd78cac95f5639f9f93791c1c6"
+    "sha256": "c1c1cadbfae11cdc557a1ea1590db101c6f7e80cb67fc5eb18d94c9fca8302ae",
+    "previousVersions": [
+      {
+        "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑.png",
+        "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑.prompt.txt",
+        "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c68bf9c9-83eb-495a-bad6-387286c0290d.png",
+        "sha256": "e7ca001a0d9384ba70db1a5945d7852e6fc231cd78cac95f5639f9f93791c1c6"
+      }
+    ],
+    "revision": 2,
+    "revisionNotes": "用户要求憋笑时耸肩；三个视角肩部上提、颈部稍收，保留抿嘴及眼中笑意。"
   },
   {
     "id": 20,

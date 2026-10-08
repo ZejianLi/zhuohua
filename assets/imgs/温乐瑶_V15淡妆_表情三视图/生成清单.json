@@ -182,26 +182,36 @@
     "num": "13",
     "name": "心虚装坦然",
     "detail": "Concealing guilt by deliberately appearing innocent and composed: unusually direct steady eye contact, carefully neutral mouth with a tiny strained polite smile. One hand fidgets with the edge of her white collar below the neck, fingers adjusting an already neat fold. Keep the hand below the face; the hand reveals nervousness while the face tries to look calm. Same gesture in every view.",
-    "prompt": "Use case: identity-preserve. Edit the provided expression three-view sheet directly. Preserve the exact same adult Wen Leyao face, facial anatomy, skull shape, nose, eye spacing, iris color, lips' underlying size, hairline, black low bun, ivory ribbon and white garment. Keep V15 light peach eye makeup and translucent pale-red lips, the same fine semi-realistic illustration and lighting. Only adjust expression and specifically requested pose/physiological flushing. Preserve a single landscape sheet with exactly THREE large head-and-shoulder views: frontal, left-facing three-quarter, and left-facing true profile. A lowered chin is allowed without losing these viewing angles. No back view. All three portraits show the same emotion and gesture coherently. Preserve hand anatomy where present and don't obscure face features. Keep the white background, title and three captions unchanged. Make the requested expression change clear enough to see rather than a near-identical copy.\n\nThe user wants nervous, flickering eyes, possibly squeezing the eyelids. Interpret \"眼睛闪烁\" as a shifty/faltering gaze, NOT glowing eyes or added sparkles. She is trying to appear composed while concealing guilt, but the eyes betray her. Let the gaze slip slightly sideways, and catch her in a brief awkward nervous half-blink / reflex squint: one eyelid drawn a bit lower than the other, both eyes still partly open. This is an involuntary tense blink, NOT a playful seductive wink. Add slight tension around the eyebrows and eye corners. Retain a small strained polite mouth expression rather than a confident broad smile. Keep her fidgeting hand at the white collar. Face and makeup unchanged; no new cheek blush. Update small subtitle to “V15淡妆 · 表情13修订”.",
+    "prompt": "第一步：轻咬唇、睁大眼睛、眉毛上挑\n编辑底图：13_心虚装坦然_v2.png\n\nUse case: identity-preserve。\n以所附「温乐瑶 · 心虚装坦然」表情13三视图为唯一编辑底图，按用户最新要求调整三个视角：“可能轻咬嘴唇，眼睛睁大，眉毛上挑。”\n请明确修改三处：\n1. 眼睛由半眯、挤眼改为双眼睁大，上眼睑自然抬高，露出更多虹膜；眼球和虹膜大小、眼眶与眼距保持不变。保留一点原图心虚的侧移目光，但双眼开合程度自然一致，眼神像被问到时努力装作若无其事；不能继续挤眼或眨单眼。\n2. 双眉整体向上轻挑，眉弓略升高，眉峰稍扬，可有很轻微的自然不对称。由原来的眉心压低轻蹙改为上挑的眉形，清楚呈现抬眉，额头不添加夸张皱纹。\n3. 轻咬下唇：下唇中央略抬起、向口内卷收，上门齿轻压住下唇中央内缘，只露少量上门齿下缘，露齿范围约嘴宽四分之一，两侧嘴角自然闭合。下唇受压处唇红减少、有轻微凹入，牙齿与唇肉接触可辨。动作轻微，不画成张嘴露出整排牙齿，也不是普通抿嘴、露齿微笑或咬紧上下牙。牙齿比例正常，没有尖牙、兔牙、咬破或血迹。\n整体是心虚时强装坦然的小表情，不是惊恐大叫或调情：睁大眼、挑眉，轻咬下唇。三个视图体现同一瞬间、同一表情强度。\n保留原脸型、五官结构、鼻子下巴、V15淡桃眼妆和浅红唇、肤色、黑发低髻、白布带、白色交领、捏住衣襟的手势及手指数量、肩颈姿态、头部朝向与画风光线。不新增腮红、眼泪、手势或道具。\n保留1536×1024横向白底，一行三幅等比例头肩像：左正面，中为朝画面左的四分之三侧面，右为朝画面左的真正正侧面。标题“温乐瑶 · 心虚装坦然”，副标题改为“V15淡妆 · 表情13咬唇挑眉修订”，底部依次为“正面”“四分之三侧面”“正侧面”。\n\n第二步：明确上挑眉形及咬唇接触\n编辑底图：/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-2a6b5692-b680-46be-a448-4b2e90fb9867.png\n\nUse case: identity-preserve。局部修订提供的温乐瑶表情13三视图，仅调整眉毛与嘴部，让“眼睛睁大、眉毛上挑、轻咬嘴唇”准确成立。\n眼睛已经睁大，请完整保留现在的眼睛开合程度、瞳孔和侧移视线。\n眉毛：把现在偏眉心内侧抬高、外侧下落的担忧眉形，改为整条眉毛自然抬起，眉峰和外侧眉段略向上挑的弧线；眉心舒展，不向中间挤成八字。上挑幅度克制但清楚，仍是原来同一对细眉，保留颜色与粗细，额头不增加皱纹。\n嘴部：减少横贯嘴部的露齿，嘴角两端闭合。下唇中央轻轻向上提并向口内卷收，由两颗正常大小上门齿的下缘压住；仅中央有很短、很薄的上门齿齿缘可见，宽度约为嘴宽四分之一。明确画出被轻压的下唇中央浅浅凹入、唇肉与牙齿相接，下唇两侧仍有浅红唇肉，牙齿不是悬空在完整下唇上方。正侧面也呈轻咬下唇的接触关系。不要露整排牙，不是龇牙或微张嘴，不笑，不露下排牙，不咬破，不夸张兔牙。\n三个角度为同一时刻的轻咬下唇与挑眉，神态是心虚却努力装作无事。保留全部其他内容：脸型五官骨骼和比例、睁大的眼睛、V15淡妆、黑发低髻、白布带、白衣、捏衣襟手势与手指、肩颈头部朝向、画风光线、1536×1024白底横向三视图、标题和标签均不变。\n",
     "ref": "/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
-    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.png",
-    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.prompt.txt",
+    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v3.png",
+    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v3.prompt.txt",
     "status": "reviewed",
-    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-b3fa9835-64e9-410f-8808-3e077ebcfd5a.png",
-    "qa": "修订版已检查：用户要求的表情变化可辨，人物、三视图、文字和可见手部未见明显问题。",
+    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d5b2a531-34f0-4224-8330-948e875258cd.png",
+    "qa": "已查看三个视角：睁大眼睛、眉线上抬及轻咬下唇可辨；保留人物身份与捏衣襟动作，待用户评价。",
     "width": 1536,
     "height": 1024,
-    "sha256": "1db8d6488aa41c9f545719ae44a26d135a80e430c0a5895178d68b48bffa857f",
+    "sha256": "e254df8e6060e2e7fae172e21a296225ed80a1205b7653ffc3037311e7a3bb57",
     "previousVersions": [
       {
         "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.png",
         "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.prompt.txt",
         "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-7e833522-a1bd-4245-be78-6767deb145b8.png",
         "sha256": "c5a86d6569a0e460e4d2c906a69bb3e16d6cd66cd5ae25389b9fa10694c47c3e"
+      },
+      {
+        "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.png",
+        "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.prompt.txt",
+        "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-b3fa9835-64e9-410f-8808-3e077ebcfd5a.png",
+        "sha256": "1db8d6488aa41c9f545719ae44a26d135a80e430c0a5895178d68b48bffa857f",
+        "revision": 2,
+        "revisionNotes": "目光闪躲、眼睑轻挤，保留理衣襟动作。"
       }
     ],
-    "revision": 2,
-    "revisionNotes": "目光闪躲、眼睑轻挤，保留理衣襟动作。"
+    "revision": 3,
+    "revisionNotes": "用户最新要求表情13轻咬嘴唇、眼睛睁大、眉毛上挑；以上版为底，调整三视角的眉眼与嘴部，保留侧移视线及捏衣襟动作。首轮后局部加强眉毛上抬与咬唇接触。",
+    "intermediateRevisionSource": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-2a6b5692-b680-46be-a448-4b2e90fb9867.png",
+    "editSource": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.png"
   },
   {
     "id": 14,

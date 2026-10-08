@@ -1,0 +1,18 @@
+Use case: identity-preserve.
+Asset type: Chinese fantasy character head design sheet, version 15.
+Input image 1 is the EDIT TARGET: the user's existing Wen Leyao v14 four-view head sheet. Edit this exact character into v15.
+
+Primary request: "使用生图功能，帮我改出V15，体现极致的妖媚。" Make a VISIBLY STRONG transformation toward exceptionally alluring, enchanting, mesmerizing feminine beauty. The subject is the SAME ADULT WOMAN, age 19. The effect must be unmistakably more captivating and knowing than the rather neutral, sweet v14. Emphasize naturally bewitching facial anatomy and subtle confident expression while maintaining her recognizable face.
+
+Specific changes:
+- Keep the almond-shaped eye foundation, but clearly elongate the outer third of the actual eye opening, with graceful slightly lifted outer corners. Reduce the wide-eyed roundness and dominant iris impression. Smooth the upper eyelid into a gently lowered, elegant curve while keeping the gaze bright, focused and alert. Give the lower lid a soft luminous natural contour.
+- In the front and three-quarter views, create intense, magnetic eye contact with a delicate knowing, teasing quality, as though she is withholding an amused remark. Her natural charisma should be apparent even without makeup. Make the expression controlled and confident, not sleepy, vacant, angry or cartoonish.
+- Keep her recognizable small mouth and nose, refine the lips' soft natural volume and rosy hydrated color, and add a very slight asymmetric closed-mouth smile that works with the eyes. No exaggerated pout, no open mouth.
+- Preserve sweet, youthful ADULT facial softness beneath the extreme allure, fine nose bridge, fine cool pale skin, original individual facial proportions and natural face volume. Do not turn her into an unrelated sharp-faced villain.
+
+Bare-face constraint inherited from this design series: clean natural skin around the eyes; NO eyeshadow, NO drawn eyeliner wings, NO mascara, NO artificial lashes, NO rouge, NO painted lipstick, NO glossy cosmetic finish. The long eye corners must be anatomy rather than black cosmetic lines. Natural fine eyelashes only. Strengthen beauty through eye structure, gaze and soft facial modeling, not cosmetic color.
+
+Preserve: rich glossy thick black hair, existing parting and loose temple strands, low nape bun, ivory fabric ribbon, no jewelry or earrings, the same pale cross-collar garment with unchanged modest shoulder crop. Preserve the polished semi-realistic Chinese fantasy illustration style, delicate rendering, soft even neutral lighting and pure white background.
+Composition: the same portrait-format 2 x 2 grid, upper-left front, upper-right three-quarter, lower-left true side profile, lower-right back. Keep matching skull, jaw, nose, eye anatomy and bun structure across all four views. The back view should remain faithful to the reference. High-resolution, clean, refined production character sheet.
+Text: replace the title with exactly "温乐瑶 · 头部设定 v15". Under each respective view keep exactly "正面", "四分之三侧面", "正侧面", "背面". Preserve the clean black Chinese typography and spacing.
+Deliver one finished v15 image, not a comparison sheet. Make the increased enchanting allure clearly visible at a glance.

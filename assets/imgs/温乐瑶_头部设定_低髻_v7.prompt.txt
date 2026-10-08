@@ -1,0 +1,19 @@
+Use case: identity-preserve.
+Create a NEW v7 character head model sheet for 温乐瑶 by combining the supplied person's facial likeness with the established fictional character design. The user explicitly supplied their own photo for this purpose.
+
+INPUT ROLES — VERY IMPORTANT:
+Image 1, the real personal portrait photo: PRIMARY FACIAL LIKENESS AND FACIAL PROPORTION reference. Base the NEW face on the person actually shown here.
+Image 2, 温乐瑶 head sheet v6: ONLY the reference for 2D illustration style, four-view layout, neutral lighting, glossy black low-bun hairstyle, ribbon and moon-white costume. Do NOT keep the generic v6 face or use it to override the facial structure from image 1.
+
+FACIAL DESIGN:
+Translate image 1 into a refined hand-drawn 2D ancient-fantasy anime face while retaining recognizable individual features: the person's soft oval face and gently full cheeks, naturally light gently curved brows, clear open eyes and their spacing, the distinctive nose bridge / rounded tip / alar proportions, and the slightly broader naturally curved smiling mouth with its particular upper- and lower-lip relationship. Keep the face humanly distinctive; do not substitute the previous tiny-nose / tapered-jaw standard illustrated beauty. Preserve the small visible beauty mark below and to the side of the mouth as a subtle identifying detail: in the front view it appears on the viewer's right, matching the displayed photo; keep its placement anatomically consistent in the rotated views, never duplicate it on both sides.
+Integrate the fictional 温乐瑶's established design: a nineteen-year-old young adult woman, a sweet clear face with a little natural feminine softness, bright almond-shaped eyes with subtly elongated outer corners, a delicate yet clearly readable nose, naturally rosy moist lips and fair skin. Adapt the eye contour only enough toward an almond shape to fit the character; preserve the photo's personal proportions, rather than enlarging the eyes further. Use a relaxed closed-lip smile inspired by the photo, with bright attentive eyes and a touch of playful self-possession. Light natural cheek warmth is acceptable, no heavy makeup. This is an illustrated character inspired by the supplied person, not a photorealistic reconstruction. Side angles should be coherent artistic extrapolations of that reference face.
+
+HAIR / CLOTHING:
+Keep the established abundant smooth glossy BLACK hair, softly off-center part, a few natural temple wisps, one low coiled bun at the nape tied with a plain off-white cloth ribbon. Use the v6 hair's soft silky highlights. No decorative hair comb, pins, earrings or necklace. Only the head, neck and upper shoulders of a simple moon-white ancient-style soft shirt are visible. No modern T-shirt or hand in frame.
+Do not copy the selfie background, bottles, lighting cast, glitter, cat-ear filter or modern setting.
+
+COMPOSITION / STYLE:
+One clean sheet matching the second reference: four large equal-scale head-and-upper-shoulder portraits in a tidy 2 by 2 grid: true front, three-quarter, exact 90-degree profile, and rear view of the low bun. The SAME newly designed person with matching eye spacing, nose, mouth, jaw and beauty-mark placement in all face views. Heads upright, consistent scale, coherent hairstyle, no cropped bun. Neutral soft light, plain white background, elegant fine linework and soft controlled 2D anime illustration shading. Favor the REAL PHOTO for facial identity, favor the v6 sheet for rendering and presentation.
+Text: title exactly "温乐瑶 · 头部设定 v7". The four labels are exactly "正面", "四分之三侧面", "正侧面", "背面". No other text.
+Avoid: merely returning the v6 face, generic template face, giant doll eyes, needle chin, shrinking the reference nose, dramatic age change, photorealism, 3D rendering, extra characters, cat ears, sparkles, jewelry, props, watermark.

@@ -531,16 +531,27 @@
     "num": "31",
     "name": "忍痛逞强",
     "detail": "Trying to look fine despite pain: brows and eye corners tighten involuntarily, lips force a small unconvincing smile, jaw strained, gaze checking whether someone noticed. Slight chin tuck. One hand grips the white fabric at the opposite upper shoulder below the neck; no visible injury or blood, face unobscured.",
-    "prompt": "Use case: identity-preserve. Create one expression turnaround sheet by editing the supplied V15 character reference. The reference is the SOLE identity, anatomy, makeup, hair and rendering reference. This is Wen Leyao, an adult 19-year-old woman. Preserve her exact individual face: skull outline, cheek volume, jaw/chin, nose, eye spacing, iris color, eyebrow structure, mouth proportions. Only natural expression muscle movements may change facial contours. Preserve the existing V15 LIGHT peach eyelid makeup and translucent light-red lips; do not strengthen makeup or add cosmetic cheek blush. Keep her rich black hair, low bun, ivory cloth ribbon, loose temple wisps and white crossed-collar garment exactly identifiable. No earrings or new jewelry. Keep the same semi-realistic finely painted style and soft neutral lighting.\n\nLAYOUT: change the reference's four-view layout into EXACTLY THREE large shoulder-up portraits in a SINGLE HORIZONTAL ROW on a white landscape sheet (roughly 3:2). Left: frontal view, center: three-quarter view facing left, right: true side profile facing left. NO rear view, NO fourth portrait, NO extra face. Each head should be large, complete and uncropped, with enough lower room for any requested hand. Three views show the SAME expression at the SAME moment and consistent anatomy. A small down/up/sideways head inclination is allowed without losing the specified camera angles. If a hand is requested, render natural anatomy and five fingers, do not cover essential facial features. If no hand is requested, omit hands. No speech balloons, emoji or effect symbols.\n\nEXPRESSION: Trying to look fine despite pain: brows and eye corners tighten involuntarily, lips force a small unconvincing smile, jaw strained, gaze checking whether someone noticed. Slight chin tuck. One hand grips the white fabric at the opposite upper shoulder below the neck; no visible injury or blood, face unobscured.\n\nTEXT: centered title exactly “温乐瑶 · 忍痛逞强” with small subtitle “V15淡妆 · 表情31”. Three captions exactly “正面”, “四分之三侧面”, “正侧面”. Only this one expression on this sheet.",
+    "prompt": "第一步：苦笑表情修订\n编辑底图：31_忍痛逞强.png\n\nUse case: identity-preserve。\n以所附「温乐瑶 · 忍痛逞强」表情31三视图为唯一编辑底图，根据用户要求“表情31应该是苦笑的表情”，将三个视角中偏温柔、轻松的笑容改为清楚可辨的苦笑。仅修改面部表情，保留人物身份和原有按住肩膀的手势。\n苦笑的具体表现：眉头向内轻收，眉心内侧略抬，眼睑因忍痛略收紧，眼神带痛楚与无奈，眼睛没有开心的笑意；嘴唇轻压，唇红稍微内收，嘴角勉强向外牵起一小点，左右幅度轻微不对称、力度吃紧，像疼着却努力挤出一个“我还撑得住”的笑。原图上扬、圆润甜美的笑弧要收掉，改为短促、克制、带些僵涩的苦笑。必须看得出在笑，同时明显感到笑得勉强。脸颊不能因开怀而上提；不要眨眼、调情、得意冷笑或轻蔑歪嘴；也不要完全垮下嘴角变成纯悲伤，更不要咬牙切齿、露齿、哭泣或夸张扭曲。\n三个视角是同一瞬间的苦笑，程度和人物一致。严格保留原脸型、五官位置与比例、鼻子及下巴骨骼、V15淡桃眼妆与浅红唇、肤色、黑发低髻、白布带、白色交领、颈肩姿态及手指数量和按肩动作；不添加腮红、伤口、血迹、眼泪、道具或其他人物。\n维持1536×1024横向白底，单行三幅等比例头肩像，左为正脸，中为向画面左的四分之三侧脸，右为向画面左的真正正侧脸。沿用细腻半写实画风与柔和光线。标题保持“温乐瑶 · 忍痛逞强”，副标题改为“V15淡妆 · 表情31修订”，底部标签保留“正面”“四分之三侧面”“正侧面”。\n\n第二步：加强苦涩与勉强的笑意\n编辑底图：/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-34034de4-5463-4768-8f93-18f7277b0fc1.png\n\nUse case: identity-preserve。继续编辑这张三视图，目标是让表情31成为明确的“忍痛苦笑”。目前图中三个角度的嘴唇仍然是漂亮、轻松的甜笑；请实质性重画三张脸的表情肌状态，不要仅略微调眉毛。保留同一人的骨骼与五官尺寸，但允许眉毛、眼睑、嘴唇因表情有明显变化。\n具体动作：双唇压薄一些、向内轻收；把原来圆润上扬的U形笑弧改成几乎横向绷起、只有嘴角末端勉强提起的一线苦笑，左右略有自然不均匀。嘴部像刚忍过一阵痛，仍硬撑着扯出很小的笑意；既有笑的痕迹，又明显笑得艰难，不要保留原图饱满放松的上翘嘴角。眉头进一步蹙起，眉心内侧提起，形成痛苦、无奈的表情；眼睛略垂、上眼睑下压一点点，视线带疲惫，眼周轻绷。让观者一眼看出“苦”，随后才看出强撑的“笑”，整体含蓄但可辨。不要添加皱纹以免改变年龄，不要变成得意坏笑、讥讽歪嘴、抽泣或单纯哭丧脸。\n同时保持黑发低髻、白布带、白衣、按肩手势及手指、三视角头部姿态、人物脸型鼻子下巴、V15淡妆、画风、光线和白底版式。无血迹伤口眼泪，无新增道具；三个角度都是同一瞬间同一苦笑。1536×1024横图，标题和文字全部保持当前图一致。\n",
     "ref": "/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
-    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强.png",
-    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强.prompt.txt",
+    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强_v2.png",
+    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强_v2.prompt.txt",
     "status": "reviewed",
-    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a38b4212-ef36-4058-a185-45734cfca1de.png",
-    "qa": "已检查三视图、人物辨识度、表情、文字和可见手部；未发现需要继续修复的明显问题。",
+    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a0e0b595-2c04-4eb0-8680-faea57e53820.png",
+    "qa": "已查看修订图：三视角可辨收紧的笑弧、勉强牵起的嘴角与忍痛眉眼；人物、按肩手部及文字未见明显问题。",
     "width": 1536,
     "height": 1024,
-    "sha256": "9d827f7e34bf0cdc942fc2e549ca6a08187588a1c2f790d2f3bf764dc0402ce5"
+    "sha256": "0e1a2cec6cf8554c7598c9fb88f5b6da6362fc32fee3de2a934da9ca59975078",
+    "previousVersions": [
+      {
+        "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强.png",
+        "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强.prompt.txt",
+        "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a38b4212-ef36-4058-a185-45734cfca1de.png",
+        "sha256": "9d827f7e34bf0cdc942fc2e549ca6a08187588a1c2f790d2f3bf764dc0402ce5"
+      }
+    ],
+    "revision": 2,
+    "revisionNotes": "用户要求表情31为苦笑；收紧笑弧，双唇轻压、嘴角勉强牵起，眉眼带痛楚无奈，保留按肩动作。首轮后加强苦涩与勉强的表情。",
+    "intermediateRevisionSource": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-34034de4-5463-4768-8f93-18f7277b0fc1.png"
   },
   {
     "id": 32,

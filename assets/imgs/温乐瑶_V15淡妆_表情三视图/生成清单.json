@@ -456,16 +456,27 @@
     "num": "27",
     "name": "害怕但努力撑住",
     "detail": "Frightened but struggling to stay composed: eyes open a little wider, inner brows lift and draw together, lips press shut to control trembling, gaze stays on the threat. Shoulders subtly tense, chin slightly withdrawn. No tears, no cute pout, no smile; no hands.",
-    "prompt": "Use case: identity-preserve. Create one expression turnaround sheet by editing the supplied V15 character reference. The reference is the SOLE identity, anatomy, makeup, hair and rendering reference. This is Wen Leyao, an adult 19-year-old woman. Preserve her exact individual face: skull outline, cheek volume, jaw/chin, nose, eye spacing, iris color, eyebrow structure, mouth proportions. Only natural expression muscle movements may change facial contours. Preserve the existing V15 LIGHT peach eyelid makeup and translucent light-red lips; do not strengthen makeup or add cosmetic cheek blush. Keep her rich black hair, low bun, ivory cloth ribbon, loose temple wisps and white crossed-collar garment exactly identifiable. No earrings or new jewelry. Keep the same semi-realistic finely painted style and soft neutral lighting.\n\nLAYOUT: change the reference's four-view layout into EXACTLY THREE large shoulder-up portraits in a SINGLE HORIZONTAL ROW on a white landscape sheet (roughly 3:2). Left: frontal view, center: three-quarter view facing left, right: true side profile facing left. NO rear view, NO fourth portrait, NO extra face. Each head should be large, complete and uncropped, with enough lower room for any requested hand. Three views show the SAME expression at the SAME moment and consistent anatomy. A small down/up/sideways head inclination is allowed without losing the specified camera angles. If a hand is requested, render natural anatomy and five fingers, do not cover essential facial features. If no hand is requested, omit hands. No speech balloons, emoji or effect symbols.\n\nEXPRESSION: Frightened but struggling to stay composed: eyes open a little wider, inner brows lift and draw together, lips press shut to control trembling, gaze stays on the threat. Shoulders subtly tense, chin slightly withdrawn. No tears, no cute pout, no smile; no hands.\n\nTEXT: centered title exactly “温乐瑶 · 害怕但努力撑住” with small subtitle “V15淡妆 · 表情27”. Three captions exactly “正面”, “四分之三侧面”, “正侧面”. Only this one expression on this sheet.",
+    "prompt": "第一步：无措眼神与抿嘴修订\n编辑底图：27_害怕但努力撑住.png\n\nUse case: identity-preserve。\n编辑所附「温乐瑶·害怕但努力撑住」表情27三视图，这是唯一编辑底图。用户当前反馈：“表情27可能眼睛有点无措，会抿嘴。”只据本图和本轮要求局部修改眼神与嘴部。\n三个视角都表现：害怕时眼里带一点无措，目光不再定定直视，视线稍微游移、略向旁侧偏下，像一时不知该看哪里，但仍努力稳住。两眼注视方向保持自然协调，不要斜视或失焦异常；通过轻微的眉头内侧上提和收拢、眼睑紧张以及迟疑的目光表达。保留克制的恐惧，不画成调情、好奇或夸张惊恐。\n嘴部明显改为轻轻抿紧：上下唇闭合并略向内收，唇线有克制紧绷感，嘴角不带微笑；保留自然唇形与浅红唇色，不能只是把原本微张的嘴缝合，也不要咬唇、嘟嘴、露齿、张嘴或哭泣。抿嘴是在压住慌乱、努力撑住。\n保持原人物脸型、五官结构和侧面鼻唇下巴比例、V15淡桃眼妆、浅红唇、黑发低髻、白布带、白色交领、头部角度和肩颈姿势、光线与细腻柔和半写实画风。不新增腮红、眼泪、手或道具。\n维持1536×1024横向白底、一排三幅等比例头肩像：左为正面，中为朝画面左的四分之三侧面，右为朝画面左的真正正侧面。标题“温乐瑶 · 害怕但努力撑住”，副标题改成“V15淡妆 · 表情27修订”，下方标签仍依次为“正面”“四分之三侧面”“正侧面”。\n\n第二步：仅加强抿嘴\n编辑底图：/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-6ae4c7fd-02bb-4d49-9b65-30daddebd960.png\n\nUse case: identity-preserve。对提供的温乐瑶表情27修订图做极小范围编辑，只修改三个视角的嘴唇及紧邻唇部的表情肌，其他区域尤其眼睛、眉毛、脸部骨骼、头部角度、妆容、头发和全部文字布局完整保留。\n当前嘴唇仍显得放松而饱满；用户要求的是害怕、无措时的“抿嘴”。请明确让上下唇轻轻相互压紧，并稍向口内收，露出的唇红面积比本图适当减少，闭合唇线略微拉平，口轮匝肌有轻微克制的张力，嘴角没有上扬。侧视也要看出唇峰略收回、双唇压住的状态。保留原唇的宽度、唇弓和身份特征，只因动作而改变，不改鼻子下巴，不夸张压成没有嘴唇，不咬唇，不噘嘴，不露齿，不微笑。不增加腮红、眼泪或其他元素。三个角度表达同一瞬间：眼神无措，轻抿嘴忍住慌乱，努力撑住。\n所有非嘴部内容沿用底图：V15淡妆，1536×1024横图，三视图、人物身份、白底、服装、标题“温乐瑶 · 害怕但努力撑住”、副标题“V15淡妆 · 表情27修订”和三幅标签均不变。\n",
     "ref": "/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
-    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住.png",
-    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住.prompt.txt",
+    "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住_v2.png",
+    "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住_v2.prompt.txt",
     "status": "reviewed",
-    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-635a9027-d2bd-4fcf-b330-004a71bebb4f.png",
-    "qa": "已检查三视图、人物辨识度、表情、文字和可见手部；未发现需要继续修复的明显问题。",
+    "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-1546f564-50e9-4a71-8090-a55843c0d176.png",
+    "qa": "已查看修订图：无措眼神与压紧内收的抿嘴可辨，保留三个视角与人物结构，未见明显文字或结构问题。",
     "width": 1536,
     "height": 1024,
-    "sha256": "667729ba6acf7dc7b7af59b89a007ca3dbf1d65bef53d79b884687b18b273d3d"
+    "sha256": "308f7af1f66afd08844b6d96ca94240d25f8ccf3f46c9f457fa016c42e9e23ee",
+    "previousVersions": [
+      {
+        "dest": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住.png",
+        "promptPath": "/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住.prompt.txt",
+        "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-635a9027-d2bd-4fcf-b330-004a71bebb4f.png",
+        "sha256": "667729ba6acf7dc7b7af59b89a007ca3dbf1d65bef53d79b884687b18b273d3d"
+      }
+    ],
+    "revision": 2,
+    "revisionNotes": "用户要求眼睛有点无措、会抿嘴；增加视线游移与迟疑，双唇压紧内收。初次修订后仅加强嘴部抿紧感。",
+    "intermediateRevisionSource": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-6ae4c7fd-02bb-4d49-9b65-30daddebd960.png"
   },
   {
     "id": 28,

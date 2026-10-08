@@ -1,0 +1,24 @@
+Use case: identity-preserve
+Asset type: Chinese fantasy character head reference sheet, four views, edit of existing v14.
+Input image 1 is the ONLY edit target and identity reference. Edit this exact image, do not redesign or reinterpret the face.
+
+用户要求：保留 V14 的脸部结构，V15 只用妆容与适度表情体现温乐瑶的柔媚。成年十九岁角色。
+
+PRIMARY EDIT: Turn the neutral bare-faced v14 reference sheet into a delicately made-up, softly smiling v15 version OF EXACTLY THE SAME WOMAN. The change in makeup and expression should be clearly visible when comparing the two images, while the underlying face remains recognizably identical.
+
+IDENTITY/STRUCTURE LOCK — HIGHEST PRIORITY:
+Keep the same skull and forehead shape, facial outline, cheek volume, cheekbones, jaw width, chin length/width/roundness, face length-to-width ratio, original natural eye shape and eye spacing, iris size and brown eye color, nose bridge and tip and profile, mouth width and lip volume, ear shape, and neck. Do NOT enlarge or narrow the eyes, lengthen the anatomical eye opening, slim the face, sharpen the chin, inflate the lips, raise the nose bridge or beautify the anatomy. No re-sculpting. Do not take previous criticism of v14 as permission to change anatomy. Only normal small facial movements for a restrained smile are permitted.
+
+MAKEUP:
+Tasteful, intentional, visible yet light makeup. Delicate muted peach-rose eyeshadow, slightly warmer at the outer upper lid; a very fine soft brown lash-line that follows the EXISTING eyes and softly extends a tiny amount cosmetically, no dramatic wing; lightly defined natural lashes. Gently groom and define existing eyebrows without altering their position or natural shape. A restrained soft peach-pink flush on the existing cheek volume. Natural translucent rosy lip tint with a subtle moist sheen, preserving exactly the original lip outline and fullness. Keep her fine cool fair skin and the original bright, soft lighting. No strong contouring, no sculpted shadow changing the nose or cheeks, no heavy smoky eyes or thick false lashes.
+
+EXPRESSION:
+Change neutral to a quiet, warm, teasing closed-mouth smile. Very small lift in the lip corners, a faint knowing playfulness in the eyes, gently relaxed upper lids and subtle smiling lower lids. Her gaze feels engaged and quietly amused, as though holding back a friendly joke, first sweet and clear then naturally charming. Do not create exaggerated squinting, a broad grin, open lips, bared teeth, winking, a sultry pout, or an aggressive predatory stare. Keep the head angles and poses exactly as the original. Apply compatible makeup and the same restrained expression to front, three-quarter and profile views; back view stays unchanged.
+
+PRESERVE:
+Original semi-realistic painted illustration style and rendering, all four views and layout, head/shoulder framing, black hair volume and hairline, low bun, loose strands, ivory cloth ribbon, white crossed collar, clean white opaque background. No new jewelry or accessories. All views must remain the same individual and same hairstyle.
+
+TEXT:
+Change only the top title to the exact Chinese text "温乐瑶·头部设定 v15".
+Keep the original four captions unchanged and correctly placed: "正面", "四分之三侧面", "正侧面", "背面".
+No additional text.

@@ -1,0 +1,11 @@
+Use case: identity-preserve.
+Edit the provided image directly. The input image is the SOLE visual reference and edit target: a four-view head character sheet labeled 温乐瑶·头部设定 v14. Produce V15 of exactly this same woman. This is a restrained makeup-and-expression edit, not a redesign.
+
+Keep the entire four-panel composition, poses, camera angles, crop, white background, rendering style, original lighting, rich black hair, hairline, loose wisps, low bun, ivory cloth ribbon, white clothing and neckline unchanged. Preserve the exact individual facial anatomy across all views: face outline, facial width and length, forehead, cheek volume, jawline, chin shape and projection, eye size and spacing, iris size and color, natural eye shape, eyebrows, nose bridge/tip/nostrils, and mouth width and lip volume. Do not beautify, reshape, narrow, elongate or enlarge any feature. Keep the subject recognizably identical to the source.
+
+Change ONLY:
+1. Add 桃妆: delicate peach-pink makeup concentrated on the upper eyelids and outer eyelid area. A controlled soft peach/rose wash enhances the existing eyes without changing their shape; subtle definition at the existing lash line. Keep the makeup limited to the eyelids. NO blush, NO rouge, NO added cheek pink, NO pink under-eye wash extending onto cheekbones, NO pink on the nose. Preserve the original unrouged complexion and original skin tone outside the eye makeup. No forehead decorative mark or extra accessories.
+2. Color the existing lips a light, natural pale red (浅红色唇), softly luminous and translucent, visibly a little redder than v14. Preserve lip shape and volume. No dark red, burgundy, purple, orange lipstick, heavy gloss or overdrawn lips.
+3. Add a small but clearly perceptible warm, softly alluring closed-mouth smile in the front, three-quarter, and profile views: gently lifted mouth corners, subtle related warmth in the eyes. Keep the smile restrained and believable. No teeth, no open mouth, no broad grin, no wink, no narrowed/squinting eyes, no new dimples. Facial structure remains unchanged; only natural expression muscles move slightly.
+
+Update the title to exactly “温乐瑶·头部设定 v15”. Preserve the four captions exactly: “正面”, “四分之三侧面”, “正侧面”, “背面”. Apply matching makeup and smile consistently to all visible face views; preserve the back view. Output the finished full four-view sheet.

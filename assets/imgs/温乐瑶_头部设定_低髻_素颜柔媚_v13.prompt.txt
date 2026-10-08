@@ -1,0 +1,19 @@
+Use case: identity-preserve
+Asset type: 温乐瑶基础头部四视图，素颜柔媚版 v13。
+Input image: Image 1 is the v12 edit target. Preserve this exact character and the clean bare skin already achieved in v12.
+
+Highest priority: ABSOLUTELY NO MAKEUP. Keep the upper eyelids, lower eyelids, under-eye areas and outer corners the SAME clean pale natural skin color as the input. Zero eyeshadow, zero eyeliner, zero mascara, zero colored wash, no pink/brown/taupe shading bands around the eyes, no cosmetic contour or cheek blush. The desired natural allure must come from the actual eye anatomy, never from added pigments, darkened edges or cosmetic highlights.
+
+Requested edit:
+在 v12 的基础上，让十九岁成年角色的面容更柔美、自然柔媚。重点是局部改变杏眼形状，三个露脸视角一致，正面也要清楚可见：
+- 杏眼中央的饱满和清亮保留，虹膜大小、瞳色、内眼角位置和眼距保持。只让外侧三分之一的真实眼裂向太阳穴方向舒展，使整只眼睛的横向长度比输入略长、变化可辨认，但不夸张。上下眼睑的自然轮廓共同延长，在新的外眼角柔和收细交汇。
+- 上眼睑外半段成为更舒缓流畅的长弧，下眼睑在眼尾自然上收，形成柔和修长而仍饱满的杏眼。眼尾保持轻微自然弧度，不刻意高挑，不挤成眯眼，不扩大瞳孔，不制造困倦表情。
+- 目光由正圆直视的感觉变得柔和、从容，保持神采和清亮；嘴唇继续轻轻闭合、表情平静。整体读起来应是甜净、柔美、天生带一点妩媚的同一个人。
+- 眼尾形状必须由眼裂本身延伸。交汇处直接融入干净素肤；在交汇点之外没有线、尖角、三角色块或晕染。睑缘不得加深或加粗，外侧睫毛不得拉长、加密或浓翘。仅有自然细软、分明的短睫毛与极细淡眼皮折痕。
+
+Keep invariant:
+Face identity, facial outline, nose, small mouth shape, natural lip color, eyebrows, skin tone and nineteen-year-old adult age remain. No additional lip gloss or makeup highlight. Keep the v12 glossy silky black hair, hair volume, low bun, ivory cloth ribbon, loose wisps, simple white collar and all head poses. The back view stays unchanged. Preserve the fine semi-realistic illustration style, opaque white background and vertical 2x2 four-view sheet. This is a base character head design with no scene-specific clothing or makeup.
+
+Text:
+Change only the top title to “温乐瑶 · 头部设定 v13”.
+Keep the labels “正面”, “四分之三侧面”, “正侧面”, “背面” in their existing positions.

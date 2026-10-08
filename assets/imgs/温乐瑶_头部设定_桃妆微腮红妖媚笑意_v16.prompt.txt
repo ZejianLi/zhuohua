@@ -1,0 +1,13 @@
+Use case: identity-preserve.
+Edit the supplied V15 image directly into V16. The supplied four-view character head sheet is the only visual reference. Keep exactly the same adult woman, facial anatomy and identity. Make a clear but tasteful progression in makeup and expression.
+
+Preserve: face outline, facial width and height, cheek volume, jaw and chin, forehead, anatomical eye shape/size/spacing and iris color, eyebrows, nose structure, mouth width, lip volume, and profile silhouette. Do not reshape or beautify facial features. Small muscle movements belonging to the new expression are permitted. Keep the original black hair, all hair styling and low bun, ivory ribbon, white garment, head poses, four viewing angles, crop, panel layout, white background, soft lighting and semi-realistic illustration style unchanged.
+
+Requested changes in the front, three-quarter and profile views:
+- Strengthen the existing peach makeup moderately: richer and more visible peach-rose color on upper eyelids, gently deepened rose at outer eye corners, softly defined lash line and slightly more pronounced lashes. The makeup should be visibly stronger than V15, refined and blended, without heavy black smoky eye or exaggerated false eyelashes.
+- Add just a LITTLE blush: a very sheer, localized peach-pink wash over the cheeks, subtle enough that the original fair skin still dominates. No bright red patches, no strong under-eye redness, no red nose.
+- Retain light red lips, with slightly clearer translucent light rose-red pigment and restrained natural moisture. Keep the original lip border and volume; no dark lipstick or overlining.
+- Make her smile and gaze more distinctly 妖媚: a warmer, quietly flirtatious and knowing closed-mouth smile, corners a little more lifted than V15, a trace of natural asymmetry and an engaged, gently languid gaze. Subtly relax the upper lids and let the lower lids respond naturally to the smile while preserving the original eye anatomy. The effect should be more alluring and expressive than V15, not a wide cheerful grin, angry seduction or caricature. No teeth, no open mouth, no wink, no exaggerated smirk, no face slimming. Keep the expression consistent across the three visible face views.
+
+Leave the back view unchanged.
+Change only the title version to exactly “温乐瑶·头部设定 v16”. Preserve captions “正面”, “四分之三侧面”, “正侧面”, “背面”. Deliver the full four-view sheet.

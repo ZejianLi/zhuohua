@@ -49,5 +49,7 @@
   "qa": {
     "checked": true,
     "review": "已查看完整三视图，物品单独展示、结构与色彩对应，没有人体或多余物件；未知细节标为视觉草稿。"
-  }
+  },
+  "reviewStatus": "needs_emblem_redesign",
+  "reviewNote": "用户要求先确定合欢宗宗纹，再设计腰牌；当前双叶占位纹停止沿用，待宗纹确认后重做。"
 }

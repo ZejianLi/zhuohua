@@ -1,0 +1,19 @@
+Use case: logo-brand
+Asset type: original fantasy Chinese sect emblem visual exploration sheet, NOT finalized lore and NOT a waist token.
+Primary request: create one refined concept comparison board for 合欢宗 with THREE distinctly different original emblem candidates, inspired by traditional Chinese decorative composition, simplified into recognizable sculptable marks. The user wants simple yet distinctive symbols with a considered connection to life, generation, and paired reciprocity.
+Input image 1 role: museum textile reference ONLY for the organizing principles of central axis, paired curving forms and integrated foliage. It is a historical Miao sleeve panel. Do NOT trace or reproduce the sacred ancestral figure or any complete historical motif; do NOT copy its busy scene, human faces, embroidery texture, or multicolor palette. Create new fictional designs, not replicas or claims about ethnic religion.
+
+Layout: landscape 1800x1200-like high resolution clean ivory-white sheet, three evenly spaced columns with ample negative space. Title across top in elegant readable Chinese: "合欢宗 · 宗纹候选 v1"; small subtitle: "传统纹样提炼 · 视觉草稿".
+Each column shows TWO versions of exactly the same structural emblem: a bold dark-ink simplified core mark at top, and a restrained muted-cinnabar expanded ceremonial line-art version below, retaining the identical silhouette and central construction. At bottom place a very small black repetition of the SIMPLE mark to evaluate recognizability. Label row at left edge unobtrusively "主纹" and "展开纹". Flat orthographic graphic art, sharp calligraphic yet controlled curves, generous internal spaces, consistent lineweight, no photorealism, no embossed metal or jewelry, no mockups.
+
+Column A label exact: "A  蝶形抱珠".
+Broad but elegant bilaterally symmetric butterfly-derived silhouette, two smoothly swept upper wing lobes and two shorter inward-curled lower wing lobes. Two lower arcs cradle ONE small oval seed/pearl suspended in the center, with a clean aperture around it. A subtle slim center stem and two short outward turns suggest antennae without anatomical detail. Core mark uses only a handful of substantial continuous curves. The form should read as a dignified archaic emblem, not a cute butterfly, not a heart, not a lingerie or beauty brand. Expanded version adds only two inner wing scrolls and a few restrained secondary strokes, never fills the central space. Original abstraction of generative/ancestral imagery, no human figure.
+
+Column B label exact: "B  双鱼相合".
+Two streamlined fish arranged in rotational balance, gently embracing around a large central oval void. Each clearly readable fish has one small eye aperture and a short split tail. Leave an intentional gap at top and bottom; avoid a closed yin-yang symbol and do not add a surrounding ring. Two bodies must be distinct, harmonious and easily carved. Expanded version adds only two gill curves and two short fin accents, no scales, no mandala.
+
+Column C label exact: "C  双枝合生".
+Two continuous climbing vine stems meet low in the center and curve outward then inward, ending in TWO opposing simple leaves that jointly frame ONE small upright unopened bud. An open compact upright silhouette, two visible shallow intersections maximum; ornamental paired-stem structure, not a complex knot. No butterfly wings, fish, or gourd in this column. Expanded version adds four very small leaf offshoots, keeping same open silhouette. Evoke dignified living vegetal ornament, not a generic lotus/chakra logo.
+
+Footer exact small text: "候选图形为原创视觉提炼，非传统纹样复刻"
+Color: core black/brown-black, expanded muted dark red, white/ivory background only. Avoid gold, pink gradients, ornamental frames, weapon icons, human bodies, literal anatomy, crowded flowers, excessive tiny curls, random writing. Do NOT draw any jade waist plaques. Readable accurate Chinese title and labels.

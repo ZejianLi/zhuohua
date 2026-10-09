@@ -1,0 +1,20 @@
+Use case: identity-preserve
+Asset type: 温乐瑶全身设定，月白束胸与短裤、高马尾变体 v1。
+Image1 is the approved full-body sheet and sole body/clothing edit target.
+Image2 is V15 head reference for precise identity and matching natural light skin tone; do not copy its low bun or white blouse.
+Image3 is the latest approved small peach-blossom jade bell reference, used only to update the tiny accessory already on her left ankle.
+
+Primary request: create the same adult woman wearing only the existing moon-white cloth bust wrap and loose shorts, with her hair changed from a low bun to a HIGH PONYTAIL. Neutral nonsexual wardrobe/character turnaround sheet of a clearly adult 19-year-old character.
+Lock the face structure, facial proportions, expression and light V15 makeup, head-to-body ratio, original body contours and proportions, shoulders, waist, arms, legs, hands and feet. Do not reshape the body, enlarge any anatomy, exaggerate curves or change posture.
+
+Change hairstyle:
+丰厚乌黑长发在后脑上部、靠近头顶冠部高高收束为一条高马尾，侧面与背面能明确看见高位扎点，绝不是低马尾、发髻或半披发。用原参考的朴素月白细布带在马尾根部小幅系结，不增加金属发冠、珠宝、玉梳或夸张蝴蝶结。
+发束从高扎点自然落下，完整尾部约到后腰；浓黑、柔顺、有连贯柔和丝缎光泽，发丝整齐而有重力，末端自然收束，非僵硬塑料束。正面保留相近分缝和少量柔软鬓发，脸和额头辨认不受影响；后侧头发顺畅收向高扎点。三个角度同一发量、扎点和发长，不能残留低髻或双马尾。头发不要遮住正面脸，也不要把头顶画得更大。
+
+Clothing and stance:
+保留图1月白色不透明布束胸，平直上缘及完整包覆，原长度及折叠保持；保留同色宽松平口短裤、自然腰头与小布带、原裤腿长度和宽松量。衣服是朴素棉布，不透明，不是花边蕾丝、内衣广告、比基尼、丁字裤或紧身泳装。不得增加裙子、袄子、斗篷、丝袜或鞋。赤足自然踩地、双臂略离躯干、手指放松，正面/左正侧面/背面专业设定站姿。
+保留左脚踝已有桃夭铃的位置，外观采用图3最新v6：指节大小的半透明淡粉近白玉球、小顶耳、桃花浅雕、底部小音孔，由细红绳两个小紧结系住。不要按单件放大比例画大铃，不要新增第二个铃。正面画面右踝、侧面近侧踝、背面画面左踝；另一脚没有脚饰。细小雕纹在人体尺度内自然概括，不加额外铃特写。
+
+High quality, very clean refined semi-realistic illustration with smooth even natural light peach skin matching V15 across face and body. Clean neutral highlights, no cold blue cast, unwanted skin mottling, colored speckles, blur or smears. Preserve the original clean white background and faint neutral floor shadows.
+Landscape4:3, exactly three complete equal-scale full-body views: front left, exact anatomical left profile facing screen left center, back right. Preserve original figure scale; fit high ponytail and bare toes fully within the canvas. No scene, no props, no head inset.
+Text exact: 主标题“温乐瑶 · 全身三视图”；副标题“V15淡妆 · 月白束胸与短裤 · 高马尾 v1”；底部“正面”“左侧面”“背面”。

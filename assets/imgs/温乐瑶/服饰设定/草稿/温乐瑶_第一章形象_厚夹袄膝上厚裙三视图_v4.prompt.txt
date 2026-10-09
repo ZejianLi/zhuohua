@@ -1,0 +1,26 @@
+=== Step 1: thicken jacket and skirt ===
+Use case: identity-preserve
+Asset type: 温乐瑶第一章室内衣装加厚版，全身三视图 v4。
+Image1 is the edit target, the current red-clothed 温乐瑶 indoor front/left/back character sheet.
+Image2 is V15 head identity and skin reference only, not a hairstyle or clothing reference.
+
+用户要求：现在穿的上衣加厚，裙子也明显加厚，裙长刚刚好到膝盖以上。
+Keep the identical adult woman, face structure, natural skin tone, body shape, head size, leg length, posture, low bun and single white jade peach-blossom comb. Keep front, anatomical left side facing screen left, and back views in the same layout. These are clothing edits, not body changes.
+
+上衣沿用绯色窄袖交领右衽夹袄、腰侧布带、独立下摆和原有红色；将原先偏薄贴体的料子改成厚实冬用夹袄。里外双层与充实夹棉在领口、袖口和独立衣摆表现为圆厚边缘；肩与袖稍有自然填充量，宽缓而深的衣褶表现厚布重量。衣身仍自然合体、有腰线，但不得紧贴成薄针织衫，不把腰收得更细，也不要像现代羽绒服或夸张鼓胀棉被。保留现有窄领缘，不增加毛边、胸针、装饰或额外一层服装。
+裙子保留石榴红高腰、围合搭接裙片和自然软褶。改用有厚度的双层冬裙，边缘、搭接和裙摆呈厚实圆润的层叠厚度；裙褶变得宽缓、饱满、重量感清楚，布料稳稳垂落，不再轻薄飘扬。不要机械均匀的现代百褶裙、纱裙、裙撑、紧身包臀或硬皮甲。
+裙长需要明确延长：下摆就在髌骨最上缘上方约1—3厘米，刚好不盖住膝盖，整颗膝盖可见，绝不能仍停在大腿中段，也不要越过膝盖。三个视角一致，侧面及背面下摆也应对齐同一膝上高度。保持原有腿长和身高，不能靠抬高膝关节或缩短腿伪造长度。前层斜搭接仍保留，但不要开出露到大腿中段的高开衩，里面厚裙片完整覆盖。
+保留乌褐柔革绯边短靴、原暗绑带和低鞋底、裙靴之间裸露的小腿，不添加外露袜筒。保持室内无斗篷、尚未佩铃的状态，不加红脚绳、腕饰或腰外挂物。发型仍低髻玉梳，不能改高马尾。
+
+Rendering: clean polished semi-realistic character sheet. Smooth consistent skin, fine controlled hair strands, clear thick cloth volume, crisp cuffs and hem layering. No dirty mottling, watercolor stains, colored noise, blur or plastic look. Clothing is clean. Pure white background with minimal neutral floor shadow.
+Exactly three full-body figures at equal scale, natural relaxed standing with arms slightly away, no new pose, entire head and shoes within margins. Landscape4:3.
+Text exact: 主标题“温乐瑶 · 第一章形象设定 v4”；副标题“厚夹袄 · 膝上厚裙”；底部“正面”“左侧面”“背面”。No other labels or detail insets.
+
+=== Step 2: bring hem just above knees ===
+Use case: precise-object-edit
+Edit only the skirt length in this existing 温乐瑶 thick red outfit three-view sheet.
+The padded jacket and thick skirt fabric are already correct. The skirt hem currently stops a little too high above the knees. User wants it JUST above the knees.
+
+Extend ONLY the lower skirt panels down by about 18–22 pixels in this 1448×1086 image, with the front lowest hem moving from approximately y677 to y697–700. Match the side and back hems to the same anatomical height. The thick lower edge should sit just a very small gap above the top of the kneecaps, with the whole kneecap still visible. Cover the little exposed lower-thigh strip immediately above each knee. Do not cover knees or make a below-knee skirt. Keep all leg anatomy and knee locations absolutely unchanged.
+Continue the existing rounded padded hem, thick layered overlap and broad heavy folds naturally into that tiny additional length. Preserve current skirt width, silhouette, waist height and red color; only the vertical lower cloth extent changes. Do not move or rescale the body to achieve the hem position.
+Everything else locked: same face, hair and comb, same padded jacket and cuffs, pose, hands, feet, body proportions, skin color, boots, text, composition, clean white background, light and rendering. No cloak or bell or new accessories. No extra labels. Do not alter any text.

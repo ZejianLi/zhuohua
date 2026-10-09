@@ -1,0 +1,66 @@
+{
+  "retrievedAt": "2026-10-09",
+  "purpose": "本次服饰生图的外部参考，非本项目原创人物图",
+  "scope": "唐代裙装与明代夹袄结构跨朝代参考；保留小说膝上裙长，属于古风改编。",
+  "sources": [
+    {
+      "title": "彩绘双环髻女陶俑",
+      "institution": "中国国家博物馆",
+      "period": "唐",
+      "url": "https://www.chnmuseum.cn/zp/zpml/csp/202209/t20220901_257159.shtml",
+      "imageUrl": "https://www.chnmuseum.cn/zp/zpml/csp/202209/P020220901559660720597.jpg",
+      "localPath": "国博_唐彩绘双环髻女陶俑.jpg",
+      "usedAsImageReference": true,
+      "use": "参考裙带、自然垂褶和织物体量；不采用文物的发型、长裙长度、残损及表面颜色。",
+      "sha256": "b6f36dda638b9515d26d9db3b1b9f5ab8136152d5a95f2a99ec654c546d3fa48",
+      "dimensions": [
+        1685,
+        1685
+      ]
+    },
+    {
+      "title": "纹样探微与墓主推测——由长辛店618厂明墓引发的思考",
+      "author": "周少华",
+      "publication": "故宫学刊·2022",
+      "institution": "故宫博物院公开PDF；文物现藏首都博物馆",
+      "period": "明",
+      "url": "https://img.dpm.org.cn/Uploads/File/2023/02/15/u63ec4a3ca9932.pdf",
+      "pagePrinted": 403,
+      "pdfPageOneBased": 17,
+      "figure": 38,
+      "object": "酱色方格纹暗花缎斜襟夹袄",
+      "localPath": "故宫学刊_明代斜襟夹袄_图38所在页.png",
+      "usedAsImageReference": true,
+      "use": "参考交叠衣襟、侧系带、独立下摆与夹层边缘；不直接照搬宽袖、酱色与格纹。",
+      "capture": "pdftoppm渲染完整PDF第17页用于阅读和参考，未裁剪或改绘。",
+      "sha256": "f9262a7cd3bd9d5c2df6a97558390c496946b7ef219dd8af17a1497e9dcd06a7",
+      "dimensions": [
+        1250,
+        1600
+      ]
+    },
+    {
+      "title": "一物Vol.11 | 黄绮折枝花卉女单衣&曲水如意云罗裙",
+      "institution": "中国丝绸博物馆",
+      "period": "明",
+      "url": "https://www.chinasilkmuseum.com/info_151.aspx?itemid=27787",
+      "usedAsImageReference": false,
+      "use": "文字核查两片围合裙的搭接、细褶和夹袄资料；该网页图片未成功下载，没有作为直接图像输入。"
+    },
+    {
+      "title": "三彩釉陶女俑",
+      "institution": "中国国家博物馆",
+      "period": "唐",
+      "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202111/t20211116_252272.shtml",
+      "usedAsImageReference": false,
+      "use": "核查交领小袖上衣与高腰长裙组合。"
+    },
+    {
+      "title": "筑影专访：《长安十二时辰》美术指导带你梦回唐朝（下）",
+      "institution": "影视工业网",
+      "url": "https://cinehello.com/stream/immerse/112955",
+      "usedAsImageReference": false,
+      "use": "按用户要求检索的古装剧设计访谈；本轮图像输入采用博物馆文物及学刊图版，不直接复制剧中角色。"
+    }
+  ]
+}

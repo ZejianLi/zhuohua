@@ -1,12 +1,12 @@
 {
   "character": "温乐瑶",
   "currentDrafts": [
-    "chapter1_before_bell_tied_v1"
+    "chapter1_before_bell_tied_v2"
   ],
   "items": [
     {
       "id": "chapter1_before_bell_tied_v1",
-      "status": "draft",
+      "status": "superseded",
       "date": "2026-10-09",
       "timezone": "Asia/Shanghai",
       "userRequest": "帮我生成温乐瑶第一章没有佩戴桃夭铃之前的穿着设定图，包括三视图，按照束发版本。",
@@ -85,6 +85,118 @@
         "limits": [
           "常规全身图不能充分确认裙内窄裙片、暗藏绑带及玉梳雕刻细节",
           "侧靴小缝扣存在类似拉链头的视觉歧义，尚未作局部构造细化"
+        ]
+      },
+      "userFeedback": {
+        "date": "2026-10-09",
+        "content": "石榴红高腰短褶裙像近现代百褶裙，上衣也不像夹袄；要求搜索唐朝、古装剧、古风夹袄和古代服饰参考重新生成。"
+      }
+    },
+    {
+      "id": "chapter1_before_bell_tied_v2",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "userRequest": "搜索唐朝或者古代偶像剧服饰、古风夹袄及古代服饰作为参考，纠正v1的现代百褶裙及上衣。",
+      "dest": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a795246e-8d44-4a2b-9f5d-476b44c12978.png",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_v1.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/参考资料/第一章古风修订_v2/国博_唐彩绘双环髻女陶俑.jpg",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/参考资料/第一章古风修订_v2/故宫学刊_明代斜襟夹袄_图38所在页.png"
+      ],
+      "referenceRoles": [
+        "v1图：人物、姿态和构图，服装待修改",
+        "V15头部：五官及肤色",
+        "唐代女俑：布量、自然裙褶与系带关系",
+        "明代夹袄图版：衣襟、系带、独立下摆与夹层边缘"
+      ],
+      "externalReferences": "assets/imgs/温乐瑶/服饰设定/参考资料/第一章古风修订_v2/来源清单.json",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "5d23995ed4a6a6b6fa0384f14be3b75e11ac8427260496e0d6e9743abc5e9bb6",
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            15,
+            19,
+            23,
+            25,
+            27,
+            29,
+            115,
+            117,
+            119,
+            121,
+            207,
+            211
+          ]
+        },
+        {
+          "path": "灼华_新版总设定与故事线大纲_v3.0/10_样章开章状态卡.md",
+          "lines": [
+            8,
+            13,
+            18
+          ]
+        }
+      ],
+      "canonicalConstraints": [
+        "十九岁",
+        "绯色窄袖夹袄，收腰",
+        "石榴红高腰膝上短褶裙，内有窄裙片",
+        "绯边防滑短靴，侧边暗藏绑带",
+        "裙靴之间露腿",
+        "丰厚长发挽低髻，单枚白玉桃花发梳",
+        "尚未收到桃夭铃，无铃与系铃红绳",
+        "斗篷尚未披上",
+        "当日没有抹口脂"
+      ],
+      "visualChoices": [
+        "绯色上衣改为独立下摆的交领右衽夹袄，侧系带和双层领袖缘可辨",
+        "石榴红裙改为围合裙片和宽窄不同的软褶，露出搭接边，延长至较接近膝上的位置",
+        "保留原人物面貌、体型、肤色、低髻玉梳和无铃状态",
+        "用传统服饰结构作跨朝代古风改编，不认定为唐代历史复原",
+        "夹袄强调面里双层，不新增蓬松填絮棉袄设定"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c18f39a4-8be8-4164-a6aa-824d5f79f8d8.png",
+          "referenceImages": [
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_v1.png",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/参考资料/第一章古风修订_v2/国博_唐彩绘双环髻女陶俑.jpg",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/参考资料/第一章古风修订_v2/故宫学刊_明代斜襟夹袄_图38所在页.png"
+          ],
+          "prompt": "Use case: identity-preserve, historical-fantasy costume correction.\nEdit IMAGE 1 into v2 of the same adult 19-year-old Chinese fictional woman 温乐瑶, retaining exactly the same face, low bun, white jade peach-flower comb, body proportions, warm fair skin, relaxed little A-pose, boots, white background, framing, and FRONT / LEFT PROFILE facing left / BACK three-view layout. Rebuild BOTH upper and lower garments convincingly; this must be a visibly substantial costume-construction revision, not a recolor.\nREFERENCE ROLES: Image 1 is the character/pose/composition edit target; its existing modern-looking skirt and blouse are the elements to REPLACE. Image 2 is facial identity and skin-color reference ONLY, do not transfer its white clothing or ribbon. Image 3 is an actual Tang female figurine from the National Museum of China, for cloth-weight, natural hanging folds and cloth-tie relationships ONLY; do not copy its hair, face, long skirt length, aged surface, missing paint or pose. Image 4 is a Palace Museum scholarly plate showing a real Ming lined cross-front jacket; study the large uninterrupted overlapping garment panels, side-fastening ties, distinct hem and lined edges in the upper photograph. Use those construction ideas in a simple RED NARROW-SLEEVED short jacket, NOT the historical artifact's brown aged fabric, wide sleeves, all-over check pattern or article text. Our output is a fictional Chinese period costume adaptation with the character's required ABOVE-KNEE skirt, not a claim of exact Tang restoration.\nUPPER GARMENT — 绯色窄袖夹袄:\nReplace the tucked-in thin shirt with a clearly SEPARATE TRADITIONAL LINED SHORT JACKET worn OVER the high skirt waist. Rich clean scarlet red, subtly deeper red edging. Crossed collar, wearer's left front panel overlapping broadly over the right and fastening at the wearer's right side using discreet self-fabric cloth ties. Show the broad diagonal overlap continuing to the side below the waist and an actual short jacket hem ending around upper hip, slightly below the tied waist, so the garment reads as an outer jacket with a bottom edge, not a modern blouse stuffed into a skirt.\nThe cut is based on flat traditional cloth panels: softly eased shoulder and upper arm, continuous fabric plane over torso, restrained folds into a cloth tie at the waist, no Western bust darts, princess seams, molded breast cups or hourglass tailoring. Preserve the underlying character's body. Long functional NARROW sleeves that taper to neat small cuffs: not flared cuffs, wide ceremonial sleeves or robe sleeves. Fabric has an outer face AND inner lining; make the doubled collar, turned edges, cuffs and short jacket hem subtly substantial and opaque, with a sliver of pale warm lining visible only at the edge. A lined jia'ao is not a huge padded winter puffer: NO bulky stuffing, fur, modern quilting, modern buttons, metal closures or zipper. No random wrinkled mottling. Matte silk/cotton-like cloth with soft organized tension folds. The jacket itself is unmistakably RED.\nLOWER GARMENT — 石榴红高腰短褶裙:\nCompletely erase the stiff evenly spaced knife-pleated school/uniform/tennis mini skirt. Construct a traditional high-waisted WRAPPED CLOTH SKIRT from joined generous cloth widths, with genuine fabric overlap, soft waist gathers/pleats and hanging weight. Deeper saturated pomegranate crimson, subtly distinguishable from the scarlet jacket.\nHigh waist is preserved underneath the short jacket; a soft cloth fastening and discreet tie can indicate the upper skirt edge. The FRONT has a natural broad overlapping cloth area whose wrap edge is visible off-center; several soft broad folds flow into finer gathered folds at the sides. The back also has soft gathered folds with natural varying widths. Folds release downward from waist/hips, curve softly with gravity, and do not remain equally spaced rigid triangles from waistband to hem. No razor-pressed accordion pleats, hard circular flare, modern fitted skirt waistband, elastic waistband, zip, buckle, school-uniform silhouette or kilt. No decorative rectangular apron/bib slapped on top, no ornate Ming horse-face-skirt gold panels. The layered wrap is fabric construction, not a costume tabard.\nSkirt ends just ABOVE THE KNEES, about a palm's width above the kneecap, visibly longer than the mid-thigh mini skirt in image 1 but still a SHORT skirt. Follow the already-existing knee location; do not move the knees or shorten the legs. Soft weighty slightly undulating hem with understated matching red binding. Inner narrow overlap cloth provides discreet coverage in motion, does not hang below the outer hem or become trousers. No long train, dangling floor-length panels, leggings or stockings. Keep bare legs between skirt and short boots.\nBOOTS: retain the practical dark reddish-brown low-calf boots with scarlet edging, but ensure the side fastening is a discreet hidden cloth-lacing flap/hand-sewn seam, with NO zipper teeth, zip pulls, metal hardware or modern fashion-boot features. Flat practical soles.\nINVARIANTS: do not modify head shape, face structure, eyes, body volume, limb lengths, hands, hair, jade comb, skin temperature, camera or lighting. Natural pink lips, gentle calm expression. Both ankles without any bell or red string; no 桃夭铃, no anklets, no cape, no shawl, no weapons or extra jewelry. This is the first chapter before receiving the bell. Same garments, wrap direction, construction details and hem heights in all three views.\nPRESENTATION: polished semi-realistic clean full-color character concept sheet matching image 1, high detail, smooth clean skin and fabric, no extraneous color noise. White background, subtle ground shadow, all heads and feet in frame. Exact title \"温乐瑶 · 第一章服饰三视图\"; subtitle \"束发 · 佩铃前 · v2\"; bottom labels \"正面\", \"左侧面\", \"背面\". No other text, museum artifact images, article text or reference thumbnails in the output.",
+          "assessment": "夹袄结构明显改善，裙子仍有短喇叭轮廓，继续局部修订。"
+        },
+        {
+          "step": 2,
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a795246e-8d44-4a2b-9f5d-476b44c12978.png",
+          "referenceImages": [
+            "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c18f39a4-8be8-4164-a6aa-824d5f79f8d8.png"
+          ],
+          "prompt": "请对输入图做一次严格的局部服装修订，完成同一张“温乐瑶·第一章服饰三视图 v2”。这是十九岁的成年虚构人物。只重画正面、左侧面、背面三个视图的裙子，其余全部保持输入图，包括人物五官、头部大小、身体比例、手臂、腿的长度与膝盖位置、发型和白玉发梳、肤色、上身红色交领夹袄的斜襟/侧系带/独立下摆、靴子、姿态、白背景和所有文字。\n需要解决的问题：现图的裙子仍然是“大腿中部的短喇叭裙/网球裙”，均匀外扩且侧背褶沟相同。不能只改褶子的颜色，必须显著改变裙子的整个廓形、垂坠与长度。\n目标裙子：古装人物的石榴红高腰围合式布裙，采用传统织物裙片围合、搭接、束系的结构；为此角色的便行装保留膝上短裙，属于古风改编，不是现代短百褶裙，也不是拖地长裙。\n1. 将三个人物的裙摆统一向下延长，使裙边位于膝盖上方约5厘米：膝盖仍清楚露出，裙摆落在大腿最下部，而不是大腿中部。以当前图真实髌骨上缘为参照。当前裙底在画面高度约58%，新裙底应大约位于画面高度64%附近，显著更靠近膝盖。保持所有腿部骨点位置和长度不变，只用新增裙布遮住更多大腿。\n2. 收敛原来的“短裙硬挺喇叭”横向外扩。裙布顺着腰臀体积向下沉坠，臀部以下以重力垂落为主、裙底仅自然舒展，丝绢布的重量和柔软厚薄清晰。不要把布料画成紧绷包臀裙，也不要立体硬三角伞裙。\n3. 正面使用两片裙布错压围合，明确可见一条偏向人物一侧的斜向/微弧形裙门搭接边。上层覆盖住下层，内侧仍有遮蔽裙片；这是一条真实布料边和自然阴影，不是另加的一块矩形围裙。前中间保留较宽而柔和的布面，几道宽窄不同、圆润不等距的软褶从腰臀处分出；两侧和背面也用宽窄深浅变化的自然垂褶。避免等距的硬质平行刀褶、整圈相同沟槽、裙摆锯齿。\n4. 围合搭接边与下摆有一道很窄的同色深石榴红缝边，用织物构造本身呈现古风。禁止金色大刺绣、马面裙补子、铠甲、荷叶边、蝴蝶结装饰和颜色拼条；裙子整体仍统一石榴红。\n三个角度保持同一条裙子的长度、布量、围合方向。裙摆上方为原有独立下摆的绯色夹袄；裙子高腰仍在夹袄里面，不另加现代宽腰封。没有桃夭铃、红脚绳、斗篷或新增配饰。\n保持原画纯净的半写实数字插画质量，清楚干净，不加噪点杂色。标题和三视图标签逐字保留，不增加任何文字。",
+          "assessment": "裙摆延长、围合搭接清楚、软褶变化可见，作为当前草稿。"
+        }
+      ],
+      "qa": {
+        "checked": true,
+        "review": "主代理及独立代理已对照v1和两步输出；夹袄的斜襟、侧系带、独立下摆及裙的围合、柔褶均明显改善，三视图人物、服装状态一致，可交用户评价。",
+        "limits": [
+          "保留膝上短裙的角色改编轮廓，不标为唐制复原",
+          "属于视觉服饰草稿，没有反向修改小说正式文字设定"
         ]
       }
     }

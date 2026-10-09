@@ -1,8 +1,8 @@
 用户要求：散发和束发两个版本四张图的臀部都变得饱满、臀部最高点偏上。参考之前的v15尽量保持人脸，不要有杂色。
 生成方式：内置 imagegen
 参考图（按传入顺序）：
-/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2.png
-/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png
+/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2.png
+/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png
 生成来源：/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-ce24fc19-6a04-4725-b854-a26952190b26.png
 
 Use case: identity-preserve

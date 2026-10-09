@@ -1,0 +1,1026 @@
+{
+  "character": "温乐瑶",
+  "date": "2026-10-09",
+  "userConfirmation": "好的。身体设定图定稿这四张。帮我全部整理一下目前的物料，这些都是温乐瑶的，要放在温乐瑶的文件夹里面。",
+  "scope": "现有图像物料、提示词、索引、生成记录及历次交付包归档；不改动图像内容或小说正文设定。",
+  "moves": [
+    {
+      "from": "assets/imgs/record.md",
+      "to": "assets/imgs/温乐瑶/record.md",
+      "originalSha256": "75d22847c1927b2aa977618d946dda33bda16cc8acb07569b156122897fddbb6",
+      "currentSha256": "d9e2b2b529647543e42b4d6867b7d291d035e5a47427f38566507c2827de59fe"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙.png",
+      "originalSha256": "0780ff42281af7cb62e605cd262660735cb4f39cfa91c0d29cc768aed299bec2",
+      "currentSha256": "0780ff42281af7cb62e605cd262660735cb4f39cfa91c0d29cc768aed299bec2"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙.prompt.txt",
+      "originalSha256": "77e7b3e7e387cd1dfefd48f0772140e91709eb949346712e2c08628d2d3b65e6",
+      "currentSha256": "77e7b3e7e387cd1dfefd48f0772140e91709eb949346712e2c08628d2d3b65e6"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2.png",
+      "originalSha256": "a7078533362a44de8f0eec0423e1f1a868f6b289871cab7512949cc0c09e483a",
+      "currentSha256": "a7078533362a44de8f0eec0423e1f1a868f6b289871cab7512949cc0c09e483a"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2.prompt.txt",
+      "originalSha256": "7e045fb11ebcd22b85458e31da33a4fbca7178816f98a7e1272b4b2dc786a56b",
+      "currentSha256": "7e045fb11ebcd22b85458e31da33a4fbca7178816f98a7e1272b4b2dc786a56b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_散发.png",
+      "originalSha256": "777657a81018ec518167e40fd22671961af051b6df39ebe2a899f8c763c4c691",
+      "currentSha256": "777657a81018ec518167e40fd22671961af051b6df39ebe2a899f8c763c4c691"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_散发.prompt.txt",
+      "originalSha256": "15732c099c562d57983e4f06546ca81779626d9a475b73a84f58043df8cc907f",
+      "currentSha256": "15732c099c562d57983e4f06546ca81779626d9a475b73a84f58043df8cc907f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发精修.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_散发精修.png",
+      "originalSha256": "ccdb9cbd599c382cf7da7bab6add6e551ead11b1daf41aad89a9cafd03a8d58a",
+      "currentSha256": "ccdb9cbd599c382cf7da7bab6add6e551ead11b1daf41aad89a9cafd03a8d58a"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发精修.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_散发精修.prompt.txt",
+      "originalSha256": "e9e558d6da942beeb90ba28a6d8933138ab2c69e5e521ae67cd97a58050f308a",
+      "currentSha256": "e1a0c881048cb42cd440167a9f4bac01ab9b975b06944f90436d5ad6d0061dba"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发臀型修订.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_散发臀型修订.png",
+      "originalSha256": "fbbbe2d6107f61f57f2b061fb1764a1ce95bdc7d79dbdfd264a404ee618a7d4f",
+      "currentSha256": "fbbbe2d6107f61f57f2b061fb1764a1ce95bdc7d79dbdfd264a404ee618a7d4f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发臀型修订.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_散发臀型修订.prompt.txt",
+      "originalSha256": "90f035872d80ff725cdd006c434f648e82560f8ad97a739869843481f4252be7",
+      "currentSha256": "baceef36de17f3c508583203642e7e7e0de85d49c1c4d74ca04339cfb00b5956"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.png",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.png",
+      "originalSha256": "29fd6748e8023be02774f1d8ca493f153d4cc8fe21ea19aebbe1b409c8e3714d",
+      "currentSha256": "29fd6748e8023be02774f1d8ca493f153d4cc8fe21ea19aebbe1b409c8e3714d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.prompt.txt",
+      "originalSha256": "9a8b958088af59bad73df751306bdc4fcc9ed2168fa6cec2ec5e94e8eec55f02",
+      "currentSha256": "50f45f640f9d2f903955b5ee4b62253c5921e356656704a66e49502063aaaf69"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_束发臀型修订.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_束发臀型修订.png",
+      "originalSha256": "81d3c5d0f57468f9b5af8b3a3cff8ce54f47778d33469108ce34d723b0c6ac15",
+      "currentSha256": "81d3c5d0f57468f9b5af8b3a3cff8ce54f47778d33469108ce34d723b0c6ac15"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_束发臀型修订.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_束发臀型修订.prompt.txt",
+      "originalSha256": "e0da15b799e190deb0ab188c9f3685c54cc8bb9e61b49d9db8cc2cd925745271",
+      "currentSha256": "079b209951dc9c9709c265d314b78e835e59acca03bf3ddf1de237974d791d21"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_束发臀型修订_肤色对齐.png",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_束发臀型修订_肤色对齐.png",
+      "originalSha256": "810e6678388f8d862092b328f56ab3e50969ecb79cbbba556faa593e1c22623d",
+      "currentSha256": "810e6678388f8d862092b328f56ab3e50969ecb79cbbba556faa593e1c22623d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_束发臀型修订_肤色对齐.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_束发臀型修订_肤色对齐.prompt.txt",
+      "originalSha256": "475fd16fbb5b85ee59997db858c91a57d650e877eecda1884a6ada76a1360c92",
+      "currentSha256": "ae22ec694c5b914c3941571cf4df034adbecc93f9500a8a4824286663257acb0"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤.png",
+      "originalSha256": "d28d87a143e28b214d31b0bcc5df55b5ebd01c495e2daeaa4ec370bfdf816bfb",
+      "currentSha256": "d28d87a143e28b214d31b0bcc5df55b5ebd01c495e2daeaa4ec370bfdf816bfb"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤.prompt.txt",
+      "originalSha256": "dc53664bf62b449b1657043119de5f9e1a48cafb91f69ee35bcaee15f11cec2e",
+      "currentSha256": "dc53664bf62b449b1657043119de5f9e1a48cafb91f69ee35bcaee15f11cec2e"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2.png",
+      "originalSha256": "46861c758d1bb7264b8d822c7bd4afd0247e47b18aeb9d0c2e29538225f93116",
+      "currentSha256": "46861c758d1bb7264b8d822c7bd4afd0247e47b18aeb9d0c2e29538225f93116"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2.prompt.txt",
+      "originalSha256": "b841cae9d27cacc8934e27b7df98870b891a8dd34fb48aa78bee6672d2869e69",
+      "currentSha256": "b841cae9d27cacc8934e27b7df98870b891a8dd34fb48aa78bee6672d2869e69"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_散发.png",
+      "originalSha256": "857dd48332cbb16115dfdcae151a8782b95b3947750aa28f1cd5b1174d9961bb",
+      "currentSha256": "857dd48332cbb16115dfdcae151a8782b95b3947750aa28f1cd5b1174d9961bb"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_散发.prompt.txt",
+      "originalSha256": "9c25c3c2160725a002d750d6e3f255673aefc11c17e7c886b035dd59f0901e7d",
+      "currentSha256": "9c25c3c2160725a002d750d6e3f255673aefc11c17e7c886b035dd59f0901e7d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发精修.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_散发精修.png",
+      "originalSha256": "7c034352506de6759ad5155566dd6e6140836e1a70487a2d2d4f955ce692d52f",
+      "currentSha256": "7c034352506de6759ad5155566dd6e6140836e1a70487a2d2d4f955ce692d52f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发精修.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_散发精修.prompt.txt",
+      "originalSha256": "66cbd0e51b61e5eb3aa2f8c65b057dd885ea2c286a2e8ce1df0e2ff329d6df6e",
+      "currentSha256": "a9264cdb106daacdb101f29aa8bfea49e3685ac3de1c7654987e556e3f5d0f27"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发臀型修订.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_散发臀型修订.png",
+      "originalSha256": "37f043c16c047130203c47717e319eb112a5807cdb99d6144b643a0069a0e68d",
+      "currentSha256": "37f043c16c047130203c47717e319eb112a5807cdb99d6144b643a0069a0e68d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发臀型修订.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_散发臀型修订.prompt.txt",
+      "originalSha256": "e05db758241aa74ce87d9bd0148b82905ece9c03f4900871e5670026ad48e64c",
+      "currentSha256": "ef8efbd329e5f3fe5efa71c563241ed05de56a94caf7b8fffc22b3df94b8d711"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发臀型修订_肤色对齐.png",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_散发臀型修订_肤色对齐.png",
+      "originalSha256": "bca4a38b83bd18b32f0770ee455488f23bc3d8399a5c63576a41e4d8b5139097",
+      "currentSha256": "bca4a38b83bd18b32f0770ee455488f23bc3d8399a5c63576a41e4d8b5139097"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_散发臀型修订_肤色对齐.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_散发臀型修订_肤色对齐.prompt.txt",
+      "originalSha256": "a6d17e30d2af1a82d541273aae980fc6b38619e2c9dcf9c7304edcc7990d0f41",
+      "currentSha256": "639ae5f28cae2961afa3eceb97e2afd0576a7a275254d44fa6d4f2d7c1ddce6c"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_束发臀型修订.png",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_束发臀型修订.png",
+      "originalSha256": "283fa04f1faf20cf7ebe3c2b9cd572ee3180c49c13a97e93ee7ef0bbef8ea4d2",
+      "currentSha256": "283fa04f1faf20cf7ebe3c2b9cd572ee3180c49c13a97e93ee7ef0bbef8ea4d2"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_束发臀型修订.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/历史版本/02_月白束胸短裤_v2_束发臀型修订.prompt.txt",
+      "originalSha256": "f9f7cd75d8fbe6d77d2d8652af78d500c4618366fa002825b201295c3a9261f1",
+      "currentSha256": "a6dad1b16a4927fd691b65cdf744e00d9de8e8a190e2d1e7ff58cb1694c88b99"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_束发臀型修订_肤色对齐.png",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_束发臀型修订_肤色对齐.png",
+      "originalSha256": "0afefc059d6054bf7770eb53d5516f30deb99131ae31400f1c561388559f8d22",
+      "currentSha256": "0afefc059d6054bf7770eb53d5516f30deb99131ae31400f1c561388559f8d22"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/02_月白束胸短裤_v2_束发臀型修订_肤色对齐.prompt.txt",
+      "to": "assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_束发臀型修订_肤色对齐.prompt.txt",
+      "originalSha256": "304658da08b434cdc37bb492a48dc9a012964119e824d364a7e2d4a3c6a7d5d0",
+      "currentSha256": "dc073aabd420564f9d39295058176179cd21332cbeee1e215b9831781100c506"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_全身三视图/生成清单.json",
+      "to": "assets/imgs/温乐瑶/身体设定/生成清单.json",
+      "originalSha256": "a4f673a990224c27c91a213a4e5dd7405d5843e114689503ea383b51975f9024",
+      "currentSha256": "6e260d094233dbc8560e8be3a62d6ca7c14c5235f9a964abb9ec47393aad12ae"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/02_微笑.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/02_微笑.png",
+      "originalSha256": "b3b2328e613732b0a4371db30d4c2367ace3e76cf774f9d2dabd92966aaa46f2",
+      "currentSha256": "b3b2328e613732b0a4371db30d4c2367ace3e76cf774f9d2dabd92966aaa46f2"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/02_微笑.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/02_微笑.prompt.txt",
+      "originalSha256": "62d15883d8e1c3f8f08d92043eccde047f0cafc8ba93d7266021e340924f57db",
+      "currentSha256": "62d15883d8e1c3f8f08d92043eccde047f0cafc8ba93d7266021e340924f57db"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/03_开怀笑.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/03_开怀笑.png",
+      "originalSha256": "033e54dc333ec46b16bb15380fe5fd1d52b9780fa175845b05078abed7ac8ba1",
+      "currentSha256": "033e54dc333ec46b16bb15380fe5fd1d52b9780fa175845b05078abed7ac8ba1"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/03_开怀笑.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/03_开怀笑.prompt.txt",
+      "originalSha256": "0b6f25e32d563b2553bdd15d84fbf88d978fb943f9601f47c1fd6d0612b8401e",
+      "currentSha256": "0b6f25e32d563b2553bdd15d84fbf88d978fb943f9601f47c1fd6d0612b8401e"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/04_惊讶.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/04_惊讶.png",
+      "originalSha256": "01ccfa06ea83fe8b7c24a9dd4c5789955e4701e1f099d966eba01c5626cf96c1",
+      "currentSha256": "01ccfa06ea83fe8b7c24a9dd4c5789955e4701e1f099d966eba01c5626cf96c1"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/04_惊讶.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/04_惊讶.prompt.txt",
+      "originalSha256": "471464933b8a50f531683918aa873bd1068ed0f36fcac6859ecd447a6aec52ca",
+      "currentSha256": "471464933b8a50f531683918aa873bd1068ed0f36fcac6859ecd447a6aec52ca"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/05_惊喜.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/05_惊喜.png",
+      "originalSha256": "78fd55263e0c1fd7ec2a529c5538cd2f2b246b4d0863ce35a19bbcc82e4e46db",
+      "currentSha256": "78fd55263e0c1fd7ec2a529c5538cd2f2b246b4d0863ce35a19bbcc82e4e46db"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/05_惊喜.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/05_惊喜.prompt.txt",
+      "originalSha256": "edaddf355c716639f2bb6c3a67b60d8b8b30dee48d91190560b2d5f5d5a327a1",
+      "currentSha256": "edaddf355c716639f2bb6c3a67b60d8b8b30dee48d91190560b2d5f5d5a327a1"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/06_轻微不悦.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/06_轻微不悦.png",
+      "originalSha256": "be84b25e90a1aa6dda0c09f1e4e81db7832ee74541fd9d4242c6b794cdaaeaaf",
+      "currentSha256": "be84b25e90a1aa6dda0c09f1e4e81db7832ee74541fd9d4242c6b794cdaaeaaf"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/06_轻微不悦.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/06_轻微不悦.prompt.txt",
+      "originalSha256": "97db54b6f327d0498aee7ea3ffd4cffe1ce4964fd6fbfa609cc9af7a508d3075",
+      "currentSha256": "97db54b6f327d0498aee7ea3ffd4cffe1ce4964fd6fbfa609cc9af7a508d3075"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/07_安静难过.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/07_安静难过.png",
+      "originalSha256": "ae98554e430f6bebcd6b406dd7cdfa99f6047997f46490597109ba6ef11d6bd2",
+      "currentSha256": "ae98554e430f6bebcd6b406dd7cdfa99f6047997f46490597109ba6ef11d6bd2"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/07_安静难过.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/07_安静难过.prompt.txt",
+      "originalSha256": "6b5b63628e37b7dc1e9436645aa8e4e9a1c9ee8ec5eb346148c6ba9095882572",
+      "currentSha256": "6b5b63628e37b7dc1e9436645aa8e4e9a1c9ee8ec5eb346148c6ba9095882572"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/08_困倦放空.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/08_困倦放空.png",
+      "originalSha256": "4d3fc7c599a92ad48fc4f79ce065daa206c764b6d1eebd1bd91f3ebfbdfb1696",
+      "currentSha256": "4d3fc7c599a92ad48fc4f79ce065daa206c764b6d1eebd1bd91f3ebfbdfb1696"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/08_困倦放空.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/08_困倦放空.prompt.txt",
+      "originalSha256": "a1cd6825a7fefc6d597a12547f615ffc562187f9a061c473d934fc097e3cf86b",
+      "currentSha256": "a1cd6825a7fefc6d597a12547f615ffc562187f9a061c473d934fc097e3cf86b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/09_好奇追问.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/09_好奇追问.png",
+      "originalSha256": "8b7eca5b005b122bc5cc0312aa8e751735b72244b00efc53e060852c1ea26ac8",
+      "currentSha256": "8b7eca5b005b122bc5cc0312aa8e751735b72244b00efc53e060852c1ea26ac8"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/09_好奇追问.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/09_好奇追问.prompt.txt",
+      "originalSha256": "75222e8257591c541862fcc79c9f5b47435d8511e0a38432aa2fa7a5ba8f2a0c",
+      "currentSha256": "75222e8257591c541862fcc79c9f5b47435d8511e0a38432aa2fa7a5ba8f2a0c"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/10_鼓腮困惑.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/10_鼓腮困惑.png",
+      "originalSha256": "dcd369fb1a681ccc56bc7d65c2e24b1ab68ae8957032b1f9df67a432447ff374",
+      "currentSha256": "dcd369fb1a681ccc56bc7d65c2e24b1ab68ae8957032b1f9df67a432447ff374"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/10_鼓腮困惑.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/10_鼓腮困惑.prompt.txt",
+      "originalSha256": "beb1f0aab75d5923f0a9c88b079a967d6eb20f14b0358c7058c1508a25da7d49",
+      "currentSha256": "beb1f0aab75d5923f0a9c88b079a967d6eb20f14b0358c7058c1508a25da7d49"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/10_鼓腮困惑_局部修订.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/10_鼓腮困惑_局部修订.prompt.txt",
+      "originalSha256": "c74453e5b5b1ed21aa38fb1aaaa952a85491630659016c8c50797a1727194cee",
+      "currentSha256": "c74453e5b5b1ed21aa38fb1aaaa952a85491630659016c8c50797a1727194cee"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/11_认真起疑.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/11_认真起疑.png",
+      "originalSha256": "81fc3484e828d6b399c4d05b77f96c570a132429f5d5ae662cbd8e1338bdbda4",
+      "currentSha256": "81fc3484e828d6b399c4d05b77f96c570a132429f5d5ae662cbd8e1338bdbda4"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/11_认真起疑.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/11_认真起疑.prompt.txt",
+      "originalSha256": "908eb12b70d7bec92abad5bec3ed8ae6a2db7f7935e48b3c9ad27707eab63bac",
+      "currentSha256": "908eb12b70d7bec92abad5bec3ed8ae6a2db7f7935e48b3c9ad27707eab63bac"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/12_被夸后的得意.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/12_被夸后的得意.png",
+      "originalSha256": "b0dfca4da103081b175693e63ee26c61d10ca98b53f8bbe14de3e4a0c4057989",
+      "currentSha256": "b0dfca4da103081b175693e63ee26c61d10ca98b53f8bbe14de3e4a0c4057989"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/12_被夸后的得意.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/12_被夸后的得意.prompt.txt",
+      "originalSha256": "f665e809316675fae6353e3a5ac724ccf9b9f09b7093d92e9bb0a4b39d04c857",
+      "currentSha256": "f665e809316675fae6353e3a5ac724ccf9b9f09b7093d92e9bb0a4b39d04c857"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/13_心虚装坦然.png",
+      "originalSha256": "c5a86d6569a0e460e4d2c906a69bb3e16d6cd66cd5ae25389b9fa10694c47c3e",
+      "currentSha256": "c5a86d6569a0e460e4d2c906a69bb3e16d6cd66cd5ae25389b9fa10694c47c3e"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/13_心虚装坦然.prompt.txt",
+      "originalSha256": "93941d4f8f243aab85d3ef1fbef15bd1e389996c5c26ecad5072d3f4b8dc906e",
+      "currentSha256": "93941d4f8f243aab85d3ef1fbef15bd1e389996c5c26ecad5072d3f4b8dc906e"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/13_心虚装坦然_v2.png",
+      "originalSha256": "1db8d6488aa41c9f545719ae44a26d135a80e430c0a5895178d68b48bffa857f",
+      "currentSha256": "1db8d6488aa41c9f545719ae44a26d135a80e430c0a5895178d68b48bffa857f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/13_心虚装坦然_v2.prompt.txt",
+      "originalSha256": "969d56c3afadce873d3d37c8b717cb0513c955f128979653ccdfbc3424c97033",
+      "currentSha256": "969d56c3afadce873d3d37c8b717cb0513c955f128979653ccdfbc3424c97033"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v3.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/13_心虚装坦然_v3.png",
+      "originalSha256": "e254df8e6060e2e7fae172e21a296225ed80a1205b7653ffc3037311e7a3bb57",
+      "currentSha256": "e254df8e6060e2e7fae172e21a296225ed80a1205b7653ffc3037311e7a3bb57"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/13_心虚装坦然_v3.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/13_心虚装坦然_v3.prompt.txt",
+      "originalSha256": "d68c8b981314c6b47a98e4262ae2cf661b71f05303fc4286f6c480e4fd013ee6",
+      "currentSha256": "d68c8b981314c6b47a98e4262ae2cf661b71f05303fc4286f6c480e4fd013ee6"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/14_认真推演.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/14_认真推演.png",
+      "originalSha256": "58064699c4b6b12c3760786485a940cc4240ee93b5d8a50dc301dea1ca6027b0",
+      "currentSha256": "58064699c4b6b12c3760786485a940cc4240ee93b5d8a50dc301dea1ca6027b0"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/14_认真推演.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/14_认真推演.prompt.txt",
+      "originalSha256": "70cfd8bc42049e242fbfcc9bc0e2e02acfc579e3991339cb5d5d531d0fd37e71",
+      "currentSha256": "70cfd8bc42049e242fbfcc9bc0e2e02acfc579e3991339cb5d5d531d0fd37e71"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/15_无聊绕发.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/15_无聊绕发.png",
+      "originalSha256": "74b4a873eee0c3be637052cadc719ba8e157e000f016bb31d34919e4e8850749",
+      "currentSha256": "74b4a873eee0c3be637052cadc719ba8e157e000f016bb31d34919e4e8850749"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/15_无聊绕发.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/15_无聊绕发.prompt.txt",
+      "originalSha256": "a4e15b1d02851f669bcc593d9c71c85e44bab6846ee170ba8048c61bcab76bad",
+      "currentSha256": "a4e15b1d02851f669bcc593d9c71c85e44bab6846ee170ba8048c61bcab76bad"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/16_甜笑含怒.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/16_甜笑含怒.png",
+      "originalSha256": "d243c32d02cd87e4b2a826f65fe501f4910fb5b3b92bdd2eafa5c1224b23b248",
+      "currentSha256": "d243c32d02cd87e4b2a826f65fe501f4910fb5b3b92bdd2eafa5c1224b23b248"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/16_甜笑含怒.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/16_甜笑含怒.prompt.txt",
+      "originalSha256": "9bd25462a04886c88ea737a235c01a32926a81b2ec913dca0199708135dc3d08",
+      "currentSha256": "9bd25462a04886c88ea737a235c01a32926a81b2ec913dca0199708135dc3d08"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/17_嘴硬害羞.png",
+      "originalSha256": "159f0e91971eca0a41de5897c381fec6608cd405fbd6c26bc022d3a71f655517",
+      "currentSha256": "159f0e91971eca0a41de5897c381fec6608cd405fbd6c26bc022d3a71f655517"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/17_嘴硬害羞.prompt.txt",
+      "originalSha256": "d1aa316c91c50b6bd70ccb9441f7d4b59720b4bb31788ad9f10fd08f4ece3896",
+      "currentSha256": "d1aa316c91c50b6bd70ccb9441f7d4b59720b4bb31788ad9f10fd08f4ece3896"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞_v2.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/17_嘴硬害羞_v2.png",
+      "originalSha256": "bc95b0543a9a40154b837a46a6f7334f9085110f886c1b7b163b2d835aecbb2d",
+      "currentSha256": "bc95b0543a9a40154b837a46a6f7334f9085110f886c1b7b163b2d835aecbb2d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/17_嘴硬害羞_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/17_嘴硬害羞_v2.prompt.txt",
+      "originalSha256": "5b3c137e342ef186249f26072b8418dfade483650cbbffe455140913e87751a2",
+      "currentSha256": "5b3c137e342ef186249f26072b8418dfade483650cbbffe455140913e87751a2"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/18_心动偷看.png",
+      "originalSha256": "381b980552510da2bdde9eb9f217a40d785d809b18ead6b01fa50f3948b5e8f0",
+      "currentSha256": "381b980552510da2bdde9eb9f217a40d785d809b18ead6b01fa50f3948b5e8f0"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/18_心动偷看.prompt.txt",
+      "originalSha256": "e0d51037fdd251f1e520646bf72e5edfde40b0b4245e9941c6ac7852bb86f58b",
+      "currentSha256": "e0d51037fdd251f1e520646bf72e5edfde40b0b4245e9941c6ac7852bb86f58b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看_v2.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/18_心动偷看_v2.png",
+      "originalSha256": "3cb4ebee412fca134dd20934cac672fe1d6e7a5cf5f39f0da4f9a0373f869766",
+      "currentSha256": "3cb4ebee412fca134dd20934cac672fe1d6e7a5cf5f39f0da4f9a0373f869766"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/18_心动偷看_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/18_心动偷看_v2.prompt.txt",
+      "originalSha256": "f719f9796f6152c5d864553eb6b9874efd3719176f9c38441c4fc8bad7478f64",
+      "currentSha256": "f719f9796f6152c5d864553eb6b9874efd3719176f9c38441c4fc8bad7478f64"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/19_被逗得忍笑.png",
+      "originalSha256": "e7ca001a0d9384ba70db1a5945d7852e6fc231cd78cac95f5639f9f93791c1c6",
+      "currentSha256": "e7ca001a0d9384ba70db1a5945d7852e6fc231cd78cac95f5639f9f93791c1c6"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/19_被逗得忍笑.prompt.txt",
+      "originalSha256": "a0b3bc841e5ad8d97cd1f024eb70acb1d22d9d490d8e333228f6d288d027ac29",
+      "currentSha256": "a0b3bc841e5ad8d97cd1f024eb70acb1d22d9d490d8e333228f6d288d027ac29"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑_v2.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/19_被逗得忍笑_v2.png",
+      "originalSha256": "c1c1cadbfae11cdc557a1ea1590db101c6f7e80cb67fc5eb18d94c9fca8302ae",
+      "currentSha256": "c1c1cadbfae11cdc557a1ea1590db101c6f7e80cb67fc5eb18d94c9fca8302ae"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/19_被逗得忍笑_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/19_被逗得忍笑_v2.prompt.txt",
+      "originalSha256": "f8fdd16ed72bec761f7c373e2366282f1e06783faa6b0debe15f708e2740f570",
+      "currentSha256": "f8fdd16ed72bec761f7c373e2366282f1e06783faa6b0debe15f708e2740f570"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/20_调侃含笑.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/20_调侃含笑.png",
+      "originalSha256": "71aa1fc73780a53c0168fdb0f20df3dd32c2b77fc8c5b9990ca0069f46e90371",
+      "currentSha256": "71aa1fc73780a53c0168fdb0f20df3dd32c2b77fc8c5b9990ca0069f46e90371"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/20_调侃含笑.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/20_调侃含笑.prompt.txt",
+      "originalSha256": "cbaf807d24a15f627c5575a76874edc6a260d6c0c10dd923cd01bdd67e4940e1",
+      "currentSha256": "cbaf807d24a15f627c5575a76874edc6a260d6c0c10dd923cd01bdd67e4940e1"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/21_主动柔媚.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/21_主动柔媚.png",
+      "originalSha256": "2cc72ee07baf385e81942e675d9aaa9e55f2a96753b023c84ff8b1924119a281",
+      "currentSha256": "2cc72ee07baf385e81942e675d9aaa9e55f2a96753b023c84ff8b1924119a281"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/21_主动柔媚.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/21_主动柔媚.prompt.txt",
+      "originalSha256": "c5c5e7f7b82b09464d705ec896468be17f391b66c28889cef97330cd0cc8c3dd",
+      "currentSha256": "c5c5e7f7b82b09464d705ec896468be17f391b66c28889cef97330cd0cc8c3dd"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/22_突然怯场.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/22_突然怯场.png",
+      "originalSha256": "8e562dd0ccfdb3b8a352cf065cb6f1df4c26c341383b9300db3c33c1d6426491",
+      "currentSha256": "8e562dd0ccfdb3b8a352cf065cb6f1df4c26c341383b9300db3c33c1d6426491"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/22_突然怯场.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/22_突然怯场.prompt.txt",
+      "originalSha256": "34a6d346df22f820b95f792dbd64c1fdd66faf2b2a415dc167f58c8c8611110f",
+      "currentSha256": "34a6d346df22f820b95f792dbd64c1fdd66faf2b2a415dc167f58c8c8611110f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/23_吃醋却装作没事.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/23_吃醋却装作没事.png",
+      "originalSha256": "4146b0d741f77c28f38ae7960988fb36e287c46bf679587d8767039317ee6795",
+      "currentSha256": "4146b0d741f77c28f38ae7960988fb36e287c46bf679587d8767039317ee6795"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/23_吃醋却装作没事.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/23_吃醋却装作没事.prompt.txt",
+      "originalSha256": "f131f0b483232f35acb8182b5542d4d51a97ee49898f4579b653f8f9dd0f294b",
+      "currentSha256": "f131f0b483232f35acb8182b5542d4d51a97ee49898f4579b653f8f9dd0f294b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/23_吃醋却装作没事_v2.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/23_吃醋却装作没事_v2.png",
+      "originalSha256": "ace8dec311b80a4d89ce94e5d621d94bbed94b254f206a725eb2d884d46fb00c",
+      "currentSha256": "ace8dec311b80a4d89ce94e5d621d94bbed94b254f206a725eb2d884d46fb00c"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/23_吃醋却装作没事_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/23_吃醋却装作没事_v2.prompt.txt",
+      "originalSha256": "b19bbd2fd55ca7f53c3766cbd1591d531f7b4296e86ca1d0ad36b1f0f2ed50b5",
+      "currentSha256": "b19bbd2fd55ca7f53c3766cbd1591d531f7b4296e86ca1d0ad36b1f0f2ed50b5"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/24_温柔关切.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/24_温柔关切.png",
+      "originalSha256": "281eab251607018b40d969f7e792711b40976b36b4fb22cdd02a1b1f58cef2e1",
+      "currentSha256": "281eab251607018b40d969f7e792711b40976b36b4fb22cdd02a1b1f58cef2e1"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/24_温柔关切.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/24_温柔关切.prompt.txt",
+      "originalSha256": "1b4ea3ab131f9b189e6e219c7f5d3b446a8aff5490b341d42d2e49299cef555a",
+      "currentSha256": "1b4ea3ab131f9b189e6e219c7f5d3b446a8aff5490b341d42d2e49299cef555a"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/25_真正生气.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/25_真正生气.png",
+      "originalSha256": "261e4c6e1a7fdce75d820e537b2682206520062bebb72419a5d5f0ea48972e4a",
+      "currentSha256": "261e4c6e1a7fdce75d820e537b2682206520062bebb72419a5d5f0ea48972e4a"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/25_真正生气.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/25_真正生气.prompt.txt",
+      "originalSha256": "a0788196ed34232b976e1690fd982a31a9a093c636d1d30e086ca81ee237658b",
+      "currentSha256": "a0788196ed34232b976e1690fd982a31a9a093c636d1d30e086ca81ee237658b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/26_警觉戒备.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/26_警觉戒备.png",
+      "originalSha256": "1fbec2b2cabeba5dfde45a4e34e1f5f1b08183f92cd9877c2776d0c73b1a98d7",
+      "currentSha256": "1fbec2b2cabeba5dfde45a4e34e1f5f1b08183f92cd9877c2776d0c73b1a98d7"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/26_警觉戒备.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/26_警觉戒备.prompt.txt",
+      "originalSha256": "489c0846ac315c0dd67cef329f126bb62c22a9e916e0f4d2629391ec6ef72c0e",
+      "currentSha256": "489c0846ac315c0dd67cef329f126bb62c22a9e916e0f4d2629391ec6ef72c0e"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/27_害怕但努力撑住.png",
+      "originalSha256": "667729ba6acf7dc7b7af59b89a007ca3dbf1d65bef53d79b884687b18b273d3d",
+      "currentSha256": "667729ba6acf7dc7b7af59b89a007ca3dbf1d65bef53d79b884687b18b273d3d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/27_害怕但努力撑住.prompt.txt",
+      "originalSha256": "aae7a4672aaa065eebcbd936eeffde19accbf0fd94530f1186a08e8b3323bb30",
+      "currentSha256": "aae7a4672aaa065eebcbd936eeffde19accbf0fd94530f1186a08e8b3323bb30"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住_v2.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/27_害怕但努力撑住_v2.png",
+      "originalSha256": "308f7af1f66afd08844b6d96ca94240d25f8ccf3f46c9f457fa016c42e9e23ee",
+      "currentSha256": "308f7af1f66afd08844b6d96ca94240d25f8ccf3f46c9f457fa016c42e9e23ee"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/27_害怕但努力撑住_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/27_害怕但努力撑住_v2.prompt.txt",
+      "originalSha256": "c23b5abb235c1c8db91b876ead91aa4e6a9af6d7ef7ee5a36f100c76dfd3794b",
+      "currentSha256": "c23b5abb235c1c8db91b876ead91aa4e6a9af6d7ef7ee5a36f100c76dfd3794b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/28_委屈忍泪.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/28_委屈忍泪.png",
+      "originalSha256": "03c0cfd73a77cdcafd3f068059e5e95b3b283b0f18431dbbe66677e8b7e20c35",
+      "currentSha256": "03c0cfd73a77cdcafd3f068059e5e95b3b283b0f18431dbbe66677e8b7e20c35"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/28_委屈忍泪.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/28_委屈忍泪.prompt.txt",
+      "originalSha256": "8ecdc3b3252af7f5befdb2cfc6c80495d22b970852155216dc2f2fca67d86c87",
+      "currentSha256": "8ecdc3b3252af7f5befdb2cfc6c80495d22b970852155216dc2f2fca67d86c87"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/29_失望沉默.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/29_失望沉默.png",
+      "originalSha256": "5b45f3a097d4698366bfa1bae7f71946840d937b75760b32c0730d01eee0f8fc",
+      "currentSha256": "5b45f3a097d4698366bfa1bae7f71946840d937b75760b32c0730d01eee0f8fc"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/29_失望沉默.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/29_失望沉默.prompt.txt",
+      "originalSha256": "1832607bb119144e4e2cd2adf5404dac296c865409a9324a01a98ced75298f2d",
+      "currentSha256": "1832607bb119144e4e2cd2adf5404dac296c865409a9324a01a98ced75298f2d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/30_失控哭泣.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/30_失控哭泣.png",
+      "originalSha256": "45d6bcb003de610aef1b7ee4ee66c76e352de280dc23c7070abc82e62896ff32",
+      "currentSha256": "45d6bcb003de610aef1b7ee4ee66c76e352de280dc23c7070abc82e62896ff32"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/30_失控哭泣.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/30_失控哭泣.prompt.txt",
+      "originalSha256": "1adf3141b22f72437fc3a7796f81f9c0141a69fb73461e25b5df0984184e0a16",
+      "currentSha256": "1adf3141b22f72437fc3a7796f81f9c0141a69fb73461e25b5df0984184e0a16"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/31_忍痛逞强.png",
+      "originalSha256": "9d827f7e34bf0cdc942fc2e549ca6a08187588a1c2f790d2f3bf764dc0402ce5",
+      "currentSha256": "9d827f7e34bf0cdc942fc2e549ca6a08187588a1c2f790d2f3bf764dc0402ce5"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/31_忍痛逞强.prompt.txt",
+      "originalSha256": "36b730003d28df676ac291ffe99775950ad2128306eecb42e2af8b5e4e95ef90",
+      "currentSha256": "36b730003d28df676ac291ffe99775950ad2128306eecb42e2af8b5e4e95ef90"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强_v2.png",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/31_忍痛逞强_v2.png",
+      "originalSha256": "0e1a2cec6cf8554c7598c9fb88f5b6da6362fc32fee3de2a934da9ca59975078",
+      "currentSha256": "0e1a2cec6cf8554c7598c9fb88f5b6da6362fc32fee3de2a934da9ca59975078"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/历史版本/31_忍痛逞强_v2.prompt.txt",
+      "originalSha256": "b5627c1dc6353ee91129088abccd6d0df8af179c825e6bb64f747253d4cced10",
+      "currentSha256": "b5627c1dc6353ee91129088abccd6d0df8af179c825e6bb64f747253d4cced10"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强_v3.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/31_忍痛逞强_v3.png",
+      "originalSha256": "43f93e8e1a8a455704e38031181bc422e82322c2c744b6c3a1dcc0089b694524",
+      "currentSha256": "43f93e8e1a8a455704e38031181bc422e82322c2c744b6c3a1dcc0089b694524"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/31_忍痛逞强_v3.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/31_忍痛逞强_v3.prompt.txt",
+      "originalSha256": "eb3bbcbfa95ce186a87d7830a6af9214d28665dd515ef972c8eb644798413559",
+      "currentSha256": "eb3bbcbfa95ce186a87d7830a6af9214d28665dd515ef972c8eb644798413559"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/32_下定决心.png",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/32_下定决心.png",
+      "originalSha256": "3afa8c5e49d3f9d764bcd64278e534cd5500b0d9e3ed9ec5dce05f67430ef4d7",
+      "currentSha256": "3afa8c5e49d3f9d764bcd64278e534cd5500b0d9e3ed9ec5dce05f67430ef4d7"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/32_下定决心.prompt.txt",
+      "to": "assets/imgs/温乐瑶/表情设定/当前版本/32_下定决心.prompt.txt",
+      "originalSha256": "afe636015451efebfdc139d888a5fe8cdab1971bbcc641d30bde87921c837e29",
+      "currentSha256": "afe636015451efebfdc139d888a5fe8cdab1971bbcc641d30bde87921c837e29"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/修订记录_13_17_18.json",
+      "to": "assets/imgs/温乐瑶/表情设定/修订记录_13_17_18.json",
+      "originalSha256": "5c576decde4d668c33b103ceb11c58e9ce18cafb407085ffa3fcef3065bedd67",
+      "currentSha256": "72bc1ea2e22d60cf9e4f3a56d0d4cf1cbd4bfe4425d7c6a7c33c4617320e0af4"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/生成清单.json",
+      "to": "assets/imgs/温乐瑶/表情设定/生成清单.json",
+      "originalSha256": "0c502b7930eb3d0e6eb3a769afc3fc91ddfb153ca9f78bdf0fca1244008127ce",
+      "currentSha256": "b036ac68158f673547623ef21051f4b9a9e2e3c37353726c610f00efff615d57"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_V15淡妆_表情三视图/表情索引.md",
+      "to": "assets/imgs/温乐瑶/表情设定/表情索引.md",
+      "originalSha256": "229b07ebcd6c32a8089637dc17137c7e9a61df75514e52c10d3283ab0b2dbce7",
+      "currentSha256": "83d5d3bce6e7a5562ee564aa1be7ab7f86f192775615fc6151aca08fa68de0c7"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v1.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v1.png",
+      "originalSha256": "516cf48d74b74a5d984bf2b81116ce2f6b9168223f31e8add3de04c9b2bdc697",
+      "currentSha256": "516cf48d74b74a5d984bf2b81116ce2f6b9168223f31e8add3de04c9b2bdc697"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v1.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v1.prompt.txt",
+      "originalSha256": "2dc8e1c0fa337ece455700218b7fad79a0ad692070f91202e4db18d0c0a5e8e1",
+      "currentSha256": "2dc8e1c0fa337ece455700218b7fad79a0ad692070f91202e4db18d0c0a5e8e1"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v10.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v10.png",
+      "originalSha256": "ea29b8af840a1a346f5a5f3279a3a0864c6b1594fc05b4a9d46e732030802e64",
+      "currentSha256": "ea29b8af840a1a346f5a5f3279a3a0864c6b1594fc05b4a9d46e732030802e64"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v10.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v10.prompt.txt",
+      "originalSha256": "a58a24a14b8bf8204626e8eeeceb4bba3bba4e58180598090529b076e99ab549",
+      "currentSha256": "a58a24a14b8bf8204626e8eeeceb4bba3bba4e58180598090529b076e99ab549"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v2.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v2.png",
+      "originalSha256": "d02a0e84cfb7e258cf0331644d88220d969f791ad06a972ad245d5232e1779a2",
+      "currentSha256": "d02a0e84cfb7e258cf0331644d88220d969f791ad06a972ad245d5232e1779a2"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v2.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v2.prompt.txt",
+      "originalSha256": "9c55eee2ddcbefbc57c4628437b580164b58388af894b951c38937ea9a76876f",
+      "currentSha256": "9c55eee2ddcbefbc57c4628437b580164b58388af894b951c38937ea9a76876f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v3.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v3.png",
+      "originalSha256": "f76bdae3fbe806c3336a9b30d3050ac57dfd6484ed47d4ed28c9f6756dc34262",
+      "currentSha256": "f76bdae3fbe806c3336a9b30d3050ac57dfd6484ed47d4ed28c9f6756dc34262"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v3.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v3.prompt.txt",
+      "originalSha256": "59fb25bef95833f208f8ce03a55bf731b726d4be2fffd4d84e0a03d5d962136b",
+      "currentSha256": "59fb25bef95833f208f8ce03a55bf731b726d4be2fffd4d84e0a03d5d962136b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v4.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v4.png",
+      "originalSha256": "71c79c279a0e802cc3635e6059887aee5f0691871fda82bb1a1acb284552ddb7",
+      "currentSha256": "71c79c279a0e802cc3635e6059887aee5f0691871fda82bb1a1acb284552ddb7"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v4.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v4.prompt.txt",
+      "originalSha256": "ff3d90c7c360a1808c4a9f9d4b89fbf83f92c891864ad9fe98771322a466e24e",
+      "currentSha256": "ff3d90c7c360a1808c4a9f9d4b89fbf83f92c891864ad9fe98771322a466e24e"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v5.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v5.png",
+      "originalSha256": "99bb520ef20ff81906d26ab6b374a2639023dd7284813fc3ea651e646a9d075f",
+      "currentSha256": "99bb520ef20ff81906d26ab6b374a2639023dd7284813fc3ea651e646a9d075f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v5.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v5.prompt.txt",
+      "originalSha256": "629c85e28d7f036348d646cd7d14f18eb27d6dca827d3cb127b1a03c82aac591",
+      "currentSha256": "629c85e28d7f036348d646cd7d14f18eb27d6dca827d3cb127b1a03c82aac591"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v6.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v6.png",
+      "originalSha256": "ac26d768b223937a4a20b4ed7743a62314d502a4dfec7cb77fe35d57743844e5",
+      "currentSha256": "ac26d768b223937a4a20b4ed7743a62314d502a4dfec7cb77fe35d57743844e5"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v6.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v6.prompt.txt",
+      "originalSha256": "d15940ec876c0c4a4a84d7b907ad3cc1bbfdb57d87d977d56c0a8441febafe43",
+      "currentSha256": "d15940ec876c0c4a4a84d7b907ad3cc1bbfdb57d87d977d56c0a8441febafe43"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v7.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v7.png",
+      "originalSha256": "736a5601655b78390d73413c1067539e19b966a65740bf7c662bd5692b213a92",
+      "currentSha256": "736a5601655b78390d73413c1067539e19b966a65740bf7c662bd5692b213a92"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v7.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v7.prompt.txt",
+      "originalSha256": "e51896fb321546293aa824ccc937aeed6ffdf655fdc9a07629957f9a2a0ee00a",
+      "currentSha256": "e51896fb321546293aa824ccc937aeed6ffdf655fdc9a07629957f9a2a0ee00a"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v8.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v8.png",
+      "originalSha256": "4014bd732cad178447f6a4c8600e01e0f4b9754a7f403f657066a9681be7feef",
+      "currentSha256": "4014bd732cad178447f6a4c8600e01e0f4b9754a7f403f657066a9681be7feef"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v8.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v8.prompt.txt",
+      "originalSha256": "d505413163eeadb9d984372e150cff9ae1e43b7b53552b01dbd9222beaad2c45",
+      "currentSha256": "d505413163eeadb9d984372e150cff9ae1e43b7b53552b01dbd9222beaad2c45"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v9.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v9.png",
+      "originalSha256": "9b58df9c80cbf1a4e0ec51f14446d6b0bae9a626e685b1ea452f3a86b8f23b26",
+      "currentSha256": "9b58df9c80cbf1a4e0ec51f14446d6b0bae9a626e685b1ea452f3a86b8f23b26"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_v9.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_v9.prompt.txt",
+      "originalSha256": "e52115c5789888dc8929b7dd43f1732922709e521e48019ff85e7cdaedacbd34",
+      "currentSha256": "e52115c5789888dc8929b7dd43f1732922709e521e48019ff85e7cdaedacbd34"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_保留脸型淡妆含笑_v15.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_保留脸型淡妆含笑_v15.png",
+      "originalSha256": "ae885f7b3aff10c209416a6b3097609fe79833bf39a07a6a46b560f4186d77d3",
+      "currentSha256": "ae885f7b3aff10c209416a6b3097609fe79833bf39a07a6a46b560f4186d77d3"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_保留脸型淡妆含笑_v15.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_保留脸型淡妆含笑_v15.prompt.txt",
+      "originalSha256": "9615c55282fa6e726cdf17f33f6864e98002148292fd4a7338bca263d7bc7b6f",
+      "currentSha256": "9615c55282fa6e726cdf17f33f6864e98002148292fd4a7338bca263d7bc7b6f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_妆容含笑_v15.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_妆容含笑_v15.png",
+      "originalSha256": "1c8e98c593e48ee35ad173d3cbc310e57c9f8e640522de1a815df2113c669113",
+      "currentSha256": "1c8e98c593e48ee35ad173d3cbc310e57c9f8e640522de1a815df2113c669113"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_妆容含笑_v15.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_妆容含笑_v15.prompt.txt",
+      "originalSha256": "1697545f241bc3b32a083a21de3c1e08d2bbab6bda15d17e4637ddec1ea89b0f",
+      "currentSha256": "1697545f241bc3b32a083a21de3c1e08d2bbab6bda15d17e4637ddec1ea89b0f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_无眼影_v12.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_无眼影_v12.png",
+      "originalSha256": "0c9b0e4554c0388fa6bb83ee83bd73aafc1c31ae2b753e5b51a4e5d47f91da65",
+      "currentSha256": "0c9b0e4554c0388fa6bb83ee83bd73aafc1c31ae2b753e5b51a4e5d47f91da65"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_无眼影_v12.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_无眼影_v12.prompt.txt",
+      "originalSha256": "2423c35a525dc3c4a1d34ec9283c14ac7f058df3e58b6357bc518e6566127eae",
+      "currentSha256": "2423c35a525dc3c4a1d34ec9283c14ac7f058df3e58b6357bc518e6566127eae"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_无眼影_v12_局部清除.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_无眼影_v12_局部清除.prompt.txt",
+      "originalSha256": "c8e51af60b5c68f8722e60f554602baa09f68c1d3193827402c33802a69069f8",
+      "currentSha256": "c8e51af60b5c68f8722e60f554602baa09f68c1d3193827402c33802a69069f8"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_极致妖媚_v15.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_极致妖媚_v15.png",
+      "originalSha256": "dcd316ed89b3281aa7acbf51438f7fd9128c58a339e20c34b9b890e68fe6281f",
+      "currentSha256": "dcd316ed89b3281aa7acbf51438f7fd9128c58a339e20c34b9b890e68fe6281f"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_极致妖媚_v15.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_极致妖媚_v15.prompt.txt",
+      "originalSha256": "2e7f0273381258e43cb2f68edf9da2c6fb6b4654a06c09c0c30d4da86d9fe40c",
+      "currentSha256": "2e7f0273381258e43cb2f68edf9da2c6fb6b4654a06c09c0c30d4da86d9fe40c"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_极致妖媚_v15_眼周修正.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_极致妖媚_v15_眼周修正.prompt.txt",
+      "originalSha256": "de6c008a5cf819a6b71fbb66e903095bbc95f55ccea6edc7801ef08bcbe11a7d",
+      "currentSha256": "de6c008a5cf819a6b71fbb66e903095bbc95f55ccea6edc7801ef08bcbe11a7d"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_甜净柔媚淡妆_v15.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_甜净柔媚淡妆_v15.prompt.txt",
+      "originalSha256": "5d3204f464d015a11dd03ffbb9cdce02ed6a168e6b198ab609f46e48e6c9d598",
+      "currentSha256": "5d3204f464d015a11dd03ffbb9cdce02ed6a168e6b198ab609f46e48e6c9d598"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_素颜_v11.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_素颜_v11.png",
+      "originalSha256": "705bf505ee5480a1aa343c65b6bc83d5201143179a8ac3b6e6dec4b71b6578b5",
+      "currentSha256": "705bf505ee5480a1aa343c65b6bc83d5201143179a8ac3b6e6dec4b71b6578b5"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_素颜_v11.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_素颜_v11.prompt.txt",
+      "originalSha256": "52bdc95d4217f383888c4500e1f6e7bbec1e2bbd46e1f0981bfc67bb4033ca82",
+      "currentSha256": "52bdc95d4217f383888c4500e1f6e7bbec1e2bbd46e1f0981bfc67bb4033ca82"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_素颜柔媚_v13.png",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_素颜柔媚_v13.png",
+      "originalSha256": "7e398b3e04e9658c7f56c096c8d60c2ceae43ca0022ad35c5e3e795c89751edc",
+      "currentSha256": "7e398b3e04e9658c7f56c096c8d60c2ceae43ca0022ad35c5e3e795c89751edc"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_素颜柔媚_v13.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/历史版本/温乐瑶_头部设定_低髻_素颜柔媚_v13.prompt.txt",
+      "originalSha256": "316c1575fb3a60a34a9ace51491997e5ff177159c8b0435256f182a8bd4f4d02",
+      "currentSha256": "316c1575fb3a60a34a9ace51491997e5ff177159c8b0435256f182a8bd4f4d02"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_素颜融合_v14.png",
+      "to": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_低髻_素颜融合_v14.png",
+      "originalSha256": "f990811e4ecd635032e1c5ab917823469829b639e41409e6d3e2dd15cdc70d53",
+      "currentSha256": "f990811e4ecd635032e1c5ab917823469829b639e41409e6d3e2dd15cdc70d53"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_素颜融合_v14.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_低髻_素颜融合_v14.prompt.txt",
+      "originalSha256": "0aa12db1a73a46f2e06895178be64dfe0cba844f2e2ee7be20553207c332bd10",
+      "currentSha256": "0aa12db1a73a46f2e06895178be64dfe0cba844f2e2ee7be20553207c332bd10"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_低髻_素颜融合_v14_融合强化.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_低髻_素颜融合_v14_融合强化.prompt.txt",
+      "originalSha256": "34ca8410f3be7aa7d2914d89599d5d8713d7c9907423a4804bfa992984045cc6",
+      "currentSha256": "34ca8410f3be7aa7d2914d89599d5d8713d7c9907423a4804bfa992984045cc6"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_桃妆微腮红妖媚笑意_v16.png",
+      "to": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆微腮红妖媚笑意_v16.png",
+      "originalSha256": "928793ab2198f29c2c7fa78332feafb24b3922e02211d738dcdce965afbcf43b",
+      "currentSha256": "928793ab2198f29c2c7fa78332feafb24b3922e02211d738dcdce965afbcf43b"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_桃妆微腮红妖媚笑意_v16.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆微腮红妖媚笑意_v16.prompt.txt",
+      "originalSha256": "bd6436c3cfa527107db34c37e2aac99f4a44e064a5ca895e73661747fb568aac",
+      "currentSha256": "bd6436c3cfa527107db34c37e2aac99f4a44e064a5ca895e73661747fb568aac"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+      "to": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+      "originalSha256": "f868c08b24e4d6edb86f16bde0085f2ba743b6896667aa79d087817fdbbdac73",
+      "currentSha256": "f868c08b24e4d6edb86f16bde0085f2ba743b6896667aa79d087817fdbbdac73"
+    },
+    {
+      "from": "assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.prompt.txt",
+      "to": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.prompt.txt",
+      "originalSha256": "21611dc314c89f2099c33eba875163ba691876f2489664b7f39ff3c280d7d9ca",
+      "currentSha256": "21611dc314c89f2099c33eba875163ba691876f2489664b7f39ff3c280d7d9ca"
+    }
+  ],
+  "deliverySnapshots": [
+    {
+      "source": "/tmp/温乐瑶_V15全身三视图_v2定稿.zip",
+      "path": "交付包/历史快照/温乐瑶_V15全身三视图_v2定稿.zip",
+      "sha256": "7006aabe616ec1eada4e9b4584f559ee8bca8ddf90260e23cd722c695651adf3"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15全身三视图_v2散发版.zip",
+      "path": "交付包/历史快照/温乐瑶_V15全身三视图_v2散发版.zip",
+      "sha256": "bc5f1220962bd6897cd3c909b9720f6e9c9d82a3a4edc7082be8042010c35fbd"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15全身三视图_v2散发精修.zip",
+      "path": "交付包/历史快照/温乐瑶_V15全身三视图_v2散发精修.zip",
+      "sha256": "82aed2ae00ed5e2d08a4ac9db08b8d67fef8ee97d8fd76b09e69167bccfe66b7"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15全身三视图_四图肤色对齐.zip",
+      "path": "交付包/历史快照/温乐瑶_V15全身三视图_四图肤色对齐.zip",
+      "sha256": "0155130d487954fe22211739f40f53e0c1f220442fa66d7905ce2b0cf274fe79"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15全身三视图_束发散发_臀型修订四图.zip",
+      "path": "交付包/历史快照/温乐瑶_V15全身三视图_束发散发_臀型修订四图.zip",
+      "sha256": "b376c90cfef6af4b8ab5b6cf3c46a1765fd8385685705105a58d1c6987ec9c32"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15淡妆_31种表情三视图.zip",
+      "path": "交付包/历史快照/温乐瑶_V15淡妆_31种表情三视图.zip",
+      "sha256": "e3ed81c6bfac26fff9dbb2f7b4ab4876bd471f087e2c4fac0bd4c28489d2fc2c"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15淡妆_31种表情三视图_修订版.zip",
+      "path": "交付包/历史快照/温乐瑶_V15淡妆_31种表情三视图_修订版.zip",
+      "sha256": "199cad29160c39a46a5729c1758c7377206af76924d33a22252b148c7095c828"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15淡妆_全身三视图_两套.zip",
+      "path": "交付包/历史快照/温乐瑶_V15淡妆_全身三视图_两套.zip",
+      "sha256": "a06ce8c9e61530b12a2431067c9947626c3f15c87378e89fcd719e3647944ddf"
+    },
+    {
+      "source": "/tmp/温乐瑶_V15淡妆_全身三视图_体型修订.zip",
+      "path": "交付包/历史快照/温乐瑶_V15淡妆_全身三视图_体型修订.zip",
+      "sha256": "741d6db59287cee9dd4046a9a18761655a61bf2b326dd605001fd68cdc48e2c9"
+    }
+  ],
+  "counts": {
+    "images": 75,
+    "prompts": 80,
+    "headImages": 19,
+    "currentHeadReferences": 3,
+    "expressionImages": 40,
+    "currentExpressions": 31,
+    "bodyImages": 16,
+    "approvedBodyImages": 4,
+    "historicalDeliveryArchives": 9
+  }
+}

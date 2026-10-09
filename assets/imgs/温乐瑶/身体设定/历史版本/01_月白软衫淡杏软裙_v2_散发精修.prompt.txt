@@ -2,7 +2,7 @@
 生成方式：内置 imagegen；原图保留。
 
 第 1 步
-参考图：/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_散发.png
+参考图：/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_散发.png
 生成来源：/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-68484c20-2ec2-4be1-a1d7-7891f430277e.png
 
 Use case: identity-preserve。对所附“温乐瑶·V15淡妆·月白软衫与淡杏软裙·v2散发版”做高清精修，重点只改善头发柔顺光泽和全图的干净程度。用户要求：“散发版人物的头发应该更加柔顺有光泽。整体高清，不要有杂色。”

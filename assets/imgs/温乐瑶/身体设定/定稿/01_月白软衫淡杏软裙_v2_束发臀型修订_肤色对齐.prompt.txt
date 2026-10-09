@@ -2,8 +2,8 @@
 后续指令：继续改
 生成方式：内置 imagegen
 参考图（按传入顺序）：
-/root/projects/zhuohua/assets/imgs/温乐瑶_V15淡妆_全身三视图/01_月白软衫淡杏软裙_v2_束发臀型修订.png
-/root/projects/zhuohua/assets/imgs/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png
+/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/历史版本/01_月白软衫淡杏软裙_v2_束发臀型修订.png
+/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png
 /root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-99e63314-4907-4323-8685-4b37182aae6e.png
 生成来源：/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-e1f4ac4e-5ede-4f02-a46b-06880b43f32d.png
 

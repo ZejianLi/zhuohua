@@ -1,0 +1,21 @@
+Use case: identity-preserve
+Asset type: 温乐瑶头部四视图，甜净柔媚淡妆版 v15。
+Input image: 用户本次上传、标题为 v5 的图片是唯一编辑底图。用户认可的是这张图的脸，不要替换成其他版本，不改变五官比例、眼睛大小、眼距、虹膜大小、鼻形、嘴形、脸形、年龄、发式或角度。
+
+用户明确要求现在使用妆容，体现“第一眼甜净，细看才察觉妩媚”。本次是有妆版本。以细致清透的妆容编辑图中的十九岁成年虚构女子温乐瑶。
+
+妆容设计，三张露脸视图一致：
+- 清透、薄而服帖的底妆，保留白净细腻肌肤和柔和真实体积。脸颊淡淡晕入低饱和桃粉胭脂，气色清新甜美，边缘极轻地融入皮肤。不要整片浓红，不在鼻尖或眼下涂红，不做明显鼻影和强修容。
+- 眼影只薄薄使用米杏打底，在上眼睑外侧三分之一与眼尾加很浅的玫瑰棕、桃粉过渡，近看才发现柔和层次。眼睛中央和下眼周保持清爽明亮，眼影范围小、边缘干净柔化，不画整圈眼影，不制造肿胀或烟熏感。
+- 沿原有上睑缘细细铺一条柔和深棕眼线，外眼尾只顺着既有眼形短短延伸，精细收尖，轻微自然上扬；保留杏眼清亮。不要扩大或重塑眼裂，不加粗黑色翅膀，不画下眼线。睫毛细长但根根分明，整洁轻盈；参考图的外侧睫毛不要再增密增厚。
+- 保留眉毛自然走向和毛流，只作轻柔梳理与少量填补，不画成深色硬边眉。
+- 唇色改为低饱和浅玫瑰豆沙中带一点桃色，唇中央稍浓、边缘自然柔化，微润的缎光让嘴唇有柔软质感。不要浓艳大红、扩大嘴形、夸张镜面唇釉或醒目白色高光点。保持参考图自然闭口、嘴角轻柔的神态。
+- 整体妆效应清新、甜净、轻盈，细看眼尾和唇色才有自然妩媚的层次。妆容变化清楚可辨，但不成为浓艳、冷厉或舞台妆。
+
+Must preserve:
+Same person, original facial proportions and adult age, all four head poses, smooth lustrous black hair, open parted forehead framing, fine wisps, low bun, ivory fabric ribbon, white collar, white opaque background and refined semi-realistic illustration style. Do not add jewelry, forehead decorations, beauty marks, props, clothing changes or scenery. The rear view stays unchanged.
+Preserve the 2x2 vertical four-view sheet with front upper left, three-quarter upper right, left-facing profile lower left, rear lower right. Same makeup and anatomy across all face views.
+
+Text (verbatim):
+Update only the top title to “温乐瑶 · 头部设定 v15”.
+Keep the view labels “正面”, “四分之三侧面”, “正侧面”, “背面” in their existing positions.

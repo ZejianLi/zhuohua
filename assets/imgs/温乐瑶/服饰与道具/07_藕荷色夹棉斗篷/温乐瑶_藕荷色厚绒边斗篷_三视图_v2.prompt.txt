@@ -1,0 +1,15 @@
+Use case: precise-object-edit
+Asset type: 温乐瑶第一章披风重新设计，厚夹棉绒边版单件三视图 v2。
+
+Image1 is the existing 藕荷色斗篷 object sheet, used as the base design for shape, color, length and three-view layout.
+用户最新要求：披风的边缘是毛茸茸的，披风本体是很厚实的那种。Make the actual garment much heavier, warmer and substantially padded, and add a soft fluffy fur trim around its edges.
+
+主体仍是藕荷色（柔和低饱和灰粉、微带紫调），面料细密哑光，表面干净，面里之间充实厚夹棉。轮廓明显更饱满，肩部圆厚、前襟厚度可辨、下摆有有分量的圆厚折边。用较少的宽大深褶与缓慢垂坠表现布重，不能仍像薄垂纱或轻薄披肩。厚实保暖但裁剪仍优雅，避免现代羽绒服横条鼓包、紧身轮廓、僵硬毡板或盔甲感。
+毛茸茸的包边采用柔和乳白近月白绒毛，干净无黄斑。领口环绕一圈饱满柔软的毛缘，两条前开襟边及整圈圆弧下摆也有连贯同材质的绒边。每段绒边有足够蓬松体积，细软短中绒毛方向清楚，边缘自然错落，柔软细腻但不杂乱、不结团、不像羽毛或棉花球。主布面仍然占绝大部分，保持藕荷色织物主体，毛边宽度适中精致，不变成整件白色皮草。保留毛缘之间可见的布带领结，不添加毛球装饰。
+保留原无帽、无袖的斗篷结构，小领口与同色素布带系结，整片肩背、对襟开口、宽下摆，长度按成人约小腿中段的现有比例。不要加帽兜、袖子、袖口、臂孔、手洞、额外腰带、金属扣、金饰、胸针、宗纹或绣花。前襟张开少许，展示厚实淡藕灰内衬及夹棉边缘；内衬干净，不画全面露棉絮。
+
+Three matched views of ONE OBJECT: FRONT on left, exact LEFT SIDE in center, BACK on right. Same material, fur band width, padding thickness and hem geometry in each view. Back hem must also have the full continuous fluffy trim. In side view the collar fur and lower hem fur follow the garment volume, not floating.
+Garment only, supported invisibly in natural wearable volume, hollow neckline. No model, mannequin, person, neck, head, limbs, skin or hanger.
+Same landscape object-sheet layout as reference, full garments in frame, large clean white margins. High-resolution detailed semi-realistic Chinese fantasy costume illustration. Soft diffuse light makes pale fur legible against pure white background; neutral faint contact shadows. Clean consistent colors, defined fine fur fibers, rich but controlled fabric volume. No dirt, colored patches, grain, mosaic, blurry smudges or overwhelming microtexture.
+
+Text exact: 顶部“温乐瑶 · 藕荷色绒边斗篷”；副标题“厚夹棉 · 单件三视图 v2”；底部“正面”“左侧面”“背面”。No other text, no dimension callouts or extra panels.

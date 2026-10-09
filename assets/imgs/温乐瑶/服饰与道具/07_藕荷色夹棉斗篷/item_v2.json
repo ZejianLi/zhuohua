@@ -1,0 +1,64 @@
+{
+  "id": "07_v2",
+  "name": "藕荷色厚绒边斗篷",
+  "character": "温乐瑶",
+  "status": "draft",
+  "version": "v2",
+  "chapter": "第一章",
+  "generationMode": "built-in imagegen",
+  "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-cc4592a5-2306-4738-8fe9-a4191934ea33.png",
+  "referenceImages": [
+    "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png"
+  ],
+  "referenceRoles": [
+    "旧斗篷v1作为唯一编辑底图，保留藕荷色、无袖无帽、领口系带、长摆轮廓与单件三视图；改为厚实主体及蓬松绒边。"
+  ],
+  "promptPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色厚绒边斗篷_三视图_v2.prompt.txt",
+  "path": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色厚绒边斗篷_三视图_v2.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "32f596ff331b41efb5327ba3dfd728204718bef0e8af1e1acbc01e58dd70c10f",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [
+    {
+      "source": "灼华_第一章样章_v3.0.md:23",
+      "fact": "藕荷色夹棉斗篷。"
+    },
+    {
+      "source": "灼华_第一章样章_v3.0.md:207",
+      "fact": "斗篷拢住肩背，系好领口。"
+    }
+  ],
+  "visualChoices": [
+    "保留藕荷色主体，以饱满圆厚肩部、较宽垂褶、厚实前襟及下摆表现厚夹棉与布重。",
+    "毛边取柔和乳白近月白色，连续包覆领缘、双前襟与整圈圆弧下摆；绒毛柔软蓬松，藕荷色主布面仍占主要面积。",
+    "继续同色素布带领结、无帽无袖、约小腿中段的长摆比例；颜色、毛边宽度及具体厚度为视觉选择，不是已定裁剪尺寸。"
+  ],
+  "qa": {
+    "status": "passed",
+    "checks": [
+      "已目视核对正面、左侧面、背面均只有斗篷，无人体、袖子或帽兜。",
+      "领缘、两条前襟和整圈下摆出现乳白蓬松绒边，背面下摆同样连贯；主体保留藕荷色。",
+      "相比v1，肩部与衣摆更饱满，褶皱更宽厚，领口布结及夹层内衬仍可辨。",
+      "三视图文字与v2标记正确，背景干净。"
+    ],
+    "limitations": [
+      "待用户评价，未定稿。毛边具体来源与实际厚度未设定，单件图不作为裁剪纸样。"
+    ]
+  },
+  "date": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "basedOn": "07",
+  "userRequest": "首先，我们要不重新设定披风，这个披的边风是毛茸茸的，披风本身是很厚的那种。",
+  "userSpecified": [
+    "披风边缘毛茸茸。",
+    "披风主体很厚实。"
+  ],
+  "prompt": "Use case: precise-object-edit\nAsset type: 温乐瑶第一章披风重新设计，厚夹棉绒边版单件三视图 v2。\n\nImage1 is the existing 藕荷色斗篷 object sheet, used as the base design for shape, color, length and three-view layout.\n用户最新要求：披风的边缘是毛茸茸的，披风本体是很厚实的那种。Make the actual garment much heavier, warmer and substantially padded, and add a soft fluffy fur trim around its edges.\n\n主体仍是藕荷色（柔和低饱和灰粉、微带紫调），面料细密哑光，表面干净，面里之间充实厚夹棉。轮廓明显更饱满，肩部圆厚、前襟厚度可辨、下摆有有分量的圆厚折边。用较少的宽大深褶与缓慢垂坠表现布重，不能仍像薄垂纱或轻薄披肩。厚实保暖但裁剪仍优雅，避免现代羽绒服横条鼓包、紧身轮廓、僵硬毡板或盔甲感。\n毛茸茸的包边采用柔和乳白近月白绒毛，干净无黄斑。领口环绕一圈饱满柔软的毛缘，两条前开襟边及整圈圆弧下摆也有连贯同材质的绒边。每段绒边有足够蓬松体积，细软短中绒毛方向清楚，边缘自然错落，柔软细腻但不杂乱、不结团、不像羽毛或棉花球。主布面仍然占绝大部分，保持藕荷色织物主体，毛边宽度适中精致，不变成整件白色皮草。保留毛缘之间可见的布带领结，不添加毛球装饰。\n保留原无帽、无袖的斗篷结构，小领口与同色素布带系结，整片肩背、对襟开口、宽下摆，长度按成人约小腿中段的现有比例。不要加帽兜、袖子、袖口、臂孔、手洞、额外腰带、金属扣、金饰、胸针、宗纹或绣花。前襟张开少许，展示厚实淡藕灰内衬及夹棉边缘；内衬干净，不画全面露棉絮。\n\nThree matched views of ONE OBJECT: FRONT on left, exact LEFT SIDE in center, BACK on right. Same material, fur band width, padding thickness and hem geometry in each view. Back hem must also have the full continuous fluffy trim. In side view the collar fur and lower hem fur follow the garment volume, not floating.\nGarment only, supported invisibly in natural wearable volume, hollow neckline. No model, mannequin, person, neck, head, limbs, skin or hanger.\nSame landscape object-sheet layout as reference, full garments in frame, large clean white margins. High-resolution detailed semi-realistic Chinese fantasy costume illustration. Soft diffuse light makes pale fur legible against pure white background; neutral faint contact shadows. Clean consistent colors, defined fine fur fibers, rich but controlled fabric volume. No dirt, colored patches, grain, mosaic, blurry smudges or overwhelming microtexture.\n\nText exact: 顶部“温乐瑶 · 藕荷色绒边斗篷”；副标题“厚夹棉 · 单件三视图 v2”；底部“正面”“左侧面”“背面”。No other text, no dimension callouts or extra panels."
+}

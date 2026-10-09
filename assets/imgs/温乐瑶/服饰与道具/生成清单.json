@@ -4,7 +4,7 @@
   "createdAt": "2026-10-09",
   "status": "partially_approved",
   "itemCount": 15,
-  "imageCount": 22,
+  "imageCount": 23,
   "views": [
     "正面",
     "左侧面",
@@ -25,7 +25,8 @@
     "2026-10-09：桃夭铃当前更新v6；四周均有桃花浅雕，音孔集中底部，增加右侧面和底部小图。半透明粉玉与红绳双结延续v5，旧v1—v5保留。",
     "2026-10-09：用户确认“好的，很好，桃夭铃可以定稿了。”桃夭铃v6标记approved，后续该道具生图以四面与底部设定v6为基准。其余14件状态不变，历史v1—v5保留；本轮只确认视觉物料，没有重绘图片或回写正式文字设定。",
     "2026-10-09：《净魂洗心诀》更新v2，按用户要求缩小并减薄为随身小册子；保留青皮、书名签及线装，旧v1保留。本版待评价；桃夭铃v6定稿状态不变。",
-    "2026-10-09：行囊更新月白色v2，包身、双肩布带与布结统一配色，原形制和三视图保留。旧v1保留，v2待评价；桃夭铃v6定稿及其他物品状态不变。"
+    "2026-10-09：行囊更新月白色v2，包身、双肩布带与布结统一配色，原形制和三视图保留。旧v1保留，v2待评价；桃夭铃v6定稿及其他物品状态不变。",
+    "2026-10-09：07斗篷更新厚绒边v2，按用户要求增加蓬松毛边与主体厚实感，沿用藕荷色；旧v1保留。第一章人物v3穿披风图仍为旧v1外观，待后续同步；本轮仅生成单件，未改小说文字。"
   ],
   "items": [
     {
@@ -401,23 +402,27 @@
       "reviewNote": "用户要求先确定合欢宗宗纹，再设计腰牌；当前双叶占位纹停止沿用，待宗纹确认后重做。"
     },
     {
-      "id": "07",
-      "name": "藕荷色夹棉斗篷",
+      "id": "07_v2",
+      "name": "藕荷色厚绒边斗篷",
       "character": "温乐瑶",
       "status": "draft",
-      "version": "v1",
+      "version": "v2",
       "chapter": "第一章",
       "generationMode": "built-in imagegen",
-      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-b83cc924-c495-45ad-aed4-99b8200e7f0d.png",
-      "referenceImages": [],
-      "referenceRoles": [],
-      "promptPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.prompt.txt",
-      "path": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-cc4592a5-2306-4738-8fe9-a4191934ea33.png",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "旧斗篷v1作为唯一编辑底图，保留藕荷色、无袖无帽、领口系带、长摆轮廓与单件三视图；改为厚实主体及蓬松绒边。"
+      ],
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色厚绒边斗篷_三视图_v2.prompt.txt",
+      "path": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色厚绒边斗篷_三视图_v2.png",
       "dimensions": {
         "width": 1536,
         "height": 1024
       },
-      "sha256": "ae9265de3c4e3b25544ddb2f6f612557e5a4d3d790eab3290f40efbfbd791093",
+      "sha256": "32f596ff331b41efb5327ba3dfd728204718bef0e8af1e1acbc01e58dd70c10f",
       "views": [
         "正面",
         "左侧面",
@@ -434,22 +439,34 @@
         }
       ],
       "visualChoices": [
-        "未有定稿视觉参照；以朴素布带领口、双层边缘和柔和藕荷色作视觉草稿。",
-        "小立领、无帽、圆弧下摆、小腿中段长度均为本次视觉选择，并非正文新增事实。"
+        "保留藕荷色主体，以饱满圆厚肩部、较宽垂褶、厚实前襟及下摆表现厚夹棉与布重。",
+        "毛边取柔和乳白近月白色，连续包覆领缘、双前襟与整圈圆弧下摆；绒毛柔软蓬松，藕荷色主布面仍占主要面积。",
+        "继续同色素布带领结、无帽无袖、约小腿中段的长摆比例；颜色、毛边宽度及具体厚度为视觉选择，不是已定裁剪尺寸。"
       ],
       "qa": {
         "status": "passed",
         "checks": [
-          "正面、左侧面、背面完整，无人体或模特。",
-          "藕荷色、夹棉层次和领口系带可见；无毛领、帽兜、金扣或徽章。"
+          "已目视核对正面、左侧面、背面均只有斗篷，无人体、袖子或帽兜。",
+          "领缘、两条前襟和整圈下摆出现乳白蓬松绒边，背面下摆同样连贯；主体保留藕荷色。",
+          "相比v1，肩部与衣摆更饱满，褶皱更宽厚，领口布结及夹层内衬仍可辨。",
+          "三视图文字与v2标记正确，背景干净。"
         ],
         "limitations": [
-          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
+          "待用户评价，未定稿。毛边具体来源与实际厚度未设定，单件图不作为裁剪纸样。"
         ]
       },
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "basedOn": "07",
+      "userRequest": "首先，我们要不重新设定披风，这个披的边风是毛茸茸的，披风本身是很厚的那种。",
+      "userSpecified": [
+        "披风边缘毛茸茸。",
+        "披风主体很厚实。"
+      ],
+      "prompt": "Use case: precise-object-edit\nAsset type: 温乐瑶第一章披风重新设计，厚夹棉绒边版单件三视图 v2。\n\nImage1 is the existing 藕荷色斗篷 object sheet, used as the base design for shape, color, length and three-view layout.\n用户最新要求：披风的边缘是毛茸茸的，披风本体是很厚实的那种。Make the actual garment much heavier, warmer and substantially padded, and add a soft fluffy fur trim around its edges.\n\n主体仍是藕荷色（柔和低饱和灰粉、微带紫调），面料细密哑光，表面干净，面里之间充实厚夹棉。轮廓明显更饱满，肩部圆厚、前襟厚度可辨、下摆有有分量的圆厚折边。用较少的宽大深褶与缓慢垂坠表现布重，不能仍像薄垂纱或轻薄披肩。厚实保暖但裁剪仍优雅，避免现代羽绒服横条鼓包、紧身轮廓、僵硬毡板或盔甲感。\n毛茸茸的包边采用柔和乳白近月白绒毛，干净无黄斑。领口环绕一圈饱满柔软的毛缘，两条前开襟边及整圈圆弧下摆也有连贯同材质的绒边。每段绒边有足够蓬松体积，细软短中绒毛方向清楚，边缘自然错落，柔软细腻但不杂乱、不结团、不像羽毛或棉花球。主布面仍然占绝大部分，保持藕荷色织物主体，毛边宽度适中精致，不变成整件白色皮草。保留毛缘之间可见的布带领结，不添加毛球装饰。\n保留原无帽、无袖的斗篷结构，小领口与同色素布带系结，整片肩背、对襟开口、宽下摆，长度按成人约小腿中段的现有比例。不要加帽兜、袖子、袖口、臂孔、手洞、额外腰带、金属扣、金饰、胸针、宗纹或绣花。前襟张开少许，展示厚实淡藕灰内衬及夹棉边缘；内衬干净，不画全面露棉絮。\n\nThree matched views of ONE OBJECT: FRONT on left, exact LEFT SIDE in center, BACK on right. Same material, fur band width, padding thickness and hem geometry in each view. Back hem must also have the full continuous fluffy trim. In side view the collar fur and lower hem fur follow the garment volume, not floating.\nGarment only, supported invisibly in natural wearable volume, hollow neckline. No model, mannequin, person, neck, head, limbs, skin or hanger.\nSame landscape object-sheet layout as reference, full garments in frame, large clean white margins. High-resolution detailed semi-realistic Chinese fantasy costume illustration. Soft diffuse light makes pale fur legible against pure white background; neutral faint contact shadows. Clean consistent colors, defined fine fur fibers, rich but controlled fabric volume. No dirt, colored patches, grain, mosaic, blurry smudges or overwhelming microtexture.\n\nText exact: 顶部“温乐瑶 · 藕荷色绒边斗篷”；副标题“厚夹棉 · 单件三视图 v2”；底部“正面”“左侧面”“背面”。No other text, no dimension callouts or extra panels.",
       "sequence": "07",
-      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/item.json",
-      "usage": "第一章携带、出护山阵后披上的藕荷色夹棉斗篷。"
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/item_v2.json",
+      "usage": "第一章斗篷的新视觉方向：藕荷色厚夹棉主体，乳白蓬松毛缘；v2待评价，人物穿着图待后续更新。"
     },
     {
       "id": "leyao_item_08_v1",
@@ -1408,10 +1425,63 @@
       "usage": "第一章背负行李的布包袱。",
       "supersededBy": "assets/imgs/温乐瑶/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v2.png",
       "reason": "用户明确要求行囊改为月白色。"
+    },
+    {
+      "id": "07",
+      "name": "藕荷色夹棉斗篷",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-b83cc924-c495-45ad-aed4-99b8200e7f0d.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.prompt.txt",
+      "path": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "ae9265de3c4e3b25544ddb2f6f612557e5a4d3d790eab3290f40efbfbd791093",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:23",
+          "fact": "藕荷色夹棉斗篷。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:207",
+          "fact": "斗篷拢住肩背，系好领口。"
+        }
+      ],
+      "visualChoices": [
+        "未有定稿视觉参照；以朴素布带领口、双层边缘和柔和藕荷色作视觉草稿。",
+        "小立领、无帽、圆弧下摆、小腿中段长度均为本次视觉选择，并非正文新增事实。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "正面、左侧面、背面完整，无人体或模特。",
+          "藕荷色、夹棉层次和领口系带可见；无毛领、帽兜、金扣或徽章。"
+        ],
+        "limitations": [
+          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
+        ]
+      },
+      "sequence": "07",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/item.json",
+      "usage": "第一章携带、出护山阵后披上的藕荷色夹棉斗篷。",
+      "supersededBy": "07_v2",
+      "reason": "用户要求披风边缘毛茸茸且主体很厚，更新为厚绒边v2；原图及元信息保留。"
     }
   ],
   "currentImageCount": 15,
-  "historicalImageCount": 7,
+  "historicalImageCount": 8,
   "viewLayoutNotes": "默认正面、左侧面、背面三视图；桃夭铃当前v6增补右侧面及底部音孔视图，以该物品views为准。",
   "approvedItemCount": 1,
   "pendingItemCount": 14

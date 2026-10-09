@@ -1,0 +1,10 @@
+Use case: identity-preserve
+Asset type: 温乐瑶头部设定四视图，现有 V15 的发型变体。
+Input images: Image 1 is the EDIT TARGET and absolute identity/style/makeup/skin-tone/layout reference: 温乐瑶 V15 head sheet. Image 2 is a HAIRSTYLE-ONLY supporting reference. Do not transfer Image 2's clothing, body framing or face.
+Primary request: 修改第一张图中同一个成年女性温乐瑶的发型，制作一张完整、精致、干净的彩色头部四视图。以第一张图为底，保持面部骨相、脸型、五官大小位置、额头、鼻唇下巴形状、眼睛、年龄感、柔和轻微笑意不变。保持 V15 淡桃色眼妆和浅红色嘴唇，无腮红；肤色准确匹配第一张的自然浅暖白桃肤色，不能变成冷蓝色、灰色或过分苍白。保持 V15 的月白色交领软衫肩颈局部。
+Style: 精细半写实古风角色设定插画，与第一张一致，黑发自然柔顺且有柔和光泽，发丝有清楚的束状层次；肤色干净细腻，轮廓清晰，纯白背景。不要杂色噪点、脏斑、水印和夸张滤镜。
+Composition: 保留第一张的竖版 2×2 排版，四个人像相同的头部尺寸：左上正面，右上四分之三侧面，左下朝画面左侧的严格正侧面，右下严格背面。均为头颈至肩/上胸部的近景，以看清脸和发型结构为核心，不要全身。长发在肩胸裁切处自然延伸出画面，不能误画成齐肩短发；无需为了把腰部发梢全部画进来而缩小头部。每个视图留足顶部和两侧空间，不裁掉发顶。四视图必须是同一个头部、同一款发型、同一妆容和同一白色领口，结构相互一致。
+Text: 顶部标题“温乐瑶 · 头部设定”；副标题按本次发型指定。各图下方仅标注“正面”“四分之三侧面”“正侧面”“背面”，清晰简洁，不加其他说明。
+Hairstyle change: 将 V15 低髻改成第二张参考图的高马尾。脑后上部、接近头顶处是唯一的高束发点，以一条朴素细窄的月白色布发带绑住，结和两端大小克制。头发向高束点汇拢，再从该点垂下一束柔顺浓密的黑色长马尾，实际长度至腰部，在近景裁切处继续向下，不要把它剪成短马尾。前额仍保留 V15 自然分缝与柔和贴脸碎发，不改变发际线、脸型和五官，也不因扎高而拉紧表情。侧面和背面明确看见高束点与向下落的尾发；正面可以看见高束发自然形成的上方轮廓，但不造成头骨增大。黑发顺滑有柔和光泽，发束自然有轻微弧度；只有一根马尾，不要双马尾、低马尾、低髻、辫子、金属冠饰或巨大蝴蝶结。所有视图发带位置、颜色与马尾根部一致。
+Subtitle (verbatim): “V15淡妆 · 高马尾”
+Change only the hairstyle and hairstyle subtitle. Keep the V15 face, complexion, makeup, expression and moon-white clothing unchanged.

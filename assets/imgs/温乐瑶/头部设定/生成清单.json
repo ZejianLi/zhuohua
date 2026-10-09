@@ -1,0 +1,95 @@
+{
+  "character": "温乐瑶",
+  "scope": "仅收录2026-10-09新增的两张V15发型变体；原有头部版本仍见当前参考及历史版本目录。",
+  "identityBase": "assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+  "makeupCategories": {
+    "V14": "素颜",
+    "V15": "淡妆",
+    "V16": "正常化妆"
+  },
+  "currentDrafts": [
+    "loose_hair_v15_v1",
+    "high_ponytail_v15_v1"
+  ],
+  "items": [
+    {
+      "id": "loose_hair_v15_v1",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "userRequest": "头部设定增加头发放下来和高马尾的版本",
+      "dest": "assets/imgs/温乐瑶/头部设定/草稿/温乐瑶_头部设定_V15淡妆_散发四视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/头部设定/草稿/温乐瑶_头部设定_V15淡妆_散发四视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c22de71b-c14f-4187-9c89-c69880459cc6.png",
+      "generationMode": "built-in imagegen",
+      "useCase": "identity-preserve",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.png"
+      ],
+      "referenceRoles": [
+        "V15淡妆头部编辑底图：脸型、五官、妆容、肤色、表情、月白领口及四视图版式",
+        "仅参考发型结构，忽略其服装与全身构图"
+      ],
+      "views": [
+        "正面",
+        "四分之三侧面",
+        "正侧面",
+        "背面"
+      ],
+      "width": 1145,
+      "height": 1374,
+      "sha256": "32773c4a0e1ad19d78b53432bac4ce5bd6d0ae030754883ae30554b5719faf8d",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶头部设定四视图，现有 V15 的发型变体。\nInput images: Image 1 is the EDIT TARGET and absolute identity/style/makeup/skin-tone/layout reference: 温乐瑶 V15 head sheet. Image 2 is a HAIRSTYLE-ONLY supporting reference. Do not transfer Image 2's clothing, body framing or face.\nPrimary request: 修改第一张图中同一个成年女性温乐瑶的发型，制作一张完整、精致、干净的彩色头部四视图。以第一张图为底，保持面部骨相、脸型、五官大小位置、额头、鼻唇下巴形状、眼睛、年龄感、柔和轻微笑意不变。保持 V15 淡桃色眼妆和浅红色嘴唇，无腮红；肤色准确匹配第一张的自然浅暖白桃肤色，不能变成冷蓝色、灰色或过分苍白。保持 V15 的月白色交领软衫肩颈局部。\nStyle: 精细半写实古风角色设定插画，与第一张一致，黑发自然柔顺且有柔和光泽，发丝有清楚的束状层次；肤色干净细腻，轮廓清晰，纯白背景。不要杂色噪点、脏斑、水印和夸张滤镜。\nComposition: 保留第一张的竖版 2×2 排版，四个人像相同的头部尺寸：左上正面，右上四分之三侧面，左下朝画面左侧的严格正侧面，右下严格背面。均为头颈至肩/上胸部的近景，以看清脸和发型结构为核心，不要全身。长发在肩胸裁切处自然延伸出画面，不能误画成齐肩短发；无需为了把腰部发梢全部画进来而缩小头部。每个视图留足顶部和两侧空间，不裁掉发顶。四视图必须是同一个头部、同一款发型、同一妆容和同一白色领口，结构相互一致。\nText: 顶部标题“温乐瑶 · 头部设定”；副标题按本次发型指定。各图下方仅标注“正面”“四分之三侧面”“正侧面”“背面”，清晰简洁，不加其他说明。\nHairstyle change: 把 V15 低髻完全放下，采用第二张参考图已定稿的散发。所有长发自然披落，黑发如丝柔顺，光泽温润，发量适中；保留原先额前自然分缝和贴脸细碎发，头部上方轮廓贴合原图，不增加蓬松体积。侧边发丝落于耳旁，部分轻搭肩前，大部分顺着肩后背部向下延伸；参考图中的真实长度至腰部，后发自然微弯，不能剪短。背面清楚显示从头顶至后颈再向下披落的连续长发，没有发髻、没有马尾、没有束发处、没有发带或发饰。发丝漂亮而自然，不要油腻反光或夸张塑料高光。\nSubtitle (verbatim): “V15淡妆 · 散发”\nChange only the hairstyle and hairstyle subtitle. Keep the V15 face, complexion, makeup, expression and moon-white clothing unchanged.",
+      "qa": {
+        "checked": true,
+        "review": "长发自然披落，四视图未保留发髻和发带。 与V15对照，脸部结构、淡桃妆与浅红唇、轻微笑意、自然浅暖肤色及月白领口保持，标签完整。",
+        "limits": [
+          "头肩近景中长发向画面下方延伸，发梢不在本图范围，完整长度以全身发型参考为准。",
+          "仍待用户评价，不视作视觉定稿。"
+        ]
+      },
+      "purpose": "新增V15发型参考，不覆盖原低髻V15，不改变V14/V15/V16妆容分类；不修改正式文字设定。"
+    },
+    {
+      "id": "high_ponytail_v15_v1",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "userRequest": "头部设定增加头发放下来和高马尾的版本",
+      "dest": "assets/imgs/温乐瑶/头部设定/草稿/温乐瑶_头部设定_V15淡妆_高马尾四视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/头部设定/草稿/温乐瑶_头部设定_V15淡妆_高马尾四视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-995b7ad2-ee19-4f01-af5a-90627cfe209f.png",
+      "generationMode": "built-in imagegen",
+      "useCase": "identity-preserve",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_厚红衣裙高马尾三视图_v5.png"
+      ],
+      "referenceRoles": [
+        "V15淡妆头部编辑底图：脸型、五官、妆容、肤色、表情、月白领口及四视图版式",
+        "仅参考发型结构，忽略其服装与全身构图"
+      ],
+      "views": [
+        "正面",
+        "四分之三侧面",
+        "正侧面",
+        "背面"
+      ],
+      "width": 1145,
+      "height": 1374,
+      "sha256": "314ade613953dd6ec69070f2dd840cb3ca62aac92ba553616dafac49401180f5",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶头部设定四视图，现有 V15 的发型变体。\nInput images: Image 1 is the EDIT TARGET and absolute identity/style/makeup/skin-tone/layout reference: 温乐瑶 V15 head sheet. Image 2 is a HAIRSTYLE-ONLY supporting reference. Do not transfer Image 2's clothing, body framing or face.\nPrimary request: 修改第一张图中同一个成年女性温乐瑶的发型，制作一张完整、精致、干净的彩色头部四视图。以第一张图为底，保持面部骨相、脸型、五官大小位置、额头、鼻唇下巴形状、眼睛、年龄感、柔和轻微笑意不变。保持 V15 淡桃色眼妆和浅红色嘴唇，无腮红；肤色准确匹配第一张的自然浅暖白桃肤色，不能变成冷蓝色、灰色或过分苍白。保持 V15 的月白色交领软衫肩颈局部。\nStyle: 精细半写实古风角色设定插画，与第一张一致，黑发自然柔顺且有柔和光泽，发丝有清楚的束状层次；肤色干净细腻，轮廓清晰，纯白背景。不要杂色噪点、脏斑、水印和夸张滤镜。\nComposition: 保留第一张的竖版 2×2 排版，四个人像相同的头部尺寸：左上正面，右上四分之三侧面，左下朝画面左侧的严格正侧面，右下严格背面。均为头颈至肩/上胸部的近景，以看清脸和发型结构为核心，不要全身。长发在肩胸裁切处自然延伸出画面，不能误画成齐肩短发；无需为了把腰部发梢全部画进来而缩小头部。每个视图留足顶部和两侧空间，不裁掉发顶。四视图必须是同一个头部、同一款发型、同一妆容和同一白色领口，结构相互一致。\nText: 顶部标题“温乐瑶 · 头部设定”；副标题按本次发型指定。各图下方仅标注“正面”“四分之三侧面”“正侧面”“背面”，清晰简洁，不加其他说明。\nHairstyle change: 将 V15 低髻改成第二张参考图的高马尾。脑后上部、接近头顶处是唯一的高束发点，以一条朴素细窄的月白色布发带绑住，结和两端大小克制。头发向高束点汇拢，再从该点垂下一束柔顺浓密的黑色长马尾，实际长度至腰部，在近景裁切处继续向下，不要把它剪成短马尾。前额仍保留 V15 自然分缝与柔和贴脸碎发，不改变发际线、脸型和五官，也不因扎高而拉紧表情。侧面和背面明确看见高束点与向下落的尾发；正面可以看见高束发自然形成的上方轮廓，但不造成头骨增大。黑发顺滑有柔和光泽，发束自然有轻微弧度；只有一根马尾，不要双马尾、低马尾、低髻、辫子、金属冠饰或巨大蝴蝶结。所有视图发带位置、颜色与马尾根部一致。\nSubtitle (verbatim): “V15淡妆 · 高马尾”\nChange only the hairstyle and hairstyle subtitle. Keep the V15 face, complexion, makeup, expression and moon-white clothing unchanged.",
+      "qa": {
+        "checked": true,
+        "review": "单束高马尾以月白布带固定，侧面与背面的高扎点、尾发和发带对应。 与V15对照，脸部结构、淡桃妆与浅红唇、轻微笑意、自然浅暖肤色及月白领口保持，标签完整。",
+        "limits": [
+          "头肩近景中长发向画面下方延伸，发梢不在本图范围，完整长度以全身发型参考为准。",
+          "仍待用户评价，不视作视觉定稿。"
+        ]
+      },
+      "purpose": "新增V15发型参考，不覆盖原低髻V15，不改变V14/V15/V16妆容分类；不修改正式文字设定。"
+    }
+  ],
+  "notes": "两图均为内置imagegen原生输出，复制至项目保存，未程序放大或修图。没有新增外部参考。"
+}

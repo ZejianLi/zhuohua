@@ -1,0 +1,23 @@
+Use case: precise-object-edit
+Asset type: 温月欣第一章 v3 无袜高清重绘图，新增腕饰版本。
+
+Only add two small wrist accessories to the existing adult character in this exact image. Preserve the refined clean rendering of the current image, including identity, face, hair, skin, body, clothes, original alchemy stains, shoes, sockless ankles, text, canvas and composition.
+
+用户指定：温月欣自己的左手腕戴一只白玉手镯，自己的右手腕戴一根灰色头绳。
+这两个物件的左右绝不能交换；所有视角是同一个人在转身。
+
+左右定位（以人物自身为准）：
+1. 左边正面人物：画面右侧那只手腕是她的左腕，在这里加白玉手镯；画面左侧那只手腕是她的右腕，在这里加灰色头绳。
+2. 中间人物是左侧面，脸朝画面左。近侧、清楚可见、自然垂下的手臂属于她的左臂，在该手腕加白玉手镯。右腕在远侧，如被遮挡就按原姿态自然遮挡，不要把灰头绳误画到近侧左腕，也不要为了展示而改变手臂姿势。
+3. 右边背面人物：画面左侧手腕是她的左腕，戴白玉手镯；画面右侧手腕是她的右腕，戴灰色头绳。
+因此正面和背面图中的两种物件在画面上的左右位置相反，这才是同一人物的正确转面。
+
+白玉手镯的设计：
+一只朴素完整圆条白玉镯，温润乳白，轻微透光，柔和玉质高光，有细小而清晰的灰白边缘与接触阴影。圆条约6毫米，大小自然套在手腕上，位于袖口外可见的腕部、手掌根上方。看得出是有厚度的玉质圆环，而不是白色布袖口、手表、银链或白色头绳。不加雕花、金镶、挂坠、文字或发光效果。正面、侧面、背面同一只手镯的粗细与材质相符。
+灰色头绳的设计：
+一根朴素中灰色细软织物头绳，作为备用发绳套在右手腕上，贴合但不勒紧，形成一到两圈纤细的灰色环线。柔软哑光布质，低调无饰件；不画成宽护腕、手表、金属链、大蝴蝶结或长飘带。它只在右腕，不要移到头发上扎发。与左腕白玉镯在颜色、粗细、材质上清楚区分。
+
+编辑范围只限这些手腕附近：
+不要挪动手腕、改手型或重画身体比例；不要改变袖长、原袖口药渍、衣褶及原手臂站姿。若腕饰与袖口有局部遮挡，按正常佩戴关系处理，不能把饰品套在袖子外面。每只手腕只戴指定的一个类型，不要叠戴玉镯和灰头绳，不要双手都是玉镯。
+保持同一张脸、素颜淡唇、冷白肤色、低光泽黑色散发、月白衣裙、青灰短氅、浅青灰绣鞋、无袜状态与既有局部炼丹污渍。不要增加围裙、其他首饰或道具。
+Keep all image text exactly unchanged: “温月欣 · 第一章形象设定 v3”, and “正面”“左侧面”“背面”. Do not add explanatory labels or close-up panels. Preserve image clarity, pure white background, smooth clean colors, all margins and three-view arrangement. No new noise, colored patches or blurred details.

@@ -311,10 +311,47 @@
       "height": 1086,
       "sha256": "db94d897a6b17a4775dfec8eca78acc710d700d15c298f4764e02cf619367073",
       "qa": "已目视检查重绘结果：正面、左侧面、背面仍穿v3浅青灰绣鞋且无袜，肤色与脸颈双手协调；人物五官、散发、身体比例和衣装设计延续，皮肤与布料明暗较初稿统一，短氅布纹与发束边缘重新整理。指定炼丹污渍仍在袖口、前襟和裙前，未将其当作无意杂色清除。原生输出为1448×1086，未用程序放大或修图。画面仍待用户评价，不将视觉清理表述为已获定稿认可。"
+    },
+    {
+      "id": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
+      "name": "温月欣第一章形象·v3无袜腕饰版",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "status": "draft",
+      "userRequest": "温月欣左腕增加一个白玉手镯，右腕上面是灰色头绳",
+      "chapter": "第一章",
+      "basedOn": "chapter1_loose_hair_refined_shoes_v3_no_socks_clean",
+      "variant": "无袜腕饰版",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3_腕饰版.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3_腕饰版.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3_高清重绘.png"
+      ],
+      "referenceRoles": [
+        "唯一编辑底图：v3无袜高清重绘。仅添加左腕白玉手镯与右腕灰色头绳，保留人物、三视图、散发、无袜绣鞋、衣装与既有炼丹污渍。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "visualChoices": [
+        "人物自身左腕一只简洁圆条白玉镯，乳白微透、柔和玉质高光；右腕一根细窄哑光灰色头绳。",
+        "正面画面右腕白玉镯、画面左腕灰头绳；左侧面近侧左腕戴玉镯，远侧右腕自然遮挡；背面画面左腕白玉镯、画面右腕灰头绳。",
+        "图中主标题继续使用v3，沿用高清重绘底图的白底、布局和全部衣装。"
+      ],
+      "referenceLimits": "仅编辑现有视觉资产，无新增外部参考或独立物品图，未修改正式小说设定或正文。保留原生输出，不用程序放大或修图。",
+      "prompt": "Use case: precise-object-edit\nAsset type: 温月欣第一章 v3 无袜高清重绘图，新增腕饰版本。\n\nOnly add two small wrist accessories to the existing adult character in this exact image. Preserve the refined clean rendering of the current image, including identity, face, hair, skin, body, clothes, original alchemy stains, shoes, sockless ankles, text, canvas and composition.\n\n用户指定：温月欣自己的左手腕戴一只白玉手镯，自己的右手腕戴一根灰色头绳。\n这两个物件的左右绝不能交换；所有视角是同一个人在转身。\n\n左右定位（以人物自身为准）：\n1. 左边正面人物：画面右侧那只手腕是她的左腕，在这里加白玉手镯；画面左侧那只手腕是她的右腕，在这里加灰色头绳。\n2. 中间人物是左侧面，脸朝画面左。近侧、清楚可见、自然垂下的手臂属于她的左臂，在该手腕加白玉手镯。右腕在远侧，如被遮挡就按原姿态自然遮挡，不要把灰头绳误画到近侧左腕，也不要为了展示而改变手臂姿势。\n3. 右边背面人物：画面左侧手腕是她的左腕，戴白玉手镯；画面右侧手腕是她的右腕，戴灰色头绳。\n因此正面和背面图中的两种物件在画面上的左右位置相反，这才是同一人物的正确转面。\n\n白玉手镯的设计：\n一只朴素完整圆条白玉镯，温润乳白，轻微透光，柔和玉质高光，有细小而清晰的灰白边缘与接触阴影。圆条约6毫米，大小自然套在手腕上，位于袖口外可见的腕部、手掌根上方。看得出是有厚度的玉质圆环，而不是白色布袖口、手表、银链或白色头绳。不加雕花、金镶、挂坠、文字或发光效果。正面、侧面、背面同一只手镯的粗细与材质相符。\n灰色头绳的设计：\n一根朴素中灰色细软织物头绳，作为备用发绳套在右手腕上，贴合但不勒紧，形成一到两圈纤细的灰色环线。柔软哑光布质，低调无饰件；不画成宽护腕、手表、金属链、大蝴蝶结或长飘带。它只在右腕，不要移到头发上扎发。与左腕白玉镯在颜色、粗细、材质上清楚区分。\n\n编辑范围只限这些手腕附近：\n不要挪动手腕、改手型或重画身体比例；不要改变袖长、原袖口药渍、衣褶及原手臂站姿。若腕饰与袖口有局部遮挡，按正常佩戴关系处理，不能把饰品套在袖子外面。每只手腕只戴指定的一个类型，不要叠戴玉镯和灰头绳，不要双手都是玉镯。\n保持同一张脸、素颜淡唇、冷白肤色、低光泽黑色散发、月白衣裙、青灰短氅、浅青灰绣鞋、无袜状态与既有局部炼丹污渍。不要增加围裙、其他首饰或道具。\nKeep all image text exactly unchanged: “温月欣 · 第一章形象设定 v3”, and “正面”“左侧面”“背面”. Do not add explanatory labels or close-up panels. Preserve image clarity, pure white background, smooth clean colors, all margins and three-view arrangement. No new noise, colored patches or blurred details.",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-e59b62ae-376f-46e4-bc93-66dfdf842f96.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "ff55c55b945d38328c63c40b613a61bde2e97f73201090944e96a90813fed9b4",
+      "qa": "已目视核对三个方向：正面画面右腕、左侧面近侧手腕、背面画面左腕均为白玉手镯；正面画面左腕及背面画面右腕为灰色细头绳。玉镯有圆条厚度与柔和高光，与细窄灰绳区分。原人物、散发、月白衣裙、青灰短氅、局部炼丹痕迹、浅青灰绣鞋及无袜脚踝保持，主标题v3与三视图标签保留。仍待用户评价。"
     }
   ],
   "currentDrafts": [
-    "chapter1_loose_hair_refined_shoes_v3_no_socks_clean"
+    "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories"
   ],
-  "notes": "第一章当前草稿为v3无袜版高清重绘：原v3全身及定稿头部v3共同作为重绘参考，保留浅青灰绣鞋与指定炼丹痕迹。去袜初稿因用户指出杂色较多而被替代，保留供追溯；v1—v4和其他素材保留。实际输出尺寸见条目，不以文件名推断像素数。未修改正式小说设定或正文。"
+  "notes": "第一章当前草稿为v3无袜腕饰版：以v3无袜高清重绘为唯一编辑输入，人物自身左腕白玉手镯、右腕灰色头绳，正面、左侧面与背面左右对应一致。保持人物、散发、衣装、浅青灰绣鞋、无袜及指定炼丹痕迹。所有此前版本保留供追溯；未修改正式小说设定或正文，未新增外部参考。"
 }

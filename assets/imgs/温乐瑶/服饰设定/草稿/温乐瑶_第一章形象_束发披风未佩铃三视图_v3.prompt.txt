@@ -1,0 +1,22 @@
+=== Step 1: add cloak ===
+Use case: identity-preserve
+Asset type: 温乐瑶第一章形象设定，02 穿披风、未佩铃，全身三视图 v3。
+
+图1为编辑目标，刚生成的温乐瑶第一章室内无披风三视图。保持图1人物完全相同：同脸、自然浅白肤色、低髻白玉桃花发梳、体型头身比例、内层红夹袄与红色古风短裙、乌褐绯边短靴、裸露小腿、站姿与布局。
+图2是斗篷单件参考，只把这件藕荷色夹棉斗篷按真实穿着大小穿在图1人物身上，不画单独悬浮的物品图。
+
+仅增加图2的同一件藕荷色夹棉斗篷并修改副标题。
+柔和低饱和灰粉紫藕荷色，不变成灰蓝、鲜粉、红或纯白。小立领，无帽、无袖，领前素布带系结；肩背自然贴合，厚度适中的夹棉面里双层和圆弧宽摆，以重力自然下垂到小腿中段，保持真实保暖斗篷的体积和布重。不要变为短披肩、袖袍、拖地披风、毛领、毛绒大衣或透明纱。
+正面领口系好，前襟自然分开形成轻微A形开口，露出足够的原红夹袄和短裙；在身体两侧自然覆盖肩臂，不摆出夸张张开斗篷姿势。下端不得遮住全部裸露小腿与靴口。侧面清楚表现肩背到后摆的布重轮廓及前开口；背面完整显示斗篷圆弧后摆、连续干净的大褶与低髻，不画后背大开叉。三个角度服装长度、领结、边缘一致。
+没有桃夭铃或系铃红绳，没有手腕饰品、腰外挂物、行囊等新东西。保持白玉桃花发梳，不引入白色发带或温月欣的腕饰。
+
+This is a costume-layer comparison sheet, not a reenactment of story chronological order. Pure white background, clean high-detail semi-realistic Chinese fantasy character illustration. Preserve the precise facial structure and restrained natural lips, smooth even skin, well organized hair, clean fabric shading and all anatomy; no colored noise or muddy patches. The cloak is clean and has no alchemy stains.
+Landscape4:3, same three complete full-body figures at the same scale as image1: front left, left profile facing screen left center, back right, full shoes and margins. No scene background or closeup inset.
+Text exact: 顶部“温乐瑶 · 第一章形象设定 v3”，副标题“披上斗篷 · 未佩铃”；底部“正面”“左侧面”“背面”。
+
+=== Step 2: correct sleeveless cloak occlusion ===
+Use case: precise-object-edit
+Edit image1, 温乐瑶披上斗篷未佩铃 three-view sheet. Image2 is the original SINGLE SLEEVELESS CLOAK design reference.
+Only fix the erroneous sleeve openings at the hands in the front figure. This garment is one sleeveless cape, without sleeves, wrist cuffs, armholes or hand slits. In image1 the hand areas currently look like short fitted sleeves emerging from the cape; that is incorrect.
+Make the cloak fabric fall uninterrupted over and in front of both forearms and hands. Her arms stay naturally in the same relaxed position beneath the cloak, but both hands are fully concealed by the cape fabric, just as they are concealed in the side and back views. The cloak's front central A-shaped opening continues to reveal the original red jacket torso and red skirt. Do not close the front completely or remove the revealed skirt and legs. Fill only the small erroneous hand/cuff regions with coherent uninterrupted soft grey-mauve cape drape. No red sleeve or hand pokes through the sides. Do not add new sleeve seams.
+Keep the identical face, hair and white-jade peach-blossom comb, skin, body proportions, stance, inner red costume, dark brown boots, cloak color/collar/tie/length/rounded hem, canvas and all text. Side and back should remain unchanged except any very slight shading consistency needed. No bell or red ankle cord. No noise, patches, blur, new ornament or other changes. Same clean high-resolution semi-realistic three-view fullbody sheet.

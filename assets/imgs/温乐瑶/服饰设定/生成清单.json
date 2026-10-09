@@ -1,7 +1,9 @@
 {
   "character": "温乐瑶",
   "currentDrafts": [
-    "chapter1_before_bell_tied_v2"
+    "chapter1_indoor_no_cloak_v3",
+    "chapter1_cloak_no_bell_v3",
+    "chapter1_cloak_with_bell_v3"
   ],
   "items": [
     {
@@ -199,6 +201,206 @@
           "属于视觉服饰草稿，没有反向修改小说正式文字设定"
         ]
       }
+    },
+    {
+      "id": "chapter1_indoor_no_cloak_v3",
+      "name": "温乐瑶第一章·室内无披风",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "userRequest": "好的，定稿这个。然后生成温乐瑶的第一章在房间没有穿披风的形象、穿上披风的形象、还有进一步带上桃夭铃的形象",
+      "chapter": "第一章",
+      "basedOn": "chapter1_before_bell_tied_v2",
+      "dest": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发室内无披风三视图_v3.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发室内无披风三视图_v3.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-49218902-1c37-46f0-ac03-e9508914a1e3.png",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "旧整身v2作为人物、体型、衣装、低髻玉梳、站姿与三视图编辑底图。",
+        "V15头部作为同一人物五官与肤色参考；本章自然唇色，不复制白发带与白衣。",
+        "后续单件短靴v1作为更新靴结构参考，改善现代拉链及独立方跟的观感。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "d6ca07441ee51d63493fadf157bbf2030db3ed20d54d17ed1b1c6abf6532c722",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶第一章形象设定，01 室内未披斗篷、未佩铃，全身三视图，v3。\n\nInput roles:\n图1是编辑目标：温乐瑶第一章束发佩铃前古风修订v2全身三视图。锁定其人物、体型、肤色、衣服款式、低髻玉梳、站姿和三栏构图。\n图2仅作为精细头脸与肤色参考：温乐瑶头部V15，保持同一个成人五官结构，不把白色发带或白衣移植进来。第一章唇色自然，不加浓口红或明显腮红。\n图3是更新后的古风短靴单件参考，用其乌褐柔革、绯红窄口边、柔软下小腿短筒、侧皮片下暗绑带、薄连续缝合平底，替换图1旧款靴子。图3的单件放大比例不能复制到人物身上。\n\n本图展示她在第一章房间内已穿戴好的形象；沿用白底设定图形式，室内是服饰状态说明，不画房间背景。\n同一位19岁成年女子，保留图1的全部身材、头身比例和四肢长度，双臂自然略离身体，手自然垂下，三个角度同一比例与基线。不要变更脸部骨骼、胸腰胯尺寸或换成另一人。\n绯色窄袖交领右衽夹袄，有独立下摆、双层窄领袖缘、腰侧布带；石榴红高腰膝上短褶裙，围合裙片、搭接边与不等宽自然软褶，内层窄裙片保持。沿用图1红色与裁剪，不是现代制服百褶裙，不要变为长裙。\n低髻仅一枚白玉桃花发梳，参考图1，头发乌黑丰厚且自然有光泽，细发丝清晰。肤色以图2温润自然的浅白肤色为准，避免冷蓝色。\n靴子按图3自然缩放为穿在双脚的同一双，左右足成对而非两只左靴；圆头轻微上翘、无独立方跟、无拉链、金属扣或厚橡胶底。保留裙与靴间自然裸露的膝与小腿，无腿衣或外露袜筒。\n此状态没有披风、桃夭铃或系铃红绳。不增加手镯、头绳腕饰、腰牌、包袋或其他饰品。\n\nRendering: refined semi-realistic Chinese fantasy character sheet, high clarity, polished detailed faces and organized hair strands, smooth controlled clean colors. Repaint incidental muddy blotches/noise from older image into continuous material shading while faithfully retaining design. Skin clean, clothes clean, white background, faint neutral shoe contact shadows. No noise, rainbow patches, stains, painterly smearing, blur or over-sharpened halos.\nCanvas landscape 4:3, exactly three full-length figures: front left, anatomical left profile facing screen left center, back right. Head, skirt and shoes fully visible, generous margins. No object inset or extra character. Do not enlarge heads.\nText exact: 顶部“温乐瑶 · 第一章形象设定 v3”，小副标题“室内 · 未披斗篷 · 未佩铃”；底部分别“正面”“左侧面”“背面”。",
+      "qa": "已目视核对正面、左侧面、背面三个完整全身视图；绯色独立下摆夹袄、围合软褶短裙、低髻白玉桃花发梳、裸露小腿与绯边短靴保持，无披风、无铃或红绳。短靴采用柔革褶皱、侧暗系带及低底，脸型与肤色延续原参考，标题和视图标签正确。",
+      "purpose": "用户要求的三种穿着搭配对照之一，非情节先后分镜；保持第一章束发与基础红衣裙。",
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            15,
+            19,
+            23,
+            25,
+            115,
+            119,
+            121,
+            207,
+            211
+          ]
+        },
+        {
+          "path": "灼华_新版总设定与故事线大纲_v3.0/10_样章开章状态卡.md",
+          "lines": [
+            13,
+            18
+          ]
+        }
+      ],
+      "referenceLimits": "未修改小说正文或正式设定，无新增外部图。披风长度等形制沿用单件视觉选择；正文实际先佩铃、后披斗篷，三张只按搭配层次排列。原生输出尺寸如上，不使用程序修图或放大。"
+    },
+    {
+      "id": "chapter1_cloak_no_bell_v3",
+      "name": "温乐瑶第一章·披风未佩铃",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "userRequest": "好的，定稿这个。然后生成温乐瑶的第一章在房间没有穿披风的形象、穿上披风的形象、还有进一步带上桃夭铃的形象",
+      "chapter": "第一章",
+      "basedOn": "chapter1_indoor_no_cloak_v3",
+      "dest": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发披风未佩铃三视图_v3.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发披风未佩铃三视图_v3.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-f5f4d794-90ff-4b25-a0db-a584ff7b7e07.png",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发室内无披风三视图_v3.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "本轮无披风图为编辑目标，保持同一人物、内层衣装、靴子与布局。",
+        "藕荷色夹棉斗篷单件v1提供颜色、小立领、无帽、布带系结及小腿中段圆弧下摆。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "929d51eb9b28ced31a6aeb6a3e1b28f2a9aaa200ce7d387c3313e13dd92508c5",
+      "prompt": "=== Step 1: add cloak ===\nUse case: identity-preserve\nAsset type: 温乐瑶第一章形象设定，02 穿披风、未佩铃，全身三视图 v3。\n\n图1为编辑目标，刚生成的温乐瑶第一章室内无披风三视图。保持图1人物完全相同：同脸、自然浅白肤色、低髻白玉桃花发梳、体型头身比例、内层红夹袄与红色古风短裙、乌褐绯边短靴、裸露小腿、站姿与布局。\n图2是斗篷单件参考，只把这件藕荷色夹棉斗篷按真实穿着大小穿在图1人物身上，不画单独悬浮的物品图。\n\n仅增加图2的同一件藕荷色夹棉斗篷并修改副标题。\n柔和低饱和灰粉紫藕荷色，不变成灰蓝、鲜粉、红或纯白。小立领，无帽、无袖，领前素布带系结；肩背自然贴合，厚度适中的夹棉面里双层和圆弧宽摆，以重力自然下垂到小腿中段，保持真实保暖斗篷的体积和布重。不要变为短披肩、袖袍、拖地披风、毛领、毛绒大衣或透明纱。\n正面领口系好，前襟自然分开形成轻微A形开口，露出足够的原红夹袄和短裙；在身体两侧自然覆盖肩臂，不摆出夸张张开斗篷姿势。下端不得遮住全部裸露小腿与靴口。侧面清楚表现肩背到后摆的布重轮廓及前开口；背面完整显示斗篷圆弧后摆、连续干净的大褶与低髻，不画后背大开叉。三个角度服装长度、领结、边缘一致。\n没有桃夭铃或系铃红绳，没有手腕饰品、腰外挂物、行囊等新东西。保持白玉桃花发梳，不引入白色发带或温月欣的腕饰。\n\nThis is a costume-layer comparison sheet, not a reenactment of story chronological order. Pure white background, clean high-detail semi-realistic Chinese fantasy character illustration. Preserve the precise facial structure and restrained natural lips, smooth even skin, well organized hair, clean fabric shading and all anatomy; no colored noise or muddy patches. The cloak is clean and has no alchemy stains.\nLandscape4:3, same three complete full-body figures at the same scale as image1: front left, left profile facing screen left center, back right, full shoes and margins. No scene background or closeup inset.\nText exact: 顶部“温乐瑶 · 第一章形象设定 v3”，副标题“披上斗篷 · 未佩铃”；底部“正面”“左侧面”“背面”。\n\n=== Step 2: correct sleeveless cloak occlusion ===\nUse case: precise-object-edit\nEdit image1, 温乐瑶披上斗篷未佩铃 three-view sheet. Image2 is the original SINGLE SLEEVELESS CLOAK design reference.\nOnly fix the erroneous sleeve openings at the hands in the front figure. This garment is one sleeveless cape, without sleeves, wrist cuffs, armholes or hand slits. In image1 the hand areas currently look like short fitted sleeves emerging from the cape; that is incorrect.\nMake the cloak fabric fall uninterrupted over and in front of both forearms and hands. Her arms stay naturally in the same relaxed position beneath the cloak, but both hands are fully concealed by the cape fabric, just as they are concealed in the side and back views. The cloak's front central A-shaped opening continues to reveal the original red jacket torso and red skirt. Do not close the front completely or remove the revealed skirt and legs. Fill only the small erroneous hand/cuff regions with coherent uninterrupted soft grey-mauve cape drape. No red sleeve or hand pokes through the sides. Do not add new sleeve seams.\nKeep the identical face, hair and white-jade peach-blossom comb, skin, body proportions, stance, inner red costume, dark brown boots, cloak color/collar/tie/length/rounded hem, canvas and all text. Side and back should remain unchanged except any very slight shading consistency needed. No bell or red ankle cord. No noise, patches, blur, new ornament or other changes. Same clean high-resolution semi-realistic three-view fullbody sheet.",
+      "qa": "已目视核对同一人物、内层红夹袄短裙、低髻玉梳、裸露小腿与绯边短靴延续第一张，增加藕荷色小立领布带系结夹棉斗篷，前开口、圆弧下摆与小腿中段长度在三视图对应。初稿正面手腕处误生袖口，后续局部编辑改为无袖斗篷自然遮住双手，侧背面连贯，无铃或红绳。标题及三个视图标签正确。",
+      "purpose": "用户要求的三种穿着搭配对照之一，非情节先后分镜；保持第一章束发与基础红衣裙。",
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            15,
+            19,
+            23,
+            25,
+            115,
+            119,
+            121,
+            207,
+            211
+          ]
+        },
+        {
+          "path": "灼华_新版总设定与故事线大纲_v3.0/10_样章开章状态卡.md",
+          "lines": [
+            13,
+            18
+          ]
+        }
+      ],
+      "referenceLimits": "未修改小说正文或正式设定，无新增外部图。披风长度等形制沿用单件视觉选择；正文实际先佩铃、后披斗篷，三张只按搭配层次排列。原生输出尺寸如上，不使用程序修图或放大。",
+      "generationSteps": [
+        {
+          "step": 1,
+          "name": "加披风",
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-18ec9b06-e6e1-4cc8-9bd5-482d88bfaf31.png",
+          "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶第一章形象设定，02 穿披风、未佩铃，全身三视图 v3。\n\n图1为编辑目标，刚生成的温乐瑶第一章室内无披风三视图。保持图1人物完全相同：同脸、自然浅白肤色、低髻白玉桃花发梳、体型头身比例、内层红夹袄与红色古风短裙、乌褐绯边短靴、裸露小腿、站姿与布局。\n图2是斗篷单件参考，只把这件藕荷色夹棉斗篷按真实穿着大小穿在图1人物身上，不画单独悬浮的物品图。\n\n仅增加图2的同一件藕荷色夹棉斗篷并修改副标题。\n柔和低饱和灰粉紫藕荷色，不变成灰蓝、鲜粉、红或纯白。小立领，无帽、无袖，领前素布带系结；肩背自然贴合，厚度适中的夹棉面里双层和圆弧宽摆，以重力自然下垂到小腿中段，保持真实保暖斗篷的体积和布重。不要变为短披肩、袖袍、拖地披风、毛领、毛绒大衣或透明纱。\n正面领口系好，前襟自然分开形成轻微A形开口，露出足够的原红夹袄和短裙；在身体两侧自然覆盖肩臂，不摆出夸张张开斗篷姿势。下端不得遮住全部裸露小腿与靴口。侧面清楚表现肩背到后摆的布重轮廓及前开口；背面完整显示斗篷圆弧后摆、连续干净的大褶与低髻，不画后背大开叉。三个角度服装长度、领结、边缘一致。\n没有桃夭铃或系铃红绳，没有手腕饰品、腰外挂物、行囊等新东西。保持白玉桃花发梳，不引入白色发带或温月欣的腕饰。\n\nThis is a costume-layer comparison sheet, not a reenactment of story chronological order. Pure white background, clean high-detail semi-realistic Chinese fantasy character illustration. Preserve the precise facial structure and restrained natural lips, smooth even skin, well organized hair, clean fabric shading and all anatomy; no colored noise or muddy patches. The cloak is clean and has no alchemy stains.\nLandscape4:3, same three complete full-body figures at the same scale as image1: front left, left profile facing screen left center, back right, full shoes and margins. No scene background or closeup inset.\nText exact: 顶部“温乐瑶 · 第一章形象设定 v3”，副标题“披上斗篷 · 未佩铃”；底部“正面”“左侧面”“背面”。",
+          "referenceImages": [
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发室内无披风三视图_v3.png",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png"
+          ],
+          "selection": "not_selected",
+          "issue": "正面腕部出现像袖口或臂孔的结构，与单件无袖斗篷不一致。"
+        },
+        {
+          "step": 2,
+          "name": "修正无袖斗篷遮挡",
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-f5f4d794-90ff-4b25-a0db-a584ff7b7e07.png",
+          "prompt": "Use case: precise-object-edit\nEdit image1, 温乐瑶披上斗篷未佩铃 three-view sheet. Image2 is the original SINGLE SLEEVELESS CLOAK design reference.\nOnly fix the erroneous sleeve openings at the hands in the front figure. This garment is one sleeveless cape, without sleeves, wrist cuffs, armholes or hand slits. In image1 the hand areas currently look like short fitted sleeves emerging from the cape; that is incorrect.\nMake the cloak fabric fall uninterrupted over and in front of both forearms and hands. Her arms stay naturally in the same relaxed position beneath the cloak, but both hands are fully concealed by the cape fabric, just as they are concealed in the side and back views. The cloak's front central A-shaped opening continues to reveal the original red jacket torso and red skirt. Do not close the front completely or remove the revealed skirt and legs. Fill only the small erroneous hand/cuff regions with coherent uninterrupted soft grey-mauve cape drape. No red sleeve or hand pokes through the sides. Do not add new sleeve seams.\nKeep the identical face, hair and white-jade peach-blossom comb, skin, body proportions, stance, inner red costume, dark brown boots, cloak color/collar/tie/length/rounded hem, canvas and all text. Side and back should remain unchanged except any very slight shading consistency needed. No bell or red ankle cord. No noise, patches, blur, new ornament or other changes. Same clean high-resolution semi-realistic three-view fullbody sheet.",
+          "referenceImages": [
+            "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-18ec9b06-e6e1-4cc8-9bd5-482d88bfaf31.png",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png"
+          ],
+          "selection": "selected",
+          "change": "自然垂落的斗篷遮住双手，去除误生袖口；保持原人物与搭配。"
+        }
+      ]
+    },
+    {
+      "id": "chapter1_cloak_with_bell_v3",
+      "name": "温乐瑶第一章·披风佩桃夭铃",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "userRequest": "好的，定稿这个。然后生成温乐瑶的第一章在房间没有穿披风的形象、穿上披风的形象、还有进一步带上桃夭铃的形象",
+      "chapter": "第一章",
+      "basedOn": "chapter1_cloak_no_bell_v3",
+      "dest": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发披风佩桃夭铃三视图_v3.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发披风佩桃夭铃三视图_v3.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-5cbb5d61-7dee-4010-9689-51a55325827e.png",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_束发披风未佩铃三视图_v3.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+      ],
+      "referenceRoles": [
+        "本轮披风未佩铃图为编辑目标，仅加左踝小铃及红绳，保持其他内容。",
+        "已定稿桃夭铃v6提供半透明粉玉球形、四面桃花浅雕、底部3音孔和红绳双结样式；在人体上缩放为指节大小。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "e072b674ad5cb0317e2a1fe2ed207bd60ca958ca4af1564a48cb4d2cd664fdde",
+      "prompt": "Use case: precise-object-edit\nAsset type: 温乐瑶第一章形象设定，03 穿披风并佩戴桃夭铃，全身三视图 v3。\n\n图1为编辑目标：同一人物穿藕荷色斗篷的三视图。只增加一个桃夭铃及细红绳，改副标题，其余保持不变。\n图2是已定稿桃夭铃v6单件放大图，只用于铃的材质与样式。佩戴时缩小到指节大小，不复制商品展示图中巨大比例。\n\n人物自己的左脚，在短靴上缘正上方的裸露脚踝/下小腿皮肤上，系一圈细红绳和两个小紧结，悬一枚指节大小的桃夭铃。不要把红绳套在靴筒或靴口皮革上；不要让鞋消失、脱鞋或加袜。红绳贴肤而不勒出深痕，小铃自然垂在左踝外侧，长度短且稳妥。\n铃的形制严格跟随图2：小顶耳、半透明淡粉近白玉球，四个方向均有疏朗桃花浅雕，底部三个小音孔，玉面温润微透、极克制的内部灵力亮意。不要金属黄铜铃、长条开口、密集花窗洞、实心大宝珠或发光特效。全身图中铃很小，用精细清楚的粉白球体、浅雕和红绳辨认即可，不要为了细节放大成鸡蛋、网球或巨型挂件。\n\n解剖学左右映射必须正确：\n正面左边人物：她自己的左脚是画面右边那条腿，只在画面右腿靴口上方加红绳与粉玉小铃；画面左腿不加。\n中间左侧面朝画面左：近侧可见腿是她自己的左腿，同一高度戴红绳与小铃。\n右边背面人物：她自己的左脚是画面左边腿，只在画面左腿靴口上方加红绳与小铃；画面右腿没有铃。\n每个视角同一个铃，只戴左脚，不可镜像到右脚，不可两脚都戴。铃在左踝外侧，透视自然改变可见面，不要求每个方向都正对镜头。保持原斗篷中小腿长度，不为露铃掀披风或改变裙长站姿。\n\n全图其余内容锁定：同一头脸、微笑程度、自然唇色、浅白肤色、低髻白玉桃花发梳、藕荷色夹棉斗篷及领口布带、红夹袄短裙、乌褐绯边短靴、体型比例、双手、三视图视角、干净白背景与精致清晰画质。无新增手镯、手腕头绳、腰牌、行囊等配饰。不要改变图1任何衣服颜色或结构，无杂色无噪点。\nExactly three complete full-body figures front/left profile/back, same layout and scale as image1. No detail inset or object thumbnails.\nText exact: 顶部“温乐瑶 · 第一章形象设定 v3”，副标题“披上斗篷 · 左踝佩铃”；底部“正面”“左侧面”“背面”。",
+      "qa": "已目视核对正面画面右腿、左侧面近侧腿、背面画面左腿的短靴上方皮肤均有细红绳与一枚小粉玉球铃，另一腿无铃，解剖学左右对应一致。人物、低髻玉梳、红色基础衣装、藕荷色无袖斗篷及短靴延续，未新增腕饰或道具。细小桃花浅雕仅作尺度内提示，四面雕纹与底孔不可在全身图独立核验，仍以单件v6定稿为细节基准。标题及视图标签正确。",
+      "purpose": "用户要求的三种穿着搭配对照之一，非情节先后分镜；保持第一章束发与基础红衣裙。",
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            15,
+            19,
+            23,
+            25,
+            115,
+            119,
+            121,
+            207,
+            211
+          ]
+        },
+        {
+          "path": "灼华_新版总设定与故事线大纲_v3.0/10_样章开章状态卡.md",
+          "lines": [
+            13,
+            18
+          ]
+        }
+      ],
+      "referenceLimits": "未修改小说正文或正式设定，无新增外部图。披风长度等形制沿用单件视觉选择；正文实际先佩铃、后披斗篷，三张只按搭配层次排列。原生输出尺寸如上，不使用程序修图或放大。"
     }
-  ]
+  ],
+  "notes": "第一章v3三种搭配：室内未披斗篷未佩铃、披斗篷未佩铃、披斗篷左踝佩铃。三张均待评价，旧v1/v2保留。第二种为搭配对照，不改正文先佩铃后披斗篷的事件顺序；桃夭铃使用单件v6视觉定稿。"
 }

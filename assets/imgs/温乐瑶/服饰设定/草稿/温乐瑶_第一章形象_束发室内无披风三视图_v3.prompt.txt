@@ -1,0 +1,18 @@
+Use case: identity-preserve
+Asset type: 温乐瑶第一章形象设定，01 室内未披斗篷、未佩铃，全身三视图，v3。
+
+Input roles:
+图1是编辑目标：温乐瑶第一章束发佩铃前古风修订v2全身三视图。锁定其人物、体型、肤色、衣服款式、低髻玉梳、站姿和三栏构图。
+图2仅作为精细头脸与肤色参考：温乐瑶头部V15，保持同一个成人五官结构，不把白色发带或白衣移植进来。第一章唇色自然，不加浓口红或明显腮红。
+图3是更新后的古风短靴单件参考，用其乌褐柔革、绯红窄口边、柔软下小腿短筒、侧皮片下暗绑带、薄连续缝合平底，替换图1旧款靴子。图3的单件放大比例不能复制到人物身上。
+
+本图展示她在第一章房间内已穿戴好的形象；沿用白底设定图形式，室内是服饰状态说明，不画房间背景。
+同一位19岁成年女子，保留图1的全部身材、头身比例和四肢长度，双臂自然略离身体，手自然垂下，三个角度同一比例与基线。不要变更脸部骨骼、胸腰胯尺寸或换成另一人。
+绯色窄袖交领右衽夹袄，有独立下摆、双层窄领袖缘、腰侧布带；石榴红高腰膝上短褶裙，围合裙片、搭接边与不等宽自然软褶，内层窄裙片保持。沿用图1红色与裁剪，不是现代制服百褶裙，不要变为长裙。
+低髻仅一枚白玉桃花发梳，参考图1，头发乌黑丰厚且自然有光泽，细发丝清晰。肤色以图2温润自然的浅白肤色为准，避免冷蓝色。
+靴子按图3自然缩放为穿在双脚的同一双，左右足成对而非两只左靴；圆头轻微上翘、无独立方跟、无拉链、金属扣或厚橡胶底。保留裙与靴间自然裸露的膝与小腿，无腿衣或外露袜筒。
+此状态没有披风、桃夭铃或系铃红绳。不增加手镯、头绳腕饰、腰牌、包袋或其他饰品。
+
+Rendering: refined semi-realistic Chinese fantasy character sheet, high clarity, polished detailed faces and organized hair strands, smooth controlled clean colors. Repaint incidental muddy blotches/noise from older image into continuous material shading while faithfully retaining design. Skin clean, clothes clean, white background, faint neutral shoe contact shadows. No noise, rainbow patches, stains, painterly smearing, blur or over-sharpened halos.
+Canvas landscape 4:3, exactly three full-length figures: front left, anatomical left profile facing screen left center, back right. Head, skirt and shoes fully visible, generous margins. No object inset or extra character. Do not enlarge heads.
+Text exact: 顶部“温乐瑶 · 第一章形象设定 v3”，小副标题“室内 · 未披斗篷 · 未佩铃”；底部分别“正面”“左侧面”“背面”。

@@ -317,7 +317,7 @@
       "name": "温月欣第一章形象·v3无袜腕饰版",
       "date": "2026-10-09",
       "timezone": "Etc/UTC",
-      "status": "draft",
+      "status": "approved",
       "userRequest": "温月欣左腕增加一个白玉手镯，右腕上面是灰色头绳",
       "chapter": "第一章",
       "basedOn": "chapter1_loose_hair_refined_shoes_v3_no_socks_clean",
@@ -347,11 +347,15 @@
       "width": 1448,
       "height": 1086,
       "sha256": "ff55c55b945d38328c63c40b613a61bde2e97f73201090944e96a90813fed9b4",
-      "qa": "已目视核对三个方向：正面画面右腕、左侧面近侧手腕、背面画面左腕均为白玉手镯；正面画面左腕及背面画面右腕为灰色细头绳。玉镯有圆条厚度与柔和高光，与细窄灰绳区分。原人物、散发、月白衣裙、青灰短氅、局部炼丹痕迹、浅青灰绣鞋及无袜脚踝保持，主标题v3与三视图标签保留。仍待用户评价。"
+      "qa": "已目视核对三个方向：正面画面右腕、左侧面近侧手腕、背面画面左腕均为白玉手镯；正面画面左腕及背面画面右腕为灰色细头绳。玉镯有圆条厚度与柔和高光，与细窄灰绳区分。原人物、散发、月白衣裙、青灰短氅、局部炼丹痕迹、浅青灰绣鞋及无袜脚踝保持，主标题v3与三视图标签保留。用户于2026-10-09确认定稿：“好的，定稿这个。”",
+      "approval": {
+        "date": "2026-10-09",
+        "userConfirmation": "好的，定稿这个。"
+      }
     }
   ],
-  "currentDrafts": [
-    "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories"
-  ],
-  "notes": "第一章当前草稿为v3无袜腕饰版：以v3无袜高清重绘为唯一编辑输入，人物自身左腕白玉手镯、右腕灰色头绳，正面、左侧面与背面左右对应一致。保持人物、散发、衣装、浅青灰绣鞋、无袜及指定炼丹痕迹。所有此前版本保留供追溯；未修改正式小说设定或正文，未新增外部参考。"
+  "currentDrafts": [],
+  "notes": "第一章视觉定稿为v3无袜腕饰版，用户于2026-10-09确认：“好的，定稿这个。”人物自身左腕白玉手镯、右腕灰色头绳；保持散发、月白衣裙、青灰短氅、浅青灰绣鞋、无袜及局部炼丹痕迹。后续第一章形象以此为视觉基准。图片与提示词保留原路径；此前所有版本及其状态保留，库存不变，未修改正式小说设定或正文。",
+  "currentVersion": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
+  "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories"
 }

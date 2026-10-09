@@ -1,0 +1,92 @@
+{
+  "character": "温乐瑶",
+  "currentDrafts": [
+    "chapter1_before_bell_tied_v1"
+  ],
+  "items": [
+    {
+      "id": "chapter1_before_bell_tied_v1",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "userRequest": "帮我生成温乐瑶第一章没有佩戴桃夭铃之前的穿着设定图，包括三视图，按照束发版本。",
+      "dest": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-91fffa5f-f0aa-4dd4-ac6d-cf5c95b81ece.png",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_束发臀型修订_肤色对齐.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_束发臀型修订_肤色对齐.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png"
+      ],
+      "referenceRoles": [
+        "已定稿束发衣裙版：构图、人物、肤色和低髻",
+        "已定稿束发束胸短裤版：身体比例",
+        "V15头部：五官结构和肤色"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "bd13a697a707bc34003ccb4d176aa1a1b5e7faca81b9728633f2b4918d78c658",
+      "purpose": "第一章佩铃前的服饰视觉参考；不替代身体四图定稿，不改动正式文字设定。",
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            15,
+            19,
+            23,
+            25,
+            27,
+            29,
+            115,
+            117,
+            119,
+            121,
+            207,
+            211
+          ]
+        },
+        {
+          "path": "灼华_新版总设定与故事线大纲_v3.0/10_样章开章状态卡.md",
+          "lines": [
+            8,
+            13,
+            18
+          ]
+        }
+      ],
+      "canonicalConstraints": [
+        "十九岁",
+        "绯色窄袖夹袄，收腰",
+        "石榴红高腰膝上短褶裙，内有窄裙片",
+        "绯边防滑短靴，侧边暗藏绑带",
+        "裙靴之间露腿",
+        "丰厚长发挽低髻，单枚白玉桃花发梳",
+        "尚未收到桃夭铃，无铃与系铃红绳",
+        "斗篷尚未披上",
+        "当日没有抹口脂"
+      ],
+      "visualChoices": [
+        "使用已定稿束发身体与V15脸型肤色",
+        "交领及朴素缝制方式为本图视觉实现",
+        "靴面采用暗红棕色；正文仅规定绯边，没有规定主色",
+        "玉梳替换原参考图的白色发带",
+        "自然唇色，不据此扩写其他妆容设定",
+        "为展示衣着省略行囊及尚未披上的斗篷"
+      ],
+      "qa": {
+        "checked": true,
+        "review": "已由主代理及独立代理查看，三视图完整，人物与服装对应，无铃、脚绳、斗篷，未见必须返工的明显错误。",
+        "limits": [
+          "常规全身图不能充分确认裙内窄裙片、暗藏绑带及玉梳雕刻细节",
+          "侧靴小缝扣存在类似拉链头的视觉歧义，尚未作局部构造细化"
+        ]
+      }
+    }
+  ]
+}

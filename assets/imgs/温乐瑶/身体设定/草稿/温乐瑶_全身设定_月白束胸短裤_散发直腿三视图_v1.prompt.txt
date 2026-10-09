@@ -1,0 +1,9 @@
+Use case: identity-preserve
+Asset type: 温乐瑶全身三视图，直腿细腿修订。
+Input image: Image 1 is the EDIT TARGET. Preserve this exact adult character and the entire sheet; perform a localized leg-shape edit only.
+Primary request: 用户明确要求“腿改直，现在都是x腿了，不要，变成直直细腿”。请真正重画双腿轮廓和膝踝对齐，消除原图膝盖向中线内扣、小腿肚向外鼓和小腿轴线折弯的观感，改成笔直修长、纤细匀称的双腿。
+Leg geometry: 正面、背面都自然均匀站立，骨盆水平，双腿各自沿接近垂直的方向向下延伸。每条腿的大腿中心、膝盖中心、小腿胫骨中心和脚踝中心应自然顺直连接，膝盖正对脚背第二趾方向；两膝不向中间聚拢，两小腿不向两侧张开。双脚平行朝正前方，以小而自然的间距站立，脚掌中心位于对应腿的下方。尤其把膝部内凹、外侧腓肠肌鼓包与内扣造成的X形折线改平顺，腿间留自然连续窄空隙。腿的形态明显比原图更细、更直，平顺收向脚踝，保留正常膝关节与柔和肌肉转折，不画僵硬圆柱、骨瘦如柴或筷子腿。侧面双腿自然伸展，膝盖不前顶、不弯曲、不反弓；小腿曲线克制，不改变正常足部结构。
+Preserve: 人脸五官、表情、发型、发饰、肤色与原有柔和光泽、头部大小、身高、头身比、腿长、脚底基线全部沿用原图。只调整腿部粗细和站立轴线；不要拉长腿或缩小头，不改胸、腰、骨盆宽度、已确认饱满臀型、手臂肌肉、手的位置、服装款式和颜色。腿部皮肤保持与上身完全相同的自然浅暖白，不冷蓝、不泛灰、不改变人物种族或年龄。保留三个完整全身视图，正面在左，左侧面朝画面左侧居中，背面在右。三个人物同高同尺度，纯白背景、原画风、清晰干净无杂色，无额外图表或线框；不要在皮肤上画辅助线。
+Text: 保留主标题“温乐瑶 · 全身三视图”，底部“正面”“左侧面”“背面”。副标题按本版本指示更新。
+Image 2 is the newly corrected straight-leg sheet: use it ONLY as the leg alignment/slenderness reference. Image 1 controls the face, hair, upper body, costume, skin tone and composition. Do not transfer hair or clothing from Image 2.
+保持图1已定稿的柔顺散发、月白不透明束胸与宽松短裤、赤脚、人物自身左踝小铃细绳。只使双腿的直与细和图2一致，不更改散发或上身。副标题：“V15淡妆 · 月白束胸与短裤 · 散发直腿版”。

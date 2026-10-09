@@ -581,9 +581,216 @@
       ],
       "qa": "已目视核对高扎点和一条长马尾在正面、左侧面、背面一致，原低髻去除。脸型、身体比例、肤色、月白束胸短裤、自然站姿与赤脚保留。标题和三视图标签正确，仍待用户评价。",
       "referenceLimits": "本轮未修改或取代原四张身体定稿。辅助提示词请求的v6红脚绳未明显呈现，成图仍接近原身体图的淡色细绳；这是发型变体，不将小铃细节宣称为完整新版。无新增外部参考，未改小说文字。"
+    },
+    {
+      "id": "straight_legs_tied_basewear_v1",
+      "name": "束发·月白束胸短裤·直腿",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "userRequest": "温乐瑶的全身设定，腿改直，现在都是x腿了，不要，变成直直细腿",
+      "baseImage": "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_束发臀型修订_肤色对齐.png",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-38a94098-8613-4518-a85c-c80d9754ff3a.png",
+      "dest": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_束发直腿三视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_束发直腿三视图_v1.prompt.txt",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶全身三视图，直腿细腿修订。\nInput image: Image 1 is the EDIT TARGET. Preserve this exact adult character and the entire sheet; perform a localized leg-shape edit only.\nPrimary request: 用户明确要求“腿改直，现在都是x腿了，不要，变成直直细腿”。请真正重画双腿轮廓和膝踝对齐，消除原图膝盖向中线内扣、小腿肚向外鼓和小腿轴线折弯的观感，改成笔直修长、纤细匀称的双腿。\nLeg geometry: 正面、背面都自然均匀站立，骨盆水平，双腿各自沿接近垂直的方向向下延伸。每条腿的大腿中心、膝盖中心、小腿胫骨中心和脚踝中心应自然顺直连接，膝盖正对脚背第二趾方向；两膝不向中间聚拢，两小腿不向两侧张开。双脚平行朝正前方，以小而自然的间距站立，脚掌中心位于对应腿的下方。尤其把膝部内凹、外侧腓肠肌鼓包与内扣造成的X形折线改平顺，腿间留自然连续窄空隙。腿的形态明显比原图更细、更直，平顺收向脚踝，保留正常膝关节与柔和肌肉转折，不画僵硬圆柱、骨瘦如柴或筷子腿。侧面双腿自然伸展，膝盖不前顶、不弯曲、不反弓；小腿曲线克制，不改变正常足部结构。\nPreserve: 人脸五官、表情、发型、发饰、肤色与原有柔和光泽、头部大小、身高、头身比、腿长、脚底基线全部沿用原图。只调整腿部粗细和站立轴线；不要拉长腿或缩小头，不改胸、腰、骨盆宽度、已确认饱满臀型、手臂肌肉、手的位置、服装款式和颜色。腿部皮肤保持与上身完全相同的自然浅暖白，不冷蓝、不泛灰、不改变人物种族或年龄。保留三个完整全身视图，正面在左，左侧面朝画面左侧居中，背面在右。三个人物同高同尺度，纯白背景、原画风、清晰干净无杂色，无额外图表或线框；不要在皮肤上画辅助线。\nText: 保留主标题“温乐瑶 · 全身三视图”，底部“正面”“左侧面”“背面”。副标题按本版本指示更新。\nWardrobe and hair: 保持月白色不透明束胸和宽松短裤、原低髻与月白发带，赤脚，人物自身左踝的原小铃与细绳原样保留；不加其他饰品。双腿从短裤下缘到脚踝整段都要修正为直、细、顺畅的形态。\nSubtitle exact: “V15淡妆 · 月白束胸与短裤 · 束发直腿版”。",
+      "generationMode": "built-in imagegen",
+      "useCase": "identity-preserve",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_束发臀型修订_肤色对齐.png"
+      ],
+      "referenceRoles": [
+        "本款唯一编辑底图：锁定人物、脸、发型、上身、肤色、衣装与三视图"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "d6d5203bd698517b6f48de934b807e52575b5570eae8c23dfa7c64759d73afdb",
+      "qa": "正面及背面膝部内折、小腿外侧鼓弧明显减弱，膝到脚踝的轮廓更平顺，双腿更纤细；侧面保留自然膝与小腿体积，未见明显反弓或过瘦。 人脸、上身、肤色与构图保持，已目视检查，待用户评价。",
+      "referenceLimits": [
+        "本轮为视觉腿型修订，未修改小说文字；原图、此前定稿及其确认记录保留。",
+        "原生PNG直接复制保存，没有程序修图或放大。"
+      ],
+      "baseSetId": "v15_skin_match_v1"
+    },
+    {
+      "id": "straight_legs_loose_basewear_v1",
+      "name": "散发·月白束胸短裤·直腿",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "userRequest": "温乐瑶的全身设定，腿改直，现在都是x腿了，不要，变成直直细腿",
+      "baseImage": "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_散发臀型修订_肤色对齐.png",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d0cd3543-0c28-48e1-a96b-ddb647809823.png",
+      "dest": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_散发直腿三视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_散发直腿三视图_v1.prompt.txt",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶全身三视图，直腿细腿修订。\nInput image: Image 1 is the EDIT TARGET. Preserve this exact adult character and the entire sheet; perform a localized leg-shape edit only.\nPrimary request: 用户明确要求“腿改直，现在都是x腿了，不要，变成直直细腿”。请真正重画双腿轮廓和膝踝对齐，消除原图膝盖向中线内扣、小腿肚向外鼓和小腿轴线折弯的观感，改成笔直修长、纤细匀称的双腿。\nLeg geometry: 正面、背面都自然均匀站立，骨盆水平，双腿各自沿接近垂直的方向向下延伸。每条腿的大腿中心、膝盖中心、小腿胫骨中心和脚踝中心应自然顺直连接，膝盖正对脚背第二趾方向；两膝不向中间聚拢，两小腿不向两侧张开。双脚平行朝正前方，以小而自然的间距站立，脚掌中心位于对应腿的下方。尤其把膝部内凹、外侧腓肠肌鼓包与内扣造成的X形折线改平顺，腿间留自然连续窄空隙。腿的形态明显比原图更细、更直，平顺收向脚踝，保留正常膝关节与柔和肌肉转折，不画僵硬圆柱、骨瘦如柴或筷子腿。侧面双腿自然伸展，膝盖不前顶、不弯曲、不反弓；小腿曲线克制，不改变正常足部结构。\nPreserve: 人脸五官、表情、发型、发饰、肤色与原有柔和光泽、头部大小、身高、头身比、腿长、脚底基线全部沿用原图。只调整腿部粗细和站立轴线；不要拉长腿或缩小头，不改胸、腰、骨盆宽度、已确认饱满臀型、手臂肌肉、手的位置、服装款式和颜色。腿部皮肤保持与上身完全相同的自然浅暖白，不冷蓝、不泛灰、不改变人物种族或年龄。保留三个完整全身视图，正面在左，左侧面朝画面左侧居中，背面在右。三个人物同高同尺度，纯白背景、原画风、清晰干净无杂色，无额外图表或线框；不要在皮肤上画辅助线。\nText: 保留主标题“温乐瑶 · 全身三视图”，底部“正面”“左侧面”“背面”。副标题按本版本指示更新。\nImage 2 is the newly corrected straight-leg sheet: use it ONLY as the leg alignment/slenderness reference. Image 1 controls the face, hair, upper body, costume, skin tone and composition. Do not transfer hair or clothing from Image 2.\n保持图1已定稿的柔顺散发、月白不透明束胸与宽松短裤、赤脚、人物自身左踝小铃细绳。只使双腿的直与细和图2一致，不更改散发或上身。副标题：“V15淡妆 · 月白束胸与短裤 · 散发直腿版”。",
+      "generationMode": "built-in imagegen",
+      "useCase": "identity-preserve",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/02_月白束胸短裤_v2_散发臀型修订_肤色对齐.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_束发直腿三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "本款唯一编辑底图：锁定人物、脸、发型、上身、肤色、衣装与三视图",
+        "本轮束发短裤直腿基准：仅参考腿形粗细、膝踝轴线与站姿，不带入其服装发型"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "bb425ba805fd67ef69f5d22eceb892bde8888ec4a0e69f72001a0fda6fb46603",
+      "qa": "正面及背面膝部内折、小腿外侧鼓弧明显减弱，膝到脚踝的轮廓更平顺，双腿更纤细；侧面保留自然膝与小腿体积，未见明显反弓或过瘦。 人脸、上身、肤色与构图保持，已目视检查，待用户评价。",
+      "referenceLimits": [
+        "本轮为视觉腿型修订，未修改小说文字；原图、此前定稿及其确认记录保留。",
+        "原生PNG直接复制保存，没有程序修图或放大。"
+      ],
+      "baseSetId": "v15_skin_match_v1"
+    },
+    {
+      "id": "straight_legs_tied_soft_skirt_v1",
+      "name": "束发·月白软衫淡杏软裙·直腿",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "userRequest": "温乐瑶的全身设定，腿改直，现在都是x腿了，不要，变成直直细腿",
+      "baseImage": "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_束发臀型修订_肤色对齐.png",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-5b33d618-0f13-4592-a92a-6c515bb85fb6.png",
+      "dest": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白软衫淡杏软裙_束发直腿三视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白软衫淡杏软裙_束发直腿三视图_v1.prompt.txt",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶全身三视图，直腿细腿修订。\nInput image: Image 1 is the EDIT TARGET. Preserve this exact adult character and the entire sheet; perform a localized leg-shape edit only.\nPrimary request: 用户明确要求“腿改直，现在都是x腿了，不要，变成直直细腿”。请真正重画双腿轮廓和膝踝对齐，消除原图膝盖向中线内扣、小腿肚向外鼓和小腿轴线折弯的观感，改成笔直修长、纤细匀称的双腿。\nLeg geometry: 正面、背面都自然均匀站立，骨盆水平，双腿各自沿接近垂直的方向向下延伸。每条腿的大腿中心、膝盖中心、小腿胫骨中心和脚踝中心应自然顺直连接，膝盖正对脚背第二趾方向；两膝不向中间聚拢，两小腿不向两侧张开。双脚平行朝正前方，以小而自然的间距站立，脚掌中心位于对应腿的下方。尤其把膝部内凹、外侧腓肠肌鼓包与内扣造成的X形折线改平顺，腿间留自然连续窄空隙。腿的形态明显比原图更细、更直，平顺收向脚踝，保留正常膝关节与柔和肌肉转折，不画僵硬圆柱、骨瘦如柴或筷子腿。侧面双腿自然伸展，膝盖不前顶、不弯曲、不反弓；小腿曲线克制，不改变正常足部结构。\nPreserve: 人脸五官、表情、发型、发饰、肤色与原有柔和光泽、头部大小、身高、头身比、腿长、脚底基线全部沿用原图。只调整腿部粗细和站立轴线；不要拉长腿或缩小头，不改胸、腰、骨盆宽度、已确认饱满臀型、手臂肌肉、手的位置、服装款式和颜色。腿部皮肤保持与上身完全相同的自然浅暖白，不冷蓝、不泛灰、不改变人物种族或年龄。保留三个完整全身视图，正面在左，左侧面朝画面左侧居中，背面在右。三个人物同高同尺度，纯白背景、原画风、清晰干净无杂色，无额外图表或线框；不要在皮肤上画辅助线。\nText: 保留主标题“温乐瑶 · 全身三视图”，底部“正面”“左侧面”“背面”。副标题按本版本指示更新。\nImage 2 is the newly corrected straight-leg sheet: use it ONLY as the leg alignment/slenderness reference. Image 1 controls the face, hair, upper body, costume, skin tone and composition. Do not transfer hair or clothing from Image 2.\n保持图1的束发、月白窄袖交领软衫与淡杏色齐腰长软裙、赤脚、人物自身左踝小铃和细绳。长裙遮盖大腿与膝盖是正确的，不掀裙，不提高裙摆、不透视、不加开衩、不缩成短裙，不展示被衣料遮住的腿。身体内部采用图2的笔直细腿站姿，使露出的脚踝保持垂直，双脚自然平行朝前，与直腿基准的脚位对应；调整裙下受力与悬垂可非常细微，上半身和裙子外观保持。副标题：“V15淡妆 · 月白软衫与淡杏软裙 · 束发直腿版”。",
+      "generationMode": "built-in imagegen",
+      "useCase": "identity-preserve",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_束发臀型修订_肤色对齐.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_束发直腿三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "本款唯一编辑底图：锁定人物、脸、发型、上身、肤色、衣装与三视图",
+        "本轮束发短裤直腿基准：仅参考腿形粗细、膝踝轴线与站姿，不带入其服装发型"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "a454f8262199b8c1d4f980b00769e729fd7251cc9b0786d4dc25f3ef1f3839e8",
+      "qa": "保持原长裙长度、围合和不透明布料，露出的脚踝与足位按直腿基准对齐；长裙遮住大腿膝部，不能直接从本图验证被遮挡的腿线。 人脸、上身、肤色与构图保持，已目视检查，待用户评价。",
+      "referenceLimits": [
+        "长裙遮挡的完整腿形以本轮短裤基准图为准。",
+        "本轮为视觉腿型修订，未修改小说文字；原图、此前定稿及其确认记录保留。",
+        "原生PNG直接复制保存，没有程序修图或放大。"
+      ],
+      "baseSetId": "v15_skin_match_v1"
+    },
+    {
+      "id": "straight_legs_loose_soft_skirt_v1",
+      "name": "散发·月白软衫淡杏软裙·直腿",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "userRequest": "温乐瑶的全身设定，腿改直，现在都是x腿了，不要，变成直直细腿",
+      "baseImage": "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.png",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-6b37a9b2-634a-40da-bb8b-0bc927483f5d.png",
+      "dest": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白软衫淡杏软裙_散发直腿三视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白软衫淡杏软裙_散发直腿三视图_v1.prompt.txt",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶全身三视图，直腿细腿修订。\nInput image: Image 1 is the EDIT TARGET. Preserve this exact adult character and the entire sheet; perform a localized leg-shape edit only.\nPrimary request: 用户明确要求“腿改直，现在都是x腿了，不要，变成直直细腿”。请真正重画双腿轮廓和膝踝对齐，消除原图膝盖向中线内扣、小腿肚向外鼓和小腿轴线折弯的观感，改成笔直修长、纤细匀称的双腿。\nLeg geometry: 正面、背面都自然均匀站立，骨盆水平，双腿各自沿接近垂直的方向向下延伸。每条腿的大腿中心、膝盖中心、小腿胫骨中心和脚踝中心应自然顺直连接，膝盖正对脚背第二趾方向；两膝不向中间聚拢，两小腿不向两侧张开。双脚平行朝正前方，以小而自然的间距站立，脚掌中心位于对应腿的下方。尤其把膝部内凹、外侧腓肠肌鼓包与内扣造成的X形折线改平顺，腿间留自然连续窄空隙。腿的形态明显比原图更细、更直，平顺收向脚踝，保留正常膝关节与柔和肌肉转折，不画僵硬圆柱、骨瘦如柴或筷子腿。侧面双腿自然伸展，膝盖不前顶、不弯曲、不反弓；小腿曲线克制，不改变正常足部结构。\nPreserve: 人脸五官、表情、发型、发饰、肤色与原有柔和光泽、头部大小、身高、头身比、腿长、脚底基线全部沿用原图。只调整腿部粗细和站立轴线；不要拉长腿或缩小头，不改胸、腰、骨盆宽度、已确认饱满臀型、手臂肌肉、手的位置、服装款式和颜色。腿部皮肤保持与上身完全相同的自然浅暖白，不冷蓝、不泛灰、不改变人物种族或年龄。保留三个完整全身视图，正面在左，左侧面朝画面左侧居中，背面在右。三个人物同高同尺度，纯白背景、原画风、清晰干净无杂色，无额外图表或线框；不要在皮肤上画辅助线。\nText: 保留主标题“温乐瑶 · 全身三视图”，底部“正面”“左侧面”“背面”。副标题按本版本指示更新。\nImage 2 is the newly corrected straight-leg sheet: use it ONLY as the leg alignment/slenderness reference. Image 1 controls the face, hair, upper body, costume, skin tone and composition. Do not transfer hair or clothing from Image 2.\n保持图1的散发、月白窄袖交领软衫与淡杏色齐腰长软裙、赤脚、人物自身左踝小铃和细绳。长裙遮盖大腿与膝盖是正确的，不掀裙，不提高裙摆、不透视、不加开衩、不缩成短裙，不展示被衣料遮住的腿。身体内部采用图2的笔直细腿站姿，使露出的脚踝保持垂直，双脚自然平行朝前，与直腿基准的脚位对应；调整裙下受力与悬垂可非常细微，上半身和裙子外观保持。副标题：“V15淡妆 · 月白软衫与淡杏软裙 · 散发直腿版”。",
+      "generationMode": "built-in imagegen",
+      "useCase": "identity-preserve",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_束发直腿三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "本款唯一编辑底图：锁定人物、脸、发型、上身、肤色、衣装与三视图",
+        "本轮束发短裤直腿基准：仅参考腿形粗细、膝踝轴线与站姿，不带入其服装发型"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "d7d3193e95f415c2f3e1ad422d3480e61b543076752ea9455e6f0f507a793ea3",
+      "qa": "保持原长裙长度、围合和不透明布料，露出的脚踝与足位按直腿基准对齐；长裙遮住大腿膝部，不能直接从本图验证被遮挡的腿线。 人脸、上身、肤色与构图保持，已目视检查，待用户评价。",
+      "referenceLimits": [
+        "长裙遮挡的完整腿形以本轮短裤基准图为准。",
+        "本轮为视觉腿型修订，未修改小说文字；原图、此前定稿及其确认记录保留。",
+        "原生PNG直接复制保存，没有程序修图或放大。"
+      ],
+      "baseSetId": "v15_skin_match_v1"
+    },
+    {
+      "id": "straight_legs_high_ponytail_basewear_v2",
+      "name": "高马尾·月白束胸短裤·直腿v2",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Etc/UTC",
+      "userRequest": "温乐瑶的全身设定，腿改直，现在都是x腿了，不要，变成直直细腿",
+      "baseImage": "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_月白束胸短裤_高马尾三视图_v1.png",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-934b00c3-96df-419a-8c8e-c958c5446333.png",
+      "dest": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_高马尾直腿三视图_v2.png",
+      "promptPath": "assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_高马尾直腿三视图_v2.prompt.txt",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶全身三视图，直腿细腿修订。\nInput image: Image 1 is the EDIT TARGET. Preserve this exact adult character and the entire sheet; perform a localized leg-shape edit only.\nPrimary request: 用户明确要求“腿改直，现在都是x腿了，不要，变成直直细腿”。请真正重画双腿轮廓和膝踝对齐，消除原图膝盖向中线内扣、小腿肚向外鼓和小腿轴线折弯的观感，改成笔直修长、纤细匀称的双腿。\nLeg geometry: 正面、背面都自然均匀站立，骨盆水平，双腿各自沿接近垂直的方向向下延伸。每条腿的大腿中心、膝盖中心、小腿胫骨中心和脚踝中心应自然顺直连接，膝盖正对脚背第二趾方向；两膝不向中间聚拢，两小腿不向两侧张开。双脚平行朝正前方，以小而自然的间距站立，脚掌中心位于对应腿的下方。尤其把膝部内凹、外侧腓肠肌鼓包与内扣造成的X形折线改平顺，腿间留自然连续窄空隙。腿的形态明显比原图更细、更直，平顺收向脚踝，保留正常膝关节与柔和肌肉转折，不画僵硬圆柱、骨瘦如柴或筷子腿。侧面双腿自然伸展，膝盖不前顶、不弯曲、不反弓；小腿曲线克制，不改变正常足部结构。\nPreserve: 人脸五官、表情、发型、发饰、肤色与原有柔和光泽、头部大小、身高、头身比、腿长、脚底基线全部沿用原图。只调整腿部粗细和站立轴线；不要拉长腿或缩小头，不改胸、腰、骨盆宽度、已确认饱满臀型、手臂肌肉、手的位置、服装款式和颜色。腿部皮肤保持与上身完全相同的自然浅暖白，不冷蓝、不泛灰、不改变人物种族或年龄。保留三个完整全身视图，正面在左，左侧面朝画面左侧居中，背面在右。三个人物同高同尺度，纯白背景、原画风、清晰干净无杂色，无额外图表或线框；不要在皮肤上画辅助线。\nText: 保留主标题“温乐瑶 · 全身三视图”，底部“正面”“左侧面”“背面”。副标题按本版本指示更新。\nImage 2 is the newly corrected straight-leg sheet: use it ONLY as the leg alignment/slenderness reference. Image 1 controls the face, hair, upper body, costume, skin tone and composition. Do not transfer hair or clothing from Image 2.\n保持图1高马尾及月白小布带、月白不透明束胸与宽松短裤、赤脚、人物自身左踝小铃细绳。只使双腿的直与细和图2一致，不更改高马尾或上身。副标题：“V15淡妆 · 月白束胸与短裤 · 高马尾直腿版 v2”。",
+      "generationMode": "built-in imagegen",
+      "useCase": "identity-preserve",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_月白束胸短裤_高马尾三视图_v1.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_束发直腿三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "本款唯一编辑底图：锁定人物、脸、发型、上身、肤色、衣装与三视图",
+        "本轮束发短裤直腿基准：仅参考腿形粗细、膝踝轴线与站姿，不带入其服装发型"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "c00d1e098a32c4050dd2187b79340d15b628389da3a8788edd431757f27183da",
+      "qa": "正面及背面膝部内折、小腿外侧鼓弧明显减弱，膝到脚踝的轮廓更平顺，双腿更纤细；侧面保留自然膝与小腿体积，未见明显反弓或过瘦。 人脸、上身、肤色与构图保持，已目视检查，待用户评价。",
+      "referenceLimits": [
+        "本轮为视觉腿型修订，未修改小说文字；原图、此前定稿及其确认记录保留。",
+        "原生PNG直接复制保存，没有程序修图或放大。"
+      ],
+      "baseSetId": "high_ponytail_basewear_v1"
     }
   ],
   "currentAdditionalDrafts": [
-    "high_ponytail_basewear_v1"
-  ]
+    "straight_legs_tied_basewear_v1",
+    "straight_legs_loose_basewear_v1",
+    "straight_legs_tied_soft_skirt_v1",
+    "straight_legs_loose_soft_skirt_v1",
+    "straight_legs_high_ponytail_basewear_v2"
+  ],
+  "legShapeRevisions": [
+    {
+      "id": "straight_legs_20261009_v1",
+      "date": "2026-10-09",
+      "status": "draft",
+      "userRequest": "腿改直，变成直直细腿",
+      "itemIds": [
+        "straight_legs_tied_basewear_v1",
+        "straight_legs_loose_basewear_v1",
+        "straight_legs_tied_soft_skirt_v1",
+        "straight_legs_loose_soft_skirt_v1",
+        "straight_legs_high_ponytail_basewear_v2"
+      ],
+      "chapterCostumeItemId": "chapter1_thick_red_high_ponytail_straight_legs_v6",
+      "notes": "腿轴与腿部轮廓修订，原四张此前定稿保留；新增五张身体草稿与红衣v6待评价。长裙仅能直接验露踝与足位。"
+    }
+  ],
+  "currentLegShapeRevision": "straight_legs_20261009_v1"
 }

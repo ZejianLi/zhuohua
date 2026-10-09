@@ -1,0 +1,33 @@
+[
+  {
+    "name": "台北故宫_玉桃形佩.jpg",
+    "imageUrl": "https://digitalarchive.npm.gov.tw/Image/GetImage?imageId=610785&randomCode=956797278",
+    "sourcePage": "https://digitalarchive.npm.gov.tw/Collection/Detail/58692?dep=U",
+    "title": "玉桃形佩",
+    "institution": "国立故宫博物院，台北",
+    "use": "阴线浅雕、圆润玉面、单一主体与留白；不复制桃实轮廓或流苏",
+    "attribution": "玉桃形佩。国立故宫博物院，台北，CC BY 4.0 @ www.npm.gov.tw",
+    "dimensions": {
+      "width": 600,
+      "height": 450
+    },
+    "sha256": "0e94ab7962584ca77185d5b72b0c59ed689994583add9ebf2e58cbabef48d9b8",
+    "retrievedAt": "2026-10-09",
+    "generationInput": true
+  },
+  {
+    "name": "北京故宫_碧玉石榴式香囊.jpg",
+    "imageUrl": "https://img.dpm.org.cn/Uploads/Picture/dc/51028%5B1024%5D.jpg",
+    "sourcePage": "https://www.dpm.org.cn/collection/jade/232340.html",
+    "title": "碧玉镂雕石榴式香囊",
+    "institution": "故宫博物院，北京",
+    "use": "观察小型玉饰比例与玉质光泽；镂空密度不采用",
+    "dimensions": {
+      "width": 1024,
+      "height": 768
+    },
+    "sha256": "7e9fcc7790f7d863a279fdb499a571b1f394c337f738758d7f17ce2ce30349ee",
+    "retrievedAt": "2026-10-09",
+    "generationInput": false
+  }
+]

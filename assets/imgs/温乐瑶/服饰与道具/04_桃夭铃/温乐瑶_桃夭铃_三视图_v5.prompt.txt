@@ -1,0 +1,30 @@
+Use case: precise-object-redesign.
+Asset type: Chinese historical fantasy novel prop design sheet, 温乐瑶的桃夭铃单件三视图 v5.
+Task: Redesign reference image 1 into an elegant traditional Chinese jade ornament bell. The user rejects the previous densely perforated surface as visually uncomfortable. Completely replace that dense lattice shell with a mostly smooth, translucent milky pale-pink jade shell. This must be a clearly more restrained, graceful new design, not a recolor of the old perforated sphere.
+
+Reference roles:
+Image 1 is the previous v4 prop sheet, the edit target. Preserve its small spherical bell, compact integral top eyelet, fine red cord with two tight knots per view, three-view white-background sheet, and discreet inner protective spiritual light. Discard all of its repeated openwork flower lattice.
+Image 2 is an actual traditional Chinese jade peach-shaped pendant from the National Palace Museum, Taipei. Borrow ONLY the softly polished jade, restrained incised botanical detailing, small integrated cord attachment and generous smooth surface. Do not reproduce the fruit silhouette, museum photography, background, tassels or label. The new object remains spherical.
+
+Object:
+One hollow spherical jade bell, knuckle-sized when worn at the left ankle, enlarged here to show craftsmanship. The silhouette is round, balanced and nearly perfectly spherical, neither flattened pendant nor peach fruit nor gourd. Tiny integral jade top eyelet, delicately proportioned.
+The shell is translucent pale pink jade approaching creamy white, with a whisper of blush concentrated in thicker areas. Quiet nephrite-like oily/waxy luster, softly rounded reflections, subtle cloudy translucency and light penetration. It should feel like finely polished jade, not opaque glazed porcelain, colorless glass, faceted pink quartz, glossy plastic, pearl or a bright crystal ball. No cracks, streaky impurities, mottled dirty color, glitter, iridescence or metal fittings.
+
+Ornament:
+At least 80–85 percent of the visible sphere is uninterrupted smooth jade.
+On the front, only ONE small asymmetrical five-petal peach blossom, about one fifth of the sphere width, carved in very low relief into the same jade; one slender incised twig bends gently away from it with one or two tiny shallow-carved leaves. Monochrome carving, no painted pink blossom, no gold outlines, no perforated flower. Natural, graceful composition inspired by traditional Chinese shallow jade carving.
+The side shows the same carving retreating around the front flank. The back is mostly plain smooth translucent jade, at most a tiny continuation of the twig near the edge; do not repeat the front flower on the back.
+For a subtle sense of a hollow sounding bell, only TWO or THREE very small, widely separated petal-shaped sound apertures around the lowest part of the entire sphere. Each aperture is extremely small and solitary. Never arrange them into clusters or repeated rings. At most one or two can be visible in any view. No long horizontal or curved slit, no slit with end holes, no smile-shaped mouth, no honeycomb, no pierced flower rosettes, no busy repeating pattern.
+Inside the shell, only a short whisper-fine protective rune line barely visible through the milky translucent jade, suggesting a trace of stored spiritual power. This is subdued, not an exposed glowing core, lamp, white star, bright sphere, fire, smoke or hologram. Most interior detail remains gently obscured. Exterior flower carving and inner protective trace are distinct.
+
+Cord:
+One fine, soft deep cinnabar-red silk cord forming a simple ankle loop, with exactly two small tight knots, similar to reference 1. Show slight silk fiber softness rather than shiny hard red plastic tubing. No tassel, bow, beads, chain, gold cap, additional pendants or elaborate knotwork. Through the small jade eyelet, with a plausible attachment. Maintain original bell-to-cord-loop proportion. This is an ankle bell, not a necklace or large perfume bottle.
+
+Composition:
+One landscape 3:2 design sheet, three evenly spaced columns showing the SAME object in FRONT, LEFT SIDE, BACK views, all same size and same base line. The bell sphere and its lower silhouette must be unobstructed. The cord loop may be gently spread in each view for clarity. Rotate the rigid eyelet and asymmetric carving consistently through the views; the left view must show the eyelet edge-on. Soft pure-white studio background, subtle contact shadows, no scenery, no hands, no body, no scale ruler, no fourth panel, no close-up inset. Crisp high-resolution semi-realistic prop illustration, exquisite restrained Chinese jade craft.
+Text, verbatim:
+Title centered at top: “温乐瑶 · 粉玉球铃”
+Subtitle: “单件三视图 v5”
+Labels left to right: “正面” “左侧面” “背面”.
+Use accurate clean Chinese type. No other text, brand or watermark.
+Priority: beautiful calm smooth translucent jade first, minimal carving second, spherical bell and fine red cord preserved. Dense perforations must disappear completely.

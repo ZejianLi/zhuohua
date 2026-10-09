@@ -1,0 +1,22 @@
+Use case: identity-preserve
+Asset type: 温月欣第一章形象设定 v3，全身正面、左侧面、背面三视图，鞋履美化。
+User request: 参考一些现在或者古装偶像剧的元素，改一下鞋子，好看一点。
+
+Input roles:
+Image 1 is the EDIT TARGET, 温月欣第一章散发穿鞋v2. Preserve the same adult woman's face, body, entire hairstyle, pose, white skirt, gray-blue cape, socks, all alchemy stains, composition and illustration.
+Image 2 is only an AESTHETIC REFERENCE for contemporary hanfu shoes: refined fabric, pale blue-gray and off-white color coordination, narrow edge piping, restrained shallow embroidery, graceful light silhouette. It is not a character, pose or photographic-style reference. Interpret the shoe details into a simpler everyday fantasy costume shoe; don't copy its beads, pink flowers, exact pattern, exposed bare instep, brand or photo backdrop.
+
+唯一改变：
+将图1三个人物脚上的灰褐色粗编鞋，全部替换成同一双更秀气、清雅的浅青灰绣布鞋。保持原袜子月白色及袜筒露出高度，鞋子与原脚的长度、站立方向相符。
+鞋面：细密、柔软、带非常轻微柔光的浅青灰布面，介于月白衣裙与青灰短氅之间的明度，显得清雅又能与白袜区别。不画粗麻绳、草编大纹理或旧鞋磨毛。鞋头与后跟连贯、低帮包跟，封住所有脚趾，鞋口沿脚背自然起落，鞋面干净流畅。
+轮廓：自然成年女性脚长，前掌有合理空间；鞋头从前掌缓缓收束为柔和杏仁形，尖端圆润并轻微上翘，秀气但不锐利。不缩短脚、不缠足、不做小脚。侧面鞋头至脚背是一条柔和连续弧线，整体轻巧。
+细节：鞋口一圈很窄的月白滚边，鞋头至外侧仅一小组同色或略浅灰白的卷草浅绣，细线低对比，空白布面充足；纹样为普通衣饰纹，不是宗纹或法器标志。左右鞋对称配对，三个视角的滚边、鞋面颜色与绣纹位置对应。背面主要是浅青灰鞋跟、细窄月白包边和整洁中缝，不要在鞋跟堆花。
+鞋底：薄而平实的灰米色布底外观，边缘一条整洁细线，厚度约正常薄布鞋底，隐藏在鞋面轮廓下；无草编厚底、厚白运动鞋底、高跟、坡跟或内增高。鞋跟只表现正常鞋底厚度，脚仍自然平放地面。无系带、扣带、金属扣、珠宝、水钻、蝴蝶结或夸张刺绣。
+总体效果：古装言情剧里清雅温婉人物的日常便鞋，加上现代汉服搭配的细腻审美；配色协调、修长轻巧，仍朴素实用。不是精确历史考据复原，也不要做成宫廷礼鞋或婚鞋。
+
+严格不改变：
+同一张脸及五官结构、成熟平静神情、素颜淡唇、冷白肤色；原自然头身和身体比例、肩胸腰胯、双手；普通较低光泽的黑色散发、发长与发丝走向。原月白衣裙、青灰短氅、腰带及布褶，尤其上一版已经画出的袖口、前襟、裙前浅茶褐和淡灰炼丹污渍，其形状位置与程度都完整保留，不能清洗衣服。不要加围裙、头饰、腰牌、铃铛、其他道具。背景与皮肤保持原有干净状态。
+
+Composition: Keep image 1's landscape roughly 4:3 white sheet, same three full-height characters FRONT / LEFT PROFILE / BACK and foot baseline, generous margins. No new close-up insert, shoe product panel or extra view. Image 2 contributes shoe aesthetics only, not a second panel in the output.
+Style: Match image 1's crisp semi-realistic colored Chinese fantasy character art and soft neutral light exactly. Shoe rendering must fit the painting, not pasted product photography. Preserve resolution.
+Text (verbatim): 主标题只改为“温月欣 · 第一章形象设定 v3”，底部保留“正面”“左侧面”“背面”。不加副标题或新说明。

@@ -129,10 +129,60 @@
       "height": 1086,
       "sha256": "9e5881c3b8150c8e1c811f23e3f86e019eb21d36fee09ca82560c0905a7f18f2",
       "qa": "已目视并独立复核：正面、左侧面、背面均为同一人物，脸、身体比例、散发与原衣装保持；三个视角均穿灰褐编织平底鞋及月白素袜，足长自然，无高跟、皮扣或靴筒；未加围裙。浅茶褐及淡灰污渍集中于袖口、前襟和裙前，背面较少，皮肤与背景干净。标题v2及三个视图标签正确。污渍按提示词用于表现炼丹粉尘、药汁和炉灰，具体物质不能仅凭画面判定。新图待用户评价。"
+    },
+    {
+      "id": "chapter1_loose_hair_refined_shoes_v3",
+      "name": "温月欣第一章形象·散发绣鞋三视图v3",
+      "date": "2026-10-09",
+      "status": "draft",
+      "userRequest": "参考一些现在或者古装偶像剧的元素，改一下鞋子，好看一点。",
+      "chapter": "第一章",
+      "basedOn": "chapter1_loose_hair_shoes_v2",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋三视图_v3.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋三视图_v3.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发穿鞋三视图_v2.png",
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/参考图/现代汉服绣花鞋_ETMall.jpg"
+      ],
+      "referenceRoles": [
+        "编辑底图：人物身份、身材比例、散发、原衣裙与短氅、月白布袜、上一版炼丹衣物污渍、正面/左侧面/背面布局。",
+        "外部鞋履审美参考：现代商品图，仅借浅青灰与月白配色、细腻鞋面、窄滚边和浅绣的处理；不照搬珠饰、粉色花朵、具体花纹或摄影背景。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "visualChoices": [
+        "将灰褐粗编鞋改为浅青灰绣布鞋，鞋头柔和收束、轻微上翘，月白窄滚边、少量同色卷草浅绣。",
+        "低帮包跟，薄平底，保持自然足长和原有月白袜；不通过鞋跟增高或改变身体比例。",
+        "人物、月白衣裙、青灰短氅、散发及上一版炼丹工作污渍沿用；本轮不新增围裙或道具。"
+      ],
+      "styleReferences": [
+        {
+          "title": "老北京布鞋低跟民族风软底绣花鞋",
+          "url": "https://www.etmall.com.tw/i/100004298733",
+          "imageUrl": "https://img.alicdn.com/imgextra/i2/1021761345/O1CN01NdH7yI1Lo3SXTZuaX_%21%211021761345.jpg",
+          "localPath": "assets/imgs/温月欣/服饰设定/参考图/现代汉服绣花鞋_ETMall.jpg",
+          "accessed": "2026-10-09",
+          "use": "已下载、目视查看并作为第二张输入图，仅参考现代汉服配鞋审美。外部商品照片单独列为参考，不计入本项目原创人物PNG。",
+          "width": 750,
+          "height": 676,
+          "sha256": "52a75ade10dc9d679843a508012df7295337b80e71a4bba4489fb8788d5429af"
+        }
+      ],
+      "referenceLimits": "采用现代汉服鞋与古装言情审美的视觉改良，未声称复原唐代实物或复制某部电视剧同款。未经确认不回写正式小说设定。",
+      "prompt": "Use case: identity-preserve\nAsset type: 温月欣第一章形象设定 v3，全身正面、左侧面、背面三视图，鞋履美化。\nUser request: 参考一些现在或者古装偶像剧的元素，改一下鞋子，好看一点。\n\nInput roles:\nImage 1 is the EDIT TARGET, 温月欣第一章散发穿鞋v2. Preserve the same adult woman's face, body, entire hairstyle, pose, white skirt, gray-blue cape, socks, all alchemy stains, composition and illustration.\nImage 2 is only an AESTHETIC REFERENCE for contemporary hanfu shoes: refined fabric, pale blue-gray and off-white color coordination, narrow edge piping, restrained shallow embroidery, graceful light silhouette. It is not a character, pose or photographic-style reference. Interpret the shoe details into a simpler everyday fantasy costume shoe; don't copy its beads, pink flowers, exact pattern, exposed bare instep, brand or photo backdrop.\n\n唯一改变：\n将图1三个人物脚上的灰褐色粗编鞋，全部替换成同一双更秀气、清雅的浅青灰绣布鞋。保持原袜子月白色及袜筒露出高度，鞋子与原脚的长度、站立方向相符。\n鞋面：细密、柔软、带非常轻微柔光的浅青灰布面，介于月白衣裙与青灰短氅之间的明度，显得清雅又能与白袜区别。不画粗麻绳、草编大纹理或旧鞋磨毛。鞋头与后跟连贯、低帮包跟，封住所有脚趾，鞋口沿脚背自然起落，鞋面干净流畅。\n轮廓：自然成年女性脚长，前掌有合理空间；鞋头从前掌缓缓收束为柔和杏仁形，尖端圆润并轻微上翘，秀气但不锐利。不缩短脚、不缠足、不做小脚。侧面鞋头至脚背是一条柔和连续弧线，整体轻巧。\n细节：鞋口一圈很窄的月白滚边，鞋头至外侧仅一小组同色或略浅灰白的卷草浅绣，细线低对比，空白布面充足；纹样为普通衣饰纹，不是宗纹或法器标志。左右鞋对称配对，三个视角的滚边、鞋面颜色与绣纹位置对应。背面主要是浅青灰鞋跟、细窄月白包边和整洁中缝，不要在鞋跟堆花。\n鞋底：薄而平实的灰米色布底外观，边缘一条整洁细线，厚度约正常薄布鞋底，隐藏在鞋面轮廓下；无草编厚底、厚白运动鞋底、高跟、坡跟或内增高。鞋跟只表现正常鞋底厚度，脚仍自然平放地面。无系带、扣带、金属扣、珠宝、水钻、蝴蝶结或夸张刺绣。\n总体效果：古装言情剧里清雅温婉人物的日常便鞋，加上现代汉服搭配的细腻审美；配色协调、修长轻巧，仍朴素实用。不是精确历史考据复原，也不要做成宫廷礼鞋或婚鞋。\n\n严格不改变：\n同一张脸及五官结构、成熟平静神情、素颜淡唇、冷白肤色；原自然头身和身体比例、肩胸腰胯、双手；普通较低光泽的黑色散发、发长与发丝走向。原月白衣裙、青灰短氅、腰带及布褶，尤其上一版已经画出的袖口、前襟、裙前浅茶褐和淡灰炼丹污渍，其形状位置与程度都完整保留，不能清洗衣服。不要加围裙、头饰、腰牌、铃铛、其他道具。背景与皮肤保持原有干净状态。\n\nComposition: Keep image 1's landscape roughly 4:3 white sheet, same three full-height characters FRONT / LEFT PROFILE / BACK and foot baseline, generous margins. No new close-up insert, shoe product panel or extra view. Image 2 contributes shoe aesthetics only, not a second panel in the output.\nStyle: Match image 1's crisp semi-realistic colored Chinese fantasy character art and soft neutral light exactly. Shoe rendering must fit the painting, not pasted product photography. Preserve resolution.\nText (verbatim): 主标题只改为“温月欣 · 第一章形象设定 v3”，底部保留“正面”“左侧面”“背面”。不加副标题或新说明。",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a125ad7a-aa2d-470f-b9a2-e61c72c0b9e3.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "ceaded8ff80b82a314ccf6d903a7c7fe6d609d5ddee36f64bfc69c12d1ce9e33",
+      "qa": "已目视并独立复核：三视图浅青灰鞋面、月白滚边与浅绣协调，薄平底、自然足长，鞋头比v2秀气，无新增高跟。原人物脸、身体比例、散发、原衣装、衣物污渍和月白袜子均保留。主标题v3与正面/左侧面/背面标签正确，无额外画面面板或道具。新图待用户评价。"
     }
   ],
   "currentDrafts": [
-    "chapter1_loose_hair_shoes_v2"
+    "chapter1_loose_hair_refined_shoes_v3"
   ],
-  "notes": "本清单仅管理章节形象与服饰图片。第一章当前草稿为散发穿鞋v2，穿鞋及增加炼丹污渍遵从用户本轮要求；赤脚v1保留供对照。第一章未明确围裙，本轮不添加。头部v3保持定稿，原两张身体图及七件单品保持原状态；正文及正式文字设定未修改。"
+  "notes": "本清单仅管理章节形象与服饰图片。第一章当前草稿为散发绣鞋v3，按用户要求借现代汉服配鞋审美美化鞋履，沿用v2月白袜与炼丹污渍；v1及v2保留供对照。围裙未新增。头部v3保持定稿，原两张身体图及七件单品保持原状态；正文及正式文字设定未修改。"
 }

@@ -1,0 +1,21 @@
+Use case: precise-object-edit
+Asset type: 温乐瑶 · 桃夭铃物品三视图 v4.
+Input image 1 is the edit target, the existing v3 three-view sheet. Make one focused structural correction only.
+
+USER CHANGE:
+Completely REMOVE the long curved horizontal sound slit from the bottom of EACH of the three spherical bells, including its round end holes. Replace the entire lower smooth band and old slit with the SAME family of real petal-shaped pierced floral openings that covers the rest of the shell. The WHOLE spherical bell body must be decorated with PETAL OPENWORK, wrapping continuously over its upper hemisphere, middle, lower hemisphere, rear, sides and lower pole. No separate ordinary jingle-bell slot remains anywhere.
+
+Detailed construction:
+Keep the same circular ball silhouette and same small integral top suspension eyelet. Reorganize the shell as an even, graceful repeated pattern of five-petal floral windows: EACH negative-space aperture is a rounded peach-flower petal, grouped into small blossoms, separated by softly rounded solid bridges that hold the spherical form. Continue the flowers down to the lowest visible part of the sphere; no blank lower belt. Convert the old narrow leaf/crescent openings to the same rounded petal vocabulary for coherence. Genuine through-cut holes with visible shell thickness and shadow inside, not printed flower decals or shallow relief. The lower hemisphere should clearly contain several separate petal windows rather than a linked horizontal aperture. All three views must show the same complete wrapped pattern and corresponding construction.
+Remove all long slits, crescent mouth openings, horizontal incision lines, seams joining two hemispheres, round sound holes, and any smile-like mark. Do not bring back a slit on the hidden side or in the side view. Do not turn the bell into a hanging flower, open cup, conical bell or wire basket.
+
+Preserve without alteration:
+- pale almost-white blush pink shell with soft clean highlights;
+- spherical size, equal visual scale and positions, existing top eyelet;
+- the single fine red cord loop in each view with EXACTLY TWO small tight knots;
+- restrained shadowed interior with just a faint glimmer of fine protective engraved lines seen through a few petal windows, matching v3 intensity, not a bright lamp or glowing central jewel;
+- clean white background, three-column layout, soft grounding shadow, same refined semi-realistic illustration.
+No other items, no person or body parts, no external magic particles, mist, beams or halos, no jewelry tassels, no new sect emblem.
+
+Typography: keep the exact top title “温乐瑶 · 镂空球铃”. Change only the version subtitle to “单件三视图 v4”. Keep bottom view labels “正面” “左侧面” “背面”. Side view remains side oriented, not another front view. No additional labels.
+High-resolution, precise smooth apertures and clean colors. The obvious visual difference from v3 must be TOTAL PETAL OPENWORK over the entire sphere and ABSOLUTELY NO LONG LOWER SLOT.

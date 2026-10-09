@@ -1,0 +1,28 @@
+Use case: precise-object-edit.
+Asset type: 温乐瑶的《净魂洗心诀》单件三视图 v2.
+Primary request: The existing book is too large and too thick. Edit the provided v1 sheet into a SMALL, VERY THIN, humble pocket booklet. It must read immediately as a light hand-copied pamphlet with only a few folded paper leaves, easily carried in a sleeve, rather than a full-size bound volume.
+
+Input: The supplied v1 sheet is the editing target. Preserve its blue-green paper cover color, simple narrow cream title slip, traditional pale thread binding, correct Chinese title, plain back cover, closed-book presentation and clean white three-view layout.
+
+Size and thickness change:
+A small palm-sized booklet, visually about 12 cm high and 8 cm wide, only approximately 2–3 mm thick. These are relative visual scale targets, not printed dimensions or canonical specifications. Its height in the sheet should be approximately 65 percent of the old book height, with a corresponding reduction in width; increase surrounding white space and keep the three views at exactly the same scale.
+Make the page block DRAMATICALLY thinner than v1: approximately ONE FIFTH of the old relative edge thickness, only a small handful of folded thin paper leaves. In the central left-edge view, the complete closed booklet should look like a very narrow cream sliver with two hair-thin blue-green cover lines, rather than a broad column filled with dozens of paper layers. The booklet must still be clearly visible and crisp.
+Front and back covers are genuinely thin flexible blue-green handmade PAPER, not rigid boards, not hardback, not leather-bound, not heavy laminated covers. Use soft natural edges with only a tiny restrained waviness at a corner, no thick dark board edge or stiff raised rim. Pale thread binding remains sturdy but light and delicate, with thread thickness scaled down to the smaller booklet. Preserve right-edge binding on the front and corresponding left-edge binding on the back. Slight material softness should communicate a light pamphlet.
+Keep the roughly 2:3 portrait cover proportions; do not make a miniature square jewelry box, scroll, folded letter, accordion book or modern stapled notebook.
+
+Cover:
+The FRONT carries only the existing narrow cream vertical title slip, now proportionally smaller and with fine border. Five correct Chinese characters stacked vertically:
+净
+魂
+洗
+心
+诀
+The BACK is plain blue-green, no label, no text. No external author signature; no invented inner pages, symbols, magic aura, charms, gold trim or elaborate decoration. Keep the book closed and do not add its oilpaper wrapping.
+
+Composition:
+Landscape 3:2 white-background semi-realistic colored prop sheet. Three equal-scale orthographic views arranged left to right: FRONT COVER, LEFT FORE-EDGE, BACK COVER. The two covers are much smaller within the sheet than before; keep generous breathing room. All three views share the same top and bottom heights. The central view must be truly edge-on and show the very thin page block. Light soft shadows only.
+Exact heading: “温乐瑶 · 净魂洗心诀”
+Exact subtitle: “随身薄册三视图 v2”
+Exact view labels: “正面” “左侧面” “背面”
+Clear accurate Chinese lettering. No dimension numbers, ruler, hand, person, other props or extra panels.
+Priority: unmistakably a SMALL THIN SOFT PAPER BOOKLET. Reduce physical-looking thickness, cover weight, thread weight and occupied image size together, while preserving the recognizable v1 cover design.

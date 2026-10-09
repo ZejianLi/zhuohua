@@ -1,0 +1,13 @@
+Use case: stylized-concept
+Asset type: Chinese fantasy novel character item reference sheet for Wen Leyao (温乐瑶), one small reusable medicine bottle design, three orthographic views.
+Create a polished COLOR semi-realistic hand-painted prop design sheet, entirely clean white background, landscape 4:3 canvas. ONE AND THE SAME BOTTLE repeated exactly three times to show front elevation, true left-side elevation, and rear elevation. Same size, cap, body curvature, material and construction in every view. All bottles closed. No human, no hands.
+
+Subject: a modest small historical Chinese travel medicine bottle used for dry medicinal pills. One simple ceramic bottle with warm gray ivory glaze, a gently rounded slightly bulging body, narrow mouth, short neck, and a stable small flat bottom. It should look usable in a traveler’s luggage, not an elaborate decorative vase. Seal the mouth with a small wooden stopper UNDER a plain unbleached linen cap cover, gathered securely around the short neck with thin hemp twine tied in a modest knot at the FRONT. No cap hardware or screw mechanism. Add a small rectangular BLANK off-white paper label only on the front of the body, no writing; the side and rear are unlabelled. There are TWO kinds of medicine in the story that can reuse this single bottle shape, but DO NOT SHOW TWO DIFFERENT BOTTLES or two kinds of medicine. The task is one bottle design in three views. The story has not specified exact material and shape, so this is a restrained visual draft, not a final textual fact.
+
+Rendering and composition: clean precise silhouette, softly luminous but not glossy plastic glazed ceramic, restrained handmade texture, softly folded plain cloth, tiny real-looking cord fibers, neutral soft lighting, faint contact shadows. All views arranged horizontally at identical scale and aligned bottoms, generous white margins. Sharp clean high-quality details, no random colored flecks or image noise. Clear elegant black Chinese type at the top and under views.
+Exact title: "温乐瑶 · 药瓶"
+Exact subtitle beneath it: "单件三视图 v1"
+Exactly three bottom labels left to right: "正面" "左侧面" "背面"
+No additional text. No drug names anywhere.
+
+Avoid: luxurious jade bottle, pink jade, glass, translucent modern vials, intravenous bottles, screw caps, metal lids, plastic, pharmaceutical packaging, gold ornament, modern pharmacy labels, visible pills, open-mouth fourth view, multiple object variants, extra vessels, strong magic glow, colored decoration, floral painting, invented Chinese writing, person, watermark.

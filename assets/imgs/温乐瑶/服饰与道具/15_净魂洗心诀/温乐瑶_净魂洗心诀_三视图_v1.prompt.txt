@@ -1,0 +1,12 @@
+Use case: stylized-concept.
+Create a horizontal white-background SINGLE OBJECT prop sheet for 温乐瑶的《净魂洗心诀》. ONE slim closed handmade Chinese thread-bound book in three equal-size aligned orthographic views: FRONT COVER, LEFT SIDE EDGE, BACK COVER. Traditional book reference, quiet semi-realistic colored illustration, no person.
+The book has plain blue-green cyan/teal paper covers (青皮册子), softly textured handmade paper, cream off-white thin paper pages and neat sturdy traditional visible pale thread binding on the RIGHT-hand edge of the front cover (traditional Chinese reading direction). Keep a modest portable thin booklet, not a thick hardback tome. Simple cream narrow vertical paper title label on the upper-left area of the FRONT cover bearing exactly the five Chinese characters “净魂洗心诀” stacked vertically, one per line, clearly legible:
+净
+魂
+洗
+心
+诀
+No other text on the physical book. The BACK cover is plain teal blue-green with the corresponding binding on its LEFT edge when viewed from behind, with no title label. The LEFT SIDE view is a narrow orthographic view of the fore-edge, showing cream page layers between thin teal front/back covers; do not mistakenly duplicate a full front cover there. Align top and bottom book edges across the 3 views and keep the same scale. Small visible binding corners where physically appropriate.
+Setting anchors: this is a hand-copied book given by 顾怀章, whose signature is on the internal title page, NOT on the exterior cover. Therefore do not show an author signature or invent inner text. The book normally has a moisture-resistant oiled paper wrapping, but this sheet shows the CLOSED BOOK after its external wrapping was removed: do not include wrapping as a separate prop. Do not open any pages.
+Exact Chinese sheet heading at top “温乐瑶 · 净魂洗心诀”; smaller subtitle “单件三视图 v1”; beneath columns “正面”, “左侧面”, “背面”.
+Pure white clean background, diffuse lighting, detailed crisp restrained illustration, fine outlines, generous margins, no crop. No additional books, talismans, magic glow, wax seals, dragons, decorative emblems, elaborate embroidery, gold foil, modern spiral binding or printed modern ISBN/barcode.

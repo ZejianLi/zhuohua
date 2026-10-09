@@ -1,0 +1,13 @@
+Use case: stylized-concept
+Asset type: Chinese fantasy novel character item reference sheet, a single historical travel talisman-paper leather case belonging to Wen Leyao (温乐瑶), three orthographic views.
+Create a polished COLOR semi-realistic hand-painted prop design sheet on an entirely clean white background. Landscape 4:3 sheet. ONE SINGLE OBJECT DESIGN repeated exactly three times as front elevation, true left-side elevation, rear elevation. Same dimensions and construction in all three views. No human, no mannequin, no hands.
+
+Subject: an unadorned practical dark-brown soft leather folded document case used to keep talisman papers dry on a walking journey. The case is a slim upright rectangular packet with softly rounded worn corners, hand-stitched edges, and a simple fold-over front flap. The flap is secured by a thin leather cord tied in a small plain knot at the front. All three views show the same CLOSED case. The side elevation shows its believable thin gusset and paper-stack thickness; the rear is a plain leather back with carefully consistent seam placement. A very small hint of plain cream paper edges may be visible at the top only if physically coherent with the closed flap. The case is old-fashioned and modest, with restrained natural wear, no ornament or invented religious/sect symbols. The existing story only specifies a leather case for moisture-sensitive talisman papers; this specific dark-brown construction is a VISUAL DRAFT, not an artifact of an exact historical dynasty.
+
+Rendering: fine clean contour definition, subtle matte leather grain, soft neutral studio-like illumination, natural restrained shading and faint contact shadows, no photographic surface clutter or colorful speckles. Give each view ample white margin with aligned bottoms. Header centered at top in clear elegant black Chinese type, all characters legible.
+Exact title: "温乐瑶 · 符纸皮夹"
+Exact subtitle beneath title: "单件三视图 v1"
+Exactly three bottom view labels left to right: "正面" "左侧面" "背面"
+No additional text.
+
+Avoid: zippers, snaps, press studs, buttons, metal corners, metal buckles, industrial clasps, contemporary wallet card slots, credit cards, chain straps, decorative gold tooling, handbags, elaborate bags, magical glow, invented talisman writing, open-case fourth view, duplicate extra object, modern accessories, person, watermark.

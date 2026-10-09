@@ -1,0 +1,50 @@
+{
+  "id": "05",
+  "name": "白玉桃花发梳",
+  "status": "draft",
+  "date": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "chapter": "第一章",
+  "path": "assets/imgs/温乐瑶/服饰与道具/05_白玉桃花发梳/温乐瑶_白玉桃花发梳_三视图_v1.png",
+  "promptPath": "assets/imgs/温乐瑶/服饰与道具/05_白玉桃花发梳/温乐瑶_白玉桃花发梳_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-05fd6204-bf46-47e7-99b6-3c8606edde78.png",
+  "referenceImages": [
+    "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+  ],
+  "referenceRoles": [
+    "第一章v2发梳的外观与人物尺度，仅参考物品，不生成人物"
+  ],
+  "generationMode": "built-in imagegen",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "sha256": "91784c1ef8acc78ccd1bd8ae9fa1c4a4fcf331d269982501672dd73354cafd86",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [
+    "白玉",
+    "发梳",
+    "刻初绽桃花",
+    "一枚固定低髻"
+  ],
+  "textReferences": [
+    {
+      "path": "灼华_第一章样章_v3.0.md",
+      "lines": [
+        25,
+        27
+      ]
+    }
+  ],
+  "visualChoices": [
+    "梳齿数量、背部弧度与雕刻布局作单件视觉草稿"
+  ],
+  "qa": {
+    "checked": true,
+    "review": "已查看完整三视图，物品单独展示、结构与色彩对应，没有人体或多余物件；未知细节标为视觉草稿。"
+  }
+}

@@ -1,0 +1,27 @@
+Use case: precise-object-edit.
+Asset type: Chinese historical fantasy novel prop setting sheet, 温乐瑶的桃夭铃 v6.
+Primary request: Edit the provided v5 jade bell so ALL FOUR SIDES around the sphere have peach-blossom shallow relief carving, and the sound openings are on the BOTTOM underside. Preserve the attractive translucent pale-pink jade, spherical silhouette, small integral eyelet, fine red silk cord and its two tight knots, restrained Chinese jade craftsmanship, clean white sheet.
+
+Exact changes:
+1. Arrange FOUR graceful peach-blossom motifs around the equator of the spherical bell, centered respectively on its front, left, back and right sides, roughly 90 degrees apart. EACH side has its own complete five-petal peach blossom with a short finely incised twig and one or two small leaves, not merely the edge of a neighboring flower. Each blossom is modestly sized, approximately one third of the sphere's visible diameter. All four motifs are shallow relief carved from the SAME jade, beautifully integrated into the surface, not glued-on protruding flower ornaments. Carved petal edges are softly rounded, details fine and restrained. Short twigs may gently continue between panels, leaving generous smooth jade between motifs. The ball remains rounded and polished, not densely patterned or fully covered with ornament. A flower motif must be plainly visible from each of the four directions.
+2. Remove the low front-facing petal hole visible in v5. Sound holes belong ONLY to the downward-facing bottom cap of the sphere, beneath the flowers, not halfway up or on the face of the bell. Use just THREE small smooth petal-shaped openings spaced apart around the bottom pole. Separate openings with ample solid jade. No long slit, curved smile slit, slit end holes, grille, honeycomb, pierced flowers or repeating openwork.
+3. Add a small underside detail view to make the bottom hole arrangement unambiguous.
+
+Preserve:
+Milky translucent pale pink jade approaching white, restrained soft waxy luster, delicate blush and soft internal cloudy depth, subtle light transmission. Not opaque ceramic or clear glass. No dirty mottling, strong saturation, glitter or gold.
+Knuckle-sized little sphere when worn, enlarged for this sheet. Not a flattened pendant, fruit or bottle. Tiny integral jade cord eyelet, no metal cap.
+Exactly one fine red silk cord loop with TWO small tight knots for each main view, with plausible attachment through the eyelet; keep the same relative bell/cord proportions as the v5 reference. No beads, chains, tassels or additional charms.
+Interior softly translucent, only a whisper of spiritual luminosity without bright core, rays, flame or external magical symbols.
+
+Composition:
+One clean landscape high-resolution white-background design sheet, approximately 3:2. FOUR equally sized main views in a horizontal row in the upper/main area: FRONT, LEFT SIDE, BACK, RIGHT SIDE. Each main view shows the same complete cord loop and the full bell. The bells share a baseline and scale. Rotate the rigid eyelet consistently; front and back show the eyelet opening, side views show its narrow profile. Every main view has its own frontal-facing shallow-carved peach blossom, with the neighboring motifs visible only at the edges where appropriate.
+Below the main row, a single small but clearly readable circular BOTTOM VIEW of the bell shell only, seen directly from beneath, showing the three tiny separated petal sound holes on the underside. The underside detail is supplementary, slightly enlarged relative to the bells if needed to read the holes, with no cord overlaid, no section cut, no arrows or ornamental frame.
+Use generous white space and subtle soft shadows. No human body, hands, ruler, scenery, jewelry box or decorative border.
+Accurate text only:
+Top title: “温乐瑶 · 粉玉球铃”
+Subtitle: “四面与底部设定 v6”
+Main labels left to right: “正面” “左侧面” “背面” “右侧面”
+Small bottom view label: “底部音孔”
+No additional text or watermark.
+
+Priority: FOUR sides have complete shallow-carved peach blossoms, and the sparse sound openings are on the underside. Keep the v5's material, delicate mood and established identity. Do not bring back dense perforation.

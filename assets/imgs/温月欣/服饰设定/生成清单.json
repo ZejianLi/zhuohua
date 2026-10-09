@@ -230,10 +230,91 @@
       "height": 1086,
       "sha256": "c75620140aab4f6ba472cd69bf8926c64b61462471cbe5773f1ce8e5a529335c",
       "qa": "已目视并独立复核：月白鞋面、青灰窄拼边、浅V叠边鞋口与小翘头相较v3有明确变化，三视图协调；侧面鞋头上翘可见，足长自然、薄平底，装饰缩为细小浅绣。原脸、自然身体比例、散发、月白袜、衣裙短氅及衣服污渍保留。标题v4与三个视图标签正确，未见需继续修正的核心问题。本图仍为待用户评价草稿。"
+    },
+    {
+      "id": "chapter1_loose_hair_refined_shoes_v3_no_socks",
+      "name": "温月欣第一章形象·散发绣鞋三视图v3无袜版",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "status": "draft",
+      "userRequest": "基于v3 生成没有穿袜子的版本",
+      "chapter": "第一章",
+      "basedOn": "chapter1_loose_hair_refined_shoes_v3",
+      "variant": "无袜版",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋三视图_v3.png"
+      ],
+      "referenceRoles": [
+        "唯一编辑底图为第一章散发绣鞋v3，保留原浅青灰绣鞋及同一人物、身材、散发、衣裙短氅、炼丹污渍、三视图构图。只去掉三个视角的月白袜，脚踝与鞋口内脚背补为与原脸颈双手一致的自然冷白肤色。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "visualChoices": [
+        "正面、左侧面和背面均无袜，鞋口到裙摆之间露出自然脚踝与小腿下端，鞋口内可见的脚背同为皮肤。",
+        "仍穿原v3浅青灰绣鞋，保留鞋型、滚边、绣纹和鞋底，不采用v4月白翘履。",
+        "裙摆长度、头脸、身体比例、散发、衣装与炼丹污渍沿用，不增加围裙或脚饰。",
+        "图中标题仍为v3，文件名及记录标为v3无袜版；原有各版保留。"
+      ],
+      "referenceLimits": "本轮仅作用户指定的去袜图片编辑，没有新增外部参考输入或正式文字设定变更。",
+      "prompt": "Use case: precise-object-edit\nAsset type: 温月欣第一章形象设定 v3 无袜版，全身三视图。\n\nThe single input is the exact v3 character sheet to edit. Remove ONLY the moon-white SOCKS from all three full-body views. Keep the v3 pale blue-gray embroidered SHOES ON her feet, with their original shape, pale piping, light embroidery, sole and position unchanged.\n\n在正面、左侧面、背面三个视角，将裙摆和鞋口之间可见的白色袜筒，以及鞋口内露出的白袜脚背部分，全部改为没有袜子时真实自然的皮肤。袜子布料完全移除：消除袜口、袜布褶皱、袜缝、布边和布料凸起，不是仅把白袜染成肉色。裸露的脚踝、小腿下端与鞋口内的一小片脚背，呈现温月欣同原图脸颈和双手一致的自然冷白肤色；有细腻而克制的踝骨、肌腱与皮肤转折，柔和中性光。不要偏粉红、橙黄、蓝紫，不要油亮或异常光滑的塑料感。保持原本足长、足部位置与站姿。侧面鞋口内应是真实脚背皮肤，背面鞋跟上方是真实后脚踝皮肤，没有一圈白袜残边。\n鞋子保持穿着，所有脚趾仍在封闭鞋头里面，脚跟仍在鞋后帮里；不要把鞋也脱掉，不要改成凉鞋、露趾鞋或赤脚。不要增添脚链、桃夭铃、细绳或脚部饰品。\n\n严格保持图中其他内容：\n仍然是温月欣v3这同一张脸、素颜淡唇、冷白肤色、平静成熟神情、原头身比例与身材、手型站姿；原来的低光泽黑色散发、发长与发丝走向；月白衣裙、青灰短氅、腰带、所有衣褶和已有炼丹污渍的位置与程度。裙子长度不变，不为露脚踝而缩短或提起裙摆。不增加围裙、任何道具或装饰。不改变头部、体型、衣服、背景、视角与画幅。\n尤其保留原v3浅青灰鞋面及较浅的细绣纹，不使用v4的月白翘履式样。不要重新设计鞋。\n\nKeep the exact original 4:3 landscape composition, three complete figures: 正面 / 左侧面 / 背面, same scale, spacing and foot baseline. Preserve the clean white backdrop, fine semi-realistic illustration style and image clarity.\nAll existing text remains unchanged: top title “温月欣 · 第一章形象设定 v3”, bottom “正面”“左侧面”“背面”. No subtitle, new text or additional close-up panels.\nThis is the v3 sockless variant. The sole requested visual edit is removing her socks while keeping her shoes and everything else intact.",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-6032bca6-a1ee-4f8e-a7f2-09c14bb1190f.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "332622fd6221aac93ce47a29a3fb65e9ecf854d26838c0a3cd6e88fb8ec658cf",
+      "qa": "已目视确认三视图均去袜且仍穿原v3浅青灰绣鞋，人物、散发、衣装与炼丹污渍沿用。用户随后指出该图杂色较多，要求高清、细致、干净地重新生成，因此保留本图作去袜初稿记录，不作为当前交付选项。",
+      "reviewFeedback": "现在这个图有很多杂色。请重新生成高清、细致、干净、无杂色的v3无袜子版本。",
+      "supersededBy": "chapter1_loose_hair_refined_shoes_v3_no_socks_clean"
+    },
+    {
+      "id": "chapter1_loose_hair_refined_shoes_v3_no_socks_clean",
+      "name": "温月欣第一章形象·v3无袜版高清重绘",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "status": "draft",
+      "userRequest": "现在这个图有很多杂色。请重新生成高清、细致、干净、无杂色的v3无袜子版本。",
+      "chapter": "第一章",
+      "basedOn": "chapter1_loose_hair_refined_shoes_v3",
+      "revises": "chapter1_loose_hair_refined_shoes_v3_no_socks",
+      "variant": "无袜版高清重绘",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3_高清重绘.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3_高清重绘.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋三视图_v3.png",
+        "/root/projects/zhuohua/assets/imgs/温月欣/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+      ],
+      "referenceRoles": [
+        "原v3全身作为造型、散发、身体比例、衣装、浅青灰绣鞋、三视图布局与局部炼丹痕迹参考；重新绘制，不照搬原有色块与噪点。去除全部袜子。",
+        "已定稿头部v3用于重绘时校准同一人物的五官、脸型、素颜、冷白肤色和成熟平静神情；不引入头图发髻、发带或灰上衣。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "visualChoices": [
+        "继续v3浅青灰绣鞋、无袜，露出自然冷白脚踝和鞋口内脚背；不采用v4月白鞋。",
+        "重绘清晰五官、有序发束与细发丝、连续布褶和干净中性明暗，清理块状杂色及噪点。",
+        "沿用用户指定的袖口、前襟与裙前炼丹工作痕迹，将其作为局部有意细节重新画清楚；其他区域保持干净。",
+        "同一人物与身体比例、散发、月白衣裙、青灰短氅及全身三视图，图中保留v3标题。"
+      ],
+      "referenceLimits": "无新增外部参考，未修改正式小说设定。提示词请求较高原生分辨率，实际输出尺寸以width/height为准；未用程序放大或修图。",
+      "prompt": "Use case: identity-preserve\nAsset type: 温月欣第一章 v3 无袜版，高清精细重绘，全身正面／左侧面／背面三视图。\n\n本次不是给旧图加滤镜，也不是局部涂抹修补。请依据两张参考重新绘制一张完成度高、细致、干净、色彩纯净的角色设定图，清除旧图反复编辑形成的块状杂色、污浊阴影、毛糙细节和融化线条。\n\n参考分工：\n图1：v3全身图，是服装、浅青灰绣鞋、散发、身材比例、站姿、三视图布局、衣物炼丹痕迹的依据。复制其设计与身份，不复制它的压缩噪点、杂色或画质瑕疵。此次去掉所有白袜，保留鞋子。\n图2：已定稿的温月欣头部v3，是唯一的精细五官、脸型、素颜、自然淡唇、冷白肤色与成熟平静气质依据。重绘全身图的小脸时用此图校准清晰五官。不要带入图2的发髻、灰发带、灰色上衣或头部四格布局；发型仍为图1完全散下的及腰黑发。\n\n重绘人物：\n同一名成年温月欣，三个角度身份统一。原来的略圆润脸颊、较小杏眼、稍厚淡唇、自然鼻形，素颜无眼影腮红口红，安静克制。维持图1的原身高、头身比例、肩宽、自然胸腰胯及四肢比例，手放松，双臂略离身体。手指、脚踝与鞋口清晰合理，不把手指粘连成团。\n皮肤呈统一干净的自然冷白色，细腻柔和的体积过渡，不出现青绿、灰紫、粉橙杂斑、棋盘状补丁或不均匀刷痕。脸、脖颈、手、露出的脚踝和脚背同一肤色体系。保留自然柔软的明暗，不能用过曝纯白消除结构。\n黑色散发自然垂至腰附近，前额分缝和鬓发同原设计，发质光泽克制。将头发重新梳理为有重力的清楚发束与细发丝；深黑棕的中性底色，柔和灰棕高光，绝不出现碎裂金属亮片、棋盘块斑、灰白涂抹、局部断层、毛线团或彩色杂丝。不改为丝缎镜面高亮，也不扎发髻或半扎。\n\n服装和鞋袜：\n月白交领长袖上衣、月白长裙和同色系腰带；青灰短氅止于腰胯、胸前细带系结。剪裁、裙长、配色及轮廓沿用图1。布料以大面积干净本色、明确流畅的折线与连续柔和阴影表现，原短氅低对比细布纹可以留得很淡，不能扩散成全身乱纹或彩色斑驳。无金属、亮片、珠宝、围裙或新道具。\n严格保留v3的浅青灰绣布鞋：低帮包跟、原圆润秀气鞋头、月白窄滚边、少量浅色绣纹和薄平底。三个角度是同一双鞋，纹样细线清楚、配色克制。不要变成v4的月白翘履，不要高跟或靴子。\n三个视角全部没有袜子，裙摆下至鞋口之间露自然冷白脚踝，鞋口内露出的脚背也是皮肤，无白袜、袜口、袜布褶皱、脚链或铃铛。脚趾和后跟仍包在鞋内，仍穿鞋，不是赤脚。\n\n炼丹痕迹：\n保留用户之前明确要求的衣物工作痕迹，仅在袖口、前襟下端和裙前有克制、清楚的浅茶褐药汁痕与淡灰炉灰擦痕。以几组有来由、边界自然的小范围污渍重新画清楚，位置大致遵循图1，袖口较集中、背面很少。除了这些指定的局部衣物痕迹，其余皮肤、头发、衣面阴影与背景必须干净纯净；不要把整个画面做旧，不要把药渍变成均匀散布的彩点或密集随机噪声。\n\nQuality / rendering:\nAim for a native high-resolution landscape image, ideally 3072 × 2304 or the highest supported native resolution, 4:3. Fine finished semi-realistic Chinese fantasy character illustration, clean precise edges, coherent anatomy, smooth controlled shading, detailed faces and organized individual hair strands. Every visible detail must be deliberately drawn and legible, not a denoised smear. No grain, JPEG blocks, mosaic artifacts, watercolor stains, patchwork colors, low-resolution blur, oversharpening halos, chromatic fringes, plastic 3D skin, or photographic collage.\nPure white background and only faint neutral contact shadows under the shoes.\n\nLayout:\nOne landscape white sheet containing exactly three complete full-body figures at the same scale and baseline: front on left, anatomical left profile facing left in middle, back on right. Keep head tops, hair tips, skirts and shoes fully inside frame, with enough margins. Do not add head insets, reference thumbnails or shoe closeups.\nText (verbatim): 顶部“温月欣 · 第一章形象设定 v3”，底部依次“正面”“左侧面”“背面”。精简清晰，无副标题，不新增其他说明文字。\nThe design remains the v3 sockless variant; improve the actual drawing quality substantially while keeping her identity and costume.",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-2106ece1-8b43-470a-900f-d85a3cb02eaf.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "db94d897a6b17a4775dfec8eca78acc710d700d15c298f4764e02cf619367073",
+      "qa": "已目视检查重绘结果：正面、左侧面、背面仍穿v3浅青灰绣鞋且无袜，肤色与脸颈双手协调；人物五官、散发、身体比例和衣装设计延续，皮肤与布料明暗较初稿统一，短氅布纹与发束边缘重新整理。指定炼丹污渍仍在袖口、前襟和裙前，未将其当作无意杂色清除。原生输出为1448×1086，未用程序放大或修图。画面仍待用户评价，不将视觉清理表述为已获定稿认可。"
     }
   ],
   "currentDrafts": [
-    "chapter1_loose_hair_moonwhite_shoes_v4"
+    "chapter1_loose_hair_refined_shoes_v3_no_socks_clean"
   ],
-  "notes": "本清单仅管理章节形象与服饰图片。第一章当前草稿为散发月白翘履v4，依用户要求继续改良鞋型与配色，沿用人物、散发、月白袜及炼丹污渍；v1—v3保留供对照，复用现有现代鞋履参考图。围裙未新增。头部v3保持定稿，原两张身体图及七件单品保持原状态；正文及正式文字设定未修改。"
+  "notes": "第一章当前草稿为v3无袜版高清重绘：原v3全身及定稿头部v3共同作为重绘参考，保留浅青灰绣鞋与指定炼丹痕迹。去袜初稿因用户指出杂色较多而被替代，保留供追溯；v1—v4和其他素材保留。实际输出尺寸见条目，不以文件名推断像素数。未修改正式小说设定或正文。"
 }

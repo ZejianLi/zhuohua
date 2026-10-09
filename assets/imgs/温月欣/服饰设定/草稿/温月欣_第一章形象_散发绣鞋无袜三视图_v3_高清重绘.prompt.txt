@@ -1,0 +1,30 @@
+Use case: identity-preserve
+Asset type: 温月欣第一章 v3 无袜版，高清精细重绘，全身正面／左侧面／背面三视图。
+
+本次不是给旧图加滤镜，也不是局部涂抹修补。请依据两张参考重新绘制一张完成度高、细致、干净、色彩纯净的角色设定图，清除旧图反复编辑形成的块状杂色、污浊阴影、毛糙细节和融化线条。
+
+参考分工：
+图1：v3全身图，是服装、浅青灰绣鞋、散发、身材比例、站姿、三视图布局、衣物炼丹痕迹的依据。复制其设计与身份，不复制它的压缩噪点、杂色或画质瑕疵。此次去掉所有白袜，保留鞋子。
+图2：已定稿的温月欣头部v3，是唯一的精细五官、脸型、素颜、自然淡唇、冷白肤色与成熟平静气质依据。重绘全身图的小脸时用此图校准清晰五官。不要带入图2的发髻、灰发带、灰色上衣或头部四格布局；发型仍为图1完全散下的及腰黑发。
+
+重绘人物：
+同一名成年温月欣，三个角度身份统一。原来的略圆润脸颊、较小杏眼、稍厚淡唇、自然鼻形，素颜无眼影腮红口红，安静克制。维持图1的原身高、头身比例、肩宽、自然胸腰胯及四肢比例，手放松，双臂略离身体。手指、脚踝与鞋口清晰合理，不把手指粘连成团。
+皮肤呈统一干净的自然冷白色，细腻柔和的体积过渡，不出现青绿、灰紫、粉橙杂斑、棋盘状补丁或不均匀刷痕。脸、脖颈、手、露出的脚踝和脚背同一肤色体系。保留自然柔软的明暗，不能用过曝纯白消除结构。
+黑色散发自然垂至腰附近，前额分缝和鬓发同原设计，发质光泽克制。将头发重新梳理为有重力的清楚发束与细发丝；深黑棕的中性底色，柔和灰棕高光，绝不出现碎裂金属亮片、棋盘块斑、灰白涂抹、局部断层、毛线团或彩色杂丝。不改为丝缎镜面高亮，也不扎发髻或半扎。
+
+服装和鞋袜：
+月白交领长袖上衣、月白长裙和同色系腰带；青灰短氅止于腰胯、胸前细带系结。剪裁、裙长、配色及轮廓沿用图1。布料以大面积干净本色、明确流畅的折线与连续柔和阴影表现，原短氅低对比细布纹可以留得很淡，不能扩散成全身乱纹或彩色斑驳。无金属、亮片、珠宝、围裙或新道具。
+严格保留v3的浅青灰绣布鞋：低帮包跟、原圆润秀气鞋头、月白窄滚边、少量浅色绣纹和薄平底。三个角度是同一双鞋，纹样细线清楚、配色克制。不要变成v4的月白翘履，不要高跟或靴子。
+三个视角全部没有袜子，裙摆下至鞋口之间露自然冷白脚踝，鞋口内露出的脚背也是皮肤，无白袜、袜口、袜布褶皱、脚链或铃铛。脚趾和后跟仍包在鞋内，仍穿鞋，不是赤脚。
+
+炼丹痕迹：
+保留用户之前明确要求的衣物工作痕迹，仅在袖口、前襟下端和裙前有克制、清楚的浅茶褐药汁痕与淡灰炉灰擦痕。以几组有来由、边界自然的小范围污渍重新画清楚，位置大致遵循图1，袖口较集中、背面很少。除了这些指定的局部衣物痕迹，其余皮肤、头发、衣面阴影与背景必须干净纯净；不要把整个画面做旧，不要把药渍变成均匀散布的彩点或密集随机噪声。
+
+Quality / rendering:
+Aim for a native high-resolution landscape image, ideally 3072 × 2304 or the highest supported native resolution, 4:3. Fine finished semi-realistic Chinese fantasy character illustration, clean precise edges, coherent anatomy, smooth controlled shading, detailed faces and organized individual hair strands. Every visible detail must be deliberately drawn and legible, not a denoised smear. No grain, JPEG blocks, mosaic artifacts, watercolor stains, patchwork colors, low-resolution blur, oversharpening halos, chromatic fringes, plastic 3D skin, or photographic collage.
+Pure white background and only faint neutral contact shadows under the shoes.
+
+Layout:
+One landscape white sheet containing exactly three complete full-body figures at the same scale and baseline: front on left, anatomical left profile facing left in middle, back on right. Keep head tops, hair tips, skirts and shoes fully inside frame, with enough margins. Do not add head insets, reference thumbnails or shoe closeups.
+Text (verbatim): 顶部“温月欣 · 第一章形象设定 v3”，底部依次“正面”“左侧面”“背面”。精简清晰，无副标题，不新增其他说明文字。
+The design remains the v3 sockless variant; improve the actual drawing quality substantially while keeping her identity and costume.

@@ -1,0 +1,15 @@
+Use case: precise-object-edit
+Asset type: 温月欣第一章形象设定 v3 无袜版，全身三视图。
+
+The single input is the exact v3 character sheet to edit. Remove ONLY the moon-white SOCKS from all three full-body views. Keep the v3 pale blue-gray embroidered SHOES ON her feet, with their original shape, pale piping, light embroidery, sole and position unchanged.
+
+在正面、左侧面、背面三个视角，将裙摆和鞋口之间可见的白色袜筒，以及鞋口内露出的白袜脚背部分，全部改为没有袜子时真实自然的皮肤。袜子布料完全移除：消除袜口、袜布褶皱、袜缝、布边和布料凸起，不是仅把白袜染成肉色。裸露的脚踝、小腿下端与鞋口内的一小片脚背，呈现温月欣同原图脸颈和双手一致的自然冷白肤色；有细腻而克制的踝骨、肌腱与皮肤转折，柔和中性光。不要偏粉红、橙黄、蓝紫，不要油亮或异常光滑的塑料感。保持原本足长、足部位置与站姿。侧面鞋口内应是真实脚背皮肤，背面鞋跟上方是真实后脚踝皮肤，没有一圈白袜残边。
+鞋子保持穿着，所有脚趾仍在封闭鞋头里面，脚跟仍在鞋后帮里；不要把鞋也脱掉，不要改成凉鞋、露趾鞋或赤脚。不要增添脚链、桃夭铃、细绳或脚部饰品。
+
+严格保持图中其他内容：
+仍然是温月欣v3这同一张脸、素颜淡唇、冷白肤色、平静成熟神情、原头身比例与身材、手型站姿；原来的低光泽黑色散发、发长与发丝走向；月白衣裙、青灰短氅、腰带、所有衣褶和已有炼丹污渍的位置与程度。裙子长度不变，不为露脚踝而缩短或提起裙摆。不增加围裙、任何道具或装饰。不改变头部、体型、衣服、背景、视角与画幅。
+尤其保留原v3浅青灰鞋面及较浅的细绣纹，不使用v4的月白翘履式样。不要重新设计鞋。
+
+Keep the exact original 4:3 landscape composition, three complete figures: 正面 / 左侧面 / 背面, same scale, spacing and foot baseline. Preserve the clean white backdrop, fine semi-realistic illustration style and image clarity.
+All existing text remains unchanged: top title “温月欣 · 第一章形象设定 v3”, bottom “正面”“左侧面”“背面”. No subtitle, new text or additional close-up panels.
+This is the v3 sockless variant. The sole requested visual edit is removing her socks while keeping her shoes and everything else intact.

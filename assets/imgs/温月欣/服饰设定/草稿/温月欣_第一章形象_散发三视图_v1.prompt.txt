@@ -1,0 +1,44 @@
+Use case: identity-preserve.
+Asset type: 温月欣第一章形象设定，散发全身三视图 v1.
+Primary request: Create the FIRST-CHAPTER appearance of the SAME adult woman 温月欣, with her HAIR FULLY DOWN, wearing 月白衣裙 beneath a 青灰短氅. This is one full-body character turnaround sheet, not separate clothing objects.
+
+Reference roles, strict:
+Image 1, the approved 温月欣 head v3, is the sole reference for her face, mature gentle expression, eyes, lips, unmade-up appearance, cool fair skin and ordinary low-gloss black hair quality. Preserve her identity precisely.
+Image 2, the current 温月欣 gray-robe full-body v1, supplies the exact natural adult body proportions, head/body scale, shoulder/waist/hip balance, height, hands and bare feet, standing pose, three-view arrangement and illustration finish. REPLACE its gray robe with the chapter-one outfit and fully release its bun. Do not redesign or exaggerate her body.
+
+Identity:
+The same adult 温月欣 in all three views. Retain the slightly fuller face, modestly smaller almond eyes, slightly fuller natural lips and calmly mature, composed expression of reference 1. No makeup, lipstick, blush, glitter, strong eyeliner or seductive smile. Natural muted lip color. Skin should match reference 1: clean fair slightly cool skin, no blue-purple blotches or warm tan shift. Preserve the head size and natural proportions of reference 2.
+
+Loose hairstyle:
+Completely undo the low bun. Long BLACK HAIR hangs naturally down, with the same front parting and face-framing shape as reference 1. No bun, braid, half-up style, tie, ribbon, hairpin, comb, crown or head jewelry. Hair falls to around the waist as a visual interpretation of the released long hair, not an extreme trailing length. Ordinary cared-for hair with restrained diffuse highlights, subtle uneven natural strands and a few fine flyaways; not the exceptionally silky glossy black hair of 温乐瑶. No broad satin-like highlight bands or mirror shine, but not dirty, tangled or ragged.
+Front: most hair falls behind shoulders with a few slender face-framing strands; do not cover the face or all the chest clothing.
+Left profile: fully loose hair and corresponding length clearly visible, natural gravity.
+Back: long loose hair down the center of the back, the shoulder cape and its lower edge still readable around the sides; hair must not turn back into a bun or be tied.
+
+First-chapter clothing:
+The text specifies “月白衣裙外罩着青灰短氅，袖口沾着没掸净的药末”.
+Inner outfit is modest moon-white clothing and a long skirt: a plain softly draped crossover-collar long-sleeved upper garment, a simple same-color cloth waist tie, and an ankle-length flowing skirt. Both upper and skirt are moon-white: predominantly white with a very slight cool blue-gray undertone. Opaque matte natural cloth, comfortable practical fit, gentle folds, no revealing neckline, high slit, embroidery, modern pleats, lace or gold trim.
+Over it is ONE BLUE-GRAY SHORT SHOULDER CAPE (青灰短氅): quiet muted slate-blue gray, clearly a separate outer layer over the moon-white clothing. Sleeveless, drapes around shoulders and upper arms, short hem reaching roughly the waist/upper hip, not a floor-length cloak, jacket, fitted blazer or long robe. Simple open front with two understated narrow cloth ties lightly fastened near upper chest; no elaborate brooch, fur trim, hood, stiff shoulder armor or ornate pattern. The front opening lets the moon-white crossover collar and waist/skirt read clearly. Back and side consistently show this same short cape shape and color.
+Sleeve cuffs may show only a SMALL restrained trace of pale muted herbal powder, a local first-chapter detail. Do not put stains or colored specks on her face, skin, hair, main skirt or background.
+Preserve the established BAREFOOT visual reference: no shoes, socks, foot bindings or ankle jewelry. Both feet fully visible under the skirt hem and clean. No 桃夭铃, bells, red ankle cord, chains, pendant or new jewelry.
+Money pouch and medicine vial are carried internally rather than displayed: do not hang them from her waist or add floating prop insets. No invented sect emblem, waist token graphic, sword or staff.
+
+Pose and composition:
+One landscape approximately 4:3 clean white sheet, matching reference 2's three full-height figures arranged FRONT, LEFT PROFILE, BACK. The middle person faces left and shows her anatomical left side. Same person, same height, shoulder level, waist and feet baseline; natural neutral small-A stance, arms slightly away from body, hands relaxed, feet gently spaced. Whole head, loose hair ends, cape, sleeves, skirt and every foot stay within the frame. No extra head inset, close-up panel, scenery or other characters.
+Refined high-resolution semi-realistic Chinese fantasy illustration, soft neutral daylight, clean fabric details and natural anatomy, no noise or dirty color. Do not photographically change the established drawing style.
+
+Exact text:
+Top: “温月欣 · 第一章形象设定 v1”
+Subtitle: “月白衣裙 · 青灰短氅 · 散发”
+Labels left to right: “正面” “左侧面” “背面”.
+No other text, ruler, logo or watermark.
+
+
+--- 第二步：副标题校字（结果仍有粘连，未选用） ---
+Use case: text-localization
+对输入的温月欣第一章散发三视图进行极小范围的文字校正。只重写顶部第二行副标题，内容必须逐字为“月白衣裙 · 青灰短氅 · 散发”。使用清晰、标准的简体宋体，正常间距，不用草书。“氅”是短氅的氅，U+6C05，上半部是“敞”，下半部是“毛”，不能写成鶩、鹜或其他形近字。注意保持整行居中，不要碰到人物头顶。
+绝对保持三个人物的每一处视觉内容不变：同一个人的脸、五官、冷白肤色、素颜淡唇、散发发型与每簇发丝、低光泽发质、身体比例、姿势、手和赤脚、月白衣裙、青灰短氅及原有暗纹和布褶、袖口药末、光线背景和清晰度、画幅布局。主标题“温月欣 · 第一章形象设定 v1”和下方“正面”“左侧面”“背面”保持原样。仅修正副标题文字，不重新设计、不改变服饰发型，不增加物品。
+
+--- 第三步：去除副标题（最终选用图） ---
+Use case: precise-object-edit
+Only remove the small second line of text below the main title from this image, replacing that subtitle line with clean white background. Leave the main large Chinese title at the very top exactly unchanged. Leave the three labels at the bottom exactly unchanged. Preserve ALL three women pixel-for-pixel in their positions: faces, bodies, long loose black hair, clothing, short cape, bare feet, the whole illustration and all margins and colors. Do not move anything upwards, do not change the layout or canvas dimensions, and do not add any new text. The only edit is erasing the entire small subtitle text line in the narrow white space below the main title and above the character heads.

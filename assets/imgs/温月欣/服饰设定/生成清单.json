@@ -1,0 +1,75 @@
+{
+  "character": "温月欣",
+  "items": [
+    {
+      "id": "chapter1_loose_hair_v1",
+      "name": "温月欣第一章形象·散发全身三视图v1",
+      "date": "2026-10-09",
+      "status": "draft",
+      "userRequest": "接下来是温月欣第1章的形象设定，头发放下来。",
+      "chapter": "第一章",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发三视图_v1.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发三视图_v1.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png",
+        "/root/projects/zhuohua/assets/imgs/温月欣/身体设定/草稿/温月欣_全身设定_灰袍赤脚三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "温月欣头部v3定稿：唯一人物身份参考，保持脸型、五官、素颜淡唇、成熟平静神情、冷白肤色和普通低光泽发质；用户本轮要求改为散发。",
+        "温月欣灰袍全身v1草稿：身体比例、站姿、三视图布局与绘画风格；本轮替换衣装，不将该身体草稿记为定稿。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textBasis": {
+        "path": "灼华_第一章样章_v3.0.md",
+        "line": 11,
+        "quote": "月白衣裙外罩着青灰短氅，袖口沾着没掸净的药末",
+        "limits": "原文未明确头发式样、鞋履及服装裁剪细节；本轮视觉补足不回写正式设定。"
+      },
+      "visualChoices": [
+        "依用户要求完全散发，发长至腰附近，保留原额前分缝与鬓发，普通低光泽黑发，无低髻、发带或半扎。",
+        "月白交领长袖上衣与踝上长裙，同色布腰带；青灰短氅覆盖肩背、止于腰胯，胸前细布带系结，呈低对比布纹；具体裁剪和闭合细节是视觉选择。",
+        "袖口局部少量浅色药末，其他衣面和皮肤保持干净。",
+        "赤脚沿用现有身体图的视觉方向；不佩桃夭铃，不额外挂钱袋、药瓶、腰牌或新增宗纹。"
+      ],
+      "generationSteps": [
+        {
+          "type": "identity-preserve",
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-6e16c93f-710a-4e22-ad24-2126ed6872b3.png",
+          "prompt": "Use case: identity-preserve.\nAsset type: 温月欣第一章形象设定，散发全身三视图 v1.\nPrimary request: Create the FIRST-CHAPTER appearance of the SAME adult woman 温月欣, with her HAIR FULLY DOWN, wearing 月白衣裙 beneath a 青灰短氅. This is one full-body character turnaround sheet, not separate clothing objects.\n\nReference roles, strict:\nImage 1, the approved 温月欣 head v3, is the sole reference for her face, mature gentle expression, eyes, lips, unmade-up appearance, cool fair skin and ordinary low-gloss black hair quality. Preserve her identity precisely.\nImage 2, the current 温月欣 gray-robe full-body v1, supplies the exact natural adult body proportions, head/body scale, shoulder/waist/hip balance, height, hands and bare feet, standing pose, three-view arrangement and illustration finish. REPLACE its gray robe with the chapter-one outfit and fully release its bun. Do not redesign or exaggerate her body.\n\nIdentity:\nThe same adult 温月欣 in all three views. Retain the slightly fuller face, modestly smaller almond eyes, slightly fuller natural lips and calmly mature, composed expression of reference 1. No makeup, lipstick, blush, glitter, strong eyeliner or seductive smile. Natural muted lip color. Skin should match reference 1: clean fair slightly cool skin, no blue-purple blotches or warm tan shift. Preserve the head size and natural proportions of reference 2.\n\nLoose hairstyle:\nCompletely undo the low bun. Long BLACK HAIR hangs naturally down, with the same front parting and face-framing shape as reference 1. No bun, braid, half-up style, tie, ribbon, hairpin, comb, crown or head jewelry. Hair falls to around the waist as a visual interpretation of the released long hair, not an extreme trailing length. Ordinary cared-for hair with restrained diffuse highlights, subtle uneven natural strands and a few fine flyaways; not the exceptionally silky glossy black hair of 温乐瑶. No broad satin-like highlight bands or mirror shine, but not dirty, tangled or ragged.\nFront: most hair falls behind shoulders with a few slender face-framing strands; do not cover the face or all the chest clothing.\nLeft profile: fully loose hair and corresponding length clearly visible, natural gravity.\nBack: long loose hair down the center of the back, the shoulder cape and its lower edge still readable around the sides; hair must not turn back into a bun or be tied.\n\nFirst-chapter clothing:\nThe text specifies “月白衣裙外罩着青灰短氅，袖口沾着没掸净的药末”.\nInner outfit is modest moon-white clothing and a long skirt: a plain softly draped crossover-collar long-sleeved upper garment, a simple same-color cloth waist tie, and an ankle-length flowing skirt. Both upper and skirt are moon-white: predominantly white with a very slight cool blue-gray undertone. Opaque matte natural cloth, comfortable practical fit, gentle folds, no revealing neckline, high slit, embroidery, modern pleats, lace or gold trim.\nOver it is ONE BLUE-GRAY SHORT SHOULDER CAPE (青灰短氅): quiet muted slate-blue gray, clearly a separate outer layer over the moon-white clothing. Sleeveless, drapes around shoulders and upper arms, short hem reaching roughly the waist/upper hip, not a floor-length cloak, jacket, fitted blazer or long robe. Simple open front with two understated narrow cloth ties lightly fastened near upper chest; no elaborate brooch, fur trim, hood, stiff shoulder armor or ornate pattern. The front opening lets the moon-white crossover collar and waist/skirt read clearly. Back and side consistently show this same short cape shape and color.\nSleeve cuffs may show only a SMALL restrained trace of pale muted herbal powder, a local first-chapter detail. Do not put stains or colored specks on her face, skin, hair, main skirt or background.\nPreserve the established BAREFOOT visual reference: no shoes, socks, foot bindings or ankle jewelry. Both feet fully visible under the skirt hem and clean. No 桃夭铃, bells, red ankle cord, chains, pendant or new jewelry.\nMoney pouch and medicine vial are carried internally rather than displayed: do not hang them from her waist or add floating prop insets. No invented sect emblem, waist token graphic, sword or staff.\n\nPose and composition:\nOne landscape approximately 4:3 clean white sheet, matching reference 2's three full-height figures arranged FRONT, LEFT PROFILE, BACK. The middle person faces left and shows her anatomical left side. Same person, same height, shoulder level, waist and feet baseline; natural neutral small-A stance, arms slightly away from body, hands relaxed, feet gently spaced. Whole head, loose hair ends, cape, sleeves, skirt and every foot stay within the frame. No extra head inset, close-up panel, scenery or other characters.\nRefined high-resolution semi-realistic Chinese fantasy illustration, soft neutral daylight, clean fabric details and natural anatomy, no noise or dirty color. Do not photographically change the established drawing style.\n\nExact text:\nTop: “温月欣 · 第一章形象设定 v1”\nSubtitle: “月白衣裙 · 青灰短氅 · 散发”\nLabels left to right: “正面” “左侧面” “背面”.\nNo other text, ruler, logo or watermark."
+        },
+        {
+          "type": "text-localization",
+          "referenceImages": [
+            "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-6e16c93f-710a-4e22-ad24-2126ed6872b3.png"
+          ],
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a7a19a6c-b80b-4a9a-9f1e-a17b76ac05d7.png",
+          "prompt": "Use case: text-localization\n对输入的温月欣第一章散发三视图进行极小范围的文字校正。只重写顶部第二行副标题，内容必须逐字为“月白衣裙 · 青灰短氅 · 散发”。使用清晰、标准的简体宋体，正常间距，不用草书。“氅”是短氅的氅，U+6C05，上半部是“敞”，下半部是“毛”，不能写成鶩、鹜或其他形近字。注意保持整行居中，不要碰到人物头顶。\n绝对保持三个人物的每一处视觉内容不变：同一个人的脸、五官、冷白肤色、素颜淡唇、散发发型与每簇发丝、低光泽发质、身体比例、姿势、手和赤脚、月白衣裙、青灰短氅及原有暗纹和布褶、袖口药末、光线背景和清晰度、画幅布局。主标题“温月欣 · 第一章形象设定 v1”和下方“正面”“左侧面”“背面”保持原样。仅修正副标题文字，不重新设计、不改变服饰发型，不增加物品。",
+          "result": "主体保持一致；副标题的复杂汉字仍有笔画粘连，未选为交付图。"
+        },
+        {
+          "type": "precise-object-edit",
+          "referenceImages": [
+            "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-a7a19a6c-b80b-4a9a-9f1e-a17b76ac05d7.png"
+          ],
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-063b7c8d-99f5-4ee1-893b-6c8682542457.png",
+          "prompt": "Use case: precise-object-edit\nOnly remove the small second line of text below the main title from this image, replacing that subtitle line with clean white background. Leave the main large Chinese title at the very top exactly unchanged. Leave the three labels at the bottom exactly unchanged. Preserve ALL three women pixel-for-pixel in their positions: faces, bodies, long loose black hair, clothing, short cape, bare feet, the whole illustration and all margins and colors. Do not move anything upwards, do not change the layout or canvas dimensions, and do not add any new text. The only edit is erasing the entire small subtitle text line in the narrow white space below the main title and above the character heads.",
+          "result": "去除复杂字笔画不清的副标题，保留主标题、三视图标签及人物。"
+        }
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "3fb4d2f425ed2ef43a7ad9bac7233cfd4e59928dc044ac3b84899aac9fc56175",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-063b7c8d-99f5-4ee1-893b-6c8682542457.png",
+      "qa": "已目视检查人物身份、素颜冷白肤色、自然身体比例、普通低光泽散发、月白衣裙与青灰短氅、袖口少量药末，以及正面/左侧面/背面、赤脚无铃。独立复核认可主体，指出初图副标题的“氅”不清；校字后仍有粘连，最终用内置生图去掉副标题。交付图已确认副标题移除，主标题和视图标签保留，人物与服装未出现明显变化。文件逐字节复制，无程序改图。该图为待用户评价草稿。"
+    }
+  ],
+  "currentDrafts": [
+    "chapter1_loose_hair_v1"
+  ],
+  "notes": "本清单仅管理章节形象与服饰图片；头部v3保持定稿，原两张身体图及七件单品保持原状态，正文及正式文字设定未修改。"
+}

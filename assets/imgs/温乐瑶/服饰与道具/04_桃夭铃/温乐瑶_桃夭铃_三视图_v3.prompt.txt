@@ -1,0 +1,22 @@
+Use case: precise-object-edit
+Asset type: 温乐瑶的桃夭铃单件三视图 v3，项目用道具设定图。
+Input image 1: edit target, current v2 spherical bell three-view sheet. Preserve its layout, scale, round shape, near-white blush-pink color, fine red cord with two tight knots, small integral suspension eyelet and elegant semi-realistic rendering.
+
+Primary edit: The user explicitly wants a SPHERICAL OPENWORK BELL with decorative pierced openings and only a tiny hint of spiritual light inside. Replace the v2 plain closed sphere with a finely crafted, genuinely pierced spherical shell. The original first chapter says: “淡粉近白的小铃，不过指节大小，内壁隐约透出一线护神纹的灵光”; when energy is sealed, “咒纹微亮，转眼隐入铃腹”. Therefore faint luminous lines belong to the INNER wall; external decorative cutouts and inner protective micro-engravings are two different things.
+
+Specific form:
+- Keep a single small round hollow bell the size of a finger knuckle in fiction, enlarged for inspection. Same sphere silhouette and small top eyelet as v2, not a cone, cup, lantern, flower bud, or dangling bead cluster.
+- Add graceful TRUE THROUGH-CUT FLORAL OPENWORK across the mid and upper hemispheres: a restrained repeated pattern of small five-petal blossom windows with a few slender curled-leaf apertures. The petals are negative-space holes cut through the shell, NOT printed or raised motifs on a solid ball. Show visible beveled inner edges and subtly darker recesses so the viewer immediately sees actual openings and shell thickness. The floral theme is a visual draft choice, not a sect emblem. No symbols from the new sect-emblem designs.
+- Preserve enough continuous near-white pale pink shell between windows to feel like a real little bell; roughly one-quarter open area, not an entirely empty wire cage, not ornate bridal jewelry. Refined, rounded bridges without dangerous needle points. Openwork wraps around the full sphere consistently: front, left side, and back show the same repeating construction in corresponding orientations.
+- Retain a modest lower sound slit with tiny round endpoints, integrated below the ornamented band, and the original small suspension ear. No exposed external clapper. Do not enlarge the side holes into a cutaway diagram. The internal moving pellet, if implied, stays largely hidden.
+
+Subtle energy:
+- Through ONLY a few perforations the far interior wall has one or two VERY fine protective engraved curves, with dim nearly white, barely warm-pink light. MOST of the interior stays softly shadowed. The glow traces the recessed INNER wall and is partly occluded by the pierced shell, not a floating jewel or a central luminous ball.
+- The gentle light is a detail discovered when looking closely, a restrained hairline glimmer. No fully illuminated cavity, lamp, bright core, aura, rays, smoke, floating sparks or blooming light. No saturated cyan, purple, orange or gold light. The outside shell does not become translucent or self-luminous. No magical energy leaking as vapor.
+- Three views show the same resting-state intensity, not three activation stages. This is an intact daily-wear talisman, not its protective power being triggered.
+
+Invariants: same clean white background, three equal columns in order 正面 / 左侧面 / 背面, equal sphere scale and baseline, subtle grounding shadows. Each view retains its own fine red cord loop with EXACTLY TWO tight knots, no tassels, jewels, chains, or extra knots. V2 cord arrangement can stay naturally spread for inspection; spherical metal-like shell surface has soft highlights but do not specify actual metal, jade or porcelain as fact. Side-view top ear must turn as in v2. Do not add people, feet, hands, clothing, measurement rulers or extra views.
+
+Typography: replace top title with exactly “温乐瑶 · 镂空球铃”. Second line exactly “单件三视图 v3”. Keep bottom labels exactly “正面” “左侧面” “背面”. Clean legible Chinese typography, only these labels. Do not introduce the misspelled title 桃天铃. No watermark.
+
+Quality: crisp clean high-resolution rendering, intricate but readable small pierced floral windows, gentle near-white pink shell and saturated fine red cord. This must clearly look physically OPENWORK while the interior magical light remains very faint.

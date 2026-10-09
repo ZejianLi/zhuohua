@@ -1,0 +1,19 @@
+Use case: identity-preserve
+Asset type: 温乐瑶第一章形象，厚红衣裙＋高马尾，完整全身三视图 v5。
+
+The user explicitly wants BOTH the thick red outfit AND the high ponytail ON THE SAME CHARACTER in one sheet.
+
+Image1 is the editing target: 温乐瑶厚夹袄与膝上厚裙v4. Keep its full red padded jacket, thick red skirt length, brown boots, identity, face, skin, body proportions, hands, stance, figure scale and three-view layout.
+Image2 is HAIRSTYLE REFERENCE ONLY: use its high ponytail, small moon-white ribbon and clean hair shape. Do not transfer its bust wrap, shorts, bare feet, ankle cord or bell. The output remains fully dressed exactly as image1.
+
+Replace ONLY the hairstyle in all three figures of image1:
+Remove the low bun and its side peach-blossom hair comb. Sweep the same plentiful dark hair into ONE high ponytail tied at the upper back of the head near the crown, like image2. The raised tie point must be clearly visible in the left profile and back view, not a low ponytail or half-up hair. Use the same small plain moon-white cloth ribbon at the high tie point as image2; no extra ornaments, no bun, no duplicate ponytail.
+The single ponytail flows down the back to around the waist, softly tapered at the ends, black and smooth with coherent soft shine and fine organized strands. Preserve the recognizable front part and delicate face-framing locks from the references, same forehead and facial contours, no enlarging the head or eyes. Keep hair naturally behind her shoulders, allowing the jacket front to remain visible. Same hairstyle and ponytail length across front, left profile and back.
+
+Lock clothing to image1:
+Thick crimson/red right-overlap narrow-sleeved padded jacket, rounded thick cuffs and separate jacket hem, original waist-side cloth fastening; thick pomegranate-red wrap-panel skirt with broad weighty folds and layered rounded hem sitting JUST above the kneecaps. The skirt must keep the latest v4 length, not revert to the older shorter hem. Preserve jacket and skirt padding volume, all red colors, original exposed knees/calves and dark-brown red-edged short boots.
+Do not add a cloak, ankle bell/cord, wrist accessories or bags. Do not change the jacket into a sleeveless top or expose the abdomen. Do not change body shape, stance, knee position, skin tone, face or makeup.
+
+Same clean refined semi-realistic Chinese fantasy character sheet, pure white background and soft neutral floor shadows. Precise hair detail, continuous clean skin shading, thick fabric volume, no colored noise, random stains, blurred details or new patterns.
+Exactly three complete full-body figures at equal scale: FRONT left, anatomical LEFT profile facing screen left middle, BACK right. Full ponytail and both boots inside the margins. Landscape4:3; maintain image1 framing.
+Text exact: 主标题“温乐瑶 · 第一章形象设定 v5”；副标题“厚红衣裙 · 高马尾”；底部“正面”“左侧面”“背面”。No extra labels, objects, thumbnails or closeup panels.

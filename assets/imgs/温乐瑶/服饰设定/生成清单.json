@@ -1,7 +1,7 @@
 {
   "character": "温乐瑶",
   "currentDrafts": [
-    "chapter1_thick_jacket_knee_length_skirt_v4",
+    "chapter1_thick_red_high_ponytail_v5",
     "chapter1_cloak_no_bell_v3",
     "chapter1_cloak_with_bell_v3"
   ],
@@ -485,7 +485,44 @@
       ],
       "qa": "已目视核对上衣领袖缘及独立下摆更厚，裙褶更宽厚、下摆层次清楚；初稿后再局部延长裙片，三个角度下摆更贴近膝上，未覆盖膝盖。原人脸、体型、肤色、低髻玉梳、短靴与三视图保持，无披风无铃。主标题v4及视图标签正确，仍待用户评价。",
       "referenceLimits": "下摆定位是视觉目标，非量体裁衣尺寸；局部修订未按像素强制编辑。仅生成现有衣装的视觉变体，未改小说文字；旧01夹袄、02短裙单件及两张披风人物图尚未按新衣裙重绘。"
+    },
+    {
+      "id": "chapter1_thick_red_high_ponytail_v5",
+      "name": "温乐瑶第一章·厚红衣裙高马尾",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "userRequest": "不是，请出一个温乐瑶有加厚红衣裙并且高马尾的版本",
+      "basedOn": "chapter1_thick_jacket_knee_length_skirt_v4",
+      "dest": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_厚红衣裙高马尾三视图_v5.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_厚红衣裙高马尾三视图_v5.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d3b00c47-c903-4fcb-abb4-462d67650d42.png",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章形象_厚夹袄膝上厚裙三视图_v4.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/草稿/温乐瑶_月白束胸短裤_高马尾三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "唯一全身编辑底图：厚衣裙v4，保持人物身份、肤色、身体比例、夹袄厚度、膝上厚裙长度、短靴、姿态和三视图。",
+        "仅作高马尾发型参考：上后脑高位扎点、月白小布带及单束长发；不带入束胸短裤、赤足或脚铃。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "width": 1448,
+      "height": 1086,
+      "sha256": "c1195544c7a9942c6486b474c7df57db635400c29b7ec1d6d2e4a752a4519b35",
+      "prompt": "Use case: identity-preserve\nAsset type: 温乐瑶第一章形象，厚红衣裙＋高马尾，完整全身三视图 v5。\n\nThe user explicitly wants BOTH the thick red outfit AND the high ponytail ON THE SAME CHARACTER in one sheet.\n\nImage1 is the editing target: 温乐瑶厚夹袄与膝上厚裙v4. Keep its full red padded jacket, thick red skirt length, brown boots, identity, face, skin, body proportions, hands, stance, figure scale and three-view layout.\nImage2 is HAIRSTYLE REFERENCE ONLY: use its high ponytail, small moon-white ribbon and clean hair shape. Do not transfer its bust wrap, shorts, bare feet, ankle cord or bell. The output remains fully dressed exactly as image1.\n\nReplace ONLY the hairstyle in all three figures of image1:\nRemove the low bun and its side peach-blossom hair comb. Sweep the same plentiful dark hair into ONE high ponytail tied at the upper back of the head near the crown, like image2. The raised tie point must be clearly visible in the left profile and back view, not a low ponytail or half-up hair. Use the same small plain moon-white cloth ribbon at the high tie point as image2; no extra ornaments, no bun, no duplicate ponytail.\nThe single ponytail flows down the back to around the waist, softly tapered at the ends, black and smooth with coherent soft shine and fine organized strands. Preserve the recognizable front part and delicate face-framing locks from the references, same forehead and facial contours, no enlarging the head or eyes. Keep hair naturally behind her shoulders, allowing the jacket front to remain visible. Same hairstyle and ponytail length across front, left profile and back.\n\nLock clothing to image1:\nThick crimson/red right-overlap narrow-sleeved padded jacket, rounded thick cuffs and separate jacket hem, original waist-side cloth fastening; thick pomegranate-red wrap-panel skirt with broad weighty folds and layered rounded hem sitting JUST above the kneecaps. The skirt must keep the latest v4 length, not revert to the older shorter hem. Preserve jacket and skirt padding volume, all red colors, original exposed knees/calves and dark-brown red-edged short boots.\nDo not add a cloak, ankle bell/cord, wrist accessories or bags. Do not change the jacket into a sleeveless top or expose the abdomen. Do not change body shape, stance, knee position, skin tone, face or makeup.\n\nSame clean refined semi-realistic Chinese fantasy character sheet, pure white background and soft neutral floor shadows. Precise hair detail, continuous clean skin shading, thick fabric volume, no colored noise, random stains, blurred details or new patterns.\nExactly three complete full-body figures at equal scale: FRONT left, anatomical LEFT profile facing screen left middle, BACK right. Full ponytail and both boots inside the margins. Landscape4:3; maintain image1 framing.\nText exact: 主标题“温乐瑶 · 第一章形象设定 v5”；副标题“厚红衣裙 · 高马尾”；底部“正面”“左侧面”“背面”。No extra labels, objects, thumbnails or closeup panels.",
+      "visualChoices": [
+        "将低髻与侧面白玉发梳替换为月白小布带扎起的单束高马尾，长发垂至后腰附近。",
+        "同图保留绯色厚夹袄、石榴红膝上厚裙与乌褐绯边短靴，无披风无铃。"
+      ],
+      "qa": "已目视核对正面、左侧面、背面都同时显示加厚红衣裙和高马尾；高扎点、月白小布带与单束长马尾对应一致，低髻和原侧面玉梳已去除。保留v4人物、体型、肤色、衣裙厚度和膝上裙长、短靴与站姿，未带入基础服、赤足或脚铃。标题v5与三视图标签正确，仍待用户评价。",
+      "referenceLimits": "仅新增视觉搭配版本，不修改小说正文的发型或衣装事实；原低髻v4、基础服高马尾v1和原四张身体定稿均保留。无新增外部参考，原生输出未程序放大或修图。"
     }
   ],
-  "notes": "第一章v3三种搭配：室内未披斗篷未佩铃、披斗篷未佩铃、披斗篷左踝佩铃。三张均待评价，旧v1/v2保留。第二种为搭配对照，不改正文先佩铃后披斗篷的事件顺序；桃夭铃使用单件v6视觉定稿。 2026-10-09：斗篷单件改为厚绒边v2，当前两张人物披风图仍用旧v1，标记待以后同步；本轮只更新单件图。 2026-10-09：室内当前草稿更新为厚夹袄膝上厚裙v4，低髻玉梳保持；旧室内v3保留。两张披风人物图仍待同步斗篷v2和衣裙v4。"
+  "notes": "第一章v3三种搭配：室内未披斗篷未佩铃、披斗篷未佩铃、披斗篷左踝佩铃。三张均待评价，旧v1/v2保留。第二种为搭配对照，不改正文先佩铃后披斗篷的事件顺序；桃夭铃使用单件v6视觉定稿。 2026-10-09：斗篷单件改为厚绒边v2，当前两张人物披风图仍用旧v1，标记待以后同步；本轮只更新单件图。 2026-10-09：室内当前草稿更新为厚夹袄膝上厚裙v4，低髻玉梳保持；旧室内v3保留。两张披风人物图仍待同步斗篷v2和衣裙v4。 2026-10-09：按用户澄清，当前无披风图改为厚红衣裙与高马尾同图的v5；衣裙/靴子/比例继承v4，发型参考基础服高马尾。旧版本保留。"
 }

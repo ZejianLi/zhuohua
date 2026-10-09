@@ -179,10 +179,61 @@
       "height": 1086,
       "sha256": "ceaded8ff80b82a314ccf6d903a7c7fe6d609d5ddee36f64bfc69c12d1ce9e33",
       "qa": "已目视并独立复核：三视图浅青灰鞋面、月白滚边与浅绣协调，薄平底、自然足长，鞋头比v2秀气，无新增高跟。原人物脸、身体比例、散发、原衣装、衣物污渍和月白袜子均保留。主标题v3与正面/左侧面/背面标签正确，无额外画面面板或道具。新图待用户评价。"
+    },
+    {
+      "id": "chapter1_loose_hair_moonwhite_shoes_v4",
+      "name": "温月欣第一章形象·散发月白翘履三视图v4",
+      "date": "2026-10-09",
+      "status": "draft",
+      "userRequest": "参考一些现在或者古装偶像剧的元素，改一下鞋子，好看一点。",
+      "chapter": "第一章",
+      "basedOn": "chapter1_loose_hair_refined_shoes_v3",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发月白翘履三视图_v4.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发月白翘履三视图_v4.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋三视图_v3.png",
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/参考图/现代汉服绣花鞋_ETMall.jpg"
+      ],
+      "referenceRoles": [
+        "编辑底图v3：同一温月欣的人物身份、自然比例、散发、原衣装、月白袜、已有炼丹工作污渍、正面/左侧面/背面布局。仅修改鞋与标题版本。",
+        "外部现代商品鞋审美参考：主要借图中后方月白鞋的青灰窄边、轻盈布面及双色拼接；不复制粉色花朵、珠饰或商品摄影。复用已存参考图，不新增外部图片。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "visualChoices": [
+        "鞋面主色改为月白，浅青灰侧片与窄滚边；鞋口增加浅V形叠边。",
+        "鞋头由柔和杏仁轮廓向前端轻微上翘，保持自然成人足长与薄平底。",
+        "减少v3较大白色线绣，鞋侧仅极少细小灰蓝暗绣，更多素面留白。",
+        "原脸、冷白肤色、身体、散发、月白袜、衣裙短氅及炼丹污渍沿用，不新增围裙或其他道具。"
+      ],
+      "styleReferences": [
+        {
+          "title": "老北京布鞋低跟民族风软底绣花鞋",
+          "url": "https://www.etmall.com.tw/i/100004298733",
+          "imageUrl": "https://img.alicdn.com/imgextra/i2/1021761345/O1CN01NdH7yI1Lo3SXTZuaX_%21%211021761345.jpg",
+          "localPath": "assets/imgs/温月欣/服饰设定/参考图/现代汉服绣花鞋_ETMall.jpg",
+          "accessed": "2026-10-09",
+          "use": "已下载、目视查看并作为第二张输入图，仅参考现代汉服配鞋审美。外部商品照片单独列为参考，不计入本项目原创人物PNG。",
+          "width": 750,
+          "height": 676,
+          "sha256": "52a75ade10dc9d679843a508012df7295337b80e71a4bba4489fb8788d5429af"
+        }
+      ],
+      "referenceLimits": "采用现代汉服鞋与古装言情审美的视觉改良，未声称复原唐代实物或复制某部电视剧同款。未经确认不回写正式小说设定。",
+      "prompt": "Use case: identity-preserve\nAsset type: 温月欣第一章形象设定 v4，继续美化鞋履的全身三视图。\nInput 1 is the edit target, the full character sheet v3. Input 2 is an aesthetic reference for modern hanfu fabric shoes, especially the off-white shoe with slim blue-gray edging in the back of that photo. Only borrow graceful cloth construction and refined color-blocking. Do not copy pink flowers, beads, modern photography or the exact commercial design.\n\nMake a clearly visible refinement of the SHOES ONLY, while preserving the character and all other established details:\nDesign a pair of elegant moon-white fabric 小翘头履, with restrained pale blue-gray inset panels and fine edging. The main body is MOON WHITE, not the v3 solid blue-gray. Soft fine-woven cloth with a subdued satin sheen, not shiny plastic, not rough hemp.\nThe silhouette is graceful and softly elongated without changing the actual foot length. The toe tapers gently from a natural-width forefoot into a soft almond shape. At the very tip, add a small but distinctly readable UPWARD CURVE, especially in the middle left-profile view; it is a subtle Chinese costume shoe tip, not a long curled elf toe, not a dagger point, and not a flat round ballet pump. Full-size natural adult feet, no foot binding or miniature feet.\nAcross the vamp, use a very shallow, elegant V-shaped overlapping fabric seam: moon-white center over a narrow pale blue-gray side panel. This small layered cloth construction gives an old-costume feel. The opening rises slightly at the center front and curves down smoothly at each side, edging in thin blue-gray piping. Keep it visually light, low-cut but fully enclosing toes and heels.\nRemove the large contrasting white swirling embroidery across the v3 toe. Most of the new moon-white shoe surface remains plain. Add at most one tiny tonal gray-blue leaf sprig close to the outer side seam, rendered as delicate low-contrast stitching, barely visible at fullbody scale. No broad decorative band, no large flower, no repeated dense pattern.\nA very thin muted stone-gray cloth sole runs evenly beneath the foot, visually tucked under the upper. Flat comfortable support, no high heel, wedge, hidden lift, platform, or thick sneaker rim. Both shoes match: front views show the refined moon-white almond toes and subtle blue-gray paneling; left profile shows the small upward toe curve and slim sole; back shows a clean moon-white heel with a narrow gray-blue seam. No beads, dangling ornaments, big bows, clasps, straps or long laces.\n\nPreserve the original soft moon-white cloth socks, their coverage and color. Shoes should be clearly separate from socks via their gray-blue edging and shaped uppers. Natural sole contact and original stance. Keep ankle position and body height unchanged.\n\nSTRICT INVARIANTS: Same adult 温月欣, exactly the v3 face and mature calm expression, no new makeup, same cool fair skin, natural head/body proportions, same body and hands. Same ordinary low-gloss loose black hair and its length. Keep the moon-white outfit, gray-blue short cape, waist tie, folds, skirt length, and ALL existing herbal/charcoal/tea-brown alchemy stains in their established positions. Do not clean the clothes or make them more dirty. No apron or new character props. Preserve the original clean white background and skin.\n\nSame landscape approximately 4:3, three complete full-body views FRONT / LEFT PROFILE / BACK, same scale, position, hand posture and baseline as image 1. No extra close-up panels or shoe insets. Maintain image 1's refined colored semi-realistic Chinese fantasy painting and crisp detail.\nText (verbatim): change only the top title to “温月欣 · 第一章形象设定 v4”; keep bottom labels “正面”“左侧面”“背面”. No subtitle or other text.\nThe resulting shoes should feel delicate and cinematic, drawing on modern hanfu styling while remaining understated daily footwear. This is a costume-design refinement, not an archaeological replica.",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-51a8fbd9-7764-469a-a617-eef7f6cb0164.png",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "c75620140aab4f6ba472cd69bf8926c64b61462471cbe5773f1ce8e5a529335c",
+      "qa": "已目视并独立复核：月白鞋面、青灰窄拼边、浅V叠边鞋口与小翘头相较v3有明确变化，三视图协调；侧面鞋头上翘可见，足长自然、薄平底，装饰缩为细小浅绣。原脸、自然身体比例、散发、月白袜、衣裙短氅及衣服污渍保留。标题v4与三个视图标签正确，未见需继续修正的核心问题。本图仍为待用户评价草稿。"
     }
   ],
   "currentDrafts": [
-    "chapter1_loose_hair_refined_shoes_v3"
+    "chapter1_loose_hair_moonwhite_shoes_v4"
   ],
-  "notes": "本清单仅管理章节形象与服饰图片。第一章当前草稿为散发绣鞋v3，按用户要求借现代汉服配鞋审美美化鞋履，沿用v2月白袜与炼丹污渍；v1及v2保留供对照。围裙未新增。头部v3保持定稿，原两张身体图及七件单品保持原状态；正文及正式文字设定未修改。"
+  "notes": "本清单仅管理章节形象与服饰图片。第一章当前草稿为散发月白翘履v4，依用户要求继续改良鞋型与配色，沿用人物、散发、月白袜及炼丹污渍；v1—v3保留供对照，复用现有现代鞋履参考图。围裙未新增。头部v3保持定稿，原两张身体图及七件单品保持原状态；正文及正式文字设定未修改。"
 }

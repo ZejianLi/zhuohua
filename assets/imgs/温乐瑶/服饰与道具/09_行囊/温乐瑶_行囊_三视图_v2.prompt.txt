@@ -1,0 +1,23 @@
+Use case: precise-object-edit.
+Asset type: 温乐瑶的行囊单件三视图 v2.
+Primary request: Change ONLY the fabric color of the supplied gray-brown cloth travel bundle to elegant 月白色 (moon-white), consistently across all three views. Preserve the bag's existing shape, size, construction and layout.
+
+Input role: The supplied v1 image is the exact editing target. This is the large cloth travel bundle with TWO wide cloth shoulder straps, NOT a drawstring pouch, money bag or document sleeve.
+
+Color:
+Recolor every fabric part of the bundle to clean luminous moon-white: a very pale, low-saturation cool white with the slightest soft blue-gray undertone. It should read predominantly WHITE, not beige, yellow, taupe, gray-brown or strongly blue. Keep folds readable through delicate pale cool-gray shadows and softly luminous white highlights. Shadowed fabric remains in the same moon-white family, without muddy brown patches or dirty mottling.
+Apply the same fabric color to the body, overlapping diagonal cloth panels, upper cloth knot and hanging ends, both shoulder straps, lower tied attachments, seams and folded edges. Preserve a subtle believable matte woven cloth texture and fine natural folds. Do not turn it into glossy satin, plastic, leather or a glowing magical object.
+Keep the white background neutral white, the black typography black, and the soft contact shadows natural. Do not recolor the entire sheet with a blue filter.
+
+Strict invariants:
+Same rounded rectangular soft cloth bundle, diagonal wrapping panels across the front, upper fabric knot and ends, two wide cloth shoulder straps on the back and their bottom knots, side thickness and strap curve. All original structural details and relative proportions must stay recognizable.
+Same three aligned orthographic views, left to right FRONT / LEFT SIDE / BACK, same positions, scale and baseline. No new embroidery, emblem, flowers, pockets, zipper, buckles, jewelry, tassels, extra straps, person or background objects.
+
+Text:
+Keep exact title “温乐瑶 · 行囊”.
+Change subtitle from “单件三视图 v1” to “单件三视图 v2”.
+Keep view labels “正面” “左侧面” “背面”.
+No additional text, ruler or watermark.
+
+Finish:
+Clean white-background landscape 3:2 semi-realistic prop sheet, crisp high resolution. The requested change is a clearly visible moon-white color revision of the existing travel bundle, with its original construction preserved.

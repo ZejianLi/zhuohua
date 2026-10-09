@@ -1,0 +1,49 @@
+{
+  "id": "04",
+  "sequence": "04",
+  "name": "灰色宽松短裤",
+  "character": "温月欣",
+  "version": "v1",
+  "status": "draft",
+  "date": "2026-10-09",
+  "path": "assets/imgs/温月欣/服饰与道具/04_灰色宽松短裤/温月欣_灰色宽松短裤_三视图_v1.png",
+  "promptPath": "assets/imgs/温月欣/服饰与道具/04_灰色宽松短裤/温月欣_灰色宽松短裤_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a18c9dee-18e9-4f41-84fc-0305f329c459.png",
+  "referenceImages": [
+    "assets/imgs/温月欣/身体设定/草稿/温月欣_全身设定_灰色束胸短裤三视图_v1.png"
+  ],
+  "referenceRoles": [
+    "当前全身草稿中的灰色短裤：只参考颜色、布料、宽松程度和裤腰布带，不复制人物。"
+  ],
+  "generationMode": "built-in imagegen",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "59a198a8df563f1310575123c360b99ba832abcf270a701465ea80674e113277",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [],
+  "userSpecified": [
+    "从温月欣现有灰色束胸短裤版本拆出灰色宽松短裤，单件独立三视图。"
+  ],
+  "visualChoices": [
+    "保留素中灰软布、松身两裤管、前中细布带及褶皱腰头，裤长按全身草稿的大腿中上段比例。",
+    "衣物参考来自待评价全身草稿，不是第一章文字规定；不赋予实际制造尺寸。"
+  ],
+  "qa": {
+    "status": "passed",
+    "checks": [
+      "三视图完整，灰色松身短裤、褶腰头、前中布带结与参考对应。",
+      "背面无误加前系带，无人腿、人台、皮肤、牛仔结构或其他物件。"
+    ],
+    "limitations": [
+      "没有物理比例尺，不能用此图推定实际尺寸；作为待评价服装视觉草稿。"
+    ],
+    "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+  },
+  "usage": "现有基础服版本的中灰宽松短裤，单件展示。"
+}

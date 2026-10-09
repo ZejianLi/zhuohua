@@ -1,0 +1,61 @@
+{
+  "id": "06",
+  "sequence": "06",
+  "name": "钱袋",
+  "character": "温月欣",
+  "status": "draft",
+  "date": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "version": "v1",
+  "chapter": "第一章",
+  "path": "assets/imgs/温月欣/服饰与道具/06_钱袋/温月欣_钱袋_三视图_v1.png",
+  "promptPath": "assets/imgs/温月欣/服饰与道具/06_钱袋/温月欣_钱袋_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-fb200d2e-bf1f-4607-88f4-bb73e919f353.png",
+  "references": [],
+  "referenceImages": [],
+  "referenceRoles": [],
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "40b909641dcb34c9c0176db34785c2c30a189a63aabcf28766ae940d4a7175b7",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [
+    "温月欣从袖中取出沉甸甸的钱袋。",
+    "温乐瑶只收部分钱物，温月欣收回钱袋。"
+  ],
+  "textReferences": [
+    {
+      "path": "灼华_第一章样章_v3.0.md",
+      "lines": [
+        37,
+        39,
+        41
+      ]
+    }
+  ],
+  "visualChoices": [
+    "原文未规定钱袋颜色、材质、形制，本图的低饱和灰青细棉麻、抽绳口、短绳尾及圆润袋腹均为待评价外观草稿。",
+    "素布与同色绳，未增加花绣、文字或宗纹；闭合袋体不展示钱物。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "core": "正面、左侧面、背面完整；灰青素布袋与同色抽绳一致，侧视图更薄。",
+    "text": "温月欣 · 钱袋、单件三视图 v1、正面/左侧面/背面均正确。",
+    "excluded": "无人手、钱币、银锭、灵石、现代拉链或金属扣。",
+    "limitation": "独立物品图没有实体尺寸参照，不确证可纳袖的具体尺寸；布色材质形制待用户评价。",
+    "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+  },
+  "generationMode": "built-in image_gen",
+  "generationSteps": [
+    {
+      "purpose": "钱袋独立物品三视图",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-fb200d2e-bf1f-4607-88f4-bb73e919f353.png"
+    }
+  ],
+  "usage": "第一章温月欣从袖中取出并收回的钱袋；不与妹妹贴身小袋混同。"
+}

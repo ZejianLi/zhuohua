@@ -1,0 +1,49 @@
+{
+  "id": "03",
+  "sequence": "03",
+  "name": "灰色布束胸",
+  "character": "温月欣",
+  "version": "v1",
+  "status": "draft",
+  "date": "2026-10-09",
+  "path": "assets/imgs/温月欣/服饰与道具/03_灰色布束胸/温月欣_灰色布束胸_三视图_v1.png",
+  "promptPath": "assets/imgs/温月欣/服饰与道具/03_灰色布束胸/温月欣_灰色布束胸_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-b56e4d20-5189-401d-8e0d-f02502c09d16.png",
+  "referenceImages": [
+    "assets/imgs/温月欣/身体设定/草稿/温月欣_全身设定_灰色束胸短裤三视图_v1.png"
+  ],
+  "referenceRoles": [
+    "当前全身草稿中的灰色布束胸：只参考颜色、布料与服装形制，不复制人物。"
+  ],
+  "generationMode": "built-in imagegen",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "9e0f010f08a232ebf5423e9a3dd6c35db4e349cf7e2eb6aa19e5add0c86f21f1",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [],
+  "userSpecified": [
+    "从温月欣现有灰色束胸短裤版本拆出灰色布束胸，单件独立三视图。"
+  ],
+  "visualChoices": [
+    "保留全身草稿的素中灰哑光布、连续宽幅围裹结构与自然横褶；侧面缝合线仅用于呈现结构。",
+    "衣物参考来自待评价全身草稿，不是第一章文字规定。"
+  ],
+  "qa": {
+    "status": "passed",
+    "checks": [
+      "正面、左侧面、背面齐全，连续灰布围裹结构与参考一致。",
+      "无人物、人台、人体、肩带、罩杯、蕾丝或新装饰。"
+    ],
+    "limitations": [
+      "设定图采用有轻微透视的物品展示，不作为带尺寸的裁剪或制造图。"
+    ],
+    "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+  },
+  "usage": "现有基础服版本的中灰布束胸，单件展示。"
+}

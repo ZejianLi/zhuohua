@@ -1,0 +1,19 @@
+Use case: stylized-concept.
+Asset type: 温月欣灰色布腰带单件三视图 v1.
+White-background landscape 3:2 standalone clothing/prop concept sheet for 温月欣, clean refined semi-realistic illustration. Three equal-scale aligned orthographic views, FRONT / LEFT SIDE / BACK, not three arbitrary three-quarter views. One object only in each view; no person, skin, hands, mannequin, hanger, hair, feet or neighboring clothes. A coherent hollow clothing shape may be supported invisibly for clarity. Subtle soft shadows, restrained matte cloth, no flashy sheen, no extra symbols, embroidery, charms, buckles or modern fittings. Exact Chinese sheet title and view labels; subtitle “单件三视图 v1”, labels “正面” “左侧面” “背面”.
+Input role: The supplied 温月欣 gray-robe full-body v1 is the source for ONLY the waist sash. Match its plain gray cloth, narrow flat folded wrap around waist, modest cloth knot and unequal hanging ends. Do not draw the robe or wearer.
+Subject: A single plain mid-gray woven cloth waist sash, already loosely tied into a horizontal oval loop as it would wrap around an adult waist, but entirely empty and isolated. Flat ribbon-like cloth approximately a few finger-widths across, not a rope or rigid leather belt. One modest compact cloth tie on the wearer's LEFT side (viewer-right in front view), with two simple unequal tails dropping naturally. No huge ornamental butterfly loops. Refer to the supplied waist detail: a restrained utilitarian cloth band, matte and flexible, low-saturation middle gray. Gentle folds in the tied area and softened straight-cut ends.
+Present the SAME tied sash in front, true left-side and back views, maintaining the knot and tails at the same physical position. In front view knot is on the viewer-right edge; left-side view shows that side's knot clearly; back view the same knot is near viewer-left edge, not duplicated at the opposite side. The back portion of the loop is a plain smooth flat band. Keep the hollow loop understandable, with empty white space inside and a little fabric thickness visible along its edges. No body, torso or visible support.
+All three objects same scale and aligned at the upper band height, enough room for the long hanging tails. Do not add a fourth unrolled strip or a second belt.
+Exact title: “温月欣 · 灰色布腰带”.
+
+---
+第二步：仅修正多余带尾
+Use case: precise-object-edit.
+Only correct the extra sash tail in the supplied gray cloth waist sash sheet.
+The first/front view and middle/left-side view currently show THREE separately cut hanging tail ends. A single tied cloth sash must have exactly TWO free tails. The right/back view already has TWO tails and must remain unchanged.
+In the FRONT panel, REMOVE the short extra narrow flap immediately beneath the knot, whose cut end is high up around the upper half of the other tails (approximately x=386–435, y=303–493 on this 1536×1024 image). Seamlessly reveal the proper longer cloth tail behind that flap. Keep the two existing longer tails; do not erase the knot or waist loop.
+In the MIDDLE/LEFT-SIDE panel, REMOVE the corresponding shortest extra flap immediately beneath the knot (approximately x=633–683, y=312–514). Keep the two longer tails. Reconstruct a clean believable single cloth knot with just two free ends.
+Do not replace a removed free tail with another small third tail, fringe, loop stump or cut end.
+Keep every other element exactly: the waist loops, their scale and gray fabric, knot locations, two remaining tail colors and drape, correct rightmost back panel with two tails, soft shadows, white background, title “温月欣 · 灰色布腰带”, subtitle “单件三视图 v1”, and all three view labels.
+This is a local structure correction, no new design, no person or other props.

@@ -1,0 +1,9 @@
+Use case: precise-object-edit
+Asset type: Chinese fantasy botanical sect emblem concept sheet, version V5C.
+Input image 1 is the sole edit target: existing C51 bottom-open circular frame v5B.
+Keep the entire design and layout faithful to this input. Modify ONLY the bottom extensions of the two plant stems and the version title, applying the same modification to BOTH the large black emblem and the smaller cinnabar-red emblem below.
+
+Requested change: extend each of the two existing separate stems downward, following their own gentle natural curves, all the way into the circular frame's bottom gap. Currently their roots stop high above that gap; in V5C their two lower tips must reach the lowest circumference level, within the center of the opening, so the two plants visibly grow UP FROM the opening. Extend the existing stems continuously; do not add detached lines. Keep two separate slender roots close together with a clearly visible narrow white slit between them. Taper the roots subtly, preserve a little organic curvature rather than making two stiff straight rods. Leave clear white space between each root and the circular arc endpoints. Do not join the stems to each other or to the ring; do not close the opening, add soil, or form a common base.
+
+Invariants: keep right flower larger and taller, left flower smaller and lower, original modest inward-facing pose, identical partly-opening flowerheads with rounded stamen tips, all existing leaves and right lower spiral flourish, same circular outline size, position, thin stroke and opening width. Do not scale or relocate the flowerheads or stretch the entire plant; edit the lower root segments only. Preserve ample white negative space and crisp flat silhouette, black main mark, red small mark, white background and square sheet layout. The two marks must represent the same revised design.
+Replace the title at the top with exactly: "C51 · 缺口生根 v5C". No other text, watermark or objects.

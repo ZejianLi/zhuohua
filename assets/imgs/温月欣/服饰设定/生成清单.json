@@ -395,12 +395,63 @@
       "bytes": 1746806,
       "sha256": "aedbed9bdfd1e7e79398e2c070c75979c1eb4be2103ebcdf93314e01cbf2448e",
       "qa": "主代理与独立代理已对照三份输入目视检查：腰带颜色及款式三面连续，低髻灰带清楚，右腕灰绳移除且左腕玉镯左右正确；人物面貌、身材、衣装、无袜绣鞋与炼丹痕迹保持。侧面腰结自然遮挡、腰带明暗差异及束发后露出的后背短氅纹样可接受，未见必须返工的实质问题。"
+    },
+    {
+      "id": "chapter1_low_bun_adjust_left_cuff_gentle_smile_v5",
+      "name": "温月欣第一章形象·低髻理袖含笑三视图v5",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "userRequest": "制作轻整左袖口、抬眼温和含笑的三视图：左臂略向前垂，右手轻捏左袖缘，露出左腕白玉镯；头保持端正、目光温和、嘴角有笑意。",
+      "chapter": "第一章",
+      "basedOn": "chapter1_low_bun_dark_grey_teal_sash_v4_no_socks",
+      "variant": "低髻理袖含笑版",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻理袖含笑三视图_v5.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻理袖含笑三视图_v5.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻深灰青腰带无袜三视图_v4.png"
+      ],
+      "referenceRoles": [
+        "唯一编辑底图：温月欣低髻深灰青腰带无袜v4，保留该角色的面容、身体比例、低髻、衣装、左腕白玉镯及右腕无绳；只调整理袖动作与温和闭口微笑。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "visualChoices": [
+        "人物自身左臂略向前下垂，左手放松；右手在腰带下方轻捏左袖缘，不捏皮肤、左手或玉镯，也不卷起袖口。",
+        "正面画面右侧为人物自身左袖与左腕玉镯，右手从画面左侧向左袖布边伸来；侧面近侧左腕露玉镯，远侧右手按深度接触袖缘。",
+        "背面双手仍位于身前，允许自然遮挡，不为显示动作把手移到背后。",
+        "头部保持端正，抬眼温和注视、嘴角闭口轻笑；保留原脸型、眼唇大小、素颜和肤色，不增腮红或浓妆。",
+        "沿用灰带低髻、深灰青腰带及双垂带、月白衣裙、青灰短氅、局部炼丹痕迹、无袜浅青灰绣鞋、左腕一只白玉镯与右腕无头绳。"
+      ],
+      "referenceLimits": "本轮仅生成视觉动作与表情变体，无新增外部参考；不更改正式小说设定、状态卡或正文。v5待评价，既有v4待评价、第一章v3无袜腕饰版及头部v3定稿记录均保留。原生PNG直接归档，未程序修图或插值放大。",
+      "prompt": "Use case: identity-preserve.\nAsset: 温月欣 first-chapter full-body three-view action sheet v5.\nEdit the provided v4 image of this SAME adult woman. Preserve her recognizable face and skin tone, age, body proportions, natural waist, clothing, hair and illustration style. Change ONLY the arm action and a gentle warm facial expression.\n\nPOSE AND EXPRESSION REQUEST:\nShe is lightly straightening her own LEFT sleeve cuff, then looking up at someone in front of her.\nHer own LEFT upper arm stays relaxed beside her body; LEFT forearm hangs slightly forward and down, left hand relaxed with fingers naturally pointing down. Her RIGHT elbow bends gently and the RIGHT hand reaches across LOW in front of her torso, to her LEFT side, where the RIGHT thumb and index finger delicately pinch a small edge of the LEFT sleeve cuff. Clearly pinch CLOTH, not the left hand, skin or jade bangle. This subtle action should lightly reveal the single white jade bangle worn on the LEFT wrist. Keep the hands low near the left upper thigh/hip, below the waist sash, rather than crossed high on the chest. The deep teal waistband and its side knot remain readable; no large bunch of cloth and no rolled-up sleeve.\nHead upright and centered, no head tilt or lowered chin. She has just raised her eyes: a level gentle attentive gaze toward the person in front of her. A small visible closed-mouth smile with softly lifted corners; relaxed brows, warm eyes. Retain her original facial features, do not make the eyes larger or add blush, heavy makeup, a broad grin or coy expression.\nKeep her original relaxed upright lower-body stance, with both feet resting naturally on the ground; no exaggerated hip sway.\n\nTHREE CONSISTENT VIEWS:\nLeft panel FRONT: her own left sleeve and jade bangle appear on viewer RIGHT; the right hand comes from viewer LEFT across to that sleeve. Left hand hangs down beyond the cuff. Right wrist is bare. Front gaze looks at viewer.\nMiddle LEFT PROFILE facing left: near-side LEFT forearm hangs gently forward; jade bangle is visible beyond its cuff, with far-side RIGHT fingertips reaching to the near left cuff. Preserve depth and natural occlusion; never swap left/right.\nRight panel BACK: arms remain in the SAME action IN FRONT of her torso. Upper arms and elbows show the position naturally, hands may be partially or fully hidden from behind; do NOT move both hands behind the back for visibility and do not put a bangle on her right wrist. Back head faces away, not back toward camera.\n\nPRESERVE V4 DESIGN:\nSame low nape bun secured with plain grey cloth tie, original parted hairline and wisps, restrained black-hair sheen; no loose hair down back, high bun, jade comb or new hair ornaments.\nSame moon-white ankle-length crossover dress, blue-grey short capelet with chest fastening and existing subtle pattern, dark grey-teal waist sash/knot/tails, existing localized alchemy stains in the same general placement and amount, pale blue-grey embroidered flat shoes, naturally bare sockless ankles. Only one white jade bangle, on LEFT wrist; RIGHT wrist remains without hair cord. Keep the capelet's length and shoulder outline and let sleeves move plausibly with the small gesture. No medicine bottle or other added props, no bells, no new accessories.\nMaintain front / left-profile / back ordering, equal complete full-body figures, original landscape 4:3 proportions, white backdrop, soft floor shadows and clean painterly character concept-sheet rendering.\nTitle exactly “温月欣 · 第一章理袖含笑三视图 v5”. Keep labels “正面”, “左侧面”, “背面”.\n",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-607944b9-d94e-4b2f-8d29-890c86050dc1.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1737165,
+      "sha256": "db7e25e0a6a26474d7fa9f9732d0e42fafaf6176b469dd14bae1304e147f64e5",
+      "generationSteps": [
+        {
+          "step": 1,
+          "purpose": "以低髻v4为底，制作右手轻整左袖、抬眼温和含笑三视图",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-607944b9-d94e-4b2f-8d29-890c86050dc1.png",
+          "referenceImages": [
+            "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻深灰青腰带无袜三视图_v4.png"
+          ],
+          "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻理袖含笑三视图_v5.prompt.txt"
+        }
+      ],
+      "qa": "主代理与独立代理已目视检查：正面与侧面均为右手轻捏自身左袖缘，左臂略向前下垂，左腕白玉镯清楚且右腕无头绳；背面双手位于身前自然遮挡。头部端正、抬眼温和注视、嘴角闭口轻笑，面容、体型、低髻、深灰青腰带、衣装、无袜绣鞋与局部炼丹痕迹连续；手指未见多指错接或左右互换，无必须返工的问题。三视图为绘制角度与遮挡的协调呈现，不宣称精密三维正交旋转，仍待用户评价。"
     }
   ],
   "currentDrafts": [
-    "chapter1_low_bun_dark_grey_teal_sash_v4_no_socks"
+    "chapter1_low_bun_adjust_left_cuff_gentle_smile_v5"
   ],
-  "notes": "最新修订为2026-10-10低髻深灰青腰带无袜v4，待用户评价；基于v3无袜腕饰定稿，改腰带、低髻和右腕无头绳，左腕玉镯保留。既有第一章视觉定稿仍为v3无袜腕饰版，2026-10-09确认原话与approved状态保留。新v4不覆盖旧散发月白翘履v4，不改正式小说设定或正文。新增一图一提示词后，共14张人物图、7张物品图，合计21张PNG、21份提示词及1张既有外部JPG。",
-  "currentVersion": "chapter1_low_bun_dark_grey_teal_sash_v4_no_socks",
+  "notes": "最新修订为2026-10-10低髻理袖含笑v5，待用户评价；以低髻深灰青腰带无袜v4为唯一输入，左臂略向前垂、右手轻捏左袖缘并露出左腕玉镯，头正抬眼温和含笑，保留面容、身体比例、低髻和完整衣装。v4仍待评价；既有第一章视觉定稿仍为v3无袜腕饰版，2026-10-09确认原话与approved状态保留。旧散发月白翘履v4及全部旧图不覆盖，不改正式小说设定或正文。新增一图一提示词后，共15张人物图、7张本地物品图，合计22张PNG、22份提示词及1张既有外部JPG；另引用共用腰带1张，不重复计入本地库存。",
+  "currentVersion": "chapter1_low_bun_adjust_left_cuff_gentle_smile_v5",
   "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories"
 }

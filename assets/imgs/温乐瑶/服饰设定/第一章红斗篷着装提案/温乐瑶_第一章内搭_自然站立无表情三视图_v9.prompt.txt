@@ -1,0 +1,15 @@
+Use case: identity-preserve.
+Asset: 温乐瑶 first-chapter inner-outfit supplementary full-body turnaround v9, natural standing with a neutral expression.
+
+INPUT ROLES:
+Image 1 (v8) is the authoritative edit target: same adult woman, her exact face/skin tone and body proportions, glossy half-up long black hair with braiding and white-jade peach-blossom comb, warm ivory thick crossover top, narrow grey collar edge, deep grey-teal cloth waist sash with side knot and two tails, muted jujube-red SOFT GATHERED WRAP-OVER short skirt with a curved diagonal overlapping front panel and full underlying coverage, dark brown short boots with dark-red piping, and no ankle bell.
+Image 2 (older v5) supplies ONLY the relaxed upright neutral standing arrangement: head centered upright, shoulders and pelvis level, arms hanging naturally at the sides, feet naturally apart with both soles on the ground. Do NOT copy its red belt, rigid broad-pleated patterned skirt, or its smile.
+
+ONLY CHANGE POSE AND EXPRESSION FROM IMAGE 1:
+Create front, true left profile facing left, and back full-body views of the same woman in one consistent relaxed standing posture. Front: straight head facing forward without tilt, normal level gaze, shoulders relaxed, hands down beside the outer thighs with relaxed curved fingers, elbows slightly soft and a little clearance between arms and torso to read the waist. Both legs naturally straight, knees relaxed but not bent inward, feet approximately hip-width apart, no crossed feet or staggered playful pose. Left profile and back represent the same neutral stance. Head upright, not turned over the shoulder. No hands behind the back.
+Neutral facial expression (无表情): lips gently closed and relaxed, mouth corners not raised, no smile or frown, brows at rest, eyes naturally open looking straight ahead. Retain exactly the identity, eye shape, nose, mouth, jaw and youthful adult appearance from image 1; do not add blush or change makeup.
+
+KEEP V8 CLOTHING AND PHYSIQUE:
+Preserve bust volume, narrow waist, hips and leg length without shrinking or enlarging. Keep the thick ivory top, its collar, cuffs, peplum and faint floral weave; the waist belt stays DARK GREY-TEAL, never red. Keep v8's soft narrow gathered skirt folds and distinctive curved wrap overlap, muted jujube-red palette, opaque lined material, restrained edging, hem height and length. Do not bring back image 2's rigid wide pleats, large decorative panel or modern tennis-skirt appearance. Keep all hair length and comb placement, same boots, bare legs, no bell, no added jewelry or props.
+Same clean white backdrop, soft floor shadows, illustration style, equal figure scale and baseline, three unobstructed full bodies, no cropped feet or head. Landscape 1536×1024 aspect.
+Title exactly “温乐瑶 · 第一章内搭自然站立三视图 v9”. Keep bottom labels “正面”, “左侧面”, “背面”. No other panels or text.

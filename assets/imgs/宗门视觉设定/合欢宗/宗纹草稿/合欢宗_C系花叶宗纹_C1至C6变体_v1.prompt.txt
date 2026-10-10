@@ -1,0 +1,24 @@
+Use case: stylized-concept.
+Asset: original fantasy sect emblem raster concept comparison board, 合欢宗 C-family, six distinct botanical alternatives C1-C6.
+The supplied reference is the existing A/B/C board. Use ONLY its RIGHTMOST C plant emblem as a starting point: two flowing stems growing together, curved plant scrolls, leaf forms, central budding life and generous internal negative space. Keep the clean graphic black-ink silhouette aesthetic. Do not copy the butterfly or fish, and do not replicate the old layout.
+
+USER INTENT: explore diverse versions of C with buds opening, different flowers/leaves, based specifically on the shape of the Chinese silk tree HEHUAN, Albizia julibrissin. Not all versions need left-right symmetry. Do not render a pendant or character yet.
+
+BOTANICAL TRANSLATION:
+Hehuan's recognizable bloom is a spray / soft semicircular fan of radiating elongated stamens, NOT a five-petal peach flower, lotus, rose or chrysanthemum. Abstract its many filaments to a small number of confident tapered curved rays with clear gaps; avoid hairline texture, dozens of dots or photoreal pink fluff. Leaves inspired by its bipinnate foliage: compact featherlike sprigs of a few paired narrow rounded leaflets rather than huge generic heart leaves. Botanical features are artistically simplified for a tiny jade badge or embroidery, not a scientific botanical plate. Stems join meaningfully near base; keep a coherent, compact emblem, not loose flowers in a vase.
+Every candidate must be DISTINCT in composition and silhouette, not a rotated duplicate. Use modest complexity, clear connected stem backbone and deliberate negative space. C1-C3 compare opening stages, C4-C6 change arrangement substantially.
+
+SIX PANELS, in order:
+Top left C1 “含苞”: closest descendant of original C. Two curled stems with small paired leaflet sprays surround one upright compact CLOSED cluster bud at center. An elongated compact cluster form with 2-3 internal separations, not a lotus bud. Nearly balanced yet leaves at slightly different heights.
+Top center C2 “初开”: two stems meet to support one SMALL partially opened fan-shaped silk-tree blossom, about 7-9 strong spaced stamen rays gently spreading upward. One featherlike leaf branch each side, intentionally unequal heights. Maintain original C's elegant lower scroll relationship but less rigid symmetry.
+Top right C3 “盛放”: a single broad OPEN silk-tree fan bloom with about 11-13 clear radiating tapered stamens, wide graceful crown. Two branching leaf sprigs beneath at differing angles, compact flowing base. More open and celebratory; no literal fan handle or solid lotus petals. Roughly balanced for a formal emblem.
+Bottom left C4 “斜枝”: conspicuously ASYMMETRIC. One curved diagonal main twig rises from lower left to upper right and carries one open silk-tree fan bloom; a smaller leafy offshoot sweeps the other way and a tiny unopened bud provides balance. Airy tilted flow, no forced mirror, a single joined root.
+Bottom center C5 “双花”: two unequal interweaving stems carry TWO silk-tree flowers at different heights, one fuller open fan and one smaller partly open cluster. Flowers turn gently toward one another at unequal angles; a few featherlike leaflets below. NO equal mirrored flowers, no butterfly silhouette, no heart outline, no yin-yang symbol.
+Bottom right C6 “环抱”: two unequal leafy stems grow into a compact OPEN OVAL enclosure with generous central empty space. One stem ends in a silk-tree fan blossom near upper right; other stem ends in a leaf spray lower left. The stems meet below, an open upper-left gap, off-center asymmetric balance. NO drawn geometric ring, no heraldic wreath, no encircling text.
+
+DESIGN BOARD:
+Landscape 1536x1024 or higher native detail, warm-white flat background, 3 columns x 2 rows of equally spacious panels, thin subtle grey dividers. In each panel one LARGE flat charcoal-black primary emblem, and immediately below a SMALL identical silhouette in muted cinnabar red as a reduced-size comparison. Not a more elaborate variation of the same icon: small version should match its large counterpart. All six primary emblems comparable visual size, generous white space, no clipping or overlap, crisp clean curves. No 3D, glow, gradients, jade texture, color illustration, gritty ink effects or realistic flowers.
+Top title, modest size, exactly “合欢宗 · C系花叶宗纹变体”.
+Each panel has ONLY its concise label at top: “C1 含苞”, “C2 初开”, “C3 盛放”, “C4 斜枝”, “C5 双花”, “C6 环抱”.
+No long captions, material objects, character figures, reference thumbnails, logo watermarks or extra numbered variants.
+Produce a polished exploration sheet with six visibly different usable emblem silhouettes; these are proposals, not a final seal.

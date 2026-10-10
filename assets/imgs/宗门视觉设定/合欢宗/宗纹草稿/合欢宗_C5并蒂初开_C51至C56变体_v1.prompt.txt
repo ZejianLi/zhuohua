@@ -1,0 +1,24 @@
+Use case: stylized-concept.
+Asset: C5-family double-flower emblem comparison sheet, six new raster design alternatives C51-C56.
+Use the supplied board as two precise visual references:
+- C5, BOTTOM CENTER: supplies the TWO-FLOWER joined-stem composition, asymmetrical heights, leafy sprigs and graceful lower curl.
+- C2, TOP CENTER: supplies the EXACT SEMI-OPEN FLOWER SHAPE for BOTH flowers in EVERY new variant. Its center has narrow pointed folded petal-like lobes, with roughly 5-7 elongated curved stamens rising around them, rounded tips and clear spaces. The head is a narrow, upward-cupped, partly opening blossom. Reuse this specific graphic vocabulary, not a newly invented flower.
+User request: C5 双花构图，两朵花采用 C2 初开形状，出多个 C5x 比较.
+
+CRITICAL:
+Each large design has EXACTLY TWO blossoms, BOTH use C2's partly-open narrow cup form. NO wide semicircular fans from C3/C5, no fully open pompom, no single closed bud replacing either flower. The two heads have equal opening stage; relative size may vary modestly, never a giant flower plus tiny bud. Retain dark solid lobes at core with open slender curved stamens surrounding them, just like C2. Avoid lotus bowls, roses, five-petal peach flowers, round daisy disks or generic wheat.
+Both flower stems visibly grow from ONE connected basal structure, conveying two blooms sharing a root. Original C5's readable stems, small leafy sprays and a modest lower scroll form the family. Every candidate must differ clearly in overall contour and relationship of the two flowers. Do not merely repeat and rotate the same whole icon six times. No need for mirror symmetry, and most candidates should be balanced but asymmetrical. Use coherent graceful black silhouettes, deliberate negative spaces, robust stems, leaf groups simplified enough to imagine on a small jade badge. No text or objects within emblems.
+
+Six panels, 3 columns × 2 rows:
+C51 “原构”: faithful C5 backbone: taller flower at upper LEFT and lower flower at RIGHT, original gently bending stalks, one featherlike leaf spray left and short leaves right, a single curled lower-left branch. The only major change from reference C5 is BOTH heads become C2 semi-open heads.
+C52 “并肩”: two C2 flower heads of near-equal size stand close side by side at nearly equal height, slightly turn toward each other. Stems join in a low gentle Y, leaves spread outward at unequal heights. Compact upright silhouette, minimal lower curl. Leaves are not a perfectly mirrored pair.
+C53 “同向”: both C2 flower heads bend gently toward upper RIGHT at different heights, one behind the other but no overlapping heads. Stems flow diagonally together, leaf spray counterbalances toward lower left. Swept, asymmetrical natural motion, not vertically symmetrical.
+C54 “相向”: two C2 flower heads face inward on opposite sides, LEFT one slightly higher, separated by clear air. Curved stems bow outward then meet at base to make a narrow open central space. Only a few small leaflets on the outside; no literal heart, circle or enclosing frame.
+C55 “交枝”: two upright C2 blossoms spread more widely apart at unequal heights. Their two stalks curve and cross ONCE visibly in the lower middle, then merge into one pointed base. A long featherlike leaf sprig on one side and a shorter one opposite create asymmetric balance. No knotted mess, no heart shape, no butterfly contour.
+C56 “简纹”: most reduced compact emblem: two upright C2 flowers, one subtly higher, short stems meeting close to the blossoms, only 3-4 clear leaves total, NO bottom spiral. Narrow badge-ready outline, both flowers still unmistakably partly open C2 forms with core lobes and 5-7 spaced stamens. Do not replace either flower with a bud.
+
+BOARD:
+Landscape 1536x1024 or higher native detail; warm-white flat background; polished crisp flat charcoal-black large emblems. Six equal-size generous panels with subtle thin gray dividers, all emblems comparable height. Under EACH large emblem a SMALL muted-cinnabar-red version of THE SAME design for reduced-scale comparison, preserving its structure. No material/3D preview, no character, no waist badge rendering, no pink realistic flower, no botanical illustration, no gradients, no noisy/grainy texture.
+Title at top exactly “C5 · 并蒂初开变体”.
+Panel labels ONLY: “C51 原构”, “C52 并肩”, “C53 同向”, “C54 相向”, “C55 交枝”, “C56 简纹”.
+No sect-name text, long descriptions, watermark, extra variants, arrows, realism or scenery.

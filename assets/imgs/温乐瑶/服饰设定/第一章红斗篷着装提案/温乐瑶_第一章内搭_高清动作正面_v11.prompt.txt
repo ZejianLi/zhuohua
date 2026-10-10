@@ -1,0 +1,28 @@
+第一步：以v8和头部V15重绘单幅动作正面
+
+Use case: identity-preserve.
+Asset: 温乐瑶 first-chapter inner outfit, high-definition SINGLE FRONTAL FULL-BODY ACTION portrait v11.
+Create a fresh detailed redraw, not a crop or interpolated enlargement of the reference sheet.
+
+REFERENCE PRIORITIES:
+Image 1 = approved action inner-outfit three-view v8. The LEFTMOST FRONT figure is the exact source for pose, expression, head inclination, hairstyle, body proportions, garment construction and colors. Other views only clarify the same hairstyle and clothing.
+Image 2 = approved head-design reference V15. Use ONLY for her facial identity, fine anatomical structure, eye and lip shapes, and clean complexion. DO NOT copy image 2's low bun, pale ribbon or expression over image 1.
+
+ONE adult 温乐瑶, frontal body and frontal gaze, full length from crown to both boot soles. Preserve v8's playful gentle closed-mouth smile and relaxed attentive eyes, subtle head inclination, shoulders, hands held together BEHIND her lower back, slight weight shift and staggered feet. Do not turn this into a walking pose, sleeve-adjusting gesture, neutral expression or straight formal stance. The front-view hands remain naturally hidden behind her; no hands suddenly appearing at the waist. Preserve v8's natural full bust, defined narrow waist, hip proportions, long natural legs, head-to-body ratio and boot design, without further exaggeration.
+
+FACE, HIGH PRIORITY: reconstruct the recognizable V15 face at high detail while retaining v8's expression: soft oval contour and delicate jaw, natural almond-shaped warm brown eyes at the reference size and spacing, subtle brows, small defined nose, softly shaped pale-red lips. Match the identity rather than a generic anime face. Clean even pale skin with coherent subtle light and shadow; remove irregular red/gray/purple/yellow blotches, speckles, color noise and patchy cheek color. No cheek blush, freckles, spots, glitter or oily highlights. Do not flatten the face into featureless plastic; keep precise eyelids, lashes, lip edges, delicate skin shading and small clean catchlights. Retain restrained soft eye makeup from V15 without importing heavier makeup.
+
+HAIR, exactly v8: glossy smooth dark half-up half-down long hair, upper braided/twisted arrangement, loose lower lengths down the back and a narrow lock over the same shoulder, original front parting and face-framing wisps. Preserve its white jade peach-blossom comb and placement as clarified by v8's side view, with only the naturally visible portion shown frontally. NO low nape bun, pale ribbon, high ponytail, new hair ornaments or different hair volume. Separate fine hair strands and controlled silky sheen.
+
+CLOTHES, exactly v8: opaque thick warm-ivory crossover long-sleeved upper garment, subtle tonal woven floral motif, softly substantial collar/cuff/hem, fitted natural waist. Deep dark teal cloth waist sash with matching side knot and two hanging tails at the original location; never red or black belt. Jujube-red short skirt with soft vertical folds, its distinctive CURVED overlapping outer panel and continuous covered inner layer, original length and hem sweep. Not a modern tennis skirt or rigid broad uniform pleats. Dark brown ankle boots with subdued dark-red piping and simple low soles. Preserve garment thickness and full coverage, bare legs, no socks, no ankle bell or cord. No cloak or hood, no new jewelry, weapon or prop.
+
+COMPOSITION AND FINISH:
+Portrait canvas, request native 2048 × 3072 pixels, maximum fine detail; prioritize a clean face at full-resolution. One figure occupies most of the canvas with comfortable head and foot margins, entirely in frame. White/soft off-white studio background, minimal soft contact shadow, even soft light. Refined semi-realistic Chinese fantasy character illustration consistent with references, detailed but clean; no texture noise or oversharpen halos. No secondary figure, head inset, side/back panel, color chart or scenery. Small unobtrusive title at top exactly “温乐瑶 · 动作正面 v11”, no other text or watermark.
+
+第二步：清除新增裙纹与多余花饰
+
+Use case: precise-object-edit.
+Edit the supplied 温乐瑶 full-body frontal action v11 portrait with TWO tiny continuity corrections only:
+1. Remove the newly visible large floral/leaf patterns from ALL jujube-red skirt fabric, including curved overlapping front panel and side folds. Restore the approved v8 skirt's near-plain cloth, with only very subtle woven texture. Preserve the existing jujube-red color, lighting/shading, curved overlapping construction, soft folds, hem trim, exact length and silhouette. Keep the ivory blouse's tonal floral design unchanged.
+2. There is an extra small pale peach flower on the upper VIEWER-LEFT edge of her hairstyle, near the upper hair silhouette. Remove that extra little flower, replacing it with continuous dark hair. Retain the ONE established white jade peach-blossom comb at upper VIEWER-RIGHT of the hairstyle. Do not add a second ornament.
+Preserve everything else: same precise clean face and even skin, no blush or speckles, same fine eyes and lips, smiling expression, slight head inclination, glossy half-up half-down hairstyle and all main hair strands, body shape, behind-back hands, staggered legs, clothing thickness, teal belt knot/tails, boots, white background, lighting, composition, Chinese title and v11 number. No face repaint or pose change. Entire head and boots remain visible. Return the highest clean native detail supported, prefer 2048x3072, but do not introduce sharpening noise, pattern artifacts or new details.

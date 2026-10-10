@@ -1,0 +1,22 @@
+第一步：从人物图拆出共用腰带三视图
+
+Use case: identity-preserve.
+Asset type: standalone clothing item three-view concept sheet derived from an existing character costume.
+The input full-body reference defines the item's appearance. Extract ONLY the requested item, remove all people and other garments. Detailed semi-realistic Chinese fantasy wardrobe illustration matching the reference, plain warm-white background, even soft studio light, crisp readable fabric/material detail. Exactly THREE equal-scale separate views: front, left side, back, arranged left-to-right on a landscape 3:2 sheet. A single identical item rotated consistently. Hollow unsupported garment display; NO visible mannequin, body, skin, face, limbs, hanger, stand, hands or dress form. Keep the item large and completely inside each column, with space between columns and small soft shadows. No technical measurements or invented construction diagrams. Minimal title and labels only.
+
+Requested item: ONLY the shared DARK INK-TEAL CLOTH WAIST SASH used by 温乐瑶 and 温月欣.
+Reference 1 is 温乐瑶 inner outfit v7, the primary belt appearance source. Reference 2 is 温月欣 chapter-one v4 confirming the SAME STYLE at her waist. Do not import either woman's body, clothes, hair or jewelry.
+Render one common design as a hollow horizontally oval waist loop with a simple knot at the wearer's LEFT-FRONT waist and EXACTLY TWO FLAT hanging belt tails of unequal length. Match the rendered dark grey-blue-green / deep ink-teal color of both references, approximately #293F43 with charcoal shadows and soft subdued woven highlights. Moderately broad flat fabric folded/wrapped around waist, gently layered horizontal folds, soft substantial textile, not rigid leather or a rope. The side knot is compact and practical, not a decorative butterfly bow, and only two flat free tails extend downward. Keep their widths and long/short relationship consistent across views. No third short tip or extra free tail emerging from the knot. Subtle existing tonal weave only, no new emblem or ornate embroidery.
+Geometry: the FRONT shows the left-front knot toward viewer-right; LEFT SIDE shows that same near-side front knot toward the front (screen-left) portion; BACK shows the smooth wrapped rear of the belt, with the left-front knot/tails naturally hidden behind the loop except for any small left-edge sliver physically visible. Do not invent a second knot at the back and do not mirror sides. Open hollow space through the waist loop in all three views; no skirt waistband, white top, burgundy cloth, mannequin torso or invisible-body shading shaped like skin.
+This is one common STYLE worn by both characters, not a claim that they share one physical garment. No dimensions or separate fit variants; only one consistent three-view belt.
+Title exactly “共用服饰 · 深青布腰带 v1”.
+Labels exactly “正面”, “左侧面”, “背面”.
+
+第二步：仅修正背面两条垂带长度
+
+Use case: precise-object-edit.
+Edit ONLY the rightmost BACK VIEW belt tails in this already generated standalone sash sheet. The current two tail ends in the back view are much too short compared with the front and side; all three views depict the SAME sash at the SAME scale.
+
+Keep the front and middle views, title, labels, waist rings, colors, knot positions, cloth texture, background, and composition exactly unchanged.
+In the rightmost back view ONLY, extend the two existing flat hanging tails DOWNWARD to restore the same long/short lengths as in the other two views: the long end should reach approximately the same horizontal level as the long ends of the front and side belts (around image y=810), and the shorter end should reach approximately y=705. They must retain their existing left-edge emergence and natural layered overlap, dark grey-teal hue, weave, width and diagonal-cut end style. The knot remains on the FAR LEFT-FRONT side of the belt and is hidden behind the waist ring; do NOT add a back knot. Because there is no human or garment inside this hollow product display, the hanging lower portions are visible below the ring even from the back. Two tails total, no new extra tail, no folding the tails upward or shortening them in perspective. Maintain their original width and cloth weight with natural vertical drape.
+Everything else is locked. Do not touch the front and left-side views. Keep all Chinese text unchanged.

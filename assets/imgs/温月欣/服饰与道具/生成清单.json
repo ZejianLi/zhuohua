@@ -4,9 +4,9 @@
   "createdAt": "2026-10-09",
   "status": "draft",
   "itemCount": 7,
-  "imageCount": 7,
+  "imageCount": 8,
   "currentImageCount": 7,
-  "historicalImageCount": 0,
+  "historicalImageCount": 1,
   "approvedItemCount": 0,
   "pendingItemCount": 7,
   "views": [
@@ -15,9 +15,9 @@
     "背面"
   ],
   "generationMode": "built-in imagegen",
-  "scope": "本批包含当前灰色服装版本可拆出的5件衣饰，以及第一章明确仍归温月欣的钱袋和回元丹玉瓶；不表示已覆盖全书所有服装与道具。",
+  "scope": "当前共7件：现有视觉版本衣饰及第一章钱袋、回元丹玉瓶，其中02腰带改为共用深青款式引用；其余6件本地当前图保持，旧灰带作为历史版本保留。",
   "notes": [
-    "每件独立目录，保留原始PNG、完整提示词及item.json；全部为待评价视觉草稿。",
+    "本角色本地单件保留原始PNG、完整提示词及item.json；02腰带引用共用服饰目录中的同一深青腰带图片、提示词及元数据，全部当前条目仍为待评价视觉草稿。",
     "头部彩色v3已获用户定稿确认；灰袍与束胸短裤两张全身v1仍为草稿，本批拆件不自动使其定稿。",
     "五件衣饰依据已有灰色视觉物料；第一章第11行另写月白衣裙配青灰短氅，本批不将灰袍回写为第一章正式文字衣装。",
     "钱袋依据第一章37、39、41行；回元丹玉瓶依据41行。颜色、袋型、瓶型与盖口属于视觉选型，玉瓶玉质和物品归属有原文依据。",
@@ -25,7 +25,9 @@
     "本批不新增鞋袜或脚饰，沿用现有全身赤脚方向。",
     "腰带与发带曾分别出现多余带尾、背面遮挡问题，已用内置生图定点修正；完整步骤保存在各自提示词和元信息。",
     "各单品独立放大展示，不采用跨物品统一比例尺；三视图为美术外观参考，不是工程制造或服装裁剪图。",
-    "本批未修改小说正文、正式设定或既有头部/身体图片。"
+    "本批未修改小说正文、正式设定或既有头部/身体图片。",
+    "2026-10-10：02腰带引用温乐瑶内搭v7与温月欣第一章形象v4拆出的同一共用深青款式；旧灰色布腰带条目移入historicalVersions，旧文件保留。共用指同一款式的视觉资产，不指同一条物理腰带；不改其他服饰或正式文字设定。",
+    "2026-10-10：共用腰带首版背面两条带尾偏短，经第二步修正后归档；两步提示词、来源与QA只存于共用元数据。新拆件的遮挡处补全属于视觉选择，不是裁剪纸样。"
   ],
   "outsideThisBatch": [
     {
@@ -104,69 +106,19 @@
       "metadataPath": "assets/imgs/温月欣/服饰与道具/01_灰色交领长袍/item.json"
     },
     {
-      "id": "yuexin_item_02_v1",
+      "id": "yuexin_item_02_shared_sash_v1",
       "sequence": "02",
-      "name": "灰色布腰带",
+      "name": "共用深青布腰带",
       "character": "温月欣",
       "status": "draft",
       "version": "v1",
-      "date": "2026-10-09",
-      "generationMode": "built-in imagegen",
-      "path": "assets/imgs/温月欣/服饰与道具/02_灰色布腰带/温月欣_灰色布腰带_三视图_v1.png",
-      "promptPath": "assets/imgs/温月欣/服饰与道具/02_灰色布腰带/温月欣_灰色布腰带_三视图_v1.prompt.txt",
-      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d8e808a9-36cc-4753-95ab-c90ea85d1edf.png",
-      "referenceImages": [
-        "assets/imgs/温月欣/身体设定/草稿/温月欣_全身设定_灰袍赤脚三视图_v1.png"
-      ],
-      "referenceRoles": [
-        "现有全身灰袍v1，仅参考配套灰布腰带、侧腰结及带尾；该全身图仍为草稿。"
-      ],
-      "dimensions": {
-        "width": 1536,
-        "height": 1024
-      },
-      "sha256": "201eb73dab943ed686f8e2bc7da70d3c2f9b118309eef47d24a540d4c2c69b3f",
-      "views": [
-        "正面",
-        "左侧面",
-        "背面"
-      ],
-      "textFacts": [],
-      "userSpecified": [
-        "本轮要求将温月欣各件衣服与物品独立生成设定；腰带已在当前灰袍全身图中呈现。"
-      ],
-      "visualChoices": [
-        "将灰袍配套布腰带独立展示为空心绕腰环，含侧腰布结及两条长短带尾。",
-        "结位在穿者左侧，正视图靠观者右、背视图靠观者左；侧视图展示结。",
-        "中灰色平布质感，布面细纹为绘制表现，未确认为专门装饰纹样。"
-      ],
-      "generationSteps": [
-        {
-          "purpose": "参照灰袍全身图提取腰带三视图",
-          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-4592a810-8f59-43ce-b68a-14dcddeb6db9.png",
-          "promptSection": "完整提示词文件第一段"
-        },
-        {
-          "purpose": "仅去掉正面及侧面的第三条多余短带尾，统一两个带尾",
-          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d8e808a9-36cc-4753-95ab-c90ea85d1edf.png",
-          "promptSection": "完整提示词文件第二步：仅修正多余带尾"
-        }
-      ],
-      "usage": "当前灰色长袍的配套布腰带，独立放大观察系结与带尾。",
-      "qa": {
-        "reviewed": true,
-        "checks": [
-          "初图正面和侧面多出第三尾，经独立核对后定点修正；最终三栏均可辨两个自由带尾。",
-          "同灰布环与侧腰结保留，正背结位相对应，无人体或袍身。",
-          "标题物品名、v1及视图标签正确。"
-        ],
-        "limitations": [
-          "美术外观三视图，侧图含展示性转角，不作为精确工程正投影。",
-          "垂带折叠与长度在各视图略有绘制差异，非可直接制造的纸样。"
-        ],
-        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
-      },
-      "metadataPath": "assets/imgs/温月欣/服饰与道具/02_灰色布腰带/item.json"
+      "assetId": "shared_dark_teal_cloth_sash_v1",
+      "storageScope": "shared",
+      "sharingType": "shared_style",
+      "path": "assets/imgs/共用服饰/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.png",
+      "promptPath": "assets/imgs/共用服饰/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.prompt.txt",
+      "metadataPath": "assets/imgs/共用服饰/深青布腰带/item.json",
+      "usage": "共用深青布腰带款式引用；完整来源、生成步骤与QA仅见共享元数据，不表示与另一角色共用同一条物理腰带。"
     },
     {
       "id": "03",
@@ -462,5 +414,78 @@
       "metadataPath": "assets/imgs/温月欣/服饰与道具/07_回元丹玉瓶/item.json"
     }
   ],
-  "historicalVersions": []
+  "historicalVersions": [
+    {
+      "id": "yuexin_item_02_v1",
+      "sequence": "02",
+      "name": "灰色布腰带",
+      "character": "温月欣",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-09",
+      "generationMode": "built-in imagegen",
+      "path": "assets/imgs/温月欣/服饰与道具/02_灰色布腰带/温月欣_灰色布腰带_三视图_v1.png",
+      "promptPath": "assets/imgs/温月欣/服饰与道具/02_灰色布腰带/温月欣_灰色布腰带_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d8e808a9-36cc-4753-95ab-c90ea85d1edf.png",
+      "referenceImages": [
+        "assets/imgs/温月欣/身体设定/草稿/温月欣_全身设定_灰袍赤脚三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "现有全身灰袍v1，仅参考配套灰布腰带、侧腰结及带尾；该全身图仍为草稿。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "201eb73dab943ed686f8e2bc7da70d3c2f9b118309eef47d24a540d4c2c69b3f",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "userSpecified": [
+        "本轮要求将温月欣各件衣服与物品独立生成设定；腰带已在当前灰袍全身图中呈现。"
+      ],
+      "visualChoices": [
+        "将灰袍配套布腰带独立展示为空心绕腰环，含侧腰布结及两条长短带尾。",
+        "结位在穿者左侧，正视图靠观者右、背视图靠观者左；侧视图展示结。",
+        "中灰色平布质感，布面细纹为绘制表现，未确认为专门装饰纹样。"
+      ],
+      "generationSteps": [
+        {
+          "purpose": "参照灰袍全身图提取腰带三视图",
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-4592a810-8f59-43ce-b68a-14dcddeb6db9.png",
+          "promptSection": "完整提示词文件第一段"
+        },
+        {
+          "purpose": "仅去掉正面及侧面的第三条多余短带尾，统一两个带尾",
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d8e808a9-36cc-4753-95ab-c90ea85d1edf.png",
+          "promptSection": "完整提示词文件第二步：仅修正多余带尾"
+        }
+      ],
+      "usage": "当前灰色长袍的配套布腰带，独立放大观察系结与带尾。",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "初图正面和侧面多出第三尾，经独立核对后定点修正；最终三栏均可辨两个自由带尾。",
+          "同灰布环与侧腰结保留，正背结位相对应，无人体或袍身。",
+          "标题物品名、v1及视图标签正确。"
+        ],
+        "limitations": [
+          "美术外观三视图，侧图含展示性转角，不作为精确工程正投影。",
+          "垂带折叠与长度在各视图略有绘制差异，非可直接制造的纸样。"
+        ],
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "metadataPath": "assets/imgs/温月欣/服饰与道具/02_灰色布腰带/item.json"
+    }
+  ],
+  "updatedAt": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "localImageCount": 7,
+  "sharedImageCount": 1,
+  "currentLocalImageCount": 6,
+  "currentSharedImageCount": 1,
+  "imageCountDefinition": "imageCount为本清单当前与历史条目引用的唯一归档PNG数；localImageCount为角色目录内数量，sharedImageCount为共用目录引用数量。currentLocalImageCount/currentSharedImageCount仅统计当前条目；共享PNG在两个角色清单分别计一次引用，在全库实体文件统计只计一次。"
 }

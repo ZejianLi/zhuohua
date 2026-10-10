@@ -3,17 +3,17 @@
   "batch": "第一章服饰与主要随身道具・单件三视图 v1",
   "createdAt": "2026-10-09",
   "status": "partially_approved",
-  "itemCount": 15,
-  "imageCount": 23,
+  "itemCount": 16,
+  "imageCount": 27,
   "views": [
     "正面",
     "左侧面",
     "背面"
   ],
   "generationMode": "built-in imagegen",
-  "scope": "第一批为第一章衣饰与主要随身道具，共15件；不表示已覆盖全书全部物品。",
+  "scope": "当前共16件：原第一批15件中01上衣、02短裙、03短靴更新为内搭v7拆件v2，另引用1件共用深青布腰带；不表示覆盖全书全部物品。",
   "notes": [
-    "每件单独目录，保存PNG、完整生成提示词及item.json；生成原图按原始字节保存。",
+    "本角色单件目录保存PNG、完整提示词及对应item版本元数据；共用腰带仅引用共用服饰目录中的同一图片、提示词及元数据，生成原图按原始字节保存。",
     "textFacts及textReferences记录已有文字依据；visualChoices记录图像形制补足。桃夭铃v6已由用户确认视觉定稿，其余物品仍待评价。",
     "腰牌宗纹和铃内护神纹的具体图形为临时视觉示意，不是已确定的正式纹样。",
     "各图按物品独立放大展示，不采用跨物品统一比例尺；不是带尺寸的制造或裁剪图。",
@@ -26,177 +26,227 @@
     "2026-10-09：用户确认“好的，很好，桃夭铃可以定稿了。”桃夭铃v6标记approved，后续该道具生图以四面与底部设定v6为基准。其余14件状态不变，历史v1—v5保留；本轮只确认视觉物料，没有重绘图片或回写正式文字设定。",
     "2026-10-09：《净魂洗心诀》更新v2，按用户要求缩小并减薄为随身小册子；保留青皮、书名签及线装，旧v1保留。本版待评价；桃夭铃v6定稿状态不变。",
     "2026-10-09：行囊更新月白色v2，包身、双肩布带与布结统一配色，原形制和三视图保留。旧v1保留，v2待评价；桃夭铃v6定稿及其他物品状态不变。",
-    "2026-10-09：07斗篷更新厚绒边v2，按用户要求增加蓬松毛边与主体厚实感，沿用藕荷色；旧v1保留。第一章人物v3穿披风图仍为旧v1外观，待后续同步；本轮仅生成单件，未改小说文字。"
+    "2026-10-09：07斗篷更新厚绒边v2，按用户要求增加蓬松毛边与主体厚实感，沿用藕荷色；旧v1保留。第一章人物v3穿披风图仍为旧v1外观，待后续同步；本轮仅生成单件，未改小说文字。",
+    "2026-10-10：01暖白交领厚夹衣、02枣红厚褶短裙、03深褐暗红滚边短靴以温乐瑶内搭提案v7为唯一外观来源更新v2，旧条目与文件保留；新增16共用深青布腰带引用。新款均属图像拆件草稿，不继承旧红衣文字依据；桃夭铃v6定稿状态不变。",
+    "2026-10-10：共用腰带首版背面两条带尾偏短，经第二步修正后归档；两步提示词、来源与QA只存于共用元数据。新拆件的遮挡处补全属于视觉选择，不是裁剪纸样。"
   ],
   "items": [
     {
-      "id": "01",
-      "name": "绯色窄袖夹袄",
-      "character": "温乐瑶",
-      "status": "draft",
-      "version": "v1",
-      "chapter": "第一章",
-      "generationMode": "built-in imagegen",
-      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-348cda8d-087f-4f9c-8f79-a153e0743023.png",
-      "referenceImages": [
-        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
-      ],
-      "referenceRoles": [
-        "第一章全身古风修订 v2；仅作单件服装的款式、颜色与结构参考"
-      ],
-      "promptPath": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/温乐瑶_绯色窄袖夹袄_三视图_v1.prompt.txt",
-      "path": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/温乐瑶_绯色窄袖夹袄_三视图_v1.png",
-      "dimensions": {
-        "width": 1536,
-        "height": 1024
-      },
-      "sha256": "5b505d3dbd47fa0456424dcaf967e84b311805c7ec9c128df79b5ae385143f94",
-      "views": [
-        "正面",
-        "左侧面",
-        "背面"
-      ],
-      "textFacts": [
-        {
-          "source": "灼华_第一章样章_v3.0.md:15",
-          "fact": "绯色窄袖夹袄，收紧腰身。"
-        }
-      ],
-      "visualChoices": [
-        "以现有第一章整身 v2 的斜襟、侧系带、独立下摆和双层边缘为款式参考。",
-        "米白色窄领缘表现为夹袄内衬，不单列新增内衣。"
-      ],
-      "qa": {
-        "status": "passed",
-        "checks": [
-          "正面、左侧面、背面完整；未出现人物或人体。",
-          "红色窄袖斜襟与 v2 一致；单件空心领口袖口明确。"
-        ],
-        "limitations": [
-          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
-        ]
-      },
+      "id": "leyao_item_01_v2",
       "sequence": "01",
-      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/item.json",
-      "usage": "第一章出行上衣；延续整身古风修订 v2 的斜襟夹袄。"
-    },
-    {
-      "id": "02",
-      "name": "石榴红高腰短褶裙",
+      "name": "暖白交领厚夹衣",
       "character": "温乐瑶",
+      "version": "v2",
       "status": "draft",
-      "version": "v1",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
       "chapter": "第一章",
+      "basisType": "image-derived_visual_proposal",
+      "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
       "generationMode": "built-in imagegen",
-      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-db754c5d-984d-4e73-88dc-de08b85ff04f.png",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1356cab5-f04f-448a-8e7b-ef223078897b.png",
+      "path": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.prompt.txt",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/item_v2.json",
       "referenceImages": [
-        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+        "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
       ],
       "referenceRoles": [
-        "第一章全身古风修订 v2；仅作单件服装的款式、颜色与结构参考"
+        "温乐瑶第一章内搭提案v7是本版暖白交领厚夹衣唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
       ],
-      "promptPath": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_石榴红高腰短褶裙_三视图_v1.prompt.txt",
-      "path": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_石榴红高腰短褶裙_三视图_v1.png",
       "dimensions": {
         "width": 1536,
         "height": 1024
       },
-      "sha256": "8f27b8947dc12334a376ebe1a47f0a07c3d3bac6cf8e0b7cb0f2f0ddda251d8e",
+      "bytes": 1800525,
+      "sha256": "b7aadc981d0351685f1e561a9e58062830cdbfad3c3d1b4de37813c48e8f7858",
       "views": [
         "正面",
         "左侧面",
         "背面"
       ],
-      "textFacts": [
-        {
-          "source": "灼华_第一章样章_v3.0.md:15",
-          "fact": "石榴红高腰短褶裙只到膝上，里层窄裙片不妨碍赶路。"
-        }
+      "textFacts": [],
+      "textReferences": [],
+      "userSpecified": [
+        "依据温乐瑶内搭提案v7，将暖白交领厚夹衣独立绘成单件三视图，保留旧文件。"
       ],
       "visualChoices": [
-        "延续整身 v2 围合搭接和柔软垂褶，独立展示时补足被夹袄遮住的布腰头与系带。",
-        "裙子长度按成人膝上比例示意；单件图没有人体量尺，实际穿着长度需以整身图校验。"
+        "唯一上衣外观来源为温乐瑶第一章内搭提案v7：暖白交领、窄灰白领缘、同色浅桃花纹、厚夹层、长袖及收腰短下摆。",
+        "独立展示时让空袖自然下垂，保留胸部衣物容积和窄腰轮廓；不画入人体、人台或另件深青腰带。",
+        "人物图遮挡的后片与内衬仅以同色素布、最少缝线补全，属于视觉选择，不增写正式衣物结构。",
+        "沿用旧01目录存放v2以保持链接稳定，目录中的旧色名不代表本版暖白上衣颜色。"
       ],
-      "qa": {
-        "status": "passed",
-        "checks": [
-          "正面、左侧面、背面完整；未出现腿、人体或其他物件。",
-          "软褶与围合搭接明确，无现代刀褶、拉链或金属扣。"
-        ],
-        "limitations": [
-          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
-        ]
-      },
-      "sequence": "02",
-      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/item.json",
-      "usage": "第一章高腰膝上短裙；延续围合裙片与柔褶。"
-    },
-    {
-      "id": "leyao_item_03_short_boots_v1",
-      "name": "绯边防滑短靴",
-      "character": "温乐瑶",
-      "status": "draft",
-      "chapter": "第一章",
-      "path": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.png",
-      "promptPath": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.prompt.txt",
-      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png",
-      "referenceImages": [
-        "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
-      ],
-      "referenceRoles": [
-        "只参考靴筒相对高度与绯色包边；结构重新调整，去除现代短靴元素。"
-      ],
-      "dimensions": {
-        "width": 1536,
-        "height": 1024
-      },
-      "sha256": "98e1485eed3ebdad04492ad32e66494c38f05ee3fe21651acc4cef436815a280",
-      "textFacts": [
-        "第一章第15行：绯边防滑短靴。",
-        "第一章第19行：靴子侧边暗绑带。"
-      ],
-      "visualChoices": [
-        "乌褐偏深棕柔革主体、绯红窄口边，为视觉草稿主色与材质。",
-        "下小腿短筒，稍松直筒与柔软褶皱，弱化现代收紧鞋楦。",
-        "侧皮片下暗绑带，仅口边小系结可见。",
-        "薄连续缝合底，取消独立方跟、拉链、金属扣与现代橡胶厚底。",
-        "单一左靴的正面、左外侧面、背面；背面系结已修至观者左侧。"
-      ],
-      "historicalReferences": [
-        {
-          "title": "中国丝绸博物馆：汉晋云纹麻布靴",
-          "url": "https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=30794",
-          "use": "参考皮革、织物、毡与系带制作感；非文物复原。"
-        },
-        {
-          "title": "故宫：唐代三彩骑马狩猎俑",
-          "url": "https://www.dpm.org.cn/collection/ceramic/246345.html",
-          "use": "乌皮靴整体古风轮廓参考；不据此断言内部穿脱细节。"
-        }
-      ],
-      "qa": {
-        "reviewed": true,
-        "views": "正面、左侧面、背面三视图完整，物品等高。",
-        "style": "柔革窄绯边，现代拉链、独立方跟已去除。",
-        "laterality": "首图背面系结左右错误；定点修正后与左靴一致。",
-        "excluded": "无人体、袜子、裙摆、桃夭铃、金属配件。",
-        "limitation": "防滑用途用粗糙缝合底边暗示，未增加鞋底第四视图；属于视觉草稿，尚未获用户定稿。"
-      },
-      "generationMode": "built-in image_gen",
       "generationSteps": [
         {
-          "purpose": "独立物品三视图初稿",
-          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-e69f4ae6-ee6e-4a33-9733-acba198dc991.png"
-        },
-        {
-          "purpose": "仅修正背面视图系结方位",
-          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png"
+          "step": 1,
+          "purpose": "依据内搭v7拆出暖白交领厚夹衣单件三视图",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1356cab5-f04f-448a-8e7b-ef223078897b.png",
+          "referenceImages": [
+            "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+          ],
+          "promptPath": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.prompt.txt",
+          "promptSection": "完整提示词全文"
         }
       ],
-      "createdAt": "2026-10-09",
+      "qa": {
+        "status": "passed",
+        "reviewed": true,
+        "checks": [
+          "独立QA通过：正面、左侧面、背面完整，厚领袖边、暖白配色与收腰轮廓对应v7。",
+          "无人体、人台、裙子或重复画入的深青腰带，领口与袖口为衣物空口。"
+        ],
+        "limitations": [
+          "被人体姿态及头发遮挡的背片、内衬和缝线为视觉补全，不是带尺寸的裁剪纸样。",
+          "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+        ]
+      },
+      "supersedesMetadata": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/item.json",
+      "usage": "温乐瑶内搭提案v7的暖白厚夹衣单件外观参考；与独立深青腰带分开归档。"
+    },
+    {
+      "id": "leyao_item_02_v2",
+      "sequence": "02",
+      "name": "枣红厚褶短裙",
+      "character": "温乐瑶",
+      "version": "v2",
+      "status": "draft",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "basisType": "image-derived_visual_proposal",
+      "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-90fc3e3f-8504-4ae4-be87-7d738c4c614f.png",
+      "path": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_枣红厚褶短裙_三视图_v2.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_枣红厚褶短裙_三视图_v2.prompt.txt",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/item_v2.json",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+      ],
+      "referenceRoles": [
+        "温乐瑶第一章内搭提案v7是本版枣红厚褶短裙唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1812335,
+      "sha256": "33038b2f28ba188097a9e9894495f61c0a8319390f81bac3ab6802491389ad54",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "textReferences": [],
+      "userSpecified": [
+        "依据温乐瑶内搭提案v7，将枣红厚褶短裙独立绘成单件三视图，保留旧文件。"
+      ],
+      "visualChoices": [
+        "唯一裙装外观来源为温乐瑶第一章内搭提案v7：枣红厚褶短裙、宽褶、厚实裙边与同色植物暗纹。",
+        "衣摆遮挡的腰头以同色窄枣红布边最少补全；深青腰带另作共用单件，不并入裙子。",
+        "褶面暗纹按人物参考作展示性延续，不补造精确纹样展开或裁片拼接方案。",
+        "沿用旧02目录存放v2以保持链接稳定，目录中的旧色名不代表本版枣红裙色。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "purpose": "依据内搭v7拆出枣红厚褶短裙单件三视图",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-90fc3e3f-8504-4ae4-be87-7d738c4c614f.png",
+          "referenceImages": [
+            "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+          ],
+          "promptPath": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_枣红厚褶短裙_三视图_v2.prompt.txt",
+          "promptSection": "完整提示词全文"
+        }
+      ],
+      "qa": {
+        "status": "passed",
+        "reviewed": true,
+        "checks": [
+          "独立QA通过：三视图齐全，枣红配色、短A形轮廓、厚布褶面与叠层下摆对应v7。",
+          "无人体、腿部、暖白衣摆或重复画入的深青腰带。"
+        ],
+        "limitations": [
+          "裙纹为外观示意，不是三面严格连续的精密纹样展开；遮挡腰头的补全为视觉选择。",
+          "无实体尺寸参照，不作为服装裁剪纸样或据图推定实际裙长。",
+          "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+        ]
+      },
+      "supersedesMetadata": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/item.json",
+      "usage": "温乐瑶内搭提案v7的枣红厚褶短裙单件外观参考。"
+    },
+    {
+      "id": "leyao_item_03_v2",
       "sequence": "03",
-      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/item.json",
-      "usage": "第一章短靴；单独展示左靴，修正此前现代短靴观感。"
+      "name": "深褐暗红滚边短靴",
+      "character": "温乐瑶",
+      "version": "v2",
+      "status": "draft",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "basisType": "image-derived_visual_proposal",
+      "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5b237c1a-e8cf-4378-8fdb-26981e5c0bc7.png",
+      "path": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.prompt.txt",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/item_v2.json",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+      ],
+      "referenceRoles": [
+        "温乐瑶第一章内搭提案v7是本版深褐暗红滚边短靴唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1828525,
+      "sha256": "573c07a196763eb440968ebf9af45e84c331b5be33c42523cb71428909d78731",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "textReferences": [],
+      "userSpecified": [
+        "依据温乐瑶内搭提案v7，将深褐暗红滚边短靴独立绘成单件三视图，保留旧文件。"
+      ],
+      "visualChoices": [
+        "唯一短靴外观来源为温乐瑶第一章内搭提案v7：深褐柔革、低短靴筒、窄暗红滚边、暖褐薄底及参考可见的小低跟。",
+        "一只左靴以正面、左外侧面、背面展示，保留空靴口；不混入旧版高靴筒、宽红边或侧系结。",
+        "人物图中不清楚的后跟及后缝仅以素深褐皮革最少补全，不新增脚铃、脚绳、拉链或金属配件。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "purpose": "依据内搭v7拆出深褐暗红滚边短靴单件三视图",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5b237c1a-e8cf-4378-8fdb-26981e5c0bc7.png",
+          "referenceImages": [
+            "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+          ],
+          "promptPath": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.prompt.txt",
+          "promptSection": "完整提示词全文"
+        }
+      ],
+      "qa": {
+        "status": "passed",
+        "reviewed": true,
+        "checks": [
+          "独立QA通过：单只短靴三视图完整，深褐柔革、窄暗红滚边与低筒轮廓对应v7。",
+          "无人腿、脚、袜、桃夭铃、脚绳或第二只靴子。"
+        ],
+        "limitations": [
+          "靴图带轻微展示透视，不是精密工程正投影；后缝与内衬补全不代表已确认制作结构。",
+          "无物理比例尺，不作为鞋楦、制造图或裁剪纸样。",
+          "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+        ]
+      },
+      "supersedesMetadata": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/item.json",
+      "usage": "温乐瑶内搭提案v7的深褐暗红滚边短靴单件外观参考。"
     },
     {
       "id": "04_v6",
@@ -868,6 +918,21 @@
       "sequence": "15",
       "metadataPath": "assets/imgs/温乐瑶/服饰与道具/15_净魂洗心诀/item_v2.json",
       "usage": "第一章收到的青皮抄本；v2缩小减薄为随身小册子，展示揭去油纸后的闭册本体。"
+    },
+    {
+      "id": "leyao_item_16_shared_sash_v1",
+      "sequence": "16",
+      "name": "共用深青布腰带",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "assetId": "shared_dark_teal_cloth_sash_v1",
+      "storageScope": "shared",
+      "sharingType": "shared_style",
+      "path": "assets/imgs/共用服饰/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.png",
+      "promptPath": "assets/imgs/共用服饰/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.prompt.txt",
+      "metadataPath": "assets/imgs/共用服饰/深青布腰带/item.json",
+      "usage": "共用深青布腰带款式引用；完整来源、生成步骤与QA仅见共享元数据，不表示与另一角色共用同一条物理腰带。"
     }
   ],
   "historicalVersions": [
@@ -1478,11 +1543,187 @@
       "usage": "第一章携带、出护山阵后披上的藕荷色夹棉斗篷。",
       "supersededBy": "07_v2",
       "reason": "用户要求披风边缘毛茸茸且主体很厚，更新为厚绒边v2；原图及元信息保留。"
+    },
+    {
+      "id": "01",
+      "name": "绯色窄袖夹袄",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-348cda8d-087f-4f9c-8f79-a153e0743023.png",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+      ],
+      "referenceRoles": [
+        "第一章全身古风修订 v2；仅作单件服装的款式、颜色与结构参考"
+      ],
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/温乐瑶_绯色窄袖夹袄_三视图_v1.prompt.txt",
+      "path": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/温乐瑶_绯色窄袖夹袄_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "5b505d3dbd47fa0456424dcaf967e84b311805c7ec9c128df79b5ae385143f94",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:15",
+          "fact": "绯色窄袖夹袄，收紧腰身。"
+        }
+      ],
+      "visualChoices": [
+        "以现有第一章整身 v2 的斜襟、侧系带、独立下摆和双层边缘为款式参考。",
+        "米白色窄领缘表现为夹袄内衬，不单列新增内衣。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "正面、左侧面、背面完整；未出现人物或人体。",
+          "红色窄袖斜襟与 v2 一致；单件空心领口袖口明确。"
+        ],
+        "limitations": [
+          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
+        ]
+      },
+      "sequence": "01",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/01_绯色窄袖夹袄/item.json",
+      "usage": "第一章出行上衣；延续整身古风修订 v2 的斜襟夹袄。"
+    },
+    {
+      "id": "02",
+      "name": "石榴红高腰短褶裙",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-db754c5d-984d-4e73-88dc-de08b85ff04f.png",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+      ],
+      "referenceRoles": [
+        "第一章全身古风修订 v2；仅作单件服装的款式、颜色与结构参考"
+      ],
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_石榴红高腰短褶裙_三视图_v1.prompt.txt",
+      "path": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_石榴红高腰短褶裙_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "8f27b8947dc12334a376ebe1a47f0a07c3d3bac6cf8e0b7cb0f2f0ddda251d8e",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:15",
+          "fact": "石榴红高腰短褶裙只到膝上，里层窄裙片不妨碍赶路。"
+        }
+      ],
+      "visualChoices": [
+        "延续整身 v2 围合搭接和柔软垂褶，独立展示时补足被夹袄遮住的布腰头与系带。",
+        "裙子长度按成人膝上比例示意；单件图没有人体量尺，实际穿着长度需以整身图校验。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "正面、左侧面、背面完整；未出现腿、人体或其他物件。",
+          "软褶与围合搭接明确，无现代刀褶、拉链或金属扣。"
+        ],
+        "limitations": [
+          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
+        ]
+      },
+      "sequence": "02",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/02_石榴红高腰短褶裙/item.json",
+      "usage": "第一章高腰膝上短裙；延续围合裙片与柔褶。"
+    },
+    {
+      "id": "leyao_item_03_short_boots_v1",
+      "name": "绯边防滑短靴",
+      "character": "温乐瑶",
+      "status": "draft",
+      "chapter": "第一章",
+      "path": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+      ],
+      "referenceRoles": [
+        "只参考靴筒相对高度与绯色包边；结构重新调整，去除现代短靴元素。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "98e1485eed3ebdad04492ad32e66494c38f05ee3fe21651acc4cef436815a280",
+      "textFacts": [
+        "第一章第15行：绯边防滑短靴。",
+        "第一章第19行：靴子侧边暗绑带。"
+      ],
+      "visualChoices": [
+        "乌褐偏深棕柔革主体、绯红窄口边，为视觉草稿主色与材质。",
+        "下小腿短筒，稍松直筒与柔软褶皱，弱化现代收紧鞋楦。",
+        "侧皮片下暗绑带，仅口边小系结可见。",
+        "薄连续缝合底，取消独立方跟、拉链、金属扣与现代橡胶厚底。",
+        "单一左靴的正面、左外侧面、背面；背面系结已修至观者左侧。"
+      ],
+      "historicalReferences": [
+        {
+          "title": "中国丝绸博物馆：汉晋云纹麻布靴",
+          "url": "https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=30794",
+          "use": "参考皮革、织物、毡与系带制作感；非文物复原。"
+        },
+        {
+          "title": "故宫：唐代三彩骑马狩猎俑",
+          "url": "https://www.dpm.org.cn/collection/ceramic/246345.html",
+          "use": "乌皮靴整体古风轮廓参考；不据此断言内部穿脱细节。"
+        }
+      ],
+      "qa": {
+        "reviewed": true,
+        "views": "正面、左侧面、背面三视图完整，物品等高。",
+        "style": "柔革窄绯边，现代拉链、独立方跟已去除。",
+        "laterality": "首图背面系结左右错误；定点修正后与左靴一致。",
+        "excluded": "无人体、袜子、裙摆、桃夭铃、金属配件。",
+        "limitation": "防滑用途用粗糙缝合底边暗示，未增加鞋底第四视图；属于视觉草稿，尚未获用户定稿。"
+      },
+      "generationMode": "built-in image_gen",
+      "generationSteps": [
+        {
+          "purpose": "独立物品三视图初稿",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-e69f4ae6-ee6e-4a33-9733-acba198dc991.png"
+        },
+        {
+          "purpose": "仅修正背面视图系结方位",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png"
+        }
+      ],
+      "createdAt": "2026-10-09",
+      "sequence": "03",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/03_绯边防滑短靴/item.json",
+      "usage": "第一章短靴；单独展示左靴，修正此前现代短靴观感。"
     }
   ],
-  "currentImageCount": 15,
-  "historicalImageCount": 8,
+  "currentImageCount": 16,
+  "historicalImageCount": 11,
   "viewLayoutNotes": "默认正面、左侧面、背面三视图；桃夭铃当前v6增补右侧面及底部音孔视图，以该物品views为准。",
   "approvedItemCount": 1,
-  "pendingItemCount": 14
+  "pendingItemCount": 15,
+  "updatedAt": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "localImageCount": 26,
+  "sharedImageCount": 1,
+  "currentLocalImageCount": 15,
+  "currentSharedImageCount": 1,
+  "imageCountDefinition": "imageCount为本清单当前与历史条目引用的唯一归档PNG数；localImageCount为角色目录内数量，sharedImageCount为共用目录引用数量。currentLocalImageCount/currentSharedImageCount仅统计当前条目；共享PNG在两个角色清单分别计一次引用，在全库实体文件统计只计一次。"
 }

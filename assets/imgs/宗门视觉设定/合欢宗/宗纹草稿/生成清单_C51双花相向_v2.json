@@ -1,0 +1,45 @@
+{
+  "name": "C51双花相向·分根近生",
+  "version": "v2",
+  "candidateId": "C51",
+  "status": "draft_pending_review",
+  "date": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "userRequest": "c51的版本变成根部分离但是靠很近，两朵花，左边花顶端向右倾斜一点，右边的顶端向左倾斜一点，就是两朵花本来不在一起，但是变成相互朝向对方",
+  "generationMode": "built-in imagegen",
+  "path": "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_分根近生_v2.png",
+  "promptPath": "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_分根近生_v2.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-6a2747a5-177e-4982-a475-2cc6bd67d4cf.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1405468,
+  "sha256": "2507917fd153a8625630d44af19d8ca71bb4a5cab0a494fc2d9b3f82055ebaa3",
+  "prompt": "Use case: precise-object-edit.\nAsset: C51 emblem refinement v2, ONE design.\nUse ONLY C51 “原构” in the TOP LEFT of the reference board. Extract and refine that botanical silhouette into a single clean presentation. The other five designs are not sources.\n\nUSER'S TWO CHANGES ARE CRITICAL:\n1. Separate the bases/roots. There are TWO independent plants, each with its own stem ending. The two lower stem tips are very close side by side, but separated by a clearly visible narrow WHITE GAP. They DO NOT merge at a common point, DO NOT cross, touch, interlock or share any leaf/branch. The gap should remain clearly visible at small scale, approximately the width of one main stem. Every stroke of the left flower/leaf/curl belongs exclusively to the LEFT plant; every stroke of the right flower/leaves belongs exclusively to the RIGHT plant. Maintain TWO disconnected solid plant silhouettes.\n2. Flowers turn gently toward each other. The LEFT flower's entire head, including its center spear-like lobes and stamens, tilts slightly RIGHT (about 15–20 degrees clockwise from upright). The RIGHT flower's entire head tilts slightly LEFT (about 15–20 degrees counterclockwise). This must be visible in the two flower center axes themselves, not only in curved stems. Both heads still rise upwards, not sideways or downward. Heads lean inward across a clear central space without touching. Two separately growing plants becoming oriented toward each other.\n\nPRESERVE C51'S CHARACTER:\nExactly TWO partly-open flower heads in C2-derived form: pointed inner lobes surrounded by a few gracefully curving, upward-reaching stamens with rounded tips and open gaps. No broad fan blossoms or buds. Keep left flower somewhat higher and slightly larger than the right as in original C51, so the layout is not a mirrored pair. Preserve the slender natural asymmetrical branching, left outward featherlike leaf spray and lower-left curl, and right shorter leaf sprig. The curl stays attached ONLY to the left plant. Maintain modest leaves and clean visual negative space, approximate original proportions and graphic weight; do not add extra branches or ornaments.\nThe NEW separated stem ends can sit close near bottom center, but the left base remains viewer-left and right base viewer-right. No stem can bridge the gap at any height. Do not hide the separation with leaves.\nMeaning expressed only through visual composition: two independently rooted flowers gently turning toward one another. No literal hearts, people, hands, ribbons, fish, butterfly or enclosing border.\n\nPRESENTATION:\nSquare 1024x1024 or higher native detail, clean warm-white background. One large charcoal-black emblem centered and occupying most of sheet, then one small muted-cinnabar-red reduced example below, both showing the SAME separated-root inward-facing design. Small example must visibly retain the white gap between the two roots.\nSmall title exactly “C51 · 双花相向 v2”. No subtitles, botanical explanations, numbered alternatives, sect name, watermark, three-dimensional objects or badge mockups.\nCrisp flat solid ink shapes, smooth deliberate curves and consistent tapered stroke weights; no texture, gradients, shadows or realistic flowers. This is a single refined raster emblem study, not a six-panel comparison.\n",
+  "referenceImages": [
+    "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C5并蒂初开_C51至C56变体_v1.png"
+  ],
+  "referenceRoles": [
+    "仅取左上C51原构的两朵初开花、左高右低布局、叶枝与左下卷枝；改根部分离和花头相向，不采用其他候选。"
+  ],
+  "visualChoices": [
+    "两条主茎的底端彼此靠近但以清楚的白缝隔开，形成两株独立植物，不共根、不交叉。",
+    "左侧较高花头略向右倾，右侧较低花头略向左倾，花头相向且不相接。",
+    "保留C2衍生的初开花头、C51不对称高低与叶枝、左下卷枝；卷枝仅属于左株。",
+    "大幅黑色主纹配下方朱色缩小示意，标题不写宗名；既有合欢宗目录保持。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "大图底端可见连续白缝，两株根部没有连成共同尖点；小图也保留分根间隙。",
+      "两朵初开花头仍为左高右低，左花向右倾、右花轻微向左倾；保留中央留白。",
+      "左下卷枝与叶枝延续，未新增第三朵花、腰牌或人物。"
+    ],
+    "limits": [
+      "右花内倾幅度较轻，是否需要更明显由用户评价。",
+      "位图草稿，不是精确矢量路径、植物学复原或雕刻图；缩小示意未做指定尺寸测试。",
+      "未定稿，不更改正式宗名或小说文字。"
+    ]
+  }
+}

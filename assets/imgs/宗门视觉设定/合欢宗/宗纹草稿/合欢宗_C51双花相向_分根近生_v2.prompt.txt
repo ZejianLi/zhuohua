@@ -1,0 +1,17 @@
+Use case: precise-object-edit.
+Asset: C51 emblem refinement v2, ONE design.
+Use ONLY C51 “原构” in the TOP LEFT of the reference board. Extract and refine that botanical silhouette into a single clean presentation. The other five designs are not sources.
+
+USER'S TWO CHANGES ARE CRITICAL:
+1. Separate the bases/roots. There are TWO independent plants, each with its own stem ending. The two lower stem tips are very close side by side, but separated by a clearly visible narrow WHITE GAP. They DO NOT merge at a common point, DO NOT cross, touch, interlock or share any leaf/branch. The gap should remain clearly visible at small scale, approximately the width of one main stem. Every stroke of the left flower/leaf/curl belongs exclusively to the LEFT plant; every stroke of the right flower/leaves belongs exclusively to the RIGHT plant. Maintain TWO disconnected solid plant silhouettes.
+2. Flowers turn gently toward each other. The LEFT flower's entire head, including its center spear-like lobes and stamens, tilts slightly RIGHT (about 15–20 degrees clockwise from upright). The RIGHT flower's entire head tilts slightly LEFT (about 15–20 degrees counterclockwise). This must be visible in the two flower center axes themselves, not only in curved stems. Both heads still rise upwards, not sideways or downward. Heads lean inward across a clear central space without touching. Two separately growing plants becoming oriented toward each other.
+
+PRESERVE C51'S CHARACTER:
+Exactly TWO partly-open flower heads in C2-derived form: pointed inner lobes surrounded by a few gracefully curving, upward-reaching stamens with rounded tips and open gaps. No broad fan blossoms or buds. Keep left flower somewhat higher and slightly larger than the right as in original C51, so the layout is not a mirrored pair. Preserve the slender natural asymmetrical branching, left outward featherlike leaf spray and lower-left curl, and right shorter leaf sprig. The curl stays attached ONLY to the left plant. Maintain modest leaves and clean visual negative space, approximate original proportions and graphic weight; do not add extra branches or ornaments.
+The NEW separated stem ends can sit close near bottom center, but the left base remains viewer-left and right base viewer-right. No stem can bridge the gap at any height. Do not hide the separation with leaves.
+Meaning expressed only through visual composition: two independently rooted flowers gently turning toward one another. No literal hearts, people, hands, ribbons, fish, butterfly or enclosing border.
+
+PRESENTATION:
+Square 1024x1024 or higher native detail, clean warm-white background. One large charcoal-black emblem centered and occupying most of sheet, then one small muted-cinnabar-red reduced example below, both showing the SAME separated-root inward-facing design. Small example must visibly retain the white gap between the two roots.
+Small title exactly “C51 · 双花相向 v2”. No subtitles, botanical explanations, numbered alternatives, sect name, watermark, three-dimensional objects or badge mockups.
+Crisp flat solid ink shapes, smooth deliberate curves and consistent tapered stroke weights; no texture, gradients, shadows or realistic flowers. This is a single refined raster emblem study, not a six-panel comparison.

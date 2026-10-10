@@ -1,0 +1,10 @@
+Use case: precise-object-edit.
+Create C51 v5A FULL CIRCLE variation from the supplied v4 botanical emblem.
+Keep the v4 double-flower motif unchanged in shape: larger taller flower on RIGHT, smaller lower flower on LEFT, same mild head angles, same leaves, stems, right-bottom curl, and TWO separated root ends with a clean small gap. Do not bend, simplify, mirror or redesign the plants.
+
+Add ONE thin, perfectly round closed circle around the entire main black motif. Circle stroke is slightly thinner than the main plant stems (roughly half their thickness), same charcoal black. Scale the unchanged flower motif uniformly if needed to fit fully INSIDE the circle with generous, balanced clear space. All flower tips, outer leaves, spiral and root tips must stay separated from the border by visible white space, at least two circle-stroke widths at the nearest point. The circle MUST NOT touch or connect to either root, any flower, leaf or curl. No double ring, decorative edge or enclosing text. The circle is a COMPLETE 360-degree unbroken ring.
+Preserve the separation of the two plants; the border is an independent third graphic element.
+
+Presentation: square warm-white sheet, one large black circular emblem, then one small muted cinnabar-red copy of the SAME complete-circle emblem below. Small copy also has a closed circle, root gap and margin between plant and ring. Balanced clean layout and generous margins, crisp flat strokes, no shadows, gradients, material textures or other objects.
+Replace title with exactly “C51 · 完整圆框 v5A”, horizontally centered and readable. No other text.
+Use 1254x1254 or higher native square output. Preserve v4 graphic character faithfully; add only the circle, necessary uniform fit/spacing, and title change.

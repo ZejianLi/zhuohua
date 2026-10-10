@@ -457,7 +457,7 @@
       "name": "温月欣第一章形象·正面挽袖走来v6",
       "date": "2026-10-10",
       "timezone": "Asia/Shanghai",
-      "status": "draft_pending_review",
+      "status": "approved",
       "userRequest": "温月欣v5的神态不自然，我们现在只是考虑重新生成正面照，参考她的头部设计，请重新设计一个温月欣正面走来，挽起袖子，面带温柔微笑的动作图。",
       "chapter": "第一章",
       "basedOn": [
@@ -484,20 +484,26 @@
         "右手挽起自身左袖，露出左前臂和白玉镯，右腕无头绳。",
         "沿用v4衣装与低髻灰带，衣裙随步伐摆动，不增加道具。"
       ],
-      "referenceLimits": "仅更新视觉资产；不制作侧背面，不使用v5为输入。v6待评价，v5保留，既有定稿记录不变。",
+      "referenceLimits": "仅更新视觉资产；不制作侧背面，不使用v5为输入。v6已于2026-10-10确认为动作正面图定稿，v5保留，既有定稿记录不变。",
       "prompt": "Use case: identity-preserve / stylized-concept.\nCreate a NEW single FRONT-VIEW full-body action portrait of 温月欣 walking gently toward the viewer while rolling up her sleeve, with a natural tender smile. This is ONE person in ONE frontal image, NOT a three-view sheet. Portrait composition, 1024×1536 aspect, full head and shoes visible, clean white background with a subtle grounded shadow.\n\nREFERENCE ROLES:\nImage 1 is the approved HEAD DESIGN v3 and has highest priority for identity and facial anatomy. Use the FRONT head (upper left) to reproduce her distinctive gentle adult face, soft oval cheeks and jaw, naturally proportioned brown eyes and lids, restrained brows, delicate natural nose, lips, pale neutral skin, black hairline and wisps. Retain her actual features rather than a generic doll face. Use the same low nape bun and plain grey cloth hair tie shown in its other views. The grey robe in the head reference is NOT the outfit.\nImage 2 is the previous full-body low-bun v4, supplying ONLY body proportions and outfit: ankle-length moon-white crossover dress, blue-grey short capelet fastened at the chest, dark grey-teal cloth waist sash with knot and two tails, localized existing alchemy-work stains, pale blue-grey embroidered flat shoes with bare sockless ankles, ONE white jade bangle on her own LEFT wrist. Keep her original healthy adult proportions and natural waist. Do not copy its static stiff arms or blank expression. No other character references.\n\nACTION — WALKING AND ACTUALLY ROLLING A SLEEVE:\nShe is approaching straight toward the viewer in a small unhurried step, with one foot gently advancing and the other naturally trailing, a credible subtle weight shift and slight natural motion in her long skirt and capelet. Feet follow separate uncrossed tracks; no runway crossed-leg pose, no exaggerated hip sway, no contrapposto fashion posing. Shoulders loose, spine upright, head comfortably upright, face frontal and gaze toward someone directly ahead.\nAt the same time she casually rolls her own LEFT sleeve up. Her LEFT elbow is softly bent, left forearm angled gently forward and down, hand relaxed at about upper-hip level. Her RIGHT hand reaches across naturally and uses thumb plus fingertips to turn up / slide the LEFT cuff toward mid-forearm, below the elbow. Show a believable folded band of cloth and a few soft gathered folds on the left forearm, so this reads as actively 挽起袖子, not merely pinching fabric near her wrist. Leave the left wrist and lower forearm exposed with the white jade bangle clearly on that LEFT wrist. RIGHT sleeve stays at its usual length; RIGHT wrist has no cord or bangle. Keep both hands low enough to read the waist sash and body outline, avoid overly interlocked or cramped fingers. Right hand grips sleeve CLOTH, not the skin or bracelet. Arms are connected naturally to the shoulders with anatomically believable elbows, wrists and fingers.\nIn this frontal portrait HER LEFT is viewer RIGHT: jade bracelet and rolled sleeve on viewer RIGHT; HER RIGHT hand reaches from viewer LEFT. No reversed wrist accessories.\n\nEXPRESSION — RESTRAINED, NATURAL, TENDER:\nHer attention is on the person she is walking toward, and a small warm smile arises naturally while her hands are occupied. Gently lift the corners of her relaxed closed lips; a very slight lift of the cheeks and softness of the lower eyelids should make the eyes participate. Keep brows relaxed and her original eye size and eyelid anatomy. The smile should feel candid, calm, affectionate and adult, not a pasted-on symmetrical cartoon mouth. No broad grin, exposed teeth, squinting crescent eyes, pouting, forced dimples, flirty head tilt, dramatic raised eyebrows or heavy blush. Match the head design's subtle facial modelling and normal lip shape, with light natural makeup and clear fine detail.\n\nKeep the practical low bun, modest grey hair tie and loose temple strands from the head design; keep original cloth colors, capelet silhouette, restrained floral texture, existing light localized stains, dress length, shoe design and lack of socks from the outfit reference. No added props, bottles, apron, flowers, necklace, hair ornaments or background scene. No weapons or bell. The sleeve roll and walking pose are the changes in clothing presentation, not a costume redesign.\nUse the references' softly rendered realistic-anime / painterly character-design style, natural skin texture and careful face/hand detail, soft even light, no exaggerated photographic glamour or oily shine.\nOne unobstructed frontal walking figure centered with comfortable white margin, head large enough for facial detail, fully uncropped shoes and hair. A small unobtrusive title at the top only: “温月欣 · 挽袖走来 v6”. No view labels, extra portraits, inset panels, other text or duplicate figures.\n",
       "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1a08ab59-f2dc-4217-8c50-6531aea5ec3a.png",
       "width": 1024,
       "height": 1536,
       "bytes": 1694437,
       "sha256": "d433f5f67155142ea9b0d74fe377269bd1ba81b29c45ad91b6c6348ca1d2ece1",
-      "qa": "已目视检查：单幅正面全身、头部直立、闭口轻柔微笑；右手挽起自身左袖，露出左前臂和左腕白玉镯，右腕无头绳。低髻灰带、月白衣裙、青灰短氅、深灰青腰带、无袜绣鞋及局部炼丹痕迹可见。前后脚错开表现走来，头顶与双鞋完整入画。面容依头部v3重绘，表情与身份还原效果待用户评价。"
+      "qa": "已目视检查：单幅正面全身、头部直立、闭口轻柔微笑；右手挽起自身左袖，露出左前臂和左腕白玉镯，右腕无头绳。低髻灰带、月白衣裙、青灰短氅、深灰青腰带、无袜绣鞋及局部炼丹痕迹可见。前后脚错开表现走来，头顶与双鞋完整入画。面容依头部v3重绘，用户已于2026-10-10确认该图为动作正面图定稿。",
+      "approval": {
+        "date": "2026-10-10",
+        "timezone": "Asia/Shanghai",
+        "userConfirmation": "好的，温月欣的v6定稿为动作正面图设定",
+        "scope": "温月欣第一章动作正面图整图：v6正面挽袖走来的面容、低髻发型、温柔微笑、动作与衣饰。",
+        "usage": "后续温月欣动作正面图以此图为视觉基准。"
+      }
     }
   ],
-  "currentDrafts": [
-    "chapter1_front_walking_rolled_sleeve_gentle_smile_v6"
-  ],
-  "notes": "最新草稿为2026-10-10正面挽袖走来v6，待评价。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。",
+  "currentDrafts": [],
+  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。",
   "currentVersion": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
-  "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories"
+  "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
+  "approvedActionFront": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6"
 }

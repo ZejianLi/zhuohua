@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作版内搭三视图已定稿；v10自然站立正头补图及v11高清动作正面补图待评价，旧版本保留；未回写正式人物设定、状态卡或正文",
+  "scope": "视觉资产：v8动作版内搭三视图已定稿；v10自然站立、v11内搭动作正面及v12穿斗篷动作正面待评价，旧版本保留；不回写正式设定或正文",
   "images": [
     {
       "version": "v1",
@@ -419,6 +419,56 @@
           "属于v8动作版的单幅重绘补图，不替代已确认的v8三视图；非逐像素复制。"
         ]
       }
+    },
+    {
+      "version": "v12",
+      "variant": "穿斗篷动作正面",
+      "file": "温乐瑶_第一章形象_穿斗篷动作正面_v12.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷动作正面_v12.prompt.txt",
+      "status": "穿斗篷动作正面设定图，待用户评价",
+      "approvalStatus": "pending_review",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-ef47ff96-7cdf-4572-abc3-828d80e63eff.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1920535,
+      "sha256": "fc54e9b4d5c6c50d9a4b1ebf1bea68bf52849606200eac540b1723c5e0cbfdb2",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭_高清动作正面_v11.png",
+          "role": "人物身份、干净面容肤色、半挽披发玉梳、身材与全部内搭衣装基准。"
+        },
+        {
+          "path": "../../服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png",
+          "role": "唯一斗篷款式来源：绯红超厚主体、疏枝桃花刺绣、连体兜帽、白色绒边及领前系带。"
+        },
+        {
+          "path": "温乐瑶_第一章着装提案_v1.png",
+          "role": "仅参考最左外披人物的微侧头含笑、右手自然垂于前开口旁、左臂遮于斗篷下及错步站姿，不取旧面容、内搭配色、薄斗篷或脚铃。"
+        }
+      ],
+      "views": [
+        "正面"
+      ],
+      "userRequest": "根据温乐瑶v11动作正面图，配合v3版本的温乐瑶斗篷单件三视图，根据提案图v1的动作，形成温乐瑶v12动作穿斗篷正面设定图",
+      "prompt": "Use case: identity-preserve.\nAsset: 温乐瑶 v12 single full-body FRONTAL ACTION portrait wearing her new cloak.\n\nTHREE INPUTS, strict roles:\nImage 1: v11 frontal inner-outfit portrait. This is the SAME adult woman's identity and body reference. Preserve her exact recognizable face, clear even pale skin, eye/lip shapes, subtle closed-mouth smile, glossy half-up half-down hair with ONE white jade peach-blossom comb, natural body proportions, full bust and narrow waist, bare legs, and complete inner outfit.\nImage 2: standalone cloak v3 three-view. This is the ONLY cloak-design source: rich crimson, EXTRA-THICK padded fabric with subtle tonal jacquard, sparse pale ivory/blush five-petal peach flowers on fine branches at wearer's LEFT shoulder/front panel (viewer RIGHT), smaller branch at opposite lower hem, matching crimson cloth neck bow, ATTACHED HOOD, very fluffy white fur trim around hood opening, both front edges and entire curved lower hem.\nImage 3: original proposal v1. Use ONLY the LEFTMOST CLOAKED WOMAN'S POSE and the way the cape opens around the body. NOT the central hands-behind-back inner-outfit figure. Do not import her face, thin untrimmed cloak, red waist sash, dark teal skirt, ankle bell or other old styling.\n\nPOSE:\nTranslate image 3 leftmost cloaked figure's relaxed frontal stance to the woman from image 1. Gentle small head inclination and affectionate closed-mouth smile, eyes toward viewer. Frontal torso, subtle relaxed weight shift, feet lightly staggered as in that clothed figure, one leg slightly forward. Her OWN RIGHT arm (viewer LEFT) drops naturally by the hip through the cape's OPEN FRONT, wrist relaxed, fingers softly down, sleeve cuff visible just above hand. The hand can lightly touch the front edge but does not tightly grip it. Her LEFT arm is relaxed underneath the opposite cape panel and naturally hidden. No symmetric both-hands-behind-back pose, walking swing, raised hand, hand on waist, crossed arms, or sleeve-rolling. Natural anatomy and five fingers on visible hand.\n\nWEAR THE V3 CLOAK:\nThe single attached HOOD is LOWERED behind the neck and shoulders, leaving all of her v11 hair and face visible. Render the hood as real thick folded crimson fabric behind the neck, with its white furry rim turning back around the upper shoulders, naturally visible from the front. It is a hooded cape worn with hood down, NOT a hoodless cloak, NOT a separate fur scarf or second hood.\nHeavy broad padded drape around the shoulders and arms. Neck cloth ties form a modest crimson bow at the upper chest; below the tie the two thick fur-trimmed FRONT EDGES fall apart as in image 3, revealing warm-white blouse, dark teal waist sash, red skirt and bare legs down the center. The cloak fits around her real shoulders and falls approximately to the mid/lower calves as in the original cloaked figure; boots and lower legs remain visible, no floor-length train. Maintain the substantial volume and fluffy white continuous hem of image 2, never paper-thin flapping satin. Embroidery remains sparse and asymmetrical, visibly stitched, with large crimson negative space. Fur appears soft and white, not pink, gray, yellow or feathers. No sleeves or armholes in the cloak; visible hand emerges through the front opening.\n\nINNER OUTFIT LOCKED TO V11:\nOpaque warm-ivory thick crossover blouse with its existing subtle tonal floral weave; deep dark teal sash, side knot and two tails. Jujube-red SHORT soft-pleated overlapping skirt with curved outer panel, near-plain cloth, fully covered inner layer and original short length. Dark brown ankle boots with subdued dark-red piping and low soles. Keep the waist shape and body proportions of v11 even under layered clothing. Do NOT take image3's teal skirt or red belt; do not add large skirt patterns, thigh slit, socks, ankle bell, anklet, jewelry, weapon, bag or new prop.\nFACE: sharp clean v11 facial detail, no blotchy red/gray skin, freckles, spots, blush, noise or heavy makeup. Preserve the same half-up long hair and only ONE existing jade flower comb, do not convert to low bun or add ribbon.\nComposition: one single centered full-length frontal character on clean white background, portrait 1024x1536 or higher native detail, all hair, cloak hem, visible fingers and both boots inside generous margins. Refined semi-realistic Chinese fantasy illustration, matching v11, soft even light and subtle floor contact shadow. No head inset, extra person, side/back view, swatches or landscape.\nSmall title exactly “温乐瑶 · 穿斗篷动作正面 v12”. No other text or watermark.\n",
+      "changes": [
+        "以v11人物及完整内搭为基础，穿上斗篷单件v3。",
+        "采用提案v1最左外披人物的垂手与错步姿态，保留温柔含笑和微侧头。",
+        "兜帽放落肩后以露出既有发型面容；绯红厚主体、桃花刺绣及白绒边按v3表现。"
+      ],
+      "qa": {
+        "status": "passed",
+        "review": "已目视核对：v11面容与干净肤色、半挽发和单枚玉梳延续，暖白上衣、深青腰带、枣红软褶搭接短裙与深褐短靴可见。人物自身右手自然垂于斗篷前开口旁，左臂被遮挡，微侧头含笑、双脚错步。斗篷绯红厚垂、肩前及对侧下摆桃花刺绣、白绒帽缘前襟及下摆对应v3；兜帽放落肩后，露出面容发型。单幅全身，头顶、斗篷下摆与双靴完整，无脚铃；仍待用户评价。",
+        "limitations": [
+          "兜帽放落与穿在人物身上的比例、衣褶遮挡为本次视觉呈现，不是精密裁剪图。",
+          "原生PNG直接归档，未程序修图或插值放大；新图待评价，不自动改变v8、v11或斗篷v3的状态。"
+        ]
+      }
     }
   ],
   "notes": [
@@ -432,9 +482,11 @@
     "2026-10-10：用户确认v8中的裙子为温乐瑶第一章裙子视觉定稿，后续裙款以v8为准。确认仅限裙子；不扩展到整套人物或其他衣饰，原图与提示词不改。",
     "2026-10-10：用户进一步确认v8整个动作版内搭三视图定稿，覆盖原先仅裙子的确认范围；原v8 PNG与提示词未改动。v9为沿用v8外观、借v5自然站姿并改无表情的配套补图，待评价，不取代动作版v8。",
     "2026-10-10：用户指出v9正面头部仍歪，v10以v9为唯一输入局部扶正头颈；v8动作版定稿状态不变，v9保留，v10为当前自然站立补图、待评价。",
-    "2026-10-10：新增v11单幅动作正面，v8提供造型动作表情，头部V15提供五官肤色；内置imagegen两步生成，清除面部杂色及首步额外裙纹花饰，实际1024×1536。v8定稿、v10自然站立补图入口保留，v11待评价。"
+    "2026-10-10：新增v11单幅动作正面，v8提供造型动作表情，头部V15提供五官肤色；内置imagegen两步生成，清除面部杂色及首步额外裙纹花饰，实际1024×1536。v8定稿、v10自然站立补图入口保留，v11待评价。",
+    "2026-10-10：新增v12穿斗篷动作正面，v11供人物与内搭、斗篷单件v3供绯红绣桃超厚兜帽白绒边、提案v1最左外披人物供姿态；兜帽放落肩后，单幅正面，待评价。内置imagegen一次生成，原生1024×1536。"
   ],
   "currentApprovedVersion": "v8",
   "currentSupplementaryVersion": "v10",
-  "currentActionFrontVersion": "v11"
+  "currentActionFrontVersion": "v11",
+  "currentCloakedActionFrontVersion": "v12"
 }

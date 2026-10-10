@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作版内搭三视图已定稿；v10自然站立、v11内搭动作正面及v12穿斗篷动作正面待评价，旧版本保留；不回写正式设定或正文",
+  "scope": "视觉资产：v8动作版内搭三视图已定稿；v10自然站立、v11内搭动作正面及v13穿斗篷腿脚修订待评价，v12及旧版保留；不回写正式设定或正文",
   "images": [
     {
       "version": "v1",
@@ -468,6 +468,57 @@
           "兜帽放落与穿在人物身上的比例、衣褶遮挡为本次视觉呈现，不是精密裁剪图。",
           "原生PNG直接归档，未程序修图或插值放大；新图待评价，不自动改变v8、v11或斗篷v3的状态。"
         ]
+      },
+      "followupFeedback": {
+        "date": "2026-10-10",
+        "userComment": "v13，腿脚的体态改回跟v11里面的动作设定正面的腿脚一样，不要交叠",
+        "resolutionVersion": "v13",
+        "note": "原v12交叠腿脚保留供追溯。"
+      }
+    },
+    {
+      "version": "v13",
+      "variant": "穿斗篷正面腿脚不交叠修订",
+      "file": "温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.prompt.txt",
+      "status": "穿斗篷正面腿脚参照v11修订，待用户评价",
+      "approvalStatus": "pending_review",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-49700c11-93a0-4e69-9f00-f90e16f77ed9.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1861926,
+      "sha256": "053c4331cb0665faa82320881f2d2dade32f334450c02758685b09630156584c",
+      "references": [
+        {
+          "path": "温乐瑶_第一章形象_穿斗篷动作正面_v12.png",
+          "role": "编辑底图，保留人物面容发型、含笑微侧头、垂手上身动作、内搭与斗篷，仅修订腿脚。"
+        },
+        {
+          "path": "温乐瑶_第一章内搭_高清动作正面_v11.png",
+          "role": "仅取腿脚姿态：双腿各在自身一侧、不交叉，双脚轻微前后错开。"
+        }
+      ],
+      "views": [
+        "正面"
+      ],
+      "userRequest": "v13，腿脚的体态改回跟v11里面的动作设定正面的腿脚一样，不要交叠",
+      "prompt": "Use case: precise-object-edit.\nEdit image 1, 温乐瑶's cloaked frontal action v12. Make v13 by changing ONLY the legs and feet to the pose in image 2, her v11 inner-outfit frontal portrait, and updating the title number.\n\nImage 1 is the EDIT TARGET: keep her face, clean skin, smile and head angle, hair and jade comb, body proportions, upper-body pose and visible right hand, all inner clothing, red embroidered thick cloak, lowered hood, white fur, fabric patterns, lighting, background, frame and composition unchanged.\nImage 2 is ONLY the LEG-AND-BOOT POSE reference. Copy the lower-body alignment from this v11 figure below the skirt: both thighs and shins remain on their own side, knees naturally close but NOT crossed, lower legs run almost parallel. Her own RIGHT boot on viewer LEFT is slightly farther back; her LEFT boot on viewer RIGHT is slightly forward. Each boot stays on its own side of the body centerline. Small natural front-back stagger and side separation, not a walking stride. Preserve the visible natural gap/contours between the calves. Do not carry over v12's diagonal leg crossing or stacked ankles.\nImportant user instruction: 腿脚不要交叠. Both lower legs and both boot outlines must read separately; no X-shaped calves, one shin crossing in front of the other, overlapping ankles, or one boot directly blocking the other. Do not overcorrect into a wide stance, bow legs or stiff symmetric military pose. Reproduce v11's natural gentle stance as closely as possible while avoiding overlap.\nKeep same leg length, thickness, skin tone and dark-brown ankle boots with muted red piping; no socks or bells. Do not alter skirt or cloak length to accommodate legs. Preserve cloak hem and front opening, only locally reveal the existing lining/background as needed after moving the legs. DO NOT REMOVE THE CLOAK or change the hand to the hands-behind-back pose of image2.\nTitle should read exactly “温乐瑶 · 穿斗篷动作正面 v13”. Portrait 1024x1536 or higher native detail, complete full body including both boots, clean detailed illustration. No new panels or objects.\n",
+      "changes": [
+        "以v12为底，将腿脚改回参照v11的自然前后错位站姿，双腿不交叉。",
+        "保持人物面容发型、笑意与上身动作，以及内搭和斗篷设计；标题版本改为v13。"
+      ],
+      "qa": {
+        "status": "passed",
+        "review": "已目视对照v12及v11：原交叉小腿已改为各在自身一侧、近乎平行的自然站姿，膝部靠近但小腿不再交叉；画面左靴略后、右靴略前。面容、发型、微侧头笑意、垂手、深青腰带与枣红短裙、绯红绣桃厚斗篷、白绒边和放落兜帽保持。全身与双靴完整，无脚铃；仍待用户评价。",
+        "limitations": [
+          "图像编辑按视觉对照核验，不宣称逐像素不变。",
+          "原生PNG直接归档，未程序修图或插值放大；v13待评价。"
+        ]
       }
     }
   ],
@@ -483,10 +534,11 @@
     "2026-10-10：用户进一步确认v8整个动作版内搭三视图定稿，覆盖原先仅裙子的确认范围；原v8 PNG与提示词未改动。v9为沿用v8外观、借v5自然站姿并改无表情的配套补图，待评价，不取代动作版v8。",
     "2026-10-10：用户指出v9正面头部仍歪，v10以v9为唯一输入局部扶正头颈；v8动作版定稿状态不变，v9保留，v10为当前自然站立补图、待评价。",
     "2026-10-10：新增v11单幅动作正面，v8提供造型动作表情，头部V15提供五官肤色；内置imagegen两步生成，清除面部杂色及首步额外裙纹花饰，实际1024×1536。v8定稿、v10自然站立补图入口保留，v11待评价。",
-    "2026-10-10：新增v12穿斗篷动作正面，v11供人物与内搭、斗篷单件v3供绯红绣桃超厚兜帽白绒边、提案v1最左外披人物供姿态；兜帽放落肩后，单幅正面，待评价。内置imagegen一次生成，原生1024×1536。"
+    "2026-10-10：新增v12穿斗篷动作正面，v11供人物与内搭、斗篷单件v3供绯红绣桃超厚兜帽白绒边、提案v1最左外披人物供姿态；兜帽放落肩后，单幅正面，待评价。内置imagegen一次生成，原生1024×1536。",
+    "2026-10-10：v13以v12为底，参照v11修正交叠腿脚，保留斗篷及上身造型；内置imagegen一次编辑，原生1024×1536，待评价，v12保留。"
   ],
   "currentApprovedVersion": "v8",
   "currentSupplementaryVersion": "v10",
   "currentActionFrontVersion": "v11",
-  "currentCloakedActionFrontVersion": "v12"
+  "currentCloakedActionFrontVersion": "v13"
 }

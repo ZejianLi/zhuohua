@@ -14,7 +14,7 @@
   "scope": "当前共16件：原第一批15件中01上衣、02短裙、03短靴更新为内搭v7拆件v2，另引用1件共用深青布腰带；不表示覆盖全书全部物品。",
   "notes": [
     "本角色单件目录保存PNG、完整提示词及对应item版本元数据；共用腰带仅引用共用服饰目录中的同一图片、提示词及元数据，生成原图按原始字节保存。",
-    "textFacts及textReferences记录已有文字依据；visualChoices记录图像形制补足。桃夭铃v6已由用户确认视觉定稿，其余物品仍待评价。",
+    "textFacts及textReferences记录已有文字依据；visualChoices记录图像形制补足。桃夭铃v6已由用户确认视觉定稿，其余单件图尚未定稿；第一章裙款的v8确认另见approvedDesignReferences。",
     "腰牌宗纹和铃内护神纹的具体图形为临时视觉示意，不是已确定的正式纹样。",
     "各图按物品独立放大展示，不采用跨物品统一比例尺；不是带尺寸的制造或裁剪图。",
     "本批未改写正式文字设定，未替换已有整身人物图。",
@@ -28,7 +28,8 @@
     "2026-10-09：行囊更新月白色v2，包身、双肩布带与布结统一配色，原形制和三视图保留。旧v1保留，v2待评价；桃夭铃v6定稿及其他物品状态不变。",
     "2026-10-09：07斗篷更新厚绒边v2，按用户要求增加蓬松毛边与主体厚实感，沿用藕荷色；旧v1保留。第一章人物v3穿披风图仍为旧v1外观，待后续同步；本轮仅生成单件，未改小说文字。",
     "2026-10-10：01暖白交领厚夹衣、02枣红厚褶短裙、03深褐暗红滚边短靴以温乐瑶内搭提案v7为唯一外观来源更新v2，旧条目与文件保留；新增16共用深青布腰带引用。新款均属图像拆件草稿，不继承旧红衣文字依据；桃夭铃v6定稿状态不变。",
-    "2026-10-10：共用腰带首版背面两条带尾偏短，经第二步修正后归档；两步提示词、来源与QA只存于共用元数据。新拆件的遮挡处补全属于视觉选择，不是裁剪纸样。"
+    "2026-10-10：共用腰带首版背面两条带尾偏短，经第二步修正后归档；两步提示词、来源与QA只存于共用元数据。新拆件的遮挡处补全属于视觉选择，不是裁剪纸样。",
+    "2026-10-10：用户确认内搭v8中的裙子为第一章裙子视觉定稿。当前02单件v2仍对应v7宽厚褶，不代表获批裙款；本轮没有新增或批准独立单件图，条目与图片计数不变。"
   ],
   "items": [
     {
@@ -1725,5 +1726,25 @@
   "sharedImageCount": 1,
   "currentLocalImageCount": 15,
   "currentSharedImageCount": 1,
-  "imageCountDefinition": "imageCount为本清单当前与历史条目引用的唯一归档PNG数；localImageCount为角色目录内数量，sharedImageCount为共用目录引用数量。currentLocalImageCount/currentSharedImageCount仅统计当前条目；共享PNG在两个角色清单分别计一次引用，在全库实体文件统计只计一次。"
+  "imageCountDefinition": "imageCount为本清单当前与历史条目引用的唯一归档PNG数；localImageCount为角色目录内数量，sharedImageCount为共用目录引用数量。currentLocalImageCount/currentSharedImageCount仅统计当前条目；共享PNG在两个角色清单分别计一次引用，在全库实体文件统计只计一次。",
+  "approvedItemCountDefinition": "approvedItemCount与pendingItemCount只统计items中独立单件图的确认状态；人物图中获批裙款另记approvedDesignReferences，不将旧单件裙v2计为approved。",
+  "approvedDesignReferences": [
+    {
+      "sequence": "02",
+      "name": "枣红软褶搭接短裙",
+      "status": "approved",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "userConfirmation": "好的，用这个v8的裙子作为第一章温乐瑶裙子的定稿",
+      "referencePath": "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v8.png",
+      "approvalMetadataPath": "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/生成清单.json",
+      "approvalLocator": {
+        "version": "v8",
+        "component": "skirt"
+      },
+      "scope": "第一章裙子视觉定稿，限人物v8中所示裙子；现有单件v2不是本次定稿图",
+      "standaloneImageStatus": "not_generated"
+    }
+  ]
 }

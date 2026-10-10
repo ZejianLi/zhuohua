@@ -1,0 +1,22 @@
+Use case: identity-preserve.
+Asset type: 温月欣第一章形象设定 v4, a precise edit of the approved v3 full-body three-view sheet.
+
+PRIMARY EDIT TARGET: reference image 1 is 温月欣's approved chapter-one v3 wrist-accessory sheet. Preserve THIS woman's identity, mature soft face, modest natural eyes and lips, cool fair skin, neutral expression, body proportions, pose, ankle-length moon-white dress, blue-grey short capelet tied at the chest, existing alchemy stains, pale blue-grey embroidered flat shoes, bare sockless ankles, LEFT wrist white jade bangle, clean illustration style and front/left-profile/back three-view composition. Change only her waist belt, hairstyle, and RIGHT wrist accessory as specified.
+
+INPUT ROLES:
+Image 1 is the authoritative base for the whole woman and outfit.
+Image 2 is 温乐瑶 chapter-one inner outfit v7, a DIFFERENT CHARACTER. Use ONLY its dark grey-teal cloth waist sash as the belt reference: subdued charcoal/ink grey with a blue-green undertone, not bright teal. Match the rendered belt's hue, woven cloth, flat wrap, simple side knot and two flat hanging tails, scaled naturally to 温月欣's existing waist. Do not transfer image 2's face, figure, narrow waist, short burgundy skirt, boots, pose, glossy half-up long hair, comb or expression.
+Image 3 is 温月欣's own approved head reference v3. Use ONLY its practical LOW NAPE BUN hairstyle with plain grey cloth hair tie as the hair structure reference, keeping the face from image 1. It confirms the same woman's hairline and restrained low-shine black hair. Do not transfer the reference's grey robe over image 1's clothes.
+
+THREE REQUIRED CHANGES:
+1. BELT: Replace the white waist tie in image 1 with the same dark grey-teal cloth sash seen on image 2, including the full front/side/back waist wrap, side knot, and BOTH flat hanging ends. Match the v7 reference belt color faithfully; a nearly charcoal deep grey with a muted blue-green cast. This new belt remains at image 1's existing natural waist and is adapted to her original waist circumference, never shrinking or reshaping her torso. Retain a practical flat cloth construction and moderately broad wrap as in image 2; no buckle, metal ornament, beading or added accessory. The white dress and grey capelet stay their original colors. Remove the old white waist knot/tails entirely, but preserve the grey chest ties that fasten the capelet.
+2. HAIR: Gather ALL of the long loose hair into a single neat but natural LOW BUN centered at the nape, close to the neck, matching image 3's low coil and simple grey cloth fastening. In front, keep image 1's familiar soft parted hairline and a few fine temple strands; sides and back clearly show the low nape bun secured by a modest plain grey cloth tie. No long hair draped down the back, no half-up style, no ponytail, no high bun, no jade comb or flower ornaments. Keep her natural low-gloss dark hair and head size. Reveal the upper back capelet that was hidden by loose hair, continuing its same blue-grey material and existing cut.
+3. RIGHT WRIST: Completely remove the narrow grey hair elastic/cord from HER OWN RIGHT wrist in all views, leaving bare normal skin between cuff and hand. No wristband, line remnant or replacement accessory. DO NOT REMOVE THE LEFT JADE BANGLE.
+Correct side mapping:
+- Leftmost FRONT figure: viewer-left wrist is HER RIGHT, now bare; viewer-right wrist is HER LEFT, retain the white jade bangle.
+- Middle LEFT PROFILE facing left: the near visible arm is HER LEFT, keep its jade bangle; the far right wrist is bare if visible, otherwise naturally hidden.
+- Rightmost BACK figure: viewer-right wrist is HER RIGHT, now bare; viewer-left wrist is HER LEFT, retain jade bangle.
+The simple grey tie is now visible on the low bun as in her head reference, never on her right wrist.
+
+PRESERVE EVERYTHING ELSE: keep the full ankle-length dress, short blue-grey capelet, sleeve lengths, embroidered shoe design, sockless ankles, all original alchemy work stains without adding more, natural relaxed arms slightly away from the body, original neutral upright stance and same expression. No blush or new makeup, no added apron, no bell, no new ornaments, no short skirt or borrowed character styling. Maintain the original three equal full-body views, same size and ground alignment, all head and shoes inside frame, white background and subtle floor shadows. Prefer the base image's 4:3 landscape proportions.
+Update ONLY the title version: exact text “温月欣 · 第一章形象设定 v4”. Keep labels “正面”, “左侧面”, “背面”. No additional text, detail panels or swatches.

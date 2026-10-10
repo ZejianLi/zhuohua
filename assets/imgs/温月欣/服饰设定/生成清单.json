@@ -352,10 +352,55 @@
         "date": "2026-10-09",
         "userConfirmation": "好的，定稿这个。"
       }
+    },
+    {
+      "id": "chapter1_low_bun_dark_grey_teal_sash_v4_no_socks",
+      "name": "温月欣第一章形象·低髻深灰青腰带无袜三视图v4",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "userRequest": "温月欣的v3改成v4，其中腰帶也采样温乐瑶现在第一章内搭三视图同样的深灰色腰帶。头发变成束起来的低髻。右手的头绳去掉。",
+      "chapter": "第一章",
+      "basedOn": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
+      "variant": "低髻深灰青腰带无袜版",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻深灰青腰带无袜三视图_v4.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻深灰青腰带无袜三视图_v4.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_散发绣鞋无袜三视图_v3_腕饰版.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png",
+        "/root/projects/zhuohua/assets/imgs/温月欣/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+      ],
+      "referenceRoles": [
+        "编辑底图：保留温月欣人脸、身体、站姿、衣装、无袜绣鞋、左腕白玉镯与炼丹痕迹。",
+        "仅提供深灰偏青腰带的颜色、布腰封、小结和两条垂带样式，不移入温乐瑶的人脸、身材、衣装、发型或动作。",
+        "温月欣自己的头部定稿，只提供低髻、素灰发带与低光泽黑发结构，面容仍以全身底图保持。"
+      ],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "visualChoices": [
+        "将原月白腰带替换为温乐瑶内搭v7的深灰偏青布腰封、侧结和垂带，适配温月欣原腰围。",
+        "长发全部收成颈后低髻，用素灰发带固定，保留少量鬓边碎发。",
+        "去掉人物自身右腕灰色头绳；保留左腕白玉镯，正面画面右腕、左侧面近侧腕及背面画面左腕均为玉镯。",
+        "原月白衣裙、青灰短氅、胸前系带、局部炼丹痕迹、无袜浅青灰绣鞋与三视图站姿保留。"
+      ],
+      "referenceLimits": "只修改视觉资产，无新增外部参考或独立物品图，不修改正式小说设定或正文。新版v4与旧散发月白翘履v4通过完整文件名区分，不覆盖旧图。",
+      "prompt": "Use case: identity-preserve.\nAsset type: 温月欣第一章形象设定 v4, a precise edit of the approved v3 full-body three-view sheet.\n\nPRIMARY EDIT TARGET: reference image 1 is 温月欣's approved chapter-one v3 wrist-accessory sheet. Preserve THIS woman's identity, mature soft face, modest natural eyes and lips, cool fair skin, neutral expression, body proportions, pose, ankle-length moon-white dress, blue-grey short capelet tied at the chest, existing alchemy stains, pale blue-grey embroidered flat shoes, bare sockless ankles, LEFT wrist white jade bangle, clean illustration style and front/left-profile/back three-view composition. Change only her waist belt, hairstyle, and RIGHT wrist accessory as specified.\n\nINPUT ROLES:\nImage 1 is the authoritative base for the whole woman and outfit.\nImage 2 is 温乐瑶 chapter-one inner outfit v7, a DIFFERENT CHARACTER. Use ONLY its dark grey-teal cloth waist sash as the belt reference: subdued charcoal/ink grey with a blue-green undertone, not bright teal. Match the rendered belt's hue, woven cloth, flat wrap, simple side knot and two flat hanging tails, scaled naturally to 温月欣's existing waist. Do not transfer image 2's face, figure, narrow waist, short burgundy skirt, boots, pose, glossy half-up long hair, comb or expression.\nImage 3 is 温月欣's own approved head reference v3. Use ONLY its practical LOW NAPE BUN hairstyle with plain grey cloth hair tie as the hair structure reference, keeping the face from image 1. It confirms the same woman's hairline and restrained low-shine black hair. Do not transfer the reference's grey robe over image 1's clothes.\n\nTHREE REQUIRED CHANGES:\n1. BELT: Replace the white waist tie in image 1 with the same dark grey-teal cloth sash seen on image 2, including the full front/side/back waist wrap, side knot, and BOTH flat hanging ends. Match the v7 reference belt color faithfully; a nearly charcoal deep grey with a muted blue-green cast. This new belt remains at image 1's existing natural waist and is adapted to her original waist circumference, never shrinking or reshaping her torso. Retain a practical flat cloth construction and moderately broad wrap as in image 2; no buckle, metal ornament, beading or added accessory. The white dress and grey capelet stay their original colors. Remove the old white waist knot/tails entirely, but preserve the grey chest ties that fasten the capelet.\n2. HAIR: Gather ALL of the long loose hair into a single neat but natural LOW BUN centered at the nape, close to the neck, matching image 3's low coil and simple grey cloth fastening. In front, keep image 1's familiar soft parted hairline and a few fine temple strands; sides and back clearly show the low nape bun secured by a modest plain grey cloth tie. No long hair draped down the back, no half-up style, no ponytail, no high bun, no jade comb or flower ornaments. Keep her natural low-gloss dark hair and head size. Reveal the upper back capelet that was hidden by loose hair, continuing its same blue-grey material and existing cut.\n3. RIGHT WRIST: Completely remove the narrow grey hair elastic/cord from HER OWN RIGHT wrist in all views, leaving bare normal skin between cuff and hand. No wristband, line remnant or replacement accessory. DO NOT REMOVE THE LEFT JADE BANGLE.\nCorrect side mapping:\n- Leftmost FRONT figure: viewer-left wrist is HER RIGHT, now bare; viewer-right wrist is HER LEFT, retain the white jade bangle.\n- Middle LEFT PROFILE facing left: the near visible arm is HER LEFT, keep its jade bangle; the far right wrist is bare if visible, otherwise naturally hidden.\n- Rightmost BACK figure: viewer-right wrist is HER RIGHT, now bare; viewer-left wrist is HER LEFT, retain jade bangle.\nThe simple grey tie is now visible on the low bun as in her head reference, never on her right wrist.\n\nPRESERVE EVERYTHING ELSE: keep the full ankle-length dress, short blue-grey capelet, sleeve lengths, embroidered shoe design, sockless ankles, all original alchemy work stains without adding more, natural relaxed arms slightly away from the body, original neutral upright stance and same expression. No blush or new makeup, no added apron, no bell, no new ornaments, no short skirt or borrowed character styling. Maintain the original three equal full-body views, same size and ground alignment, all head and shoes inside frame, white background and subtle floor shadows. Prefer the base image's 4:3 landscape proportions.\nUpdate ONLY the title version: exact text “温月欣 · 第一章形象设定 v4”. Keep labels “正面”, “左侧面”, “背面”. No additional text, detail panels or swatches.",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-9cd92d89-45da-478c-9636-532d2de82556.png",
+      "width": 1448,
+      "height": 1086,
+      "bytes": 1746806,
+      "sha256": "aedbed9bdfd1e7e79398e2c070c75979c1eb4be2103ebcdf93314e01cbf2448e",
+      "qa": "主代理与独立代理已对照三份输入目视检查：腰带颜色及款式三面连续，低髻灰带清楚，右腕灰绳移除且左腕玉镯左右正确；人物面貌、身材、衣装、无袜绣鞋与炼丹痕迹保持。侧面腰结自然遮挡、腰带明暗差异及束发后露出的后背短氅纹样可接受，未见必须返工的实质问题。"
     }
   ],
-  "currentDrafts": [],
-  "notes": "第一章视觉定稿为v3无袜腕饰版，用户于2026-10-09确认：“好的，定稿这个。”人物自身左腕白玉手镯、右腕灰色头绳；保持散发、月白衣裙、青灰短氅、浅青灰绣鞋、无袜及局部炼丹痕迹。后续第一章形象以此为视觉基准。图片与提示词保留原路径；此前所有版本及其状态保留，库存不变，未修改正式小说设定或正文。",
-  "currentVersion": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
+  "currentDrafts": [
+    "chapter1_low_bun_dark_grey_teal_sash_v4_no_socks"
+  ],
+  "notes": "最新修订为2026-10-10低髻深灰青腰带无袜v4，待用户评价；基于v3无袜腕饰定稿，改腰带、低髻和右腕无头绳，左腕玉镯保留。既有第一章视觉定稿仍为v3无袜腕饰版，2026-10-09确认原话与approved状态保留。新v4不覆盖旧散发月白翘履v4，不改正式小说设定或正文。新增一图一提示词后，共14张人物图、7张物品图，合计21张PNG、21份提示词及1张既有外部JPG。",
+  "currentVersion": "chapter1_low_bun_dark_grey_teal_sash_v4_no_socks",
   "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories"
 }

@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-10",
+  "tool": "内置 imagegen",
+  "purpose": "第一章红斗篷着装提案版本归档",
+  "scope": "视觉提案；尚未回写正式人物设定、开章状态卡或样章正文",
+  "images": [
+    {
+      "version": "v1",
+      "file": "温乐瑶_第一章着装提案_v1.png",
+      "promptFile": "温乐瑶_第一章着装提案_v1.prompt.txt",
+      "status": "用户认可的提案归档",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-4f7730a2-19a1-422d-a2ac-e33945a0d7c1.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2264190,
+      "sha256": "972d894fa39ac734c2b47da77b839e31f35b57ddc6c7f650bc753791b47a2c99",
+      "references": []
+    },
+    {
+      "version": "v2",
+      "file": "温乐瑶_第一章着装提案_v2.png",
+      "promptFile": "温乐瑶_第一章着装提案_v2.prompt.txt",
+      "status": "面容对齐版，待用户评价",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-0e56a63a-afd1-48e6-8058-fa519c61b2e8.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2172838,
+      "sha256": "3c376f0b4a11da3079b89456db8b5a0266671beaa9ef1e8103a4686e79ac1973",
+      "references": [
+        {
+          "path": "温乐瑶_第一章着装提案_v1.png",
+          "role": "编辑目标：服装、体型、发型与版式"
+        },
+        {
+          "path": "../../头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+          "role": "唯一人脸与肤色基准；不采用低髻发型"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "v1为上一轮第二次生图输出，按用户所指的最终提案图原样复制归档。",
+    "v2以v1为编辑目标、V15为面容参考；原生PNG直接保存，没有程序修图或插值放大。",
+    "桃夭铃与玉梳在本图中为穿搭示意，单件细节仍查各自物品索引。"
+  ]
+}

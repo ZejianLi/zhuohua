@@ -1,0 +1,61 @@
+{
+  "id": "07_v3",
+  "sequence": "07",
+  "name": "绯红绣桃超厚兜帽斗篷",
+  "character": "温乐瑶",
+  "status": "draft",
+  "version": "v3",
+  "chapter": "第一章",
+  "date": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "generationMode": "built-in imagegen",
+  "basisType": "image-derived_visual_proposal",
+  "canonScope": "仅更新视觉资产，不改写小说正文或正式文字设定。",
+  "userRequest": "重新设计温乐瑶的斗篷图，采样着装提案图v1里面的绯红色带桃花刺绣的设计，加超厚，变成有兜帽的，配有白色毛茸茸的边。",
+  "userSpecified": [
+    "采样着装提案v1的绯红配色及桃花刺绣。",
+    "主体加超厚，增加兜帽。",
+    "配白色毛茸茸镶边。"
+  ],
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-ea511078-eff4-4b52-b2bc-1c0c66d1887c.png",
+  "path": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png",
+  "promptPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.prompt.txt",
+  "metadataPath": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/item_v3.json",
+  "prompt": "Use case: stylized-concept.\nAsset: 温乐瑶 crimson peach-blossom winter cloak, standalone garment three-view sheet v3.\n\nThe supplied image is a DESIGN REFERENCE ONLY. Sample the crimson red cloak on the LEFT of the reference and its peach-blossom embroidery close-up: rich clear crimson (reference palette #B52438 as a guide, with natural cloth shading), delicate ivory/pale blush FIVE-PETAL peach blossoms on fine muted brown branches, sparse asymmetric placement at one shoulder/front panel and near the opposite lower front hem. Retain the elegant long flared cape silhouette, small matching crimson cloth neck ties and subtle tonal woven fabric pattern. Do not copy the reference woman, face, hair, inner clothing, shoes, composition or accessories.\n\nRedesign this cloak into an EXTRA-THICK winter cloak WITH ONE ATTACHED HOOD and fluffy WHITE FUR TRIM. The cloth must look substantially heavier than the reference: dense padded body, rounded substantial shoulders, broad deep weighty folds, thick rounded front edges and thick hem, softly lofted insulating lining visible inside the hood and along front opening. Thick padded woven fabric, NOT a thin satin sheet or modern quilted puffer jacket; no horizontal channels. Keep graceful continuous drape rather than stiff armor.\nA generously sized rounded attached hood rises above the neckline in ALL THREE VIEWS, shown UP in a hollow garment display, clearly continuous with the back neckline. No head inside. The hood interior is softly padded crimson. Plush soft white fur borders the ENTIRE hood opening, continues down BOTH front opening edges and runs continuously around the curved bottom hem, including the back hem. The white fibers should be soft, abundant, fluffy and individually resolved with soft shadows; white/ivory neutral fur, not gray, pink or metallic. Fur is a wide substantial edging, not an all-fur body; leave large crimson fabric fields and keep embroidery unobscured. No animal head or tail, no claim about fur species.\nKeep the reference's recognizable sparse branching peach-blossom embroidered design and colors. Front: prominent diagonal blossom branch on wearer's left upper panel (viewer right), smaller branch near wearer's right lower hem (viewer left), large crimson negative spaces. Side shows the corresponding pattern where visible. Back: predominantly crimson with subtle woven texture, at most a restrained continuation of a lower branch around the same hem position; no new huge centered bouquet. Stitches softly raised, not printed flowers or dense gold brocade.\nSleeveless continuous cape, front opening held near collar by plain crimson cloth ties; no sleeves, arm holes, waist belt, modern zipper, metal clasp or extra trim.\n\nComposition: one clean landscape 1536x1024 white-background character wardrobe concept sheet. Three equally sized views of the SAME SINGLE GARMENT arranged FRONT, LEFT SIDE facing left, BACK. Full garment from hood crown to bottom fur in every view, aligned tops and hem baselines, generous margins, no cropping. Invisible support for natural worn volume, but absolutely NO visible mannequin, human body, face, hair, hands, legs, feet or underwear. Front opening reveals only the cloak lining and empty white background. Same hood-up state and matching thickness, fur extent, length and seams in all views. Refined semi-realistic Chinese fantasy costume illustration consistent with reference, clean soft studio lighting and subtle ground shadows. No extra detail panels, swatches, scenery, duplicate garment or decorative props.\nSmall clear Chinese title exactly “温乐瑶 · 绯红绣桃兜帽斗篷 v3”.\nLabels below, left to right exactly “正面” “左侧面” “背面”. No other text or watermark.\n",
+  "referenceImages": [
+    "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章着装提案_v1.png"
+  ],
+  "referenceRoles": [
+    "唯一视觉参考：提案v1左侧外披的绯红颜色、疏朗不对称桃花刺绣、长摆轮廓与领前系带。不取人物或内搭，不输入旧藕荷色斗篷。"
+  ],
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 1994527,
+  "sha256": "2f4a3697c6a87fa90d1b5a59f7049fe65e3cc08f4a76f74f00eda6dc6573579a",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [],
+  "textReferences": [],
+  "visualChoices": [
+    "无袖长斗篷改为超厚夹棉垂感，以饱满肩部、宽厚垂褶、帽内夹层及圆厚边缘体现。",
+    "连体兜帽三面均立起，白色绒毛连续包覆帽口、两条前襟缘及整圈下摆；未设定毛料物种或具体厚度。",
+    "浅白淡粉五瓣桃花配细枝，主要落于左肩前及对侧下摆，背面以绯红留白及少量下摆延续为主。",
+    "原编号目录保留以保持旧链接稳定；目录的藕荷色旧名不代表v3颜色。"
+  ],
+  "qa": {
+    "status": "passed",
+    "reviewed": true,
+    "review": "已目视核对：正面、左侧面、背面均为独立无人物斗篷；绯红主体、疏枝浅色桃花刺绣、立起的连体兜帽、白色蓬松帽缘与前襟及整圈下摆均可见。主体呈宽厚垂褶，帽内夹层与厚圆下摆强化厚实感，保留领前同色布带。刺绣布局三面按可见位置表现，不作为精密纹样展开或裁剪纸样；仍待用户评价。",
+    "limitations": [
+      "尚未用户确认定稿。",
+      "仅单件三视图；既有人物穿着图未同步重绘。"
+    ]
+  },
+  "usage": "第一章绯红桃花斗篷的最新单件视觉草稿，超厚、有兜帽及白绒边；v3待评价。",
+  "supersedesMetadata": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/item_v2.json"
+}

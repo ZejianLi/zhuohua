@@ -1,0 +1,6 @@
+Use case: precise-object-edit.
+Create C51 v4 as a DIRECT HORIZONTAL FLIP of the supplied v2 design, with no redesign.
+Mirror both the large black botanical emblem and its small red counterpart horizontally. Preserve EXACTLY the v2 flower shapes, relative sizes, flower-head inclinations, stamen shapes/counts, leaves, stems, curl, root gap, stroke widths, colors and spacing, only reversed left-to-right.
+Result: larger/taller flower on the RIGHT, smaller/lower flower on the LEFT, spiral at LOWER RIGHT, two separate stem bases close together. Keep the original modest flower tilts from v2. DO NOT bend the flowers more inward, rotate either flower head independently, reshape petals, or incorporate any stronger inward-bowing v3 design. This is simply v2 reflected in a vertical mirror.
+Keep the white background, square dimensions and top title placement. Do NOT mirror text. Replace the final title version only so the correctly readable title says exactly “C51 · 双花相向 v4”.
+No other change, no added details or new layout. Match the reference 1254x1254 native resolution if possible.

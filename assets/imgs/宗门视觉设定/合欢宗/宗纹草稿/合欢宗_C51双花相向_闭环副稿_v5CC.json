@@ -1,0 +1,41 @@
+{
+  "name": "合欢宗_C51双花相向_闭环副稿_v5CC",
+  "version": "v5CC",
+  "date": "2026-10-11",
+  "timezone": "Etc/UTC",
+  "status": "draft_pending_review",
+  "generationMode": "built-in imagegen",
+  "path": "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.png",
+  "promptPath": "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-617e86f2-bfc5-40a1-813a-9e5d7c5a35ef.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1560221,
+  "sha256": "7e52c49d7a08c701338a671a6f391e4b56f35f82ffd7cda659a75fb37eaa93ec",
+  "prompt": "Use case: precise-object-edit.\nAsset type: approved Chinese fantasy botanical emblem, closed-ring adaptation V5CC for carving a jade waist badge.\nInput image 1 is the sole edit target: V5C. Preserve the existing flower artwork very faithfully. Make one local modification: close the circular outline's bottom opening by smoothly completing its missing arc, same radius and thin stroke. Form a fully continuous closed circular ring. The two long tapering stem ends reach the lower ring and gently meet its inner edge, so they grow from the circular base; keep their slender white separation above the base. No protrusions beyond the circle, no thick pedestal or knot.\nPreserve all other features: larger taller right flower, smaller lower left flower, original flowerheads and rounded stamen tips, modest inward-facing stance, original leaves, spiral at lower right, length and curves of stems, negative-space proportions. Do not mirror or redesign.\nKeep the same white square sheet, large flat black emblem above and a smaller cinnabar-red copy below; apply identical complete ring and root join to both. Crisp solid silhouettes. Change title to exactly \"C51 · 闭环副稿 v5CC\". No extra words, symbols, objects or textures. This is a companion adaptation; keep V5C's floral composition.",
+  "referenceImages": [
+    "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.png"
+  ],
+  "referenceRoles": [
+    "唯一图像输入：合欢宗_C51双花相向_缺口生根_v5C"
+  ],
+  "visualChoices": [
+    "V5C为宗纹定稿，本图为适配腰牌的闭环副稿，不替代主稿。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "黑纹和朱色小图均为完整闭环",
+      "双根接至下方圆环内缘，根间白缝保留",
+      "右大左小、花叶及右下卷枝延续"
+    ],
+    "limits": [
+      "位图概念图，未作矢量制图、尺寸或实物雕刻验证。"
+    ]
+  }
+}

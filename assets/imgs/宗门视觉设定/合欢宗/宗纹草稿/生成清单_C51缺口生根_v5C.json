@@ -1,7 +1,7 @@
 {
   "name": "C51双花相向：缺口生根 v5C",
   "date": "2026-10-10",
-  "status": "draft_pending_review",
+  "status": "approved",
   "generationMode": "built-in imagegen",
   "userRequest": "好的，帮我生成出来，这个就是V5C吧。",
   "requestContext": "以V5B为底，将两朵花各自的根茎拉长至圆形缺口，显得从缺口生长。",
@@ -38,6 +38,9 @@
     ]
   },
   "notes": [
-    "原生PNG直接复制归档，旧版本保留，新版待评价。"
-  ]
+    "原生PNG直接复制归档。2026-10-11用户确认视觉定稿，原图和旧版本保留。"
+  ],
+  "approvedDate": "2026-10-11",
+  "approvalScope": "用户确认V5C为合欢宗宗纹视觉定稿；开口外圈与分根构图保留。V5CC仅为腰牌应用的闭环副稿。",
+  "approvalQuote": "很好这个定稿为合欢宗宗纹。"
 }

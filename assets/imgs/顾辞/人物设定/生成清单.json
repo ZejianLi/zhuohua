@@ -1,0 +1,45 @@
+{
+  "currentCompositeProposal": "composite_v1",
+  "approvedCompositeProposal": null,
+  "items": [
+    {
+      "name": "顾辞_角色提案_骑马持鞭与熟络招呼_v1",
+      "version": "composite_v1",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "pending_review",
+      "approvalStatus": "pending",
+      "generationMode": "built-in imagegen",
+      "path": "assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png",
+      "promptPath": "assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.prompt.txt",
+      "templatePath": "assets/imgs/模板/人物角色提案_最小提示词_v1.txt",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-7d75bc13-aaf5-485d-8655-f5abc2a9c99f.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "98d9a045f2ddbfd10f039121ecfd86df6231d255910a32b988526fb7f27be09b",
+      "referenceImages": [],
+      "textReference": "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md：顾辞",
+      "userRequests": [
+        "顾辞应该有点社会气，散修盟的腰牌是实木木牌，上面有散修盟三个字的阴刻。",
+        "正面全身：骑马上手握马鞭；第二张：熟络招呼确认；特色半身：正面看人自信带点匪气地笑。"
+      ],
+      "prompt": "Use case: stylized-concept.\nCreate an original landscape Chinese fantasy CHARACTER PROPOSAL BOARD titled “顾辞·角色提案 v1”. No reference image; design this man independently. Clean polished painterly illustration, realistic adult anatomy and textured cloth, pale warm ivory background with ample negative space, no floral borders, no background story scene or decorative slogans.\n\nCHARACTER: Gu Ci, adult Chinese itinerant caravan guide and independent cultivator, appears 28–29. A very tall, broad-shouldered, thick-waisted powerful man with notably thick strong thighs and legs, robust working strength from riding and handling freight. Broad squarish face, rich sun-tanned copper-brown skin, slightly darker forehead/nose/cheekbones, thick mostly straight eyebrows, slightly narrow dark eyes. Confident, worldly, socially at ease, a touch of roguish outlaw swagger in his smile. Healthy white teeth and warm lively expression. Maintain an appealing distinctive sturdy face, NOT a pale slender idol. Black hair tied high with a simple black wooden hairpin, some natural loose strands. No extravagant crown or facial scars. Same unmistakable man in every view.\n\nCLOTHES: grey-white cross-collar inner layer, deep indigo round-neck narrow-sleeve padded outer robe, worn tea-brown SHORT shoulder cloak, deep grey trousers, old black leather boots. Practical densely woven cloth, modest neatly repaired seams and slightly faded cloak edges, cared for rather than filthy. Plain black leather waist belt with traditional discreet fastening, no modern rectangular buckle. Small money pouch, fire starter and several modest wooden travel tokens secured at waist; a short blade fully sheathed in a black scabbard lies horizontally behind waist, not a long sword. No sect floral embroidery, no armor.\nIMPORTANT wooden identity token: a thick solid rectangular dark brown REAL WOOD tablet with rounded worn corners, visible wood grain, small top hole with brown cord. On its face exactly three vertical Chinese characters “散修盟” carved INTO the wood in recessed intaglio strokes, with shadow in grooves. Not painted lettering, not gold, not raised letters, not jade. Hang visibly near front-side waist and show enlarged in detail inset.\n\nCOMPOSITION, exactly three character depictions:\nLEFT main full-body figure RIDING A HORSE, facing forward toward viewer, head upright and level, calm alert confidence with a faint smile. Both man and entire sturdy brown horse visible, all hooves in frame. Horse standing quietly, not rearing. Practical ancient Chinese saddle and bridle, rider sits naturally with sturdy thighs straddling saddle, boots supported by stirrups. Left hand holds reins; right hand holds a short riding whip upright/obliquely beside his body at a relaxed low height. Whip is resting, not striking. Clear believable rider/horse anatomy. This mounted figure is slightly wider than standing figure but must leave ample room for the portrait.\nCENTER LEFT second FULL-BODY figure on foot, same character/outfit/build. A familiar confident greeting: feet comfortably apart, weight slightly on one leg, head upright, one hand loosely resting by belt, other hand raised to chest height with open palm in a relaxed greeting. Friendly smile with a little visible teeth, eyes looking at a person in front of him. Strong thick calves/thighs and substantial waist remain evident, no model-like skinny proportions.\nRIGHT large HALF-BODY PORTRAIT, facing DIRECTLY FORWARD at the viewer with head perfectly upright, shoulders broadly square. Confident charismatic smile with a hint of roguish swagger and shrewdness, narrowed smiling eyes, slight asymmetry of mouth corners and a little visible teeth; natural self-assurance, not malicious menace or exaggerated villain grimace. Same tanned broad-faced sturdy man, show upper chest and short cloak to emphasize robust proportions.\nUse a narrow column / small inset group in remaining space for 3 details: wooden identity tablet, whip and waist travel gear, faded repaired cloak edge. Add four small palette swatches indigo, tea brown, charcoal, grey-white. Preserve clean balanced hierarchy and breathing room; no overlap across figures; avoid decorative filler.\n\nTEXT ONLY: title “顾辞·角色提案 v1”; scene labels “骑马持鞭”, “熟络招呼”, “正面神态”; detail labels “散修盟木牌”, “行路随身物”, “短氅补缝”; palette title “色彩搭配”, palette labels “深靛”, “茶褐”, “乌黑”, “灰白”. Actual badge reads “散修盟”. Title restrained dark ink calligraphy, all short labels legible FangSong-style Chinese. Exact correct Chinese glyphs, no age text, watermarks, signature or seal. Keep all skin and fabrics clean of colored noise; original character design independent of other boards.\n",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "三个指定动作均已呈现，骑马图完整展示马匹。",
+          "铜褐肤色、壮实体型、高束发与木簪已呈现。",
+          "实木散修盟牌及凹刻文字在细节栏展示。",
+          "不使用其他人物图片为参考。"
+        ],
+        "limits": [
+          "画面衣料磨损较明显；外袍领口呈交叠结构，未严格实现文字中的圆领。",
+          "部分标题和标签使用繁体字形；图内仿宋为生成近似字形。",
+          "本图为视觉首稿，人物、马匹与道具细节待评价，未修改正式设定。"
+        ]
+      }
+    }
+  ]
+}

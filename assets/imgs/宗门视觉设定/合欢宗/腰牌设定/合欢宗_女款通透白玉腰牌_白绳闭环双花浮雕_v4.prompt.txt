@@ -1,0 +1,9 @@
+Use case: precise-object-edit.
+Input image 1 is the sole edit target: women's pure-white jade waist badge v3. Produce v4 with ONLY TWO changes: turn the pink braided cord WHITE, and make the white jade noticeably a little more translucent and clear.
+
+Cord: neutral white silk/cotton braided suspension cord, retaining the identical braid, knot, loop, thickness and placement in BOTH views. All strands and knots white with soft light-grey textile shadows, no remaining pink, peach, gold or colored fibers.
+
+Jade: retain pure WHITE color but increase translucency from the reference. Reduce its dense milkiness and internal haze; show clearer watery optical depth, soft light passing through the carved ground, rim and top eye, subtle internal white wisps and gentle transmitted highlights along edges. Elegant ice-translucent white jade, still slightly milky and warmly lustrous, not completely clear glass and not opaque porcelain. A modest but clearly visible increase in transparency. Keep smooth moist polished sheen, restrained reflections, neutral white/very pale grey shading, no pink or yellow color. Let recessed areas look like thinner solid translucent jade, never holes. Preserve relief readability with delicate edge shadows rather than overexposure.
+
+Absolute invariants: same pendant geometry and thickness, closed circular rim, integral drilled suspension eye, precise V5CC relief with larger taller right flower, smaller left flower, rounded stamen tips, leaves, stems, lower-right spiral, twin roots meeting ring. Keep flowers raised and the background carved DOWN with a solid floor. Do not add, remove, flip, stretch or redesign anything. Do not change two-view camera angles, object sizes, layout, warm off-white background or shadow placement. No metal, tassels, extra ornaments, colored paint or human figures.
+Top title exactly "合欢宗 · 女款通透白玉腰牌 v4". Labels beneath views exactly "正面" and "斜侧面". No other text.

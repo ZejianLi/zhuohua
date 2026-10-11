@@ -1,0 +1,11 @@
+Use case: precise-object-edit.
+Edit the supplied male sect robe design sheet to create v2. Change ONLY the waist belt design in ALL THREE VIEWS and the enlarged waist detail inset, plus the version and inset label. Preserve the exact robes, light ink-blue color, cross collars, sleeve shapes, leafy embroidery, proportions, camera views, background, layout and opaque navy jade badges.
+
+The current belts look like modern leather trouser belts. Completely remove all leather, rectangular metal buckles, buckle tongues, rivets, punched adjustment holes, leather keeper loops, rigid sewn straps and metal D-rings. Replace with a historically inspired Chinese male CLOTH waist sash (中式古风布腰带): deep ink-NAVY blue matte woven fabric, slightly structured broad cloth band that wraps snugly around the natural waist with soft overlapping folds, elegant woven texture, secured with a narrower matching textile tie in a restrained small FLAT KNOT at the front slightly toward the wearer's RIGHT. Two SHORT modest fabric ends fall only a little below the waist, no large butterfly bow, no long trailing ribbons, no teal color. It should look refined and practical for a male cultivator, unmistakably folded cloth tied by cloth, with NO metal fastening or leather components. Distinct from a feminine teal bow sash. In the back view show continuous layered fabric with natural tension folds, no buckle or rectangular keeper.
+
+Preserve the palm-sized navy jade circular Hehuan sect badge at the wearer's LEFT waist, viewer RIGHT in the front view. Preserve its navy cord, round closed rim, recessed solid jade background and raised asymmetrical twin-flower carving. Attach the pendant with its navy cord loop tied directly around / secured beneath the cloth sash, not to a metal ring. The detail inset must clearly show the NEW cloth layers, textile knot/attachment, and the SAME navy jade badge; all modern hardware removed.
+Keep the clean white background and the exact three-view+inset layout.
+Title exactly “合欢宗·男性弟子宗袍 v2”.
+Labels exactly “正面” “侧面” “背面”.
+Replace inset caption “革带与腰牌” with “布带与腰牌”.
+Elegant clear FangSong-style Chinese lettering, no other text, no watermark. Do not create a man or add body parts. Do not change the costume anywhere outside the waistbelt region.

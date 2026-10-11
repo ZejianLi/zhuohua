@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。当前内搭正面v17为用户外部去杂色替换图；此前预留的v14现已生成，为v12增加v5暖白玉腰牌的穿斗篷试作，待评价。其他旧版与定稿记录保留，不回写正式小说文字。 新增v18综合角色提案，整合v14、当前v17、头部V15与最新衣饰参考，待评价；原有单幅与定稿状态不变。",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。当前内搭正面v17为用户外部去杂色替换图；此前预留的v14现已生成，为v12增加v5暖白玉腰牌的穿斗篷试作，待评价。其他旧版与定稿记录保留，不回写正式小说文字。 新增v18综合角色提案，整合v14、当前v17、头部V15与最新衣饰参考，待评价；原有单幅与定稿状态不变。 v19在v18基础上参考散发头部，调整乌黑柔顺披发与桃花梳遮挡，待评价。",
   "images": [
     {
       "version": "v1",
@@ -837,6 +837,69 @@
           "回眸面容为多视图参考重绘，非像素级复刻；人物小图和饰物细节仍以原单件为准。"
         ]
       }
+    },
+    {
+      "version": "v19",
+      "variant": "柔顺乌黑披发与桃花梳插入方式修订",
+      "file": "温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+      "promptFile": "温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-a22d21fd-c083-44d2-8743-02223353286a.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2020403,
+      "sha256": "9ebd234b7415bc5a131ef38f1b8f9315740743e9f14bc439cc4b89b5d3ab6a71",
+      "userRequest": "现在的头发显得太毛躁了，参考散发的头部设定，变成柔顺、乌黑、有光泽的秀发。桃花梳直接在插在头发上。不用全部暴露出来。",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/草稿/温乐瑶_头部设定_V15淡妆_散发四视图_v1.png"
+      ],
+      "referenceRoles": [
+        "v18综合角色提案为编辑底图，保留人物面容、肤色、动作、衣饰及版式。",
+        "V15淡妆散发四视图供披发结构与发质参考。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "prompt": "Use case: identity-preserve / precise-object-edit.\nEdit image1 (温乐瑶 character proposal board v18) into v19. Image2 is the existing V15 loose-hair head design, the reference for smooth flowing loose hair, identity and natural warm skin. Change HAIR and COMB PLACEMENT across the entire board, and the version/hairstyle labels only. Keep the composition, poses, expressions, face proportions, warm natural skin color, clothes and all other details of image1.\n\nHAIR REDESIGN in both full-body figures, the large over-shoulder portrait, the rear hairstyle inset, and the comb detail inset: use beautifully groomed loose black hair following image2. Remove the bulky braided top buns, woven coils and frizzy half-up nest. Smooth crown, soft side-parted front hair, long flowing loose lengths down the back with only gentle natural large curves, no chaotic crisscrossing flyaways. A small flat sweep of side hair may be held by the comb but no conspicuous bun or braided crown. Rich natural raven BLACK, not brown or grey; silky and supple, neatly aligned flowing strands grouped into smooth coherent locks, broad restrained satin-like highlights that follow curvature, deep black midtones with subtle sheen. Hair should be visibly smoother and BLACKER than image1, without lacquer/plastic appearance. Reduce almost all flyaways and eliminate the pale scratchy threadlike frizz and dry tangled ends. Use image2's streamlined falling hair structure with a cleaner, more polished finish.\n\nPEACH BLOSSOM COMB: keep one white jade peach flower comb on the existing side of the hair, but insert it directly INTO the hair at a believable shallow diagonal. Comb TEETH and most of its base buried under the hair, hidden by overlapping black locks. Only the modest carved peach blossom and part of its curved jade top edge peek out naturally. It must not lie fully exposed flat ON TOP of the hairstyle, not a giant white accessory, no visible row of protruding comb teeth. Flower can itself be partly overlapped by hair. Same placement and concealed insertion in both figures, large portrait, rear inset and comb detail inset. The detail inset shows the comb actually inserted under smooth hair, not a separate fully exposed product photo.\n\nIDENTITY AND SKIN: preserve the same person, original face shapes and gentle expressions in image1, supported by image2 identity. Retain natural warm peach-beige skin in face, neck, hands, legs; do not whiten or bleach skin, no new blush, no new freckles, no dirty/color speckles. Preserve the over-shoulder angle and expression.\nPreserve EXACTLY the crimson thick peach-embroidered hood-down cloak with white fur, ivory thick floral crossover top, deep teal sash, red soft-pleated overlapping short skirt, waist badges of warm-white jade and WHITE cords on own RIGHT waist (viewer LEFT), dark brown red-piped boots, all leg and arm poses and proportions. No bells or ankle jewelry. All material panels, palette, warm off-white background, ornaments and page layout stay unchanged. Don't add accessories.\n\nText edits only: title becomes \"温乐瑶 · 第一章角色提案 v19\"; portrait vertical label becomes \"回眸 · 柔顺披发\". Keep other labels unchanged, including \"白玉桃花梳\" and \"背面发式\".\nVery clean high-quality illustration, crisp controlled edges, smooth color fields without grain, no scratchy hair scribbles, no random color flecks, no dirty texture. Maintain landscape 1536x1024 or higher, full board uncropped.",
+          "actualInputImages": [
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/草稿/温乐瑶_头部设定_V15淡妆_散发四视图_v1.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-664f679f-a77a-42c6-85fc-93ef00e3cb33.png"
+        },
+        {
+          "step": 2,
+          "prompt": "Precisely edit ONLY hair and comb occlusion on this v19 character board. Keep ALL faces, warm skin colors, bodies, clothes, poses, layout, text and other panels unchanged.\nThe long hair STILL looks brown, dry, wispy and tangled, and the comb teeth are STILL exposed. Correct these visibly:\nA. REPAINT the long lengths in the large right portrait and back-view inset as SLEEK STRAIGHT RAVEN BLACK HAIR. It should hang in broad smooth parallel flowing sections, like freshly brushed lustrous black silk. Make hair 30% darker with rich true black shadow/midtones and neutral soft silvery sheen. Replace the dozens of crossing individual scribble strands with a few unified large flowing locks. Eliminate ALL scattered flyaway threads and wispy grey hair halo at the edges and bottom. Ends gather neatly into several clean tapered broad sections with gently curved smooth outlines, NOT loose swirls, fuzz, tangles or spiderweb-like lines. The entire silhouette must be clean and continuous. Natural supple glossy black hair, not plastic, not a wig, not brown. Make full-body figure hair equally sleek and black. Preserve current smooth loose-hair structure, crown shape, side sweep and approximate length. No bun, no braid, no ponytail.\nB. BURY EVERY comb tooth under black hair in both the main portrait and upper-right comb inset. Paint an overlapping smooth black lock directly OVER the lower 70% of each white comb. Show only the small white peach flower and a very narrow edge of jade above the hair, while comb teeth and base completely disappear UNDER the hair. The flower may be partially overlapped at its lower edge. This is an inserted hair comb with hidden teeth, not a comb placed on the outside. Preserve accessory position and flower motif. Do this consistently in the small full figures and rear view too.\nThese corrections must be obvious on the long hair and accessory detail. Preserve face identity and exact natural warm skin. No added blushing or color speckle. Keep title v19 and everything else exactly unchanged. Same landscape dimensions.",
+          "actualInputImages": [
+            "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-664f679f-a77a-42c6-85fc-93ef00e3cb33.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-a22d21fd-c083-44d2-8743-02223353286a.png"
+        }
+      ],
+      "visualChoices": [
+        "以v18为底，参考V15淡妆散发四视图，将两套人物、回眸特写及背面小图的头发调整为柔顺、乌黑、有光泽的披发，简化原盘编发髻和散乱发尾。桃花梳缩小外露范围，自然插入发间；保留原面容、自然暖肤色、服饰、腰牌与布局。",
+        "标签改为“回眸 · 柔顺披发”，标题改v19。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "回眸大图和背面小图发丝更顺直、发色更深，去掉首步明显散乱发尾。",
+          "发梳外露面积缩小，花饰保留；发饰细节栏同步调整。",
+          "原人物面容、暖肤色、两套衣饰、右腰暖白玉腰牌、无脚铃状态与布局延续。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "部分短梳齿仍可见，未宣称全部隐藏；首步发饰仍过于外露，第二步已加强遮挡。",
+          "人物面容与原图为生成式保持，非像素级一致。"
+        ]
+      }
     }
   ],
   "notes": [
@@ -863,5 +926,5 @@
   "alternateCloakedActionFrontVersions": [
     "v13"
   ],
-  "currentCompositeProposalVersion": "v18"
+  "currentCompositeProposalVersion": "v19"
 }

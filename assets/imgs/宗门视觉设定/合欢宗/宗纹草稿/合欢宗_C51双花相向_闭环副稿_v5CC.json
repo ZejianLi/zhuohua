@@ -3,7 +3,7 @@
   "version": "v5CC",
   "date": "2026-10-11",
   "timezone": "Etc/UTC",
-  "status": "draft_pending_review",
+  "status": "approved",
   "generationMode": "built-in imagegen",
   "path": "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.png",
   "promptPath": "assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.prompt.txt",
@@ -37,5 +37,9 @@
     "limits": [
       "位图概念图，未作矢量制图、尺寸或实物雕刻验证。"
     ]
-  }
+  },
+  "approvedDate": "2026-10-11",
+  "approvalTimezone": "Asia/Shanghai",
+  "approvalQuote": "v5cc定稿。",
+  "approvalScope": "V5CC闭环宗纹视觉定稿，作为腰牌雕刻基准；V5C开口主稿保留。"
 }

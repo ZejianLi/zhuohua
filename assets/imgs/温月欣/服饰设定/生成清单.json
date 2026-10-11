@@ -549,13 +549,66 @@
         "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
         "女款冰透粉玉腰牌v2定稿"
       ]
+    },
+    {
+      "id": "chapter1_static_front_female_jade_badge_v8",
+      "version": "v8",
+      "name": "温月欣第一章静立佩女款腰牌正面v8",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "userRequest": "提取温月欣的无动作正面设定图，再加上腰牌，腰牌依然在她腰的右侧。没有遮挡",
+      "basedOn": [
+        "chapter1_low_bun_dark_grey_teal_sash_v4_no_socks",
+        "女款冰透粉玉腰牌v2定稿"
+      ],
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩女款腰牌正面_v8.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩女款腰牌正面_v8.prompt.txt",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-b6840432-23ee-4c6c-becc-99d10355c70e.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1668389,
+      "sha256": "a4af7005a6683e341aa7be31e1e1724a910bd7af2833fb3efc809f097ce28ed3",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_低髻深灰青腰带无袜三视图_v4.png",
+        "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png"
+      ],
+      "referenceRoles": [
+        "v4三视图仅取最左正面：面容、低髻、无动作站姿、服装及腕饰。",
+        "女款v2定稿：腰牌形制、V5CC纹样、冰透浅粉玉和系绳。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nCreate a SINGLE extracted frontal full-body character sheet of 温月欣 from the LEFTMOST FRONT FIGURE of image 1 (her static v4 three-view sheet), adding the approved women's waist badge from image 2. Version v8. Image1 is the character source: isolate ONLY its front view, preserve its design, and render it cleanly at native portrait resolution 1024x1536 or higher. Do not use the side or back figure as the pose. Image2 supplies ONLY the accessory, not its background or multi-view layout.\n\nSTATIC FRONT VIEW: reproduce the source front figure's exact neutral restful face, forward gaze, upright un-tilted head, low bun with plain grey hair ribbon, fine loose wisps, body proportions and clothing. Stand quietly with weight balanced, feet side by side, no walking step or crossed legs. Both arms relaxed down beside the body, slightly clear of the waist as in the original front reference, hands open naturally; no rolling sleeves, no hand at waist or behind the back, no other action. Preserve white jade bangle on her own LEFT wrist (viewer RIGHT) and bare right wrist. Keep blue-grey floral capelet with chest bow, long moon-white dress with original scattered beige/grey alchemy stains, dark grey-teal sash tied with two long tails on viewer right, pale grey-blue embroidered flat shoes, bare sockless ankles.\n\nADD ONE BADGE on HER OWN RIGHT WAIST (VIEWER LEFT), specifically the FRONT-RIGHT portion of the dark cloth sash that is visibly exposed between the center knot and outer sleeve. A short pale-pink braided cord visibly loops over the existing sash, with its lower end passing through the badge's jade eye. The round disc hangs just below the sash on the upper skirt. CRITICAL: the ENTIRE badge including circular rim, all of the carved face, top eye, and the visible connecting cord from sash to eye must be COMPLETELY UNOBSTRUCTED. No sleeve, hand, capelet hem, belt tails or dress fold may lie in front of any part of the badge or its visible attachment. Use the clear front-right area of the sash slightly inward from the sleeve, keeping the badge unmistakably on her right half, not in the center, not on her left. Do not move the badge to chest, wrist, hand, or lower skirt. Preserve relaxed posture and existing outfit while making that clear gap.\nWearable restrained scale, disc approximately 4–5cm diameter, around the sash height and smaller than palm width. Copy image2's pale icy blush-pink translucent polished jade, continuous circular rim, integral suspension eye, recessed solid background and raised two-flower branches (larger on right, smaller left), leaves, separated stems and lower-right spiral. Soft jade luster, carving as readable as natural full-body scale permits. No opaque painted black logo, metal trim, excessive tassels, openwork, oversized medallion, extra jewelry or second badge.\n\nClean white background with subtle grounded shadow, one centered person, full head and both shoes completely visible, same restrained detailed illustration style as the original character. Only one frontal view, no side/back panels or accessory inset.\nTop title exactly \"温月欣 · 静立佩腰牌正面 v8\". No other text. Preserve the source identity and neutral static expression; this is extraction and a small accessory addition, not a redesign.",
+      "visualChoices": [
+        "从低髻v4三视图正面提取并生成单幅静立图，双手自然垂下、双脚并列。",
+        "一枚女款粉玉腰牌挂在自身右侧前腰（画面左侧）的深灰青腰带上，向前选择不受袖子和短氅遮挡的位置。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "正面静立、无挽袖或走路动作，头和双鞋完整",
+          "自身右腰对应画面左侧，牌面、顶耳及可见连接粉绳无遮挡",
+          "低髻灰带、原衣装痕迹、左腕白玉镯及无袜绣鞋延续"
+        ],
+        "limits": [
+          "内置imagegen提取重绘，不是像素裁切；小尺寸雕刻细节以单件腰牌图为准。"
+        ]
+      }
     }
   ],
   "currentDrafts": [
-    "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7"
+    "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7",
+    "chapter1_static_front_female_jade_badge_v8"
   ],
-  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。",
-  "currentVersion": "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7",
+  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。 2026-10-11：新增v8，从低髻v4正面提取静立单幅并加无遮挡右腰女款腰牌；v8待评价，v7动作佩牌图和v6动作定稿保留。",
+  "currentVersion": "chapter1_static_front_female_jade_badge_v8",
   "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
-  "approvedActionFront": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6"
+  "approvedActionFront": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
+  "currentStaticFront": "chapter1_static_front_female_jade_badge_v8"
 }

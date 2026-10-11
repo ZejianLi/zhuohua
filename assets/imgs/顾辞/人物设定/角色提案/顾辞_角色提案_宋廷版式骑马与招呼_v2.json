@@ -1,0 +1,40 @@
+{
+  "name": "顾辞_角色提案_宋廷版式骑马与招呼_v2",
+  "version": "composite_v2",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "pending_review",
+  "approvalStatus": "pending",
+  "generationMode": "built-in imagegen",
+  "path": "assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png",
+  "promptPath": "assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-20b0584a-b171-4bfc-950d-45781ac77a04.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "a4192450bce2ab386e0d18f15a9614d279a1b76b68975f4c9c5fc32d776ffce4",
+  "userRequest": "不对，布局还是参考宋廷的角色提案图",
+  "referenceImages": [
+    "assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png",
+    "assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.png"
+  ],
+  "referenceRoles": [
+    "顾辞v1提供人物身份、面容、衣装、三个动作和马匹道具。",
+    "宋廷v3仅提供版面布局。"
+  ],
+  "prompt": "Use case: compositing.\nRe-layout Gu Ci's character proposal as v2 using image 2, SONG TING's v3 board, as the explicit PAGE LAYOUT reference. Image 1 is the source for GU CI's identity, copper-brown skin, broad sturdy physique, clothes, horse, expressions, poses, wooden badge and gear. Image 2 provides ONLY layout and spacing, never Song Ting's face, slim physique, skin, blue uniform, jade badge or sword. The user specifically rejects image 1's far-right stacked prop tiles and wants image 2's arrangement.\n\nSTRICT LAYOUT matching image 2:\n- Landscape 3:2 board, title across upper left.\n- LEFT zone roughly x=2%–48%: two full-body character panels side by side. First panel far left: Gu Ci RIDING HIS BROWN HORSE, upright frontal seated rider with whip in his right hand and reins in his left; entire horse and all hooves visible. Second panel center-left: Gu Ci STANDING ON FOOT greeting with raised open palm, friendly familiar smile, same broad body. Scale to fit these two full-body views within left half while keeping the mounted man and horse anatomically correct.\n- Narrow CENTRAL DETAILS COLUMN x=49%–61%, approximately same size and placement as Song Ting's four stacked tiles. Four thin-bordered detail tiles arranged top to bottom: worn tea-brown short cloak seam; practical waist belt and travel pouches; thick wooden “散修盟” badge with three recessed intaglio characters; riding whip detail. Short FangSong-style labels under each tile.\n- Large RIGHT portrait x=62%–88%, upper area down to y=83%, matching Song Ting's dominant portrait placement. Gu Ci's HEAD AND UPPER CHEST DIRECTLY FRONTAL looking at viewer, upright head, confident smile with a hint of roguish swagger and visible white teeth. Preserve exactly Gu Ci's broad squarish face, dark copper-tan skin, sturdy neck and thick eyebrows from image 1. NOT a side portrait: only position/scale/layout come from Song Ting.\n- FAR RIGHT x=89%–98%: TWO small thin-bordered hairstyle panels arranged vertically, matching Song Ting's far-right insets. Upper: black wooden hairpin in high hair knot. Lower: back view of same practical tied-up black hairstyle. No prop tiles here.\n- LOWER RIGHT beneath portrait, x=64%–89%, y=84%–96%: four tidy rectangular color swatches and short labels like Song Ting board; indigo, tea brown, black, grey-white.\n- Background quiet warm paper, extremely faint mountain wash only at bottom, no flower branches, no seals, no slogans.\n\nKeep Gu Ci's exact source costume: deep indigo practical cloth, tea-brown short cloak with worn repaired edges, grey trousers, black worn boots, plain dark belt and small travel gear, wood badge on cord. Do not change his face or make skin lighter. Preserve original rugged texture and strong thighs/thick waist. No new armor or weapons. Standing pose remains familiar greeting, mounted pose remains riding whip, portrait remains confident frontal roguish smile, as user confirmed.\n\nText: “顾辞·角色提案 v2”; full-body labels “骑马持鞭” and “熟络招呼”; portrait label “正面神态”; detail labels “短氅补缝”, “行路随身物”, “散修盟木牌”, “马鞭”; hair labels “木簪束发”, “背面发式”; palette title “色彩搭配”, swatches “深靛”, “茶褐”, “乌黑”, “灰白”. Badge itself exactly “散修盟” carved into solid real wood. Use correct simplified Chinese, ink calligraphy title and legible FangSong-style labels. Clean crisp readable page, all full bodies uncropped.\n",
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "左侧双全身、中间四格细节、右侧大肖像、最右发式与右下色板均已呈现。",
+      "保留骑马持鞭、熟络招呼、正面自信笑容。",
+      "木牌仍为实木凹刻散修盟。"
+    ],
+    "limits": [
+      "沿用v1较重的衣料磨损与交叠领口。",
+      "部分字形仍使用繁体；仿宋为生成近似字形。",
+      "整图待评价，未回写正式文字。"
+    ]
+  }
+}

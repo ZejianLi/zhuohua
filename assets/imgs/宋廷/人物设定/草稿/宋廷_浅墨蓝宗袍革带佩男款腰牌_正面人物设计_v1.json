@@ -1,0 +1,56 @@
+{
+  "name": "宋廷_浅墨蓝宗袍革带佩男款腰牌_正面人物设计_v1",
+  "version": "v1",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "pending_review",
+  "approvalStatus": "pending",
+  "generationMode": "built-in imagegen",
+  "path": "assets/imgs/宋廷/人物设定/草稿/宋廷_浅墨蓝宗袍革带佩男款腰牌_正面人物设计_v1.png",
+  "promptPath": "assets/imgs/宋廷/人物设定/草稿/宋廷_浅墨蓝宗袍革带佩男款腰牌_正面人物设计_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-3aa4ae5b-1612-4a62-b057-2faca927c073.png",
+  "dimensions": {
+    "width": 1024,
+    "height": 1536
+  },
+  "bytes": 2010709,
+  "sha256": "c590c2ad3739c7225712b4d812bd0ae9be0b8f44bf6a0f84f3437488cb5bf12c",
+  "userRequest": "接下来我们需要设定合欢宗弟子的宗袍和宋廷的正面人物设计图。请帮我给出男性宗袍的第一版和宋廷正面人物设计图的第一版，记得宋廷身上也带着合欢宗男版腰牌，但是不需要和温乐瑶、温月欣一样的腰帶，是其他种类腰帶。",
+  "prompt": "Use case: stylized-concept. Create the FIRST character design of SONG TING (宋廷), an adult male sword cultivator of the Hehuan Sect, SINGLE FRONT-FACING FULL-BODY character illustration on a clean warm off-white background. Portrait canvas, complete topknot to soles, generous margins. This is a first visual proposal, not a celebrity likeness.\nInput image 1 is the exact uniform and belt design to WEAR: preserve its light ink-blue / slate-blue robe, warm ivory inner collar and hem, right-fastening cross collar, fitted long sleeves, dark navy collar/cuff/front border with refined leafy embroidery, long flowing ankle-length overlapping panels, dark blue stitched leather belt and simple brushed-silver rectangular buckle. Render the robe on the man with a softly laundered comfortable drape and very neat maintained cuffs and hem. No armor, no cape, no upgrade to aristocratic ceremonial regalia.\nInput image 2 is the exact approved male jade pendant: small opaque deep navy jade round badge, closed ring around a recessed solid field, raised two albizia flowers (larger right, smaller left, lower-right curl), navy braided cord. Suspend visibly from the wearer's LEFT hip (viewer RIGHT), below the belt, like the uniform reference. The badge should be palm-sized, not oversized, no gold or luminous glow. Deep navy leather belt stays clearly leather, not cloth, no sash bow and no long fabric tails.\nCharacter: Chinese East Asian adult man, visually late twenties in this first design; handsome with a composed dependable air and quiet sharpness from sword practice. Tall upright proportionate frame, lean athletic build, defined shoulders and strong forearms suggested naturally by cloth, narrow but not exaggerated waist, straight long legs, realistic about 7.7-head proportions. Distinct mature masculine face, gently angular oval outline, defined jaw without a huge square chin, straight slightly lifted dark brows, moderately narrow almond-shaped dark brown eyes, steady attentive gaze directly at viewer, straight refined nose, natural lips with a tiny relaxed friendly lift. Clean shaven, no facial scars. Natural fair East Asian skin with subtle warm undertones and realistic color, not chalky-white, not tanned rugged, not a teen idol babyface, no exaggerated cosmetics.\nHair: thick sleek black hair, neatly swept back and secured in a compact high half-up knot using a restrained dark-blue hair fastening and a simple silver hairpin; remaining long hair tidy down his back, a couple natural short temple strands. Elegant, practical, no enormous crown and no dangling ornaments. Hair is silky with restrained natural luster.\nPose: head held perfectly upright, face and shoulders square to viewer, feet naturally separated, both legs straight but relaxed, no crossing, body weight balanced. Both hands visible, naturally relaxed alongside the body. A practical straight Chinese jian sword in a simple dark blue-black scabbard hangs at his RIGHT hip (viewer LEFT), opposite the jade badge. Simple subdued silver fittings, sword fully sheathed, suspension attached plausibly to the belt; right hand hangs near the sheathed sword without posing to draw it. Dark blue-black plain practical ankle boots visible below the hem. No exposed chest, no seductive posture, no dynamic combat pose.\nArt direction: polished semi-realistic Chinese fantasy character illustration, same premium clean concept-art finish as refined xianxia female character sheets, believable anatomy, finely painted face and hair, soft studio illumination, detailed cloth grain and natural folds, subtle ground contact shadow. Calm neutral background with no scene, no speckles or paint noise, no insects, no extra objects.\nOnly a small elegant Chinese FangSong-style heading at top reading exactly “宋廷·正面人物设计 v1”. No other writing, watermark, technical notes, side views, duplicate portraits or panels.",
+  "referenceImages": [
+    "assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_三视图_v1.png",
+    "assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png"
+  ],
+  "actualInputImages": [
+    "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1b6315dd-4f6d-4cc4-82dd-b86a9a869ff3.png",
+    "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png"
+  ],
+  "referenceRoles": [
+    "男性宗袍v1作为衣装与革带参考；男款腰牌v1作为玉质及纹样参考。"
+  ],
+  "textReferences": [
+    "灼华_新版总设定与故事线大纲_v3.0/01_作品定位与世界观.md：宗门统一服装采购、男性弟子浅墨蓝宗袍。",
+    "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md：宋廷档案，交领窄袖、深蓝革带、腰牌与佩剑。",
+    "灼华_第二章样章_v3.0.md：末段宋廷出场，衣袍柔软整洁、身形挺拔。"
+  ],
+  "visualChoices": [
+    "浅墨蓝长袍、交领窄袖、深蓝革带沿用现行文字设定。",
+    "素银矩形扣、叶纹缘边、暖白内领及里层为本轮视觉试作。",
+    "男款深蓝玉腰牌挂在人物自身左腰，画面右侧；位置为本轮试作。",
+    "青年男性面容、黑发半束高髻、银簪及深色靴子均为首轮外观方案，不固定人物实际年龄。",
+    "人物正面静立、双腿不交叠，右侧佩鞘剑，左右手自然垂落。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "男款蓝玉腰牌及皮革腰带清楚可见，未使用姐妹的深青布腰带。",
+      "图中文字标题与v1版号核对。",
+      "完整白底构图，已查看原生生成结果。",
+      "宗袍沿用先生成的三视图v1，腰牌与佩剑分处两侧。"
+    ],
+    "limits": [
+      "首版待用户评价，不代表正式人物文字或宗服制度更新。",
+      "刺绣、皮扣及小比例腰牌纹样为概念图表现，不是服装制版或雕刻尺寸图。"
+    ]
+  }
+}

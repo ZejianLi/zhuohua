@@ -1,0 +1,9 @@
+Use case: precise-object-edit.
+Input image 1 is the sole edit target: women's translucent white jade waist badge v4 with white braided cord, two-view product sheet. Make v5 by changing ONLY the jade's intrinsic color temperature to WARM WHITE, plus updating the version title.
+User request: "v4的白玉腰牌变成暖白色的，颜色偏暖".
+
+Give the entire jade pendant — recessed ground, raised flowers, leaves, stems, lower-right spiral, closed circular rim, side thickness and top eye — a delicate warm white tone with a faint creamy undertone. It should still clearly read as white jade, but warmer than the cool neutral white reference, like softly luminous warm-white polished jade. A restrained subtle cream hue, not strong yellow, beige, amber, tan, peach or pink. Apply warmth to the MATERIAL, not by tinting the entire scene or adding a yellow light/filter. Keep the background and WHITE TEXTILE CORD the same neutral white as the input, so the gentle material warmth is visible against them.
+Maintain exactly the same degree of gentle translucency and optical depth as v4, the soft internal wisps, light through thin areas, smooth moist polished luster and delicate relief shadows. Do not make it opaque, chalky or ceramic. No glowing light, saturated veins, golden metal or inlays.
+
+Preserve every design detail and geometry: same complete circular rim, top drilled eye, exact V5CC two-flower motif with larger right flower and smaller left flower, round stamen tips, pointed inner lobes, original leaves, double stems and lower-right curl. Flowers remain raised above the carved-down SOLID jade ground, no openwork. Keep the white cord and knot, exact thickness, braid and position. Same front view left and three-quarter view right, same object dimensions, layout, camera, soft neutral light and shadows. No additional elements or characters.
+Top title exactly "合欢宗 · 女款通透暖白玉腰牌 v5". Bottom labels unchanged "正面" and "斜侧面". No other text.

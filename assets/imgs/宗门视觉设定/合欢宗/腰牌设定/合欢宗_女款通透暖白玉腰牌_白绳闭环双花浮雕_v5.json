@@ -1,0 +1,47 @@
+{
+  "name": "合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5",
+  "version": "v5",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "draft_pending_review",
+  "generationMode": "built-in imagegen",
+  "userRequest": "v4的白玉腰牌变成暖白色的，颜色偏暖",
+  "path": "assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png",
+  "promptPath": "assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-4096197b-a803-4698-be06-686e8dd30496.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1652796,
+  "sha256": "1becd1654f24691c18e1912809f990cd02d951fc105e2315a40e263ea58fffb0",
+  "prompt": "Use case: precise-object-edit.\nInput image 1 is the sole edit target: women's translucent white jade waist badge v4 with white braided cord, two-view product sheet. Make v5 by changing ONLY the jade's intrinsic color temperature to WARM WHITE, plus updating the version title.\nUser request: \"v4的白玉腰牌变成暖白色的，颜色偏暖\".\n\nGive the entire jade pendant — recessed ground, raised flowers, leaves, stems, lower-right spiral, closed circular rim, side thickness and top eye — a delicate warm white tone with a faint creamy undertone. It should still clearly read as white jade, but warmer than the cool neutral white reference, like softly luminous warm-white polished jade. A restrained subtle cream hue, not strong yellow, beige, amber, tan, peach or pink. Apply warmth to the MATERIAL, not by tinting the entire scene or adding a yellow light/filter. Keep the background and WHITE TEXTILE CORD the same neutral white as the input, so the gentle material warmth is visible against them.\nMaintain exactly the same degree of gentle translucency and optical depth as v4, the soft internal wisps, light through thin areas, smooth moist polished luster and delicate relief shadows. Do not make it opaque, chalky or ceramic. No glowing light, saturated veins, golden metal or inlays.\n\nPreserve every design detail and geometry: same complete circular rim, top drilled eye, exact V5CC two-flower motif with larger right flower and smaller left flower, round stamen tips, pointed inner lobes, original leaves, double stems and lower-right curl. Flowers remain raised above the carved-down SOLID jade ground, no openwork. Keep the white cord and knot, exact thickness, braid and position. Same front view left and three-quarter view right, same object dimensions, layout, camera, soft neutral light and shadows. No additional elements or characters.\nTop title exactly \"合欢宗 · 女款通透暖白玉腰牌 v5\". Bottom labels unchanged \"正面\" and \"斜侧面\". No other text.",
+  "referenceImages": [
+    "assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑输入：女款白绳通透白玉腰牌v4，调整玉体为暖白色。"
+  ],
+  "visualChoices": [
+    "玉体转为轻微奶白底色的暖白玉，保留通透、温润光泽和内部轻微云雾层次。",
+    "白色编绳、V5CC闭环双花、凹底凸花、玉耳及两视图构图保持。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "两视图玉色均较v4偏暖，白绳和背景保持中性",
+      "花纹、形制、抛光与透光层次延续"
+    ],
+    "limits": [
+      "成图标题为“合欢宗 · 女款通透暖白腰牌 v5”，省略提示词中的“玉”字；文件与元数据保留完整材质名称。",
+      "视觉材质概念图，未经实物玉料或工艺验证。"
+    ]
+  },
+  "notes": [
+    "v5待评价，v4及历史定稿记录保留。",
+    "本轮只调整腰牌单件，不修改两人人物图；现有白玉试戴为温月欣v9、温乐瑶v16，所用材质仍源自v4。"
+  ]
+}

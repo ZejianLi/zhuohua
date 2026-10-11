@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。v20因用户指出腿不自然而删除。当前单幅为v22（基于原v14，只改柔顺乌发，不加脚铃）与v23（基于用户修净v17，改柔顺乌发并在自身左脚加桃夭铃）；综合提案v24基于v19，仅内搭加脚铃，道具介绍栏换为桃夭铃，两个人物腰牌保留。v22、v23、v24均待评价，旧版及定稿状态保留，不回写正式小说文字。 当前综合提案更新为v25：按用户要求由不继承历史的新agent仅参考v24成图，保色清杂与增强乌发光泽，待评价；v24保留。 2026-10-11用户确认v25整张角色提案图定稿。 2026-10-11：当前v25按用户要求替换为其上传的清理锐化成图，沿用版号、路径及定稿状态；原生成稿与原元数据另存历史版本。",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。v20因用户指出腿不自然而删除。当前单幅为v22（基于原v14，只改柔顺乌发，不加脚铃）与v23（基于用户修净v17，改柔顺乌发并在自身左脚加桃夭铃）；综合提案v24基于v19，仅内搭加脚铃，道具介绍栏换为桃夭铃，两个人物腰牌保留。v22、v23、v24均待评价，旧版及定稿状态保留，不回写正式小说文字。 当前综合提案更新为v25：按用户要求由不继承历史的新agent仅参考v24成图，保色清杂与增强乌发光泽，待评价；v24保留。 2026-10-11用户确认v25整张角色提案图定稿。 2026-10-11：当前v25按用户要求替换为其上传的清理锐化成图，沿用版号、路径及定稿状态；原生成稿与原元数据另存历史版本。 2026-10-11：用户确认Seedream仿宋校字v2为v25角色提案当前定稿，所有现存历史图保留；当前文件以currentCompositeProposalFile为准。",
   "images": [
     {
       "version": "v1",
@@ -1122,7 +1122,7 @@
       "approvalSource": "好的吧，温乐瑶角色提案图定稿25了。",
       "approvalScope": "v25整张温乐瑶角色提案图定稿；不自动改变其他单幅、物品或正式文字设定状态。",
       "sourceFile": "/root/.codex/attachments/9d9130d7-a20d-411a-a92b-b4e2ade70c9d/codex-clipboard-e54f34f8-5268-4b1f-8a72-5b211d208a40.png",
-      "revisionStatus": "current_user_supplied_replacement",
+      "revisionStatus": "historical",
       "replacedAt": "2026-10-11",
       "replacementRequest": "这个是温乐瑶v25变干净锐化之后的版本，请替换并记录吧",
       "promptRole": "本提示词文件仅对应历史原生成稿；用户外部清理锐化所用工具、参数或提示词未提供。",
@@ -1139,7 +1139,8 @@
         "limits": [
           "用户未提供外部处理工具、参数或提示词，不推测处理流程。"
         ]
-      }
+      },
+      "supersededBy": "v25-seedream-fangsong-v2"
     },
     {
       "version": "v25-seedream-cleantext-v1",
@@ -1201,18 +1202,20 @@
           "水印遮挡的局部背景为重建内容。",
           "本图单独归档待用户评价，不覆盖既有v25定稿。"
         ]
-      }
+      },
+      "revisionStatus": "historical",
+      "supersededBy": "v25-seedream-fangsong-v2"
     },
     {
       "version": "v25-seedream-fangsong-v2",
-      "variant": "v25 Seedream处理稿仿宋校字副本",
+      "variant": "v25角色提案当前定稿：Seedream仿宋校字版",
       "file": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
       "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
       "processingScript": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.typeset.py",
       "date": "2026-10-11",
       "timezone": "Asia/Shanghai",
-      "status": "pending_review",
-      "approvalStatus": "pending",
+      "status": "approved",
+      "approvalStatus": "approved",
       "generationMode": "user-authorized deterministic FangSong typography; inherited watermark restoration",
       "sourceFile": "/root/.codex/attachments/fda3a3a9-b805-4c24-a752-6f3c538aad6e/图片生成需求.png",
       "sourceArchive": "历史版本/温乐瑶_第一章角色提案_v25_Seedream用户原图.png",
@@ -1259,12 +1262,22 @@
           "尺寸2576×1696保持，去水印结果沿用。"
         ],
         "limits": [
-          "作为v25的仿宋修订副本待评价，既有角色提案定稿不覆盖。"
+          "本次仅确认视觉资产，不同步改写正式人物文字或样章。"
         ]
       },
       "fontFile": "assets/fonts/fandol/FandolFang-Regular.otf",
       "fontSource": "https://tug.ctan.org/fonts/fandol/",
-      "basedOn": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png"
+      "basedOn": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png",
+      "approvedAt": "2026-10-11",
+      "approvalSource": "好的，历史版本都存好，上面仿宋体这一版作为定稿版本。",
+      "approvalScope": "温乐瑶第一章角色提案v25整图，以Seedream处理、去水印、仿宋校字v2为当前定稿；保留全部现存历史版本。",
+      "revisionStatus": "current_approved",
+      "historicalGeneratedArchives": [
+        "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+        "历史版本/温乐瑶_第一章角色提案_v25_Seedream文字修复中间稿.png",
+        "历史版本/温乐瑶_第一章角色提案_v25_Seedream黑体校字中间稿.png"
+      ],
+      "historyIndex": "历史版本/v25_版本沿革.md"
     }
   ],
   "notes": [
@@ -1291,7 +1304,7 @@
   "alternateCloakedActionFrontVersions": [
     "v13"
   ],
-  "currentCompositeProposalVersion": "v25",
+  "currentCompositeProposalVersion": "v25-seedream-fangsong-v2",
   "withdrawnVersions": [
     {
       "version": "v20",
@@ -1300,5 +1313,7 @@
       "action": "删除项目内PNG与提示词、移除有效图片条目和链接；历史生成记录加注撤回。"
     }
   ],
-  "approvedCompositeProposalVersion": "v25"
+  "approvedCompositeProposalVersion": "v25-seedream-fangsong-v2",
+  "currentCompositeProposalFile": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
+  "approvedCompositeProposalFile": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png"
 }

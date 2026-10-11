@@ -1,13 +1,13 @@
 {
   "version": "v25-seedream-fangsong-v2",
-  "variant": "v25 Seedream处理稿仿宋校字副本",
+  "variant": "v25角色提案当前定稿：Seedream仿宋校字版",
   "file": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
   "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
   "processingScript": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.typeset.py",
   "date": "2026-10-11",
   "timezone": "Asia/Shanghai",
-  "status": "pending_review",
-  "approvalStatus": "pending",
+  "status": "approved",
+  "approvalStatus": "approved",
   "generationMode": "user-authorized deterministic FangSong typography; inherited watermark restoration",
   "sourceFile": "/root/.codex/attachments/fda3a3a9-b805-4c24-a752-6f3c538aad6e/图片生成需求.png",
   "sourceArchive": "历史版本/温乐瑶_第一章角色提案_v25_Seedream用户原图.png",
@@ -54,10 +54,20 @@
       "尺寸2576×1696保持，去水印结果沿用。"
     ],
     "limits": [
-      "作为v25的仿宋修订副本待评价，既有角色提案定稿不覆盖。"
+      "本次仅确认视觉资产，不同步改写正式人物文字或样章。"
     ]
   },
   "fontFile": "assets/fonts/fandol/FandolFang-Regular.otf",
   "fontSource": "https://tug.ctan.org/fonts/fandol/",
-  "basedOn": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png"
+  "basedOn": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png",
+  "approvedAt": "2026-10-11",
+  "approvalSource": "好的，历史版本都存好，上面仿宋体这一版作为定稿版本。",
+  "approvalScope": "温乐瑶第一章角色提案v25整图，以Seedream处理、去水印、仿宋校字v2为当前定稿；保留全部现存历史版本。",
+  "revisionStatus": "current_approved",
+  "historicalGeneratedArchives": [
+    "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+    "历史版本/温乐瑶_第一章角色提案_v25_Seedream文字修复中间稿.png",
+    "历史版本/温乐瑶_第一章角色提案_v25_Seedream黑体校字中间稿.png"
+  ],
+  "historyIndex": "历史版本/v25_版本沿革.md"
 }

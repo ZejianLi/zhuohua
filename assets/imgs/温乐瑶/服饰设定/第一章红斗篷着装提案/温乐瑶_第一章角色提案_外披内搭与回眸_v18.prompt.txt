@@ -1,0 +1,40 @@
+第一步：综合角色提案生成（五张实际图片输入）
+
+Use case: stylized-concept / identity-preserve.
+Create a new high-resolution Chinese fantasy CHARACTER PROPOSAL BOARD for 温乐瑶, v18. One landscape illustration, approximately 3:2, ideally 3072x2048 or higher native detail. Meticulously clean polished semi-realistic illustrated finish.
+
+INPUT ROLES, in supplied order:
+1. Original proposal v1: ONLY its landscape layout, elegant Chinese typography, restrained decorative style, half-up hairstyle concept and over-shoulder portrait composition. Its old costume colors, bare cloak edge, old face, ankle bell and old accessory designs are obsolete.
+2. Head design V15: HIGHEST PRIORITY face identity and SKIN COLOR reference for EVERY depiction, especially large right-side over-shoulder portrait. Use all facial views to reconstruct the same person in the new angle.
+3. Cloaked action front v14: exact left full-body costume, pose, proportions, half-up hairstyle, current warm-white waist badge position. Hood down.
+4. Current user-cleaned inner action front v17: exact second full-body outfit, body proportions, hands-behind-back pose, leg pose, smile, half-up hairstyle, and clean rendering quality. Do not reproduce the overbright skin; head V15 is skin authority.
+5. Women's warm-white translucent jade badge v5: exact disc, white braided cord, closed circular rim, recessed solid background and raised twin flowers (right larger, left smaller), jade material.
+Supporting object requirements checked against the existing single-item designs: extra-thick crimson peach-embroidered hooded cloak with white fluffy hood/opening/hem trim; white jade comb bearing carved peach flower, bud and leaves; dark brown soft leather ankle boots with dark-red piping and low soles; deep teal cloth sash with fabric knot and double tails; thick warm-ivory crossover top with subtle tonal floral jacquard. These object shapes are already visible in images3/4; preserve them and show coherent details.
+Reference priority: image2 for identity and skin, images3/4 for current full-body silhouettes and poses, image5 for the badge; images3/4 and the object descriptions above for other items, image1 for page layout/style only. The current RED soft-pleated overlapping wrap skirt is taken from images3/4, NOT the obsolete teal skirt in image1.
+
+LAYOUT: Closely echo image1. Large title upper left; leftmost FULL-BODY CLOAKED figure approximately first 31% of width; second FULL-BODY INNER OUTFIT figure next to it, same character and comparable scale. Both head-to-boots uncropped. A narrow vertical material/detail strip between them and the portrait. Large beautifully drawn OVER-THE-SHOULER portrait filling right third, showing upper back, flowing hair, face turned toward viewer-right in three-quarter profile, with enough visible face to verify identity. Far-right small comb and rear hairstyle insets. Bottom-right restrained five-color palette. Airy margins; enough room for each face.
+Left figure preserves v14 relaxed visible right hand on viewer-left, other arm concealed, original crossed/staggered legs, crimson thick cloak with hood resting behind shoulders, ivory fur border, red chest bow and peach embroidery.
+Second figure preserves v17 hands behind back, gentle smile, slight head tilt and original staggered legs, visibly thick warm ivory floral wrap top, narrow cinched waist, dark teal sash tied on viewer-right with two tails, jujube-red soft flowing short pleated wrap skirt with curved overlapping outer panel, dark brown ankle boots.
+Both wear ONE small warm-white jade badge hanging by short white cord from her own RIGHT front waist (viewer LEFT), opposite sash knot, disc over lower blouse. v14 cloak may naturally partially conceal it; no moving it to cloak exterior.
+
+CRITICAL PORTRAIT REDRAW: completely redraw the large over-shoulder FACE from image2; NEVER reuse image1's profile face. Match V15's oval face, eye shape and spacing, brown eyes, soft eyebrows, nose bridge/tip and profile silhouette, chin/jaw, softly smiling light-red lips. Keep head V15's naturally warm peach-beige skin midtones with delicate light/shadow, not porcelain-white, grey, bleached, orange, heavily blushed or uniformly pale. Same skin tone on all faces, neck, hands and legs. Preserve soft subtle eye makeup and natural lip color, no blotchy cheek rouge. Retain current half-up braided/knotted glossy long dark hair and white jade peach comb as in images1/3/4, not V15's low-bun hairdo. Portrait, back inset and full figures must use the SAME half-up hairstyle. Silky neatly grouped lustrous hair, restrained fine strands, no noisy wispy scribbling.
+
+DETAIL STRIP: five clear small framed detail panels: peach embroidery with fur edge; thick crossover collar; red soft pleats and curved wrap hem; dark brown red-piped ankle boot; enlarged warm-white jade badge with white cord (REPLACES v1 ankle-bell panel). Far right comb close-up and back-of-head hairstyle. Show only these relevant costume accessories, no added bags or weapons, no ankle bells anywhere.
+Text exactly, minimal clean Chinese type:
+Title "温乐瑶 · 第一章角色提案 v18"
+Figure labels "外披" and "内搭"
+Portrait label "回眸 · 半挽发式"
+Detail labels "桃花刺绣" "交领厚衣" "软褶搭接裙" "绯边短靴" "暖白玉腰牌"
+Far-right labels "白玉桃花梳" "背面发式"
+Palette header "色彩搭配", swatch labels "绯红" "暖白" "深青" "枣红" "暖白玉".
+No hexadecimal codes or tiny prose paragraphs.
+
+Finish: emulate the refined concept-board aesthetic of image1 with a smooth CLEAN warm off-white background, extremely faint peach branch corner accents and almost imperceptible landscape hint only at bottom. No aged parchment grain. Crisp contours, smooth continuous color fields and controlled soft gradients, natural fabric folds and deliberate subtle floral jacquard. No random freckles, colored specks, dirty skin, grey staining, chromatic noise, stippling, blotches, grain, watercolor dirt, scratchy crosshatching or patchy highlights on face/clothes/background. Keep all fine embroidery intentional and readable. Diffuse neutral lighting preserves the warmth and depth of the V15 skin; do not wash it out with high-key exposure. Harmonize all panels as a newly painted coherent board, not a collage of pasted sheets.
+
+第二步：去除首步误带入的旧脚铃（首步输出为唯一输入）
+
+Use case: precise-object-edit. Edit this v18 character proposal board with TWO TINY REMOVALS ONLY. Keep the entire board identical, especially all faces, skin tones, hairstyle, garment shapes, poses, colors, layout, Chinese text, jade waist pendants and portrait.
+1. On the INNER-OUTFIT FULL-BODY FIGURE in the second column, REMOVE the small round pale dangling ANKLE BELL and its little red fastening loop from the outside of her forward boot, at approximately x=623,y=876 on the 1536x1024 image. Reconstruct clean boot contour and background there. Preserve the boot's dark-red seam/piping, bare ankle and pose.
+2. In the BOOT DETAIL INSET in the narrow middle column, REMOVE the tiny pale bell-like loop/hanging piece at the rear right of the boot shaft, approximately x=874,y=641. Clean unadorned leather boot edge there.
+There must be NO ankle jewelry, NO dangling ball, NO bell and NO extra loop on ANY boot. Preserve the white-cord circular waist badge in both full figures and in the bottom inset; these are waist badges and MUST NOT be removed.
+Everything else unchanged. Do not redraw the faces, do not whiten skin, do not introduce noise or spots. Same landscape canvas and original resolution.

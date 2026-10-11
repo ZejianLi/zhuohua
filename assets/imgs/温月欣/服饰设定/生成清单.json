@@ -600,15 +600,66 @@
           "内置imagegen提取重绘，不是像素裁切；小尺寸雕刻细节以单件腰牌图为准。"
         ]
       }
+    },
+    {
+      "version": "v9",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "userRequest": "好的，v4的腰牌重新给温月欣正面静立和温乐瑶的正面内搭有动作试一下",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-f2fc1b8b-32e3-43ba-bfd1-ed60581b4f2b.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1659075,
+      "sha256": "ccd3f97a931f8b72ae120bc00533a8804348191fe22f9acb99e219363a5c1024",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nImage 1 is the sole character edit target: 温月欣 standing still front portrait v8. Image 2 supplies ONLY the replacement waist badge: women's translucent pure white jade badge with WHITE braided cord v4.\nChange only the existing pink badge AND its pink suspension cord on her own RIGHT waist (viewer LEFT), replacing their material/color with the white-jade white-cord v4 from image 2. Keep the exact existing badge size, position, orientation and short cord length, visibly attached to the same dark grey-teal waist sash. Whole badge, top eye and visible connecting cord must remain completely unobstructed, clear of sleeves and capelet. Pure neutral WHITE lustrous gently translucent jade, raised two-flower motif and closed rim, recessed solid background. Retain the correct larger flower on right, smaller left, leaves and lower-right curl. WHITE braided cord and knot, no pink in cord or jade. Natural fine carving at existing wearable scale; do not enlarge badge for detail. Match scene lighting with gentle shadows, no glowing effect or dark painted design.\nPreserve every other part of image1: exact facial identity, expression and eyes, upright head, low bun grey tie, body proportions, quiet neutral static posture with both arms down and feet parallel, white jade bangle on left wrist, bare right wrist, blue-grey capelet, moon-white stained dress, dark sash knot/tails, original stains and fabric texture, embroidered flat shoes and bare ankles, framing, light, background, complete full body. Do not redraw or beautify face, change pose, alter clothes or remove stains. No additional accessories or image panels.\nTop title exactly \"温月欣 · 静立佩白玉腰牌 v9\". One full-body front portrait, 1024x1536 or higher native detail.",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩女款腰牌正面_v8.png",
+        "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4.png"
+      ],
+      "referenceRoles": [
+        "人物编辑底图：保留面容、神态、动作、衣装和原佩饰位置尺度。",
+        "女款白绳通透白玉腰牌v4：只提供腰牌和系绳替换参考。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "原粉玉腰牌和粉绳替换为通透纯白玉与白绳，位置、尺度与连接腰带的关系延续。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "白玉白绳挂在自身右侧前腰（画面左侧），牌面及绳子可见",
+          "原人物面容、发型、动作和衣装延续",
+          "静立垂手和并列双脚保持，腰牌无遮挡"
+        ],
+        "limits": [
+          "全身佩饰较小，雕刻细节以腰牌单件v4为参考，未做像素级一致性检验。"
+        ]
+      },
+      "id": "chapter1_static_front_white_jade_badge_v9",
+      "name": "温月欣第一章静立佩白玉腰牌正面v9",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.prompt.txt",
+      "basedOn": [
+        "chapter1_static_front_female_jade_badge_v8",
+        "女款通透白玉白绳腰牌v4"
+      ]
     }
   ],
   "currentDrafts": [
     "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7",
-    "chapter1_static_front_female_jade_badge_v8"
+    "chapter1_static_front_female_jade_badge_v8",
+    "chapter1_static_front_white_jade_badge_v9"
   ],
-  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。 2026-10-11：新增v8，从低髻v4正面提取静立单幅并加无遮挡右腰女款腰牌；v8待评价，v7动作佩牌图和v6动作定稿保留。",
-  "currentVersion": "chapter1_static_front_female_jade_badge_v8",
+  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。 2026-10-11：新增v8，从低髻v4正面提取静立单幅并加无遮挡右腰女款腰牌；v8待评价，v7动作佩牌图和v6动作定稿保留。 2026-10-11：用户现要求试戴白绳白玉腰牌v4，新增静立v9；v8粉玉版保留，新图待评价。",
+  "currentVersion": "chapter1_static_front_white_jade_badge_v9",
   "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
   "approvedActionFront": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
-  "currentStaticFront": "chapter1_static_front_female_jade_badge_v8"
+  "currentStaticFront": "chapter1_static_front_white_jade_badge_v9"
 }

@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13作为副稿，v10自然站立与v11内搭正面仍待评价；旧版保留，不回写正式小说文字；2026-10-11新增v15无斗篷内搭佩女款腰牌正面，待评价，预留的穿斗篷v14计划不变。",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13作为副稿，v10自然站立与v11内搭正面仍待评价；旧版保留，不回写正式小说文字；2026-10-11新增v15无斗篷内搭佩女款腰牌正面，待评价，预留的穿斗篷v14计划不变。；2026-10-11新增v16试戴白绳白玉腰牌v4，待评价，v15粉玉版保留。",
   "images": [
     {
       "version": "v1",
@@ -585,6 +585,55 @@
         "v11",
         "女款冰透粉玉腰牌v2定稿"
       ]
+    },
+    {
+      "version": "v16",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "userRequest": "好的，v4的腰牌重新给温月欣正面静立和温乐瑶的正面内搭有动作试一下",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-aa368f1e-f0eb-4ad1-b3fe-dbe419ed7b49.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1617523,
+      "sha256": "7d20e74bb6f7129f05a9600860ab28866fd193771179d9e01d8824f6623086da",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nImage 1 is the sole character edit target: 温乐瑶's v15 NO-CLOAK full-body inner-outfit action front portrait. Image 2 is ONLY the reference for the replacement accessory, women's translucent pure-white jade waist badge with WHITE braided cord v4.\nReplace ONLY the existing pink waist badge and pink cord on her own RIGHT waist (viewer LEFT) with the WHITE jade / WHITE cord version. Retain exactly the existing badge diameter, position and orientation, its visible secure connection to the same dark teal sash and short cord length. Copy image2's gently translucent pure-white polished jade, closed round rim and top eye, raised double-flower motif, recessed solid ground, leaves and lower-right spiral; larger flower right, smaller flower left. Soft jade luster and tiny natural relief shadows, NO painted black outlines, pink tint, metal or glowing light. Cord and knot must be white braided textile. Badge unobstructed and wearable-sized, not enlarged to display detail. Only one badge.\n\nLock EVERY other part to image1: same facial identity and facial features, eye direction, gentle smile and slight head angle, skin, glossy half-up long hair with jade peach-flower comb, body and waist proportions, hands behind back, shoulder position, thick cream floral crossover top, teal sash and tails, jujube-red overlapping soft pleated short skirt, bare legs with existing uncrossed gentle stagger, both brown ankle boots, lighting, shadows and background. Do not change head/pose/expression/clothes, add blush or bells, alter boots or introduce a cloak. Preserve complete full body and same framing, 1024x1536 or higher native detail.\nTop title exactly \"温乐瑶 · 内搭佩白玉腰牌 v16\". One frontal portrait, no inset and no other text.",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.png",
+        "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4.png"
+      ],
+      "referenceRoles": [
+        "人物编辑底图：保留面容、神态、动作、衣装和原佩饰位置尺度。",
+        "女款白绳通透白玉腰牌v4：只提供腰牌和系绳替换参考。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "原粉玉腰牌和粉绳替换为通透纯白玉与白绳，位置、尺度与连接腰带的关系延续。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "白玉白绳挂在自身右侧前腰（画面左侧），牌面及绳子可见",
+          "原人物面容、发型、动作和衣装延续",
+          "无斗篷背手含笑动作保持"
+        ],
+        "limits": [
+          "全身佩饰较小，雕刻细节以腰牌单件v4为参考，未做像素级一致性检验。"
+        ]
+      },
+      "file": "温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.png",
+      "promptFile": "温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.prompt.txt",
+      "variant": "无斗篷内搭动作正面试戴白绳白玉腰牌",
+      "basedOn": [
+        "v15",
+        "女款通透白玉白绳腰牌v4"
+      ]
     }
   ],
   "notes": [
@@ -605,7 +654,7 @@
   ],
   "currentApprovedVersion": "v8",
   "currentSupplementaryVersion": "v10",
-  "currentActionFrontVersion": "v15",
+  "currentActionFrontVersion": "v16",
   "currentCloakedActionFrontVersion": "v12",
   "approvedCloakedActionFrontVersion": "v12",
   "alternateCloakedActionFrontVersions": [

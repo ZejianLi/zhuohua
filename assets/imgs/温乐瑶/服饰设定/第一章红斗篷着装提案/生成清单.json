@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。当前内搭正面v17为用户外部去杂色替换图；此前预留的v14现已生成，为v12增加v5暖白玉腰牌的穿斗篷试作，待评价。其他旧版与定稿记录保留，不回写正式小说文字。 新增v18综合角色提案，整合v14、当前v17、头部V15与最新衣饰参考，待评价；原有单幅与定稿状态不变。 v19在v18基础上参考散发头部，调整乌黑柔顺披发与桃花梳遮挡，待评价。 新增v20（基于v14）及v21（基于用户修净v17）左脚佩桃夭铃版本，参考铃单件v6，均待评价；穿斗篷版允许仅露红绳。",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。v20因用户指出腿不自然而删除。当前单幅为v22（基于原v14，只改柔顺乌发，不加脚铃）与v23（基于用户修净v17，改柔顺乌发并在自身左脚加桃夭铃）；综合提案v24基于v19，仅内搭加脚铃，道具介绍栏换为桃夭铃，两个人物腰牌保留。v22、v23、v24均待评价，旧版及定稿状态保留，不回写正式小说文字。",
   "images": [
     {
       "version": "v1",
@@ -902,55 +902,6 @@
       }
     },
     {
-      "version": "v20",
-      "variant": "穿斗篷佩桃夭铃：交叉腿遮挡，仅露红绳",
-      "file": "温乐瑶_第一章形象_穿斗篷佩桃夭铃正面_v20.png",
-      "promptFile": "温乐瑶_第一章形象_穿斗篷佩桃夭铃正面_v20.prompt.txt",
-      "date": "2026-10-11",
-      "timezone": "Asia/Shanghai",
-      "status": "draft_pending_review",
-      "approvalStatus": "draft_pending_review",
-      "generationMode": "built-in imagegen",
-      "basedOn": "v14",
-      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-ac149831-0181-4600-9581-221a94aefd8b.png",
-      "size": {
-        "width": 1024,
-        "height": 1536
-      },
-      "bytes": 1838588,
-      "sha256": "cd22c770b6350d8c2d66fd0cc0eac5d4872a66e9bc305c61134067dbd6cc15e0",
-      "userRequest": "v14和v17两张设定分别增加桃夭铃，系在自身左脚，参考桃夭铃定稿；穿斗篷交叉腿时允许遮挡，仅露红绳。",
-      "prompt": "Use case: precise-object-edit / identity-preserve.\nCreate v20 by editing image1, 温乐瑶 cloaked action front v14. Image2 is the approved 桃夭铃 v6 accessory design. Make only the small LEFT-ANKLE accessory addition and update the title. Preserve the entire person and image otherwise.\nAdd ONE 桃夭铃 tied by a very thin RED cord around HER ANATOMICAL LEFT ANKLE, on bare skin immediately ABOVE the short boot rim. In this crossed-leg pose, trace her left leg from HER LEFT HIP on viewer-right: this leg goes BEHIND the foreground crossing leg and ends at the REAR BOOT positioned slightly viewer-LEFT of the front boot. Her LEFT ankle is therefore the partly occluded rear ankle near x=469,y=1265 in the 1024x1536 reference, NOT the fully visible foreground ankle above the viewer-right/front boot. Do not attach anything to the foreground RIGHT ankle. Keep right ankle completely free of jewelry.\nFollow the original pose and natural depth precisely: wrap the thin red cord around the rear LEFT ankle, visible as only a short curved red segment on the exposed skin just above the rear boot, disappearing behind the crossing foreground leg. The small jade bell hangs on the obscured side of this left ankle, naturally hidden by the foreground leg and/or boot. It is entirely acceptable and preferred here for ONLY THE RED CORD to be visible, with the bell body fully occluded. Do not move the bell to the other leg or enlarge it to show it, do not separate or reposition the crossed legs, do not lift or reshape the cloak. Do not paint a bell on top of the foreground leg. The leg pose, knees, ankles, boots, cloak and fur edges stay EXACTLY where they are.\nAccessory construction, even if mostly hidden: one knuckle-sized spherical translucent very pale pink jade bell, small integral top eye, delicate peach flower low relief around its sides, three small petal sound holes only on underside, fine red cord with two compact knots. NOT a metal jingle bell, not a white ball with black slit, not a large pendant, no tassel, no extra ankle jewelry.\nKeep the warm-white jade waist badge and white waist cord unchanged. Preserve exact face, skin, original half-up hairstyle, expression, body, hand pose, red cloak and white fur, hood down, cream top, deep teal sash, red overlapping skirt, crossed legs and dark boots. Do not import any later hairstyle changes. No new facial speckles or texture noise. Same clean white background and full-body framing.\nTitle exactly \"温乐瑶 · 穿斗篷佩桃夭铃 v20\". One 1024x1536 full-body frontal image, no insets.",
-      "referenceImages": [
-        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png",
-        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
-      ],
-      "referenceRoles": [
-        "v14为唯一人物编辑底图，保持原发型、衣饰、暖白玉腰牌及动作。",
-        "桃夭铃已定稿单件v6：半透明淡粉玉球形、四面桃花浅雕、底部三个音孔、小顶耳和细红绳双结。"
-      ],
-      "views": [
-        "动作正面"
-      ],
-      "visualChoices": [
-        "在自身左脚踝、短靴上方的裸露皮肤系细红绳。",
-        "穿斗篷版按交叉腿追踪自身左脚，后方脚踝仅露红绳，铃体被前景腿脚遮挡。",
-        "本轮不套用v19新发型，也不改动v19综合提案。"
-      ],
-      "qa": {
-        "reviewed": true,
-        "checks": [
-          "已目视检查左脚归属、红绳位置与遮挡关系。",
-          "右脚未增加脚饰；暖白腰牌和白色腰绳保留。",
-          "人物发型、面容、衣饰与原动作延续。",
-          "原生1024×1536 PNG直接保存，无程序修图或插值放大。"
-        ],
-        "limits": [
-          "人物图中铃体很小或被遮挡，四面雕刻、底部音孔与双结细节仍以桃夭铃v6单件定稿为准。"
-        ]
-      }
-    },
-    {
       "version": "v21",
       "variant": "内搭佩桃夭铃：自身左脚踝可见淡粉玉铃",
       "file": "温乐瑶_第一章内搭_佩桃夭铃动作正面_v21.png",
@@ -998,6 +949,150 @@
           "人物图中铃体很小或被遮挡，四面雕刻、底部音孔与双结细节仍以桃夭铃v6单件定稿为准。"
         ]
       }
+    },
+    {
+      "version": "v22",
+      "variant": "穿斗篷柔顺乌发",
+      "file": "温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "basedOn": "v14",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5e3a624e-31e0-41b8-8d81-3b83c12a2bdd.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1837155,
+      "sha256": "6de02ab18972f7bba0bfbc064cf9104cca7a49bbe3bb5ec5ea5463b9d7def787",
+      "userRequest": "删除腿不自然的v20；v14和v17分别改为v19那样柔顺乌黑有光泽的头发，v17再增加脚铃；v19只给内搭形象加脚铃，外披不管，将腰牌介绍栏换成桃夭铃介绍。",
+      "prompt": "Use case: identity-preserve / precise-object-edit.\nImage1 is the ONLY edit target: 温乐瑶 cloaked full-body v14. Image2 (v19 board) is ONLY a HAIRSTYLE, HAIR TEXTURE and COMB reference, especially the smooth black hair of its two full-body figures and large right portrait.\nCreate v22. Change only hair and title. Convert original brown braided bun/crown to the v19 smooth loosely swept-back long black hairstyle: sleek crown with a modest flat side sweep, no conspicuous braided bun; long glossy raven-black loose hair, aligned smooth locks, soft broad satin sheen, neat supple tapered ends, no frizz or tangled flyaway strands. The white jade peach comb is inserted into the side hair, mostly concealed, only its little flower and a narrow edge peeking out, teeth covered by hair. Match image2's hairstyle in a frontal view. Hair behind shoulders may naturally be partly hidden by the cloak.\nEXTREMELY IMPORTANT: freeze everything BELOW THE HEAD exactly as image1. Preserve the original v14 crossed legs, their exact outlines, knee positions, calf thickness, overlapping ankles, boot positions and pose. DO NOT redraw, straighten, uncross, retouch, shift, lengthen or reinterpret legs. Do not use the v19 board's leg pose. Do not add ANY ankle cord, bell or jewelry. The deleted bell experiment is not a reference.\nKeep exact face identity, facial proportions, expression, skin color, slightly tilted head, posture, visible hand, red extra-thick peach-embroidered hood-down cloak and white fur, red bow, ivory top, deep teal sash, red skirt, boots, warm-white jade waist badge with white cord at original right waist. Do not lighten skin or add complexion noise. White background, original framing and composition unchanged.\nTitle exactly \"温乐瑶 · 穿斗篷柔顺乌发 v22\". Single full-body portrait, 1024x1536, no additional panels. Only hair and title edited; clean color and no random speckles.",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png"
+      ],
+      "visualChoices": [
+        "以原v14为底，采用v19柔顺乌黑披发及半藏发间的桃花梳；不加脚铃，不以已删除v20为底。",
+        "保留v14原交叉腿和衣饰，腿脚不作为本轮调整目标。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视核对乌黑顺滑发质、自然肤色与原衣饰。",
+          "穿斗篷图未增加脚铃或脚踝红绳，仍用原v14为基准。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "生成式编辑并非像素级锁定；未声称腿脚或其他部位与输入逐像素一致。",
+          "人物图中小铃的雕刻与底部音孔仍以桃夭铃v6单件定稿为准。"
+        ]
+      }
+    },
+    {
+      "version": "v23",
+      "variant": "内搭柔顺乌发、左脚佩桃夭铃",
+      "file": "温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.png",
+      "promptFile": "温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "basedOn": "v17",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-de0e7519-92d8-4964-b7bf-50ca44f9e398.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1581756,
+      "sha256": "2291b64a75006883bd928b71df4d65f14194928ff707a7ed93f31d8be06c2ace",
+      "userRequest": "删除腿不自然的v20；v14和v17分别改为v19那样柔顺乌黑有光泽的头发，v17再增加脚铃；v19只给内搭形象加脚铃，外披不管，将腰牌介绍栏换成桃夭铃介绍。",
+      "prompt": "Use case: identity-preserve / precise-object-edit.\nCreate v23 by editing image1, the CURRENT USER-CLEANED v17 温乐瑶 inner-outfit full-body portrait. Image2 (v19 board) supplies ONLY the sleek black hairstyle, hair texture and partly concealed peach comb. Image3 is approved 桃夭铃 v6.\nTWO CHANGES plus title:\n1. Hair: match v19's smooth loosely swept-back loose long raven-black hair. Remove original bulky braided bun/crown; sleek crown, small flat side sweep, no topknot, aligned flowing long locks down shoulders/back with neat edges, broad subtle satin shine. Visibly black, silky, soft, not brown, not grey, no wiry flyaways or frizzy dry ends. Insert one white jade peach comb into side hair, mostly buried with only a small peach flower and a narrow jade edge exposed. Same frontal arrangement as v19's full-body inner figure; not the head angle of its large profile portrait.\n2. Add ONE tiny knuckle-sized 桃夭铃 on HER ANATOMICAL LEFT ANKLE, which is VIEWER-RIGHT and above the forward boot in image1. A thin RED cord tied around BARE SKIN just above the boot rim; tiny two knots. Suspend a pale-pink translucent JADE SPHERE on outer/viewer-right side, about 16–20 pixels diameter at native1024x1536, small integral top eye, peach blossom shallow relief all around, only three small underside petal holes. Natural short drop close to ankle, no long tassels. Not a generic silver jingle bell or metallic slitted sphere. Her other ankle remains bare. Cord is around skin, not around boot shaft.\nFreeze image1's existing legs and feet; adding accessory must not move, resize or re-pose any leg, knee, ankle or boot. Preserve exact face, expression, head tilt, warm skin, body proportions, hands behind back, cream thick floral blouse, deep teal sash, red pleated overlapping skirt, dark boots, warm-white waist badge and WHITE waist cord. Do not replace waist badge with bell. Keep white background and clean rendering without spots.\nTitle exactly \"温乐瑶 · 柔顺乌发内搭佩铃 v23\". Single full-body 1024x1536, head to boots uncropped, no insets.",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+      ],
+      "visualChoices": [
+        "以用户修净v17为底，采用v19柔顺乌黑披发；自身左脚（画面右侧）短靴上方系红绳小粉玉铃。",
+        "暖白玉腰牌和白色腰绳保持，未把腰牌换成铃。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视核对乌黑顺滑发质、自然肤色与原衣饰。",
+          "保留暖白腰牌及白绳；内搭脚铃为自身左脚。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "生成式编辑并非像素级锁定；未声称腿脚或其他部位与输入逐像素一致。",
+          "人物图中小铃的雕刻与底部音孔仍以桃夭铃v6单件定稿为准。"
+        ]
+      }
+    },
+    {
+      "version": "v24",
+      "variant": "综合提案：内搭加脚铃、桃夭铃介绍栏",
+      "file": "温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.png",
+      "promptFile": "温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "basedOn": "v19",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-72b23c3f-38b6-4f02-b5a4-586a4db0747f.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1946513,
+      "sha256": "d3e4705f7cf27d2589d049d97916474884ef6df5aef405d26cd96bc34d04911b",
+      "userRequest": "删除腿不自然的v20；v14和v17分别改为v19那样柔顺乌黑有光泽的头发，v17再增加脚铃；v19只给内搭形象加脚铃，外披不管，将腰牌介绍栏换成桃夭铃介绍。",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nEdit image1, 温乐瑶 v19 composite character proposal board. Image2 is the approved 桃夭铃 v6 object reference. Create v24 with ONLY two local content changes and title:\n1. Add a single SMALL 桃夭铃 to the INNER-OUTFIT full-body figure (the SECOND standing figure from left). Tie a fine RED cord around her own LEFT ankle, which is viewer-right/forward ankle just above boot opening at approximately x=604,y=855 of the1536x1024 board. Bell hangs at outer/viewer-right ankle, approximately 10–13px in diameter, knuckle-sized: translucent pale pink jade SPHERE, tiny top eye, peach flower low relief, red cord two tiny knots, no tassels or metal slit. Cord on bare skin above boot, not on boot shaft. Her other ankle stays bare. Preserve exact leg contours, lengths, stance and boots; do NOT change or regenerate the pose.\n2. REPLACE the bottom-most central detail panel that currently shows the warm-white waist badge (around x=730–895,y=770–937) with an enlarged PRODUCT DETAIL of 桃夭铃 from image2. Show the spherical pale-pink translucent jade bell with top eye, RED cord and two compact knots, carved peach blossom and delicate sparse leaves, soft glossy polished jade, three little sound holes on UNDERSIDE only. A clear frontal/three-quarter product view within this same rectangle, no extra panel. Change the old label \"暖白玉腰牌\" to \"桃夭铃\", with one small readable line underneath \"粉玉浅雕 · 红绳系左踝\". This is a change to the DETAIL INTRODUCTION PANEL ONLY.\nCRITICAL: KEEP the actual worn WARM-WHITE CIRCULAR JADE WAIST BADGES and WHITE waist cords on BOTH full-body figures EXACTLY unchanged. Do not replace their waist pendants with pink balls. They wear waist badge plus (inner figure only) ankle bell. Only the standalone bottom detail panel changes from waist badge to bell.\nDO NOT CHANGE the leftmost CLOAKED figure at all, including both ankles/legs. Add NO red cord and NO bell to cloaked figure. Leave its pose and original body contours untouched.\nFreeze the entire rest of image1: both faces and warm skin, smooth raven-black loose hair and partly concealed combs, large over-shoulder portrait, rear hairstyle inset, comb inset, four upper material panels, furred crimson cloak, ivory blouse, deep teal sash, red pleated wrap skirt, boots, palette, background, ornaments, every other label and page layout.\nTitle exactly \"温乐瑶 · 第一章角色提案 v24\". Landscape1536x1024, clean smooth illustration without grain, speckles or dirty colors. No new hairstyle or face changes. No leg alterations.",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+      ],
+      "visualChoices": [
+        "以v19为底，仅给内搭人物自身左脚加铃，外披人物不加铃。",
+        "中央最下方腰牌细节栏改为桃夭铃放大图和“粉玉浅雕 · 红绳系左踝”说明；两个人物实际佩戴的暖白腰牌均保留。",
+        "第二步缩小首步偏大的佩戴铃体，产品放大细节不缩小。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视核对乌黑顺滑发质、自然肤色与原衣饰。",
+          "保留暖白腰牌及白绳；内搭脚铃为自身左脚。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "生成式编辑并非像素级锁定；未声称腿脚或其他部位与输入逐像素一致。",
+          "人物图中小铃的雕刻与底部音孔仍以桃夭铃v6单件定稿为准。"
+        ]
+      },
+      "generationSteps": [
+        {
+          "step": 1,
+          "prompt": "Use case: precise-object-edit / identity-preserve.\nEdit image1, 温乐瑶 v19 composite character proposal board. Image2 is the approved 桃夭铃 v6 object reference. Create v24 with ONLY two local content changes and title:\n1. Add a single SMALL 桃夭铃 to the INNER-OUTFIT full-body figure (the SECOND standing figure from left). Tie a fine RED cord around her own LEFT ankle, which is viewer-right/forward ankle just above boot opening at approximately x=604,y=855 of the1536x1024 board. Bell hangs at outer/viewer-right ankle, approximately 10–13px in diameter, knuckle-sized: translucent pale pink jade SPHERE, tiny top eye, peach flower low relief, red cord two tiny knots, no tassels or metal slit. Cord on bare skin above boot, not on boot shaft. Her other ankle stays bare. Preserve exact leg contours, lengths, stance and boots; do NOT change or regenerate the pose.\n2. REPLACE the bottom-most central detail panel that currently shows the warm-white waist badge (around x=730–895,y=770–937) with an enlarged PRODUCT DETAIL of 桃夭铃 from image2. Show the spherical pale-pink translucent jade bell with top eye, RED cord and two compact knots, carved peach blossom and delicate sparse leaves, soft glossy polished jade, three little sound holes on UNDERSIDE only. A clear frontal/three-quarter product view within this same rectangle, no extra panel. Change the old label \"暖白玉腰牌\" to \"桃夭铃\", with one small readable line underneath \"粉玉浅雕 · 红绳系左踝\". This is a change to the DETAIL INTRODUCTION PANEL ONLY.\nCRITICAL: KEEP the actual worn WARM-WHITE CIRCULAR JADE WAIST BADGES and WHITE waist cords on BOTH full-body figures EXACTLY unchanged. Do not replace their waist pendants with pink balls. They wear waist badge plus (inner figure only) ankle bell. Only the standalone bottom detail panel changes from waist badge to bell.\nDO NOT CHANGE the leftmost CLOAKED figure at all, including both ankles/legs. Add NO red cord and NO bell to cloaked figure. Leave its pose and original body contours untouched.\nFreeze the entire rest of image1: both faces and warm skin, smooth raven-black loose hair and partly concealed combs, large over-shoulder portrait, rear hairstyle inset, comb inset, four upper material panels, furred crimson cloak, ivory blouse, deep teal sash, red pleated wrap skirt, boots, palette, background, ornaments, every other label and page layout.\nTitle exactly \"温乐瑶 · 第一章角色提案 v24\". Landscape1536x1024, clean smooth illustration without grain, speckles or dirty colors. No new hairstyle or face changes. No leg alterations.",
+          "actualInputImages": [
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-9c3df93d-f270-422c-963e-3095125e4e7d.png"
+        },
+        {
+          "step": 2,
+          "prompt": "Precise small-object correction ONLY. Keep this v24 board identical except the tiny bell worn on the SECOND full-body figure's viewer-right ankle.\nThe worn ankle bell is currently too big and the red cord too high on the lower leg. SHRINK this worn pink bell to HALF its current diameter, about 11–12 pixels on this1536x1024 board. Move the fine red cord and its attached tiny bell DOWN toward the boot opening: cord on bare ankle about 8–12 pixels ABOVE the boot rim, around y=852–857 instead of current y=810. The tiny bell hangs at the OUTER viewer-right side of this same ankle, near x=621,y=866, next to the upper boot rim. Erase old high cord and old oversized ball, reconstruct clean original skin. No change at all to leg shapes or boot positions.\nDo NOT shrink or edit the large enlarged product bell in the lower central inset. That is a correct magnified detail panel. Do NOT change any waist badge, cloaked figure, face, hair, skin color, clothing, pose, labels, title v24, material panels, background or layout. Only correct size and height of inner figure's worn ankle bell. Maintain small pale-pink jade sphere and red cord, not metal.",
+          "actualInputImages": [
+            "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-9c3df93d-f270-422c-963e-3095125e4e7d.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-72b23c3f-38b6-4f02-b5a4-586a4db0747f.png"
+        }
+      ]
     }
   ],
   "notes": [
@@ -1018,11 +1113,19 @@
   ],
   "currentApprovedVersion": "v8",
   "currentSupplementaryVersion": "v10",
-  "currentActionFrontVersion": "v21",
-  "currentCloakedActionFrontVersion": "v20",
+  "currentActionFrontVersion": "v23",
+  "currentCloakedActionFrontVersion": "v22",
   "approvedCloakedActionFrontVersion": "v12",
   "alternateCloakedActionFrontVersions": [
     "v13"
   ],
-  "currentCompositeProposalVersion": "v19"
+  "currentCompositeProposalVersion": "v24",
+  "withdrawnVersions": [
+    {
+      "version": "v20",
+      "date": "2026-10-11",
+      "reason": "用户认为腿不自然，明确要求删除此版本。",
+      "action": "删除项目内PNG与提示词、移除有效图片条目和链接；历史生成记录加注撤回。"
+    }
+  ]
 }

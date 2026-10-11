@@ -1,0 +1,10 @@
+Use case: identity-preserve.
+Edit target: the single supplied character costume presentation sheet. This is a conservative cleanup of this exact finished artwork for version v25, not a redesign.
+
+Preserve the entire original canvas, composition and every existing element in its exact position: both full-length figures on the left, all costume and accessory detail panels, the large over-the-shoulder portrait, the small rear hair view, color swatches, decorative peach branches, pale landscape, panel borders and all Chinese text. Keep the same character face, expression, gaze, pose, proportions, skin color, hairstyle, hair length, peach hair ornament, red fur-trimmed embroidered cloak, warm ivory patterned top, deep teal sash, red skirt, ankle boots, round waist jade pendant, and pink bell tied with red cord on her LEFT ankle. Do not remove, simplify, move or redesign any garment pattern, accessory or illustration.
+
+Primary changes: delicately remove accidental multicolored speckles, dirty blotches and random color noise so the artwork looks clean, fresh and polished while preserving the exact original red / ivory / deep teal / black / blush palette, lighting, intentional fabric texture, embroidery, fine fur, patterned cloth, strands and painted shadows. Keep the present skin tone; no whitening, hue shift, saturation shift, flat plastic smoothing or new lighting.
+
+Make the existing soft black long hair a little more lustrous in all its current views, especially the large portrait: natural restrained continuous silky highlights following the current strand flow, smoothly blended dark reflections, still richly black rather than gray or brown. Preserve the exact hair silhouette, part, swept-back upper sections, visible hair structure and face.
+
+Text: preserve EVERY original label, caption and character exactly as in the image, in the same font, size, color and position. The only text edit is the title's version suffix: change “v24” to “v25”. Retain the rest of the title “温乐瑶·第一章角色提案” unchanged. Do not rewrite, correct, translate, remove or add any other text. Keep the whole sheet uncropped at the original 3:2 landscape aspect ratio.

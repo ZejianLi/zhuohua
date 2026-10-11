@@ -650,16 +650,111 @@
         "chapter1_static_front_female_jade_badge_v8",
         "女款通透白玉白绳腰牌v4"
       ]
+    },
+    {
+      "id": "chapter1_character_proposal_sleeve_and_capelet_v10",
+      "name": "温月欣第一章角色提案：挽袖走来与侧身拢氅v10",
+      "version": "v10",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.prompt.txt",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-47d9663b-6f12-46c8-bbd8-00ffe3374117.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2127882,
+      "sha256": "4d4701745352bf0abfd1701eb31eb43c2f866fb8da619df39615e5b8faecfb79",
+      "userRequest": "好的，选A，按照这个方案直接生成吧。",
+      "acceptedPlan": "双全身人物、面容大特写与物品细节；保留挽袖走来，新增左手轻拢短氅、右臂垂下的侧身姿势；重点介绍腰牌和左腕玉镯。",
+      "basedOn": [
+        "温月欣动作正面定稿v6",
+        "温月欣头部定稿v3",
+        "温月欣静立白玉腰牌v9",
+        "温乐瑶角色提案定稿v25（仅布局风格）",
+        "女款暖白玉腰牌v5"
+      ],
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_正面挽袖走来_v6.png",
+        "/root/projects/zhuohua/assets/imgs/温月欣/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png",
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_净色亮发_v25.png",
+        "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+      ],
+      "referenceRoles": [
+        "挽袖动作、身体比例、衣装及左腕玉镯。",
+        "面容与肤色权威参考，低髻灰带。",
+        "完整衣装、右腰佩牌位置及素面白玉镯。",
+        "仅横版提案布局与清爽绘画风格，不采用其人物、发型或服饰。",
+        "暖白玉、白绳与闭环双花腰牌形制。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "prompt": "Use case: stylized-concept / identity-preserve.\nCreate ONE polished landscape Chinese fantasy CHARACTER PROPOSAL BOARD for 温月欣, version v10, using the five references. Approx1536x1024 or higher native quality, 3:2 landscape. Clean, restrained, harmonious illustration.\n\nINPUT PRIORITY:\nImage1 = 温月欣 approved v6 walking toward viewer while rolling left sleeve. Authoritative full-body appearance, outfit, body proportions, gentle expression and first pose.\nImage2 = 温月欣 approved head v3 four views. HIGHEST authority for ALL faces, identity, natural cool fair skin tone, smaller soft almond brown eyes, mature gently rounded face, fuller natural lips, plain makeup-free look, low bun and grey ribbon. Do not bleach skin or make younger/doll-like.\nImage3 = 温月欣 static v9. Current complete outfit, own-right-waist badge placement and left wrist plain white jade bangle. Use the exact same clothing as image1.\nImage4 = 温乐瑶 board v25: PAGE LAYOUT / restrained illustration quality ONLY. Absolutely do not copy its face, long loose hairstyle, red cloak, red short skirt, peach comb, bells or character-specific props.\nImage5 = women's WARM WHITE JADE waist badge v5: object design and material, replacing image3's neutral-white badge material. White braided cord, closed rim, raised asymmetrical twin flowers on recessed solid background.\n\nPAGE LAYOUT inspired by image4 but roomier, fewer detail tiles:\nUpper left clear dark grey Chinese title.\nLeft third: full-body POSE 1 \"挽袖走来\".\nNext to it: full-body POSE 2 \"侧身拢氅\".\nTwo primary object-detail tiles in a slim column between full-body figures and large portrait: enlarged waist badge and left wrist with jade bangle; an optional small embroidered-shoe detail below.\nRight third: large head-and-shoulders portrait at three-quarter angle, head upright, softly looking up toward viewer, faint gentle closed-mouth smile. Render facial identity faithfully from image2, not image4. No coquettish head tilt, no over-shoulder seduction pose. Small rear low-bun/grey-ribbon detail inset at far right. Small clean four-color palette lower right.\nFull-body heads and shoes fully within margins, comparable figure size, no clipping. Delicate framed detail tiles, clear spacing and understated editorial Chinese typography. Smooth light warm off-white background, very faint distant landscape at bottom and sparse subtle neutral botanical corner accents, never noisy parchment.\n\nSAME PERSON, HAIR, OUTFIT AND ACCESSORIES IN BOTH POSES:\nNatural black/dark hair gathered into a LOW BUN at nape, grey cloth ribbon, gently brushed and tidy with soft modest sheen, a few natural face-framing strands. No peach comb, topknot, loose long hair or glossy black waterfall copied from image4.\nAnkle-length moon-white crossover long dress with full sleeves and flowing skirt; short blue-grey shoulder capelet/短氅 with subtly visible tonal botanical jacquard, reaching around waist, tied by slender grey bow at chest; dark grey-teal cloth sash with cloth knot and two hanging tails; pale blue-grey embroidered flat shoes, bare ankles and no socks. Respect shapes and palette of images1 and3.\nRetain the intentional localized pale tan alchemy marks and a few soft grey stains already on reference cuffs, front and skirt. They are garment features, NOT random rendering noise; keep restrained, legible and localized. No speckles or stains on face/skin, no spreading dirt into every surface.\nOne small WARM WHITE translucent round jade badge on HER OWN RIGHT FRONT WAIST, i.e. viewer LEFT in front pose, hanging by short WHITE braided cord from sash, opposite sash knot. Keep badge and attachment visible wherever physically possible, particularly pose2. Exact motif of image5, not a pink bell. No additional pendant.\nOne plain polished WHITE JADE ROUND-SECTION BANGLE on HER OWN LEFT WRIST ONLY, i.e. viewer RIGHT in front pose. Smooth uncarved round hoop, milky slightly translucent jade with soft highlights, consistent with images1/3. NOT a cuff, chain, flower carving, metal bracelet or decorated band. Her right wrist has NO bracelet and NO grey hair tie.\n\nPOSE 1: faithfully follow image1 walking toward camera with small natural step, head upright and gentle smile. HER RIGHT HAND reaches across and rolls up HER LEFT sleeve (on viewer right), exposing left forearm and left wrist bangle. Left forearm extends gently forward/down, relaxed natural fingers. Preserve full-body silhouette, dress flow and modest step.\nPOSE 2 — accepted option A: body turned about30 degrees, face turned back toward viewer without tilting. Calm stopped stance, weight resting naturally on one leg with feet modestly offset under the long dress. HER LEFT HAND, wearing the white jade bangle, lightly holds the capelet's upper edge near HER LEFT collarbone/chest. Small relaxed pinch of fabric, no raised elbow theatrical pose. Left sleeve falls back just enough to reveal left wrist bangle. HER RIGHT ARM hangs naturally beside her body, hand relaxed and slightly clear of own-right waist to leave the waist badge and white cord unobstructed. Show capelet side silhouette, dress drape, visible own-right badge and left wrist bangle. Hands anatomically correct, no wrist accessory swapping. Both poses retain gentle quiet warmth.\n\nOBJECT DETAILS: enlarged round warm white waist badge exactly from image5 (closed circular rim, recessed solid ground, raised two inward-facing flowering stems, larger right flower and lower-right curl, white cord); adjacent or below close-up of actual left wrist wearing the plain white jade round bangle with sleeve edge. Show physical use, no new design ornament. Optional blue-grey embroidered flat shoe tile. Far-right rear LOW bun secured with grey ribbon, consistent with every other view.\n\nText EXACT, minimal:\nTitle \"温月欣 · 第一章角色提案 v10\"\nPose labels \"挽袖走来\" and \"侧身拢氅\"\nPortrait label \"抬眼含笑\"\nDetail labels \"暖白玉腰牌\" and \"白玉镯 · 左腕\"\nShoe label if present \"浅青灰绣鞋\"\nHair inset label \"低髻 · 灰发带\"\nPalette header \"色彩搭配\"; four swatches \"月白\" \"青灰\" \"深青\" \"玉白\".\nNo red character title, no 温乐瑶 text, no bells, no random copy from image4. Do not include long paragraphs or technical notes.\n\nHigh fidelity faces matching image2 in all panels, even and NATURAL cool fair skin with retained tonal depth (not overexposed white), restrained gentle smile, clean eyes and fingers. Smooth clean color fields, deliberate soft gradients and cloth folds, well-defined intended textile pattern. No random color flecks, grain, dirty face, mottling, scratchy hair or excessive blush. Elegant gentle composed overall character presentation.",
+          "actualInputImages": [
+            "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_正面挽袖走来_v6.png",
+            "/root/projects/zhuohua/assets/imgs/温月欣/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png",
+            "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.png",
+            "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_净色亮发_v25.png",
+            "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-a39bea96-c729-4b5c-9080-d2337a88ff75.png"
+        },
+        {
+          "step": 2,
+          "prompt": "Precise finishing edit of this 温月欣 v10 character proposal board. Preserve ALL characters, their faces, natural skin colors, poses, hair, hands, white bangles on left wrists, waist badges and cords, costume color and fabric details, intentional alchemy marks, shoes, detail tiles, palette, main title and necessary labels.\nRemove ONLY these unsolicited decorative text elements: the small motto along upper-right margin reading \"清心守道 · 静观本真\" and its thin horizontal rule; the bottom-right vertical poem reading \"山月清辉 / 心向本真\" and its small red seal. Fill those spaces with the same smooth warm off-white background. Do not remove any actual descriptive label.\nMake BACKGROUND LANDSCAPE trees/pavilions/mountains only approximately 60% fainter, pale quiet hints rather than distinct scene. Keep delicate botanical corner accents. Do not change colors or contrast of any character, accessory, textile pattern, intentional clothing stains, detail panels or palette. No other text additions.\nEnsure second figure's vertical label reads exactly \"侧身拢氅\"; all remaining text unchanged including title \"温月欣 · 第一章角色提案 v10\", \"挽袖走来\", \"抬眼含笑\", \"暖白玉腰牌\", \"白玉镯 · 左腕\", \"浅青灰绣鞋\", \"低髻 · 灰发带\", \"色彩搭配\", \"月白\", \"青灰\", \"深青\", \"玉白\".\nKeep same landscape dimensions and composition, clean smooth finish.",
+          "actualInputImages": [
+            "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-a39bea96-c729-4b5c-9080-d2337a88ff75.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-47d9663b-6f12-46c8-bbd8-00ffe3374117.png"
+        }
+      ],
+      "views": [
+        "正面挽袖走来全身",
+        "侧身拢氅全身",
+        "四分之三面容特写",
+        "腰牌细节",
+        "左腕玉镯细节",
+        "绣鞋细节",
+        "低髻背面"
+      ],
+      "visualChoices": [
+        "侧身人物左手轻拢胸前短氅边缘、露左腕玉镯，右臂下垂，右腰暖白玉腰牌可见。",
+        "腰牌统一用暖白玉v5与白绳；素面圆条白玉镯依据人物原图，尚未新增独立单件图。",
+        "保留衣裙原有局部药渍灰痕，区别于随机杂色。",
+        "背景采用淡山水及素色花枝，画面题字仅保留描述性标签。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "两种全身动作、面容特写和低髻后视小图完整。",
+          "左腕戴白玉镯，右腕无绳；右腰暖白腰牌与白绳保留。",
+          "物品细节栏有腰牌、左腕玉镯及绣鞋。",
+          "第二步删除生成器自行添加的上下两处题句和印章，背景山水淡化。",
+          "原生1536×1024 PNG直接保存，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "侧身动作与大幅面容是参考重绘，不是原人物图的逐像素拼接。",
+          "微小衣纹和腰牌雕刻以对应原图与单件参考为准。"
+        ]
+      }
     }
   ],
   "currentDrafts": [
     "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7",
     "chapter1_static_front_female_jade_badge_v8",
-    "chapter1_static_front_white_jade_badge_v9"
+    "chapter1_static_front_white_jade_badge_v9",
+    "chapter1_character_proposal_sleeve_and_capelet_v10"
   ],
-  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。 2026-10-11：新增v8，从低髻v4正面提取静立单幅并加无遮挡右腰女款腰牌；v8待评价，v7动作佩牌图和v6动作定稿保留。 2026-10-11：用户现要求试戴白绳白玉腰牌v4，新增静立v9；v8粉玉版保留，新图待评价。",
-  "currentVersion": "chapter1_static_front_white_jade_badge_v9",
+  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。 2026-10-11：新增v8，从低髻v4正面提取静立单幅并加无遮挡右腰女款腰牌；v8待评价，v7动作佩牌图和v6动作定稿保留。 2026-10-11：用户现要求试戴白绳白玉腰牌v4，新增静立v9；v8粉玉版保留，新图待评价。 2026-10-11：新增综合角色提案v10，按A方案展示挽袖与侧身拢氅，腰牌用暖白玉v5，待评价；头部v3及动作v6等既有定稿状态保持。当前本地20张人物图、7张物品图，共27张PNG、27份提示词与1张外部JPG。",
+  "currentVersion": "chapter1_character_proposal_sleeve_and_capelet_v10",
   "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
   "approvedActionFront": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
-  "currentStaticFront": "chapter1_static_front_white_jade_badge_v9"
+  "currentStaticFront": "chapter1_static_front_white_jade_badge_v9",
+  "currentCompositeProposal": "chapter1_character_proposal_sleeve_and_capelet_v10"
 }

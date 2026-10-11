@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13作为副稿，v10自然站立与v11内搭正面仍待评价；旧版保留，不回写正式小说文字；2026-10-11新增v15无斗篷内搭佩女款腰牌正面，待评价，预留的穿斗篷v14计划不变。；2026-10-11新增v16试戴白绳白玉腰牌v4，待评价，v15粉玉版保留。；2026-10-11新增v17，基于v16换用v5暖白玉腰牌，待评价。",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13作为副稿，v10自然站立与v11内搭正面仍待评价；旧版保留，不回写正式小说文字；2026-10-11新增v15无斗篷内搭佩女款腰牌正面，待评价，预留的穿斗篷v14计划不变。；2026-10-11新增v16试戴白绳白玉腰牌v4，待评价，v15粉玉版保留。；2026-10-11新增v17，基于v16换用v5暖白玉腰牌，待评价。；2026-10-11当前v17已用用户上传的外部去杂色图原样替换，原生成稿归入历史版本。",
   "images": [
     {
       "version": "v1",
@@ -644,27 +644,24 @@
       "timezone": "Asia/Shanghai",
       "status": "draft_pending_review",
       "approvalStatus": "draft_pending_review",
-      "generationMode": "built-in imagegen",
+      "generationMode": "user-supplied external restoration",
       "userRequest": "好的，温乐瑶的v16正面设定动作提案图改成使用这个v5暖白色腰牌，形成v17",
-      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-22be5f9e-f411-40a6-a517-2b2b69dc2a7b.png",
       "size": {
         "width": 1024,
         "height": 1536
       },
-      "bytes": 1599284,
-      "sha256": "b9409fa719a308788dae2f006676eff7ef9068c3ed695f4895eecb5a103aeb84",
+      "bytes": 1567860,
+      "sha256": "b455e7320b2f76d49ecf4d38eda4f5357e267c8000f33709793bf20f1b544b0d",
       "prompt": "Use case: precise-object-edit / identity-preserve.\nImage 1 is the sole character edit target: 温乐瑶's inner-outfit full-body action front v16, without a cloak. Image 2 is ONLY the accessory material/design reference: women's translucent WARM-WHITE jade waist badge v5 with white braided cord.\nCreate v17 with one very local change: the badge hanging at her own RIGHT waist (viewer LEFT) uses the exact warm-white jade material from image2 instead of image1's neutral white. Retain the original badge diameter, orientation, placement and cord length. Subtle creamy warm-white jade with gentle translucency, soft internal wisps and a moist polished luster, clearly warm compared with the neutral-white cord, but NOT yellow, gold, pink or beige. Closed round rim and top eye, raised double-flower design with taller larger right flower and smaller left flower, leaves, stems and lower-right spiral above a recessed solid jade ground. Keep fine relief readable naturally at full-body accessory scale; do not enlarge or over-sharpen it. The short braided cord remains WHITE, attached to exactly the same dark teal sash, badge completely visible. No new fastener, tassel or accessory.\n\nLock every other part of image1: exact face and facial proportions, original smile and eye direction, slight head tilt, skin tone, glossy half-up long hair and peach-blossom jade comb, body and slim waist, hands held behind back, shoulder/arm position, thick cream floral crossover top, dark teal sash/knot/tails, jujube-red overlapping pleated short skirt, bare legs and existing uncrossed staggered feet, dark brown ankle boots, background, lighting and composition. Do not tint the overall image to warm the badge. No face regeneration or makeup changes, no pose or clothing changes, no cloak or bells. One person, same full-body frontal portrait, head and feet complete, native 1024x1536 or higher.\nOnly update the top title to exactly \"温乐瑶 · 内搭佩暖白玉腰牌 v17\". No other text, panels or closeups.",
       "basedOn": [
         "v16",
         "女款通透暖白玉腰牌v5"
       ],
       "referenceImages": [
-        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.png",
-        "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+        "/root/.codex/attachments/d75152a7-feea-49d6-a0b0-f8e7d2a606ec/Refined Fantasy Character Sheet Restoration.png"
       ],
       "referenceRoles": [
-        "唯一人物编辑底图：v16无斗篷内搭动作正面。",
-        "仅用于腰牌：v5暖白玉材质、白色系绳和V5CC双花纹样。"
+        "用户上传的外部去杂色修图，原样复制替换当前v17。"
       ],
       "views": [
         "正面"
@@ -675,13 +672,25 @@
       "qa": {
         "reviewed": true,
         "checks": [
-          "腰牌呈偏暖白色，白绳仍系在深青腰带上",
-          "背手含笑、无斗篷内搭及原人物造型延续"
+          "用户上传图片原样复制，当前v17与附件字节及SHA-256一致",
+          "版本号、文件名和现有引用路径保留，原生1024×1536"
         ],
         "limits": [
-          "内置imagegen局部编辑，未做像素级一致性检验；佩饰小尺度细节以单件腰牌图为准。"
+          "未进行再次生成或图像处理；外部修图工具与参数未提供。"
         ]
-      }
+      },
+      "sourceFile": "/root/.codex/attachments/d75152a7-feea-49d6-a0b0-f8e7d2a606ec/Refined Fantasy Character Sheet Restoration.png",
+      "revisionDate": "2026-10-11",
+      "revisionTimezone": "Asia/Shanghai",
+      "revisionRequest": "你的v17杂色太多了，我用外部工具去掉杂色变成新的v17。请把v17替换为这张图。",
+      "revisionStatus": "current_user_supplied_replacement",
+      "originalGenerationMetadata": "历史版本/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17_原生成稿.json",
+      "originalGenerationImage": "历史版本/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17_原生成稿.png",
+      "promptRole": "保留的prompt与promptFile仅为原生成稿提示词；用户外部去杂色修图的工具和提示词未提供。",
+      "notes": [
+        "当前v17采用用户提供的去杂色修图；原生成稿与元数据另存历史版本。",
+        "用户要求替换当前图，并未额外声明整图定稿；既有审批状态保留。"
+      ]
     }
   ],
   "notes": [

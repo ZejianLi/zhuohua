@@ -3,7 +3,7 @@
   "version": "v2",
   "date": "2026-10-11",
   "timezone": "Asia/Shanghai",
-  "status": "draft_pending_review",
+  "status": "approved",
   "generationMode": "built-in imagegen",
   "userRequest": "v5cc定稿。女款的腰牌玉石材质改得更加通透、温润、有光泽，冰透粉，颜色更浅。",
   "path": "assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png",
@@ -38,6 +38,10 @@
     ]
   },
   "notes": [
-    "V5CC已定稿；本腰牌材质v2待评价，v1保留。"
-  ]
+    "2026-10-11用户确认女款v2定稿，旧v1保留。"
+  ],
+  "approvedDate": "2026-10-11",
+  "approvalTimezone": "Asia/Shanghai",
+  "approvalQuote": "好的，这个可以定稿了。",
+  "approvalScope": "女款腰牌v2视觉定稿：冰透浅粉玉、V5CC闭环双花、凹底凸花、圆牌玉耳与粉色系绳。"
 }

@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13作为副稿，v10自然站立与v11内搭正面仍待评价；旧版保留，不回写正式小说文字；2026-10-11新增v15无斗篷内搭佩女款腰牌正面，待评价，预留的穿斗篷v14计划不变。；2026-10-11新增v16试戴白绳白玉腰牌v4，待评价，v15粉玉版保留。；2026-10-11新增v17，基于v16换用v5暖白玉腰牌，待评价。；2026-10-11当前v17已用用户上传的外部去杂色图原样替换，原生成稿归入历史版本。",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。当前内搭正面v17为用户外部去杂色替换图；此前预留的v14现已生成，为v12增加v5暖白玉腰牌的穿斗篷试作，待评价。其他旧版与定稿记录保留，不回写正式小说文字。",
   "images": [
     {
       "version": "v1",
@@ -691,6 +691,60 @@
         "当前v17采用用户提供的去杂色修图；原生成稿与元数据另存历史版本。",
         "用户要求替换当前图，并未额外声明整图定稿；既有审批状态保留。"
       ]
+    },
+    {
+      "version": "v14",
+      "variant": "穿斗篷动作正面增加暖白玉腰牌（使用此前预留版号）",
+      "file": "温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "userRequest": "好的，这个v12的穿斗篷大作正面增加暖白色腰牌v5，腰牌位置和v17一致。部分被斗篷遮挡，这个是可以的。",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1b01e9ad-acd1-4298-a780-709573960a1d.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1880524,
+      "sha256": "39e868149b549b96e3501427c04f66a123a2fbfb44426bf46175e14631e0b130",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nCreate v14, the reserved cloak-with-waist-badge variant of 温乐瑶.\nImage 1 is the SOLE CHARACTER EDIT TARGET: approved v12 cloaked full-body action front. Preserve this image entirely apart from adding the waist badge and updating title.\nImage 2 is ONLY the WAIST BADGE PLACEMENT/SIZE reference: current user-restored v17 inner-outfit portrait. Do NOT copy its arm pose or leg pose, do NOT remove the cloak, do NOT alter the face to match it.\nImage 3 is ONLY the exact ACCESSORY reference: women's translucent warm-white jade waist badge v5, white braided cord and V5CC closed-circle raised twin-flower relief.\n\nAdd ONE small warm-white jade badge at her own RIGHT front waist (VIEWER LEFT), attached to the existing dark teal waist sash by the same short WHITE braided cord as image2. Match image2's body-relative attachment location (the right-hand section of sash opposite its knot/tails), badge diameter and vertical drop: the disc sits just below the sash over the lower cream top, well above the skirt. Disc about the sash height, not oversized. White cord, integral jade eye, closed round rim, recessed solid ground, raised two floral branches with larger flower on right and lower-right curl. Gentle translucent creamy warm-white polished jade, no gold metal or pink, no glowing motif.\n\nCRITICAL DEPTH AND OCCLUSION: v12's red cloak and thick white fur opening must stay exactly where they are. At this same right-waist position, the viewer-left front edge/fur trim may naturally overlap a small portion of the badge and/or its upper cord. This partial occlusion is explicitly desired/allowed; the badge is UNDER the cloak, hanging on the INNER waist sash, never pinned to the outside of the cloak or the fur. Allow the existing fur edge to mask the badge's outer upper-left portion naturally. The remaining warm jade portion should be visible in the opening. Do not pull the cloak aside, shift its edge, widen its opening, reposition the badge toward the center for visibility, or draw the whole badge on top of foreground fur. Keep believable soft occlusion shadows.\n\nPreserve v12's exact face, eyes, gentle smile, slightly tilted head, glossy half-up hair and comb, body proportions, lowered hood, red embroidered peach-blossom extra-thick cloak with white fur along hood/opening/hem, chest bow, inner cream floral top, dark teal sash, red short skirt, visible relaxed RIGHT hand on VIEWER LEFT and concealed other arm. Most importantly preserve v12's ORIGINAL CROSSED/STAGGERED LEG POSE and boots exactly. Do not import the uncrossed legs or hands-behind-back pose of image2. No new face spots, color speckles, noise, costume patterns or accessories. Clean illustration with same lighting, white background and full head-to-boots portrait framing.\nTitle exactly \"温乐瑶 · 穿斗篷佩暖白玉腰牌 v14\". One full-body frontal image, native 1024x1536 or higher. No extra panels, detail insets or other text.",
+      "basedOn": [
+        "v12穿斗篷动作正面定稿",
+        "当前v17用户去杂色修图",
+        "女款暖白玉腰牌v5"
+      ],
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷动作正面_v12.png",
+        "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+        "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+      ],
+      "referenceRoles": [
+        "唯一人物编辑底图：保留v12面容、斗篷、垂手动作与交叠腿脚。",
+        "仅取腰牌的右腰悬挂位置和尺度，未采用其背手或不交叠腿脚动作。",
+        "腰牌形制、暖白玉材质、白色系绳与V5CC双花雕刻。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "使用此前预留的穿斗篷加腰牌版号v14。",
+        "一枚暖白玉腰牌以短白绳系在自身右侧前腰（画面左侧），位置参照v17。",
+        "允许斗篷自然遮挡，不为露出腰牌扩大斗篷开口；成图牌面大部分可见，外侧贴近毛边。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "暖白玉腰牌位于右腰内搭腰带处，白绳连接腰带",
+          "v12红斗篷、白毛边、放落兜帽、垂手及交叠腿脚保持",
+          "单幅正面全身完整，图上标题v14"
+        ],
+        "limits": [
+          "小尺度腰牌雕刻以单件图为细节基准；未作像素级一致性检验。"
+        ]
+      }
     }
   ],
   "notes": [
@@ -712,7 +766,7 @@
   "currentApprovedVersion": "v8",
   "currentSupplementaryVersion": "v10",
   "currentActionFrontVersion": "v17",
-  "currentCloakedActionFrontVersion": "v12",
+  "currentCloakedActionFrontVersion": "v14",
   "approvedCloakedActionFrontVersion": "v12",
   "alternateCloakedActionFrontVersions": [
     "v13"

@@ -1140,6 +1140,68 @@
           "用户未提供外部处理工具、参数或提示词，不推测处理流程。"
         ]
       }
+    },
+    {
+      "version": "v25-seedream-cleantext-v1",
+      "variant": "v25的Seedream处理稿去水印与宋体校字副本",
+      "file": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png",
+      "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
+      "processingScript": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.typeset.py",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "pending_review",
+      "approvalStatus": "pending",
+      "generationMode": "builtin imagegen watermark restoration + user-authorized deterministic typography",
+      "sourceFile": "/root/.codex/attachments/fda3a3a9-b805-4c24-a752-6f3c538aad6e/图片生成需求.png",
+      "sourceArchive": "历史版本/温乐瑶_第一章角色提案_v25_Seedream用户原图.png",
+      "sourceSha256": "06ac52bb4c9d95b8f4c9800c7a85b11ac36b0545ba44092ea5d4ad3c4f910cc8",
+      "watermarkRestorationIntermediate": "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+      "sourceGeneratedFiles": [
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-25a5c47b-af0c-4f77-842e-50fca3f008b9.png",
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-84eb0fd6-0677-41f6-81b9-f3343da3ee49.png",
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-f0e1c3fe-b2a1-4b37-ae33-c61d93990be8.png"
+      ],
+      "size": {
+        "width": 2576,
+        "height": 1696
+      },
+      "bytes": 5307582,
+      "sha256": "3d91289ed3c64f2a369b3c2b31014d00ef18311cd8fae00c3ca27af76224aa1a",
+      "userRequest": "去掉右下角水印，保留画面其他内容，并且让文字正确且清晰。",
+      "typesettingAuthorization": "可以，沿用原图的书法标题和宋体标签",
+      "font": "Noto Serif CJK SC Regular；原书法标题和色彩搭配题字保留",
+      "processing": "以用户上传原图为底；第一次imagegen结果仅用于右下角水印区域背景重建；标签按准确Unicode字符串用宋体重新排字。后两次生图不用于最终画面。",
+      "correctedLabels": [
+        "外披",
+        "内搭",
+        "回眸·柔顺披发",
+        "桃花刺绣",
+        "交领厚衣",
+        "软褶搭接裙",
+        "绯边短靴",
+        "桃夭铃",
+        "粉玉浅雕·红绳系左踝",
+        "白玉桃花梳",
+        "背面发式",
+        "绯红",
+        "暖白",
+        "深青",
+        "枣红",
+        "暖白玉"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "水印移除，完整画幅保留。",
+          "文字按准确字符串重排，含夭、眸、披、褶、梳、绯、踝。",
+          "最终尺寸与用户原图一致。",
+          "文字和水印处理区域外像素与用户原图完全一致；全图98.44%像素未变化。"
+        ],
+        "limits": [
+          "水印遮挡的局部背景为重建内容。",
+          "本图单独归档待用户评价，不覆盖既有v25定稿。"
+        ]
+      }
     }
   ],
   "notes": [

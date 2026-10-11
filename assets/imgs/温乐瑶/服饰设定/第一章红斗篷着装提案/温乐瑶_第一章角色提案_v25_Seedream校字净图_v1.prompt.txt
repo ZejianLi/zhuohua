@@ -1,0 +1,53 @@
+第1次内置imagegen编辑：
+Use case: text-localization / precise-object-edit.
+Edit the single supplied image, the user's Seedream-processed 温乐瑶 v25 character proposal sheet. Preserve this exact artwork and layout as faithfully as possible. This is a limited restoration, not a redesign.
+Two requested changes ONLY:
+1. Remove the bottom-right white outlined watermark “豆包AI生成”, seamlessly restoring the pale landscape/paper background beneath it. Do not crop the canvas, erase the nearby palette, or leave a blank rectangular patch.
+2. Correct and sharply render ALL existing Chinese labels using the exact text below in their corresponding existing positions. Preserve dark-red title/accent text, black smaller labels, original label hierarchy and vertical text boxes. Use clear elegant Chinese print/calligraphic typography with unambiguous correct glyphs, not approximated pseudo-Chinese. No added labels or prose.
+Exact text:
+Top title: 温乐瑶·第一章角色提案 v25
+Left vertical label: 外披
+Middle vertical label: 内搭
+Vertical label next to large portrait: 回眸·柔顺披发
+Central detail labels from top to bottom:
+桃花刺绣
+交领厚衣
+软褶搭接裙
+绯边短靴
+桃夭铃
+Below 桃夭铃: 粉玉浅雕·红绳系左踝
+Far-right upper label: 白玉桃花梳
+Far-right lower label: 背面发式
+Palette heading: 色彩搭配
+Five palette labels left to right: 绯红 / 暖白 / 深青 / 枣红 / 暖白玉
+Especially correct 夭 in 桃夭铃 (not 天), 眸 in 回眸, 披 in 披发, 梳 in 桃花梳, 褶 in 软褶搭接裙, 绯 in 绯边短靴, 踝 in 左踝.
+Preserve every non-text region: all three appearances of the same adult woman, precise facial identities and expressions, natural warm skin and makeup, sleek glossy black hair and hair strands, peach blossom combs, hands/legs/poses/proportions, red cloak and white fur, cream top and dark teal sash, red skirt, brown boots, warm-white waist pendants, small pink bell and red cord on inner figure's left ankle, each material inset, rear hairstyle inset, borders, peach branches, faint background mountains, all five palette colors and current clean crisp rendering. Do not beautify, whiten skin, re-pose, reshape faces or bodies, recolor or increase saturation. Keep full original landscape composition, matching the original 2576×1696 aspect ratio, with high-resolution sharp legible small text. No watermark, signature or new decorations.
+
+第2次内置imagegen编辑：
+Final localized text repair on this existing character sheet. Keep ALL illustration, layout, faces, hair, clothes, colors, borders, composition and watermark-free background unchanged. Edit ONLY text glyphs. The red label immediately below the pink spherical jade bell currently incorrectly says 桃天铃. Replace that three-character label with EXACTLY 桃夭铃. The middle character MUST be 夭 (yāo, U+592D, top stroke is a downward-left slant 丿), NOT 天 (tiān, U+5929, horizontal top). Render 桃夭铃 in crisp readable standard Chinese Song/Ming typeface, dark red, with enough size and spacing to clearly distinguish 夭. Below it set EXACTLY 粉玉浅雕·红绳系左踝 in clear black Song/Ming typeface. Check and fix remaining small labels into clear standard Song/Ming typeface in their original positions: 桃花刺绣; 交领厚衣; 软褶搭接裙; 绯边短靴; 白玉桃花梳; 背面发式; vertical label 回眸·柔顺披发 (眸 is 目+牟 and 披发 uses 披, NOT 拔 or 拨). Preserve title 温乐瑶·第一章角色提案 v25, 外披, 内搭, 色彩搭配 and palette labels 绯红 暖白 深青 枣红 暖白玉. Do not redraw the woman or any visual element. No watermark. Output sharp high-resolution image at least 2576x1696 if possible, preserve original landscape ratio.
+
+第3次内置imagegen编辑：
+Edit the attached character sheet. Keep ALL painted regions intact, including the women, faces, hair, clothes, inset pictures, background and colors. Completely REPLACE the existing label lettering, rather than tracing its strokes. The current text contains wrong glyphs inherited from the source. Typeset fresh, sharp, highly legible simplified Chinese typography in a clean medium-weight Hei/Sans style, retaining each label's position, orientation, size hierarchy and red/black color. This font change is intentional to ensure correct characters.
+Exact labels, copied verbatim:
+温乐瑶·第一章角色提案 v25
+外披
+内搭
+回眸·柔顺披发
+桃花刺绣
+交领厚衣
+软褶搭接裙
+绯边短靴
+桃夭铃
+粉玉浅雕·红绳系左踝
+白玉桃花梳
+背面发式
+色彩搭配
+绯红
+暖白
+深青
+枣红
+暖白玉
+
+The red label under the round pink pendant is 桃夭铃 = 桃 + 夭 + 铃. 夭 is the first character in 夭寿, NOT 天. Its top stroke is diagonal. Set this word distinctly larger if necessary for correct rendering, staying in its existing text space. The portrait label is 回眸 not 回眻 or 回眸-like pseudo-glyph; the hair word is 披发, not 拔发. The skirt label is 软褶搭接裙, 褶 = 衤+習. No new watermark or other text. Retain the full picture uncropped. High resolution requested. Change lettering only.
+
+用户随后授权：“可以，沿用原图的书法标题和宋体标签”。最终以用户原图为底，仅取第一次imagegen输出的局部去水印背景；使用随附typeset.py确定性重排宋体标签。第二、三次生图结果未用于最终画面。

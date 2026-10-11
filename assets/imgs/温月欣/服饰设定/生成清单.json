@@ -657,8 +657,8 @@
       "version": "v10",
       "date": "2026-10-11",
       "timezone": "Asia/Shanghai",
-      "status": "draft_pending_review",
-      "approvalStatus": "draft_pending_review",
+      "status": "approved",
+      "approvalStatus": "approved",
       "generationMode": "built-in imagegen",
       "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png",
       "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.prompt.txt",
@@ -742,19 +742,22 @@
           "侧身动作与大幅面容是参考重绘，不是原人物图的逐像素拼接。",
           "微小衣纹和腰牌雕刻以对应原图与单件参考为准。"
         ]
-      }
+      },
+      "approvedAt": "2026-10-11",
+      "approvalSource": "好的可以定稿这个v10了",
+      "approvalScope": "温月欣v10整张角色提案图定稿，包含两种全身姿势、面容及衣饰细节；其他独立单件与旧版本状态不自动变更。"
     }
   ],
   "currentDrafts": [
     "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7",
     "chapter1_static_front_female_jade_badge_v8",
-    "chapter1_static_front_white_jade_badge_v9",
-    "chapter1_character_proposal_sleeve_and_capelet_v10"
+    "chapter1_static_front_white_jade_badge_v9"
   ],
-  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。 2026-10-11：新增v8，从低髻v4正面提取静立单幅并加无遮挡右腰女款腰牌；v8待评价，v7动作佩牌图和v6动作定稿保留。 2026-10-11：用户现要求试戴白绳白玉腰牌v4，新增静立v9；v8粉玉版保留，新图待评价。 2026-10-11：新增综合角色提案v10，按A方案展示挽袖与侧身拢氅，腰牌用暖白玉v5，待评价；头部v3及动作v6等既有定稿状态保持。当前本地20张人物图、7张物品图，共27张PNG、27份提示词与1张外部JPG。",
+  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。 2026-10-11：新增v8，从低髻v4正面提取静立单幅并加无遮挡右腰女款腰牌；v8待评价，v7动作佩牌图和v6动作定稿保留。 2026-10-11：用户现要求试戴白绳白玉腰牌v4，新增静立v9；v8粉玉版保留，新图待评价。 2026-10-11：新增综合角色提案v10，按A方案展示挽袖与侧身拢氅，腰牌用暖白玉v5，待评价；头部v3及动作v6等既有定稿状态保持。当前本地20张人物图、7张物品图，共27张PNG、27份提示词与1张外部JPG。 2026-10-11：用户确认v10整张角色提案图定稿；原图与提示词路径不变，独立单件及其他版本状态不自动变更。",
   "currentVersion": "chapter1_character_proposal_sleeve_and_capelet_v10",
   "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
   "approvedActionFront": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
   "currentStaticFront": "chapter1_static_front_white_jade_badge_v9",
-  "currentCompositeProposal": "chapter1_character_proposal_sleeve_and_capelet_v10"
+  "currentCompositeProposal": "chapter1_character_proposal_sleeve_and_capelet_v10",
+  "approvedCompositeProposal": "chapter1_character_proposal_sleeve_and_capelet_v10"
 }

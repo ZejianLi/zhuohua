@@ -499,11 +499,63 @@
         "scope": "温月欣第一章动作正面图整图：v6正面挽袖走来的面容、低髻发型、温柔微笑、动作与衣饰。",
         "usage": "后续温月欣动作正面图以此图为视觉基准。"
       }
+    },
+    {
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-bc9eee5b-4b73-4195-9cac-59713bc8f947.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1658337,
+      "sha256": "43ffaa47f972a04209c13795b692d5f3d6597586d197c820a7a3dd3c21c6601c",
+      "userRequest": "好的，这个可以。都定稿了。然后温月欣的动作提案正面设定图、温乐瑶的有动作内搭还没斗篷正面设定图都迭代一版增加女版的腰牌。腰牌挂在她们腰帶上。",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nEdit image 1, 温月欣 approved full-body walking-and-rolling-sleeve frontal portrait v6. Make v7 by adding ONE women's jade waist badge from image 2, attached to her existing dark grey-teal WAIST SASH. Image 1 is the character EDIT TARGET and must remain intact; image 2 is ONLY the accessory shape/material reference, not a source of layout or background.\n\nAdd a small, naturally scaled round pale icy blush-pink translucent jade badge at HER RIGHT front-side hip (VIEWER LEFT), hung from the dark sash itself with the badge's short pink braided cord visibly looped securely over/around the sash. The attachment belongs at the waist band, not the sleeve, dress chest, bangle or bare hand. Badge hangs just below the sash at upper hip height, against the dress, clear of her sleeve and existing sash tails. Let the attachment be partly naturally occluded by the sleeve if needed without changing the sleeve pose; show enough cord to read its connection to the sash. Round disc diameter roughly 4–5 cm, smaller than her palm width, approximately the height of the cloth sash, a modest waist accessory. Do not enlarge it into a medallion covering her torso, do not use a long necklace or add tassels.\nFaithfully reproduce the approved accessory at this appropriate small scale: closed circular jade rim and integral top eye, gently recessed solid jade ground, raised two-flower motif (larger flower on right, smaller on left), leaf branches and lower-right spiral, separated stems, polished pale-pink ice-translucent jade and soft lustrous highlights. Pink carving on pink jade, no black/red painted logo or metal mounting. The design should be readable to the degree natural at full-body scale; no oversizing for detail.\n\nKeep everything else from image1 unchanged: exact face and gentle closed-mouth smile, forward gaze and upright head, low bun and grey hair tie, body proportions, natural approaching stride, hands and fingers rolling up her LEFT sleeve, white jade bangle on LEFT wrist, right wrist bare, blue-grey capelet, white long dress and the SAME original stains and embroidery, dark grey-teal sash knot/tails, embroidered grey shoes and bare ankles, lighting, framing, full head and feet and white background. No face regeneration, skin smoothing, added makeup, pose changes, altered costume or removed stains.\nSingle frontal full-body image only, same portrait aspect, native detailed 1024x1536 or higher. Top title exactly \"温月欣 · 挽袖佩腰牌 v7\". No accessory inset, diagrams, additional figures or other text.",
+      "referenceImages": [
+        "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_正面挽袖走来_v6.png",
+        "/root/projects/zhuohua/assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png"
+      ],
+      "referenceRoles": [
+        "人物编辑底图，保留面容、发型、神态、动作、身体比例和衣装。",
+        "女款v2定稿，只提供腰牌形制、V5CC纹样、冰透浅粉玉质与粉绳。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "一枚女款粉玉腰牌以短粉绳挂在自身右侧前腰（画面左侧）的现有腰带上。",
+        "腰牌尺度约为腰带高度，保留圆环、双花凸纹及玉质效果；悬挂位置和尺度为本轮视觉补足。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "腰牌由粉绳连接现有腰带，未持在手中",
+          "原人物面容、动作与衣装延续，单幅正面全身完整"
+        ],
+        "limits": [
+          "全身图中的小尺寸纹样不用于核验精确雕刻细节，单件图仍为道具细节基准。"
+        ]
+      },
+      "approvalStatus": "draft_pending_review",
+      "id": "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7",
+      "name": "温月欣第一章挽袖佩女款腰牌正面v7",
+      "version": "v7",
+      "status": "draft_pending_review",
+      "dest": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_挽袖佩女款腰牌正面_v7.png",
+      "promptPath": "/root/projects/zhuohua/assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_挽袖佩女款腰牌正面_v7.prompt.txt",
+      "basedOn": [
+        "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
+        "女款冰透粉玉腰牌v2定稿"
+      ]
     }
   ],
-  "currentDrafts": [],
-  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。",
-  "currentVersion": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6",
+  "currentDrafts": [
+    "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7"
+  ],
+  "notes": "正面挽袖走来v6已于2026-10-10获用户确认，为第一章动作正面图定稿。用户指出v5神态不自然，本次以头部v3定稿及低髻衣装v4为输入，重新制作单幅正面动作图，v5原图保留。既有第一章v3无袜腕饰版及头部v3定稿状态不变，不改正式小说文字。本地16张人物图、7张物品图，共23张PNG、23份提示词及1张外部JPG；共用腰带另计引用。 2026-10-11：新增v7，以v6和女款腰牌v2定稿为输入，仅增加腰带悬挂腰牌；v7待评价，v6动作正面定稿保留。本地人物图与提示词各新增1份，前述数量为v6归档时统计。",
+  "currentVersion": "chapter1_front_walking_rolled_sleeve_female_jade_badge_v7",
   "approvedChapter1": "chapter1_loose_hair_refined_shoes_v3_no_socks_wrist_accessories",
   "approvedActionFront": "chapter1_front_walking_rolled_sleeve_gentle_smile_v6"
 }

@@ -3,7 +3,7 @@
   "version": "v1",
   "date": "2026-10-11",
   "timezone": "Asia/Shanghai",
-  "status": "draft_pending_review",
+  "status": "approved",
   "generationMode": "built-in imagegen",
   "userRequest": "好的，这个可以定稿了。接下来是男款的，深蓝色不透明玉石材质。",
   "path": "assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png",
@@ -42,6 +42,10 @@
     ]
   },
   "notes": [
-    "男款v1待评价；女款v2及V5CC均已定稿。"
-  ]
+    "2026-10-11用户确认男款v1定稿；女款v2及V5CC此前已定稿。"
+  ],
+  "approvedDate": "2026-10-11",
+  "approvalTimezone": "Asia/Shanghai",
+  "approvalQuote": "好的，这个可以。都定稿了。",
+  "approvalScope": "男款深蓝色不透明玉质腰牌v1整图，V5CC闭环双花、凹底凸花及深蓝系绳；与已定稿女款v2配套。"
 }

@@ -1,0 +1,17 @@
+Use case: precise-object-edit.
+Make a localized insignia correction on IMAGE 1. Keep this board otherwise EXACTLY unchanged, including the successfully corrected single black braid in every view, all faces, clothing, gestures, furniture, lighting, title v2, text and layout.
+
+IMAGE 2 is the real female jade badge reference (material and object).
+IMAGE 3 is its authoritative flat insignia drawing (EXACT SHAPE GEOMETRY). Copy the graphic itself as raised ivory jade relief, do not invent a similar floral pattern.
+
+Replace the incorrect lotus/leaf-like decoration on the circular badge face at ALL THREE locations:
+A) center third belt-and-badge inset, the most important and largest;
+B) standing woman's waist badge;
+C) seated woman's waist badge.
+
+Use IMAGE 3's large BLACK emblem silhouette as a precise transfer stencil, excluding its surrounding text and lower red sample. Convert those black parts into raised creamy WHITE jade relief on a slightly recessed translucent warm-white jade base like Image 2. Keep circle upright, top at twelve o'clock, lower stems at six o'clock; do not rotate, mirror, redesign or simplify the motif into a different flower.
+Exact geometry: two flowers, small one at upper-left/middle-left and larger one at upper-right; EACH flower has SEVEN thin arcing filaments ending in prominent tiny round beads, enclosing pointed central petals; two curved stems emerge separately from the bottom rim; a small leafy branch on left, a larger leafy branch on right, and a bold spiral curling inward in the lower-right quadrant; a continuous circular rim encloses the composition. Both flowers must retain their bead-tipped radiating stamens, NOT just pointed petals. No lotus, daisy, star or rosette. The empty spaces between stems and stamens matter as much as the relief.
+
+In the central inset, modestly tighten the close-up within the EXISTING rectangular panel so the jade medallion fills most of its width while the belt attachment remains visible at top. This increases room for the accurate original engraving; do not move or enlarge the panel itself. Maintain visible surface shading so relief is readable, not blown out white. On body badges reproduce the same emblem at smaller scale, keeping positions and physical sizes unchanged.
+
+Keep white cord and original small bottom tassel if present. No other corrections. Full landscape 1536x1024.

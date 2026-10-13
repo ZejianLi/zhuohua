@@ -1,0 +1,23 @@
+Use case: precise-object-edit.
+Edit IMAGE 1, Qiao Zhiwei character proposal v1. IMAGE 2 is the exact authoritative FEMALE HEHUAN SECT JADE BADGE. Make only the two requested corrections: single-braid hairstyle and correct sect emblem. Keep the complete 1536x1024 composition, round adult face, soft jaw, straight bangs, expressions, skin tone without blush, poses, books, furniture, clothing, background, bright neutral color grade and detail layout.
+
+CORRECTION A — EXACTLY ONE BRAID PER DEPICTION:
+She has ONE single long black braid originating at ONE LOW point in the center of her nape. Smooth unbraided hair from both sides of the head converges to that one nape gathering point. There are NO side braids, braided crown, second braid, twin pigtails or extra dangling hair tails anywhere.
+LEFT STANDING FULL BODY: keep the visible single braid brought forward over her own LEFT shoulder (screen-right side of her body). On her own RIGHT shoulder (screen-left), remove any trailing braided/twisted dark hair rope behind the neck/shoulder. That side has only smoothly gathered hair above the nape, no second hanging lock. Keep the smiling frontal face and bangs.
+SEATED WRITING FULL BODY: especially important — the current image shows a dark braided rope BEHIND the screen-left shoulder AND a front braid on screen-right, reading as TWO BRAIDS. ERASE the rear/screen-left rope completely and restore clean light-blue garment / library background behind it. Keep ONLY the single front braid on screen-right (her own left shoulder), connected plausibly to the single low nape gathering. No dark second tail behind the other shoulder.
+LARGE READING-TURN PORTRAIT: retain one thick black braid centered down the back, smoothly merging from the nape. Remove any additional braided side/crown strands that look like a separate braid. Hair above the low join is smoothly swept, not plaited. Keep the exact turned head, bangs, round face and book.
+BACK HAIR INSET: show unbraided scalp hair gathered once at the center nape and then ONE continuous single braid down the back, one teal ribbon at its lower end. No fork, no twin braid merging, no second braid hidden behind. Preserve the front-bangs inset.
+
+CORRECTION B — REPLACE THE WRONG FLOWER EMBLEM WITH IMAGE 2'S EXACT TWIN-FLOWER RELIEF:
+Correct ALL THREE visible waist badge depictions: standing woman's waist, seated woman's waist, and the enlarged belt-and-badge CENTRAL THIRD DETAIL PANEL.
+The existing daisy / round six-petaled flower emblem is WRONG and must disappear completely. Faithfully transfer the relief pattern from Image 2, not a generic flower:
+- circular warm-white translucent jade disc, intact closed outer circular rim and solid recessed ground;
+- TWO DISTINCT UPRIGHT ALBIZIA BLOSSOMS on separate gently curving stems growing from the lower part of the disc;
+- SMALLER, LOWER blossom on the viewer's LEFT; TALLER, LARGER blossom on the viewer's RIGHT;
+- each blossom has a fan of slim upward-curving stamens with tiny round bead tips, with a small cluster of pointed bracts/petals at its base; not a daisy or radial rosette;
+- paired leaves on the stems and a conspicuous inward-curling spiral vine in the LOWER RIGHT;
+- raised creamy-white relief on recessed translucent warm-white jade, preserve Image 2's exact organic arrangement and proportions.
+Make the center third inset large and sharp enough to clearly distinguish the two blossoms, their heights, leaves and lower-right curl; keep that panel's existing size/position, sash knot and cloth. At the small body-badge scale retain the same silhouette and dual stems as far as visible; never replace with a star, single flower, sunburst, lotus, snowflake or abstract rune.
+Keep the white suspension cord, existing badge size and attachment position, and existing lower tassel if present.
+
+Change title version only to “乔知微·角色提案 v2”. Preserve all other labels and their locations. No other changes, no new decorations. Priority is one continuous nape braid in every view and exact recognizable asymmetric twin-flower sect emblem matching Image 2.

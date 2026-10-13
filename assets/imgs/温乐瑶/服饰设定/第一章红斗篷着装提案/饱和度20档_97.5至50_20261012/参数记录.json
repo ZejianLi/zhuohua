@@ -1,0 +1,156 @@
+{
+  "source": "/Users/zejianli/Documents/Zhuohua/assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
+  "source_sha256": "83642355eb758a20942b660211f1311408abd044443a8de7c3517e8bf58e14b6",
+  "method": "ImageMagick HSL modulate",
+  "command": "magick SOURCE -define modulate:colorspace=HSL -modulate 100,S,100 OUTPUT",
+  "dimensions": [
+    2576,
+    1696
+  ],
+  "variants": [
+    {
+      "number": 1,
+      "saturation_percent": 97.5,
+      "reduction_percent": 2.5,
+      "original_file": "01_饱和度97.5_降低2.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 2,
+      "saturation_percent": 95.0,
+      "reduction_percent": 5.0,
+      "original_file": "02_饱和度95.0_降低5.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 3,
+      "saturation_percent": 92.5,
+      "reduction_percent": 7.5,
+      "original_file": "03_饱和度92.5_降低7.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 4,
+      "saturation_percent": 90.0,
+      "reduction_percent": 10.0,
+      "original_file": "04_饱和度90.0_降低10.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 5,
+      "saturation_percent": 87.5,
+      "reduction_percent": 12.5,
+      "original_file": "05_饱和度87.5_降低12.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 6,
+      "saturation_percent": 85.0,
+      "reduction_percent": 15.0,
+      "original_file": "06_饱和度85.0_降低15.0.png",
+      "file": "../温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+      "status": "current_approved",
+      "sha256": "17e14bf21f54e35949278d6a612d7b375a337c938bb5a8eef96f7ba16aac39ff"
+    },
+    {
+      "number": 7,
+      "saturation_percent": 82.5,
+      "reduction_percent": 17.5,
+      "original_file": "07_饱和度82.5_降低17.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 8,
+      "saturation_percent": 80.0,
+      "reduction_percent": 20.0,
+      "original_file": "08_饱和度80.0_降低20.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 9,
+      "saturation_percent": 77.5,
+      "reduction_percent": 22.5,
+      "original_file": "09_饱和度77.5_降低22.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 10,
+      "saturation_percent": 75.0,
+      "reduction_percent": 25.0,
+      "original_file": "10_饱和度75.0_降低25.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 11,
+      "saturation_percent": 72.5,
+      "reduction_percent": 27.5,
+      "original_file": "11_饱和度72.5_降低27.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 12,
+      "saturation_percent": 70.0,
+      "reduction_percent": 30.0,
+      "original_file": "12_饱和度70.0_降低30.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 13,
+      "saturation_percent": 67.5,
+      "reduction_percent": 32.5,
+      "original_file": "13_饱和度67.5_降低32.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 14,
+      "saturation_percent": 65.0,
+      "reduction_percent": 35.0,
+      "original_file": "14_饱和度65.0_降低35.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 15,
+      "saturation_percent": 62.5,
+      "reduction_percent": 37.5,
+      "original_file": "15_饱和度62.5_降低37.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 16,
+      "saturation_percent": 60.0,
+      "reduction_percent": 40.0,
+      "original_file": "16_饱和度60.0_降低40.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 17,
+      "saturation_percent": 57.5,
+      "reduction_percent": 42.5,
+      "original_file": "17_饱和度57.5_降低42.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 18,
+      "saturation_percent": 55.0,
+      "reduction_percent": 45.0,
+      "original_file": "18_饱和度55.0_降低45.0.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 19,
+      "saturation_percent": 52.5,
+      "reduction_percent": 47.5,
+      "original_file": "19_饱和度52.5_降低47.5.png",
+      "status": "deleted_by_user_request"
+    },
+    {
+      "number": 20,
+      "saturation_percent": 50.0,
+      "reduction_percent": 50.0,
+      "original_file": "20_饱和度50.0_降低50.0.png",
+      "status": "deleted_by_user_request"
+    }
+  ],
+  "selection_date": "2026-10-13",
+  "selection_note": "用户指定第06档为定稿；其余19张调整图与对比总览已删除，参数留作处理历史。"
+}

@@ -1,0 +1,29 @@
+{
+  "version": "v25-saturation85",
+  "variant": "v25角色提案当前定稿：饱和度85.0，降低15.0",
+  "file": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+  "date": "2026-10-13",
+  "timezone": "Asia/Shanghai",
+  "status": "approved",
+  "approvalStatus": "approved",
+  "revisionStatus": "current_approved",
+  "approvedAt": "2026-10-13",
+  "approvalSource": "现在请使用饱和度为 06_饱和度85.0_降低15.0 的作为定稿吧。但是之前的v25还是存档。其他的饱和度调整图可以删除。",
+  "basedOn": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
+  "sourceSha256": "83642355eb758a20942b660211f1311408abd044443a8de7c3517e8bf58e14b6",
+  "originalSelectedFile": "饱和度20档_97.5至50_20261012/06_饱和度85.0_降低15.0.png",
+  "generationMode": "user-provided saturation adjustment; archived without changing image bytes",
+  "processing": {
+    "method": "ImageMagick HSL modulate",
+    "command": "magick SOURCE -define modulate:colorspace=HSL -modulate 100,S,100 OUTPUT",
+    "saturation_percent": 85.0,
+    "reduction_percent": 15.0
+  },
+  "size": {
+    "width": 2576,
+    "height": 1696
+  },
+  "bytes": 5230446,
+  "sha256": "17e14bf21f54e35949278d6a612d7b375a337c938bb5a8eef96f7ba16aac39ff",
+  "historyIndex": "历史版本/v25_版本沿革.md"
+}

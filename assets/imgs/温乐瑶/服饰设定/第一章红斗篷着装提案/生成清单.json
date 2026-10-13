@@ -2,7 +2,7 @@
   "date": "2026-10-10",
   "tool": "内置 imagegen",
   "purpose": "第一章红斗篷着装提案版本归档",
-  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。v20因用户指出腿不自然而删除。当前单幅为v22（基于原v14，只改柔顺乌发，不加脚铃）与v23（基于用户修净v17，改柔顺乌发并在自身左脚加桃夭铃）；综合提案v24基于v19，仅内搭加脚铃，道具介绍栏换为桃夭铃，两个人物腰牌保留。v22、v23、v24均待评价，旧版及定稿状态保留，不回写正式小说文字。 当前综合提案更新为v25：按用户要求由不继承历史的新agent仅参考v24成图，保色清杂与增强乌发光泽，待评价；v24保留。 2026-10-11用户确认v25整张角色提案图定稿。 2026-10-11：当前v25按用户要求替换为其上传的清理锐化成图，沿用版号、路径及定稿状态；原生成稿与原元数据另存历史版本。 2026-10-11：用户确认Seedream仿宋校字v2为v25角色提案当前定稿，所有现存历史图保留；当前文件以currentCompositeProposalFile为准。",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。v20因用户指出腿不自然而删除。当前单幅为v22（基于原v14，只改柔顺乌发，不加脚铃）与v23（基于用户修净v17，改柔顺乌发并在自身左脚加桃夭铃）；综合提案v24基于v19，仅内搭加脚铃，道具介绍栏换为桃夭铃，两个人物腰牌保留。v22、v23、v24均待评价，旧版及定稿状态保留，不回写正式小说文字。 当前综合提案更新为v25：按用户要求由不继承历史的新agent仅参考v24成图，保色清杂与增强乌发光泽，待评价；v24保留。 2026-10-11用户确认v25整张角色提案图定稿。 2026-10-11：当前v25按用户要求替换为其上传的清理锐化成图，沿用版号、路径及定稿状态；原生成稿与原元数据另存历史版本。 2026-10-11：用户确认Seedream仿宋校字v2为v25角色提案当前定稿，所有现存历史图保留；当前文件以currentCompositeProposalFile为准。 2026-10-13：用户指定06档饱和度85.0（降低15.0）为v25当前定稿；原仿宋v2原路径存档，其余19张饱和度调整图与对比总览删除。",
   "images": [
     {
       "version": "v1",
@@ -1208,7 +1208,7 @@
     },
     {
       "version": "v25-seedream-fangsong-v2",
-      "variant": "v25角色提案当前定稿：Seedream仿宋校字版",
+      "variant": "v25角色提案历史定稿：Seedream仿宋校字版",
       "file": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
       "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
       "processingScript": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.typeset.py",
@@ -1271,12 +1271,43 @@
       "approvedAt": "2026-10-11",
       "approvalSource": "好的，历史版本都存好，上面仿宋体这一版作为定稿版本。",
       "approvalScope": "温乐瑶第一章角色提案v25整图，以Seedream处理、去水印、仿宋校字v2为当前定稿；保留全部现存历史版本。",
-      "revisionStatus": "current_approved",
+      "revisionStatus": "historical_approved",
       "historicalGeneratedArchives": [
         "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
         "历史版本/温乐瑶_第一章角色提案_v25_Seedream文字修复中间稿.png",
         "历史版本/温乐瑶_第一章角色提案_v25_Seedream黑体校字中间稿.png"
       ],
+      "historyIndex": "历史版本/v25_版本沿革.md",
+      "supersededAt": "2026-10-13",
+      "supersededBy": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png"
+    },
+    {
+      "version": "v25-saturation85",
+      "variant": "v25角色提案当前定稿：饱和度85.0，降低15.0",
+      "file": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+      "date": "2026-10-13",
+      "timezone": "Asia/Shanghai",
+      "status": "approved",
+      "approvalStatus": "approved",
+      "revisionStatus": "current_approved",
+      "approvedAt": "2026-10-13",
+      "approvalSource": "现在请使用饱和度为 06_饱和度85.0_降低15.0 的作为定稿吧。但是之前的v25还是存档。其他的饱和度调整图可以删除。",
+      "basedOn": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
+      "sourceSha256": "83642355eb758a20942b660211f1311408abd044443a8de7c3517e8bf58e14b6",
+      "originalSelectedFile": "饱和度20档_97.5至50_20261012/06_饱和度85.0_降低15.0.png",
+      "generationMode": "user-provided saturation adjustment; archived without changing image bytes",
+      "processing": {
+        "method": "ImageMagick HSL modulate",
+        "command": "magick SOURCE -define modulate:colorspace=HSL -modulate 100,S,100 OUTPUT",
+        "saturation_percent": 85.0,
+        "reduction_percent": 15.0
+      },
+      "size": {
+        "width": 2576,
+        "height": 1696
+      },
+      "bytes": 5230446,
+      "sha256": "17e14bf21f54e35949278d6a612d7b375a337c938bb5a8eef96f7ba16aac39ff",
       "historyIndex": "历史版本/v25_版本沿革.md"
     }
   ],
@@ -1304,7 +1335,7 @@
   "alternateCloakedActionFrontVersions": [
     "v13"
   ],
-  "currentCompositeProposalVersion": "v25-seedream-fangsong-v2",
+  "currentCompositeProposalVersion": "v25-saturation85",
   "withdrawnVersions": [
     {
       "version": "v20",
@@ -1313,7 +1344,7 @@
       "action": "删除项目内PNG与提示词、移除有效图片条目和链接；历史生成记录加注撤回。"
     }
   ],
-  "approvedCompositeProposalVersion": "v25-seedream-fangsong-v2",
-  "currentCompositeProposalFile": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
-  "approvedCompositeProposalFile": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png"
+  "approvedCompositeProposalVersion": "v25-saturation85",
+  "currentCompositeProposalFile": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+  "approvedCompositeProposalFile": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png"
 }

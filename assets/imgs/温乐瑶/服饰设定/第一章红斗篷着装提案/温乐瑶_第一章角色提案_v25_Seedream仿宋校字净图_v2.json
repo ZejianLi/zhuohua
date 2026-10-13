@@ -1,6 +1,6 @@
 {
   "version": "v25-seedream-fangsong-v2",
-  "variant": "v25角色提案当前定稿：Seedream仿宋校字版",
+  "variant": "v25角色提案历史定稿：Seedream仿宋校字版",
   "file": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
   "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
   "processingScript": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.typeset.py",
@@ -63,11 +63,13 @@
   "approvedAt": "2026-10-11",
   "approvalSource": "好的，历史版本都存好，上面仿宋体这一版作为定稿版本。",
   "approvalScope": "温乐瑶第一章角色提案v25整图，以Seedream处理、去水印、仿宋校字v2为当前定稿；保留全部现存历史版本。",
-  "revisionStatus": "current_approved",
+  "revisionStatus": "historical_approved",
   "historicalGeneratedArchives": [
     "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
     "历史版本/温乐瑶_第一章角色提案_v25_Seedream文字修复中间稿.png",
     "历史版本/温乐瑶_第一章角色提案_v25_Seedream黑体校字中间稿.png"
   ],
-  "historyIndex": "历史版本/v25_版本沿革.md"
+  "historyIndex": "历史版本/v25_版本沿革.md",
+  "supersededAt": "2026-10-13",
+  "supersededBy": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png"
 }

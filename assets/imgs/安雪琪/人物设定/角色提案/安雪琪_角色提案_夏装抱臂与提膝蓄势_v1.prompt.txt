@@ -1,0 +1,39 @@
+Use case: stylized-concept.
+Create one NEW landscape character proposal board for 安雪琪 (An Xueqi), adult Chinese female martial cultivator. It must match reference Image 1's foreground COMPOSITION and painterly ART STYLE exceptionally closely, while replacing all character content and the background as specified. Full uncropped 3:2 landscape board.
+
+INPUT ROLES:
+Image 1: Wen Leyao proposal v1. Layout and rendering reference ONLY. Preserve the exact relative positions and scale hierarchy: two full-length figures across the left half; narrow vertical stack of five detail insets around x=50–61%; huge head/upper-body portrait across x=63–88%; two hair-detail insets at far right; palette at bottom right; large Chinese title at upper left. Match its elegant semi-realistic Chinese fantasy illustration, delicate clean linework, soft painterly modelling, fabric detail, natural anatomy, warm ivory paper, thin inset borders and restrained Chinese labels. Do not copy Wen Leyao's identity, long hair, makeup, cloak, winter wear or bells.
+Image 2: exact Hehuan sect FEMALE waist medallion reference. Round translucent WARM WHITE jade, white braided suspension cord, full closed circular rim, recessed solid jade background, raised two albizia flower motif (smaller flower left, taller flower right, curling stem at bottom right), subtle cream translucency. Palm-sized at waist, never an openwork cutout or metal emblem. Use faithfully on both full-body figures AND enlarged detail.
+
+BACKGROUND:
+Replace the mountain/peach setting with a traditional Chinese body-training courtyard in subdued INK WASH: low stone practice platform, a few wooden training posts and stone training weights, distant courtyard wall and tiled eaves. Moderate atmospheric blur, very low contrast pale gray ink, mostly behind legs and in negative space; keep all foreground character drawings crisp. No peach blossom framing. No other people.
+
+IDENTITY AND BODY:
+An Xueqi is a beautiful adult woman with a confident, strong, brisk martial presence. Fit visibly MUSCULAR athletic build: developed shoulders, defined upper arms, solid powerful thighs and calves, balanced healthy waist, believable athletic female anatomy. Clearly stronger and more muscular than reference woman, without bodybuilder exaggeration. Same consistent face/body/hair/outfit in all views.
+Short BLACK hair, practical jaw-length layered haircut with nape exposed and a softly side-parted fringe, a few natural flyaways in movement. No ponytail, long hair, buns, hair combs, elaborate ornaments.
+Attractive adult East Asian face, defined brows and jaw, lively dark brown eyes, natural warm skin, neutral cheek color. Absolutely NO BLUSH / rosy cheeks / painted cheek patches in any view, no heavy makeup.
+
+CLOTHING:
+Chinese or modern-Chinese-inspired SUMMER SHORT martial clothes, main colors crimson 绯红 and warm ivory 暖白. Lightweight woven matte fabric. Crimson sleeveless short cross-collar wrap tunic reaching upper hip, modest warm-ivory inner collar and narrow ivory edging, plain fabric sash at natural waist and short tied ends. Warm-ivory roomy mid-thigh martial shorts with subtle crimson piping, Chinese panel construction and sufficient ease for raised knee and kicks. Full coverage, practical elegant Chinese costume, no modern gymwear, sports bra, denim, zipper, leather harness or armor, no long robe or skirt hiding legs. Bare muscular arms and lower legs. Flat traditional Chinese cloth shoes: warm-ivory cloth uppers, narrow crimson binding, flexible flat soles; no boots, heels or sneakers. Small white-cord jade badge suspended from wearer's right waist, connected visibly to cloth sash, with a short secure drop suitable for training. Optional plain short ivory cloth wrist wraps used consistently, fingers exposed, no boxing gloves.
+
+EXACT POSES AND LAYOUT:
+1. Leftmost full-body at reference Image 1 first figure location. Front-facing standing, both feet visibly planted and naturally shoulder-width apart, body upright. ARMS FOLDED across chest (抱手), correctly interlocking forearms and hands. Head upright facing camera, eyes forward, slight confident smile. Full hair-to-shoes view, no crossed legs.
+2. Second full-body at reference second figure location. Same outfit and identity, in a credible Chinese boxing / sanda pre-kick stance facing SCREEN RIGHT at three-quarter angle. Eyes focused rightward at an imagined opponent, never looking at viewer. Single supporting foot planted underneath center of mass with knee softly unlocked, other knee raised near waist and folded lower leg chambered beneath it, preparing a forward kick to screen right. Torso stable with realistic balance and hip alignment; both fists up in a compact guard with bent elbows. NO airborne jump, no fully extended high kick, no impossible contortion, no dance pose. Keep her whole silhouette inside the left-half figure slot with safe clearance from detail column.
+3. Large portrait in original right portrait slot: a FACE-LED near-frontal THREE-QUARTER bust, both eyes visible, face and gaze turned slightly SCREEN RIGHT. She is actively punching toward screen right and forcefully exhaling “哈”. Mouth open mid-exhalation with convincing teeth/tongue anatomy, focused energetic brows, clear concentration, not smiling or blushing, not screaming in fear. Include shoulder rotation and part of a bent guard fist / punching upper arm to establish punching action, but keep the face prominent and readable. No fist blocking face. Short hair in gentle movement. This is NOT an over-the-shoulder looking-back pose and NOT a strict side profile.
+
+DETAIL INSETS:
+Match five vertically stacked small inset locations and scale in Image 1:
+cross-collar / lightweight fabric; fabric sash knot; enlarged female jade medallion accurately using Image 2; cloth shoe side detail; short wrist-wrap detail.
+Far right two insets in the same places as Image 1: short hair side detail and short hair back view. Consistent jaw-length cut, no long locks.
+Bottom right restrained palette swatches: crimson, warm ivory, ink black, warm white jade.
+
+TEXT:
+Large top-left title exactly “安雪琪·角色提案 v1”.
+First figure label “抱臂”, second “蓄势”, portrait label “出拳”.
+Detail labels “交领短衣”, “布腰带”, “女款腰牌”, “布鞋”, “护腕”.
+Hair labels “短发细节”, “背面发式”.
+Palette heading “色彩搭配”, swatches “绯红”, “暖白”, “墨黑”, “玉白”.
+A small restrained “哈” near portrait mouth may indicate her breath; no comic speech bubble.
+Elegant readable Chinese lettering matching Image 1, minimal text, no invented lore, no age/rank captions, no long prose, no English, no hex codes, no signatures or watermark.
+
+Priority: exact reference layout/style, athletic woman with short hair, no blush, two requested full-body poses plus rightward punching face closeup, crimson/ivory lightweight short Chinese summer wear and cloth shoes, faithful female jade badge, soft ink-wash training ground. Crisp clean rendering, no colored speckle noise.

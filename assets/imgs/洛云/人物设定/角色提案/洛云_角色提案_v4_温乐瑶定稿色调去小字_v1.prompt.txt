@@ -1,0 +1,17 @@
+Use case: lighting-weather and text-localization.
+Edit IMAGE 1, the user-selected Luo Yun v4 character board. IMAGE 2 (Wen Leyao final board) is ONLY a COLOR GRADING / TONAL FINISH reference.
+
+ABSOLUTE PRESERVATION:
+Keep IMAGE 1's exact composition, figures, faces, maturity, expressions, hair, black hair ribbons, white jade pins, clothing and sleeve patterns, swords and ornate fittings, waist badges, panel positions and background scene. MOST IMPORTANT: preserve ALL FEET, SHOES, LEGS and STANCES EXACTLY as in IMAGE 1. Both full-body figures keep their original step, foot positions, shoe shapes, leg angles and robe hem silhouette. DO NOT straighten, bring together, reposition or redesign any feet or legs. User explicitly accepts the feet in IMAGE 1. The large right profile and hand gesture remain unchanged. Do not import any person, red costume, flower decoration, jewelry, pose or identity from IMAGE 2.
+
+CHANGE ONLY:
+1. Overall color treatment to resemble IMAGE 2's clean, luminous, refined final finish: remove the beige/yellow/sepia cast of IMAGE 1's paper and highlights, bring background paper to a clean soft neutral off-white, brighten warm-white inner garments without clipping detail, create clean neutral deep black hair and black ribbons, and use crisp yet soft tonal separation. Retain Luo Yun's muted SMOKY PURPLE clothing color family, purple-gray sash, white accessories, silver metal and natural neutral warm-beige skin. Gently balance chroma toward the restrained reference finish without making all colors gray. Keep the ink-wash stone courtyard, corridor and pines faint and airy. No changes to patterns or rendering geometry. Do NOT copy the reference woman's rosy cheeks: Luo Yun still has NO BLUSH or pink cheek/under-eye wash, no added makeup.
+2. Remove only SMALL explanatory text and hex color codes from IMAGE 1, seamlessly filling with the surrounding paper. Preserve larger headings and labels in their original positions, scale, font, and wording. Keep:
+“洛云·角色提案 v4” (title unchanged, do not increment);
+“行走”, “蓄势”;
+“交领细节”, “布腰带细节”, “袖子细节”, “佩剑细节”, “衣摆与鞋”;
+“玉簪细节”, “背面参考”;
+“色彩搭配” and color names “烟紫”, “暖白”, “墨黑”, “玉白”.
+Remove the smaller descriptive sentences beneath each central inset heading; remove “白玉素簪” and “黑色布发带” under the hair-detail heading; remove all # hexadecimal codes under swatches. No new labels, no translation, no rewriting of big headings.
+
+Output same full 1536x1024 3:2 board. This is a restrained color-grade and small-text removal edit, not a redraw. User-selected feet and pose in IMAGE 1 are strictly locked.

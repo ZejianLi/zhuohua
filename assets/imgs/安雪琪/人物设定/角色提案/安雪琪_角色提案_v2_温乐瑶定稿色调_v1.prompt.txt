@@ -1,0 +1,13 @@
+Use case: lighting-weather.
+COLOR-GRADE ONLY IMAGE 1, the approved An Xueqi character proposal v2. IMAGE 2, Wen Leyao's final character board, is ONLY a reference for overall color treatment, clean light background and tonal finish.
+
+Match the clean luminous finish of IMAGE 2: remove IMAGE 1's yellow/beige/sepia cast from the paper and highlights, bring the paper toward a clean soft neutral off-white, brighten warm-white fabric without losing weave or folds, make the black hair a clean natural deep black instead of brownish sepia, and gently improve tonal clarity with soft highlights and well-defined shadows. Preserve the existing crimson and warm-white costume palette, naturally colored jade badge and neutral warm-beige skin. Keep a restrained, refined saturation with clear crimson fabric rather than orange/brown muddiness; no oversaturation, gray washout or hard contrast. Keep the ink-wash training courtyard faint and airy while preserving every post, weight and architectural feature.
+
+STRICT INVARIANTS:
+Do not redraw or redesign anything. Preserve the exact face identity, face shape, natural skin shading, short haircut, athletic muscular body proportions, clothing construction, wrist wraps, cloth shoes, waist badges, all hand/arm/leg/foot positions and all facial expressions.
+Left full figure remains arms folded, looking forward with slight confident smile.
+Second full figure remains raised-knee preparation, guarding fists, looking right; never change its stance.
+Large right punching portrait keeps the original mouth open and punching arm.
+Keep five middle detail panels including SHORTS detail, the two hair insets, original scene and every panel's size and position, the palette, ALL ORIGINAL TEXT and typography. Title remains exactly “安雪琪·角色提案 v2”. Do not add or remove labels, text, versions or decoration. There are no “哈” or “出拳” words: do not add them.
+NO BLUSH, cheek redness, rosy makeup or pink under-eye wash on any face. Do not copy the rosy cheeks, long hair, feminine slender body, cloak, skirt, peach branches or character identity from IMAGE 2.
+Only overall tone, white balance, luminosity and restrained color balance may change. Preserve full original 1536x1024 3:2 board.

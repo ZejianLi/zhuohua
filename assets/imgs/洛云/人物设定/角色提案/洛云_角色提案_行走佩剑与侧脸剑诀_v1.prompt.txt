@@ -1,0 +1,40 @@
+Use case: stylized-concept.
+Create one new complete 3:2 landscape Chinese fantasy character proposal board, “洛云·角色提案 v1”. This is Luo Yun, a mature adult female sword cultivator and reserved, dependable teacher. Follow the user-approved design below.
+
+REFERENCE ROLES:
+Image 1 (Wen Leyao proposal v1) is the authoritative FOREGROUND LAYOUT and PAINTERLY STYLE reference only. Match its relative positions and scale closely: two full-length figures across the left half, narrow central stack of five detail boxes, large head-and-shoulder portrait across the right middle, two hair insets at far right, palette at bottom right, large Chinese title at top left. Same polished semi-realistic painterly Chinese fantasy illustration, softly modeled forms, fine linework, crisp cloth and hair, elegant warm ivory paper and thin inset frames. Do NOT copy the reference woman's face, youthful girlish expression, blush, red clothing, short skirt, cape, hair ornaments or long loose hair.
+Image 2 is the exact FEMALE Hehuan sect waist badge: round translucent warm-white jade, white braided cord, full closed circular rim with recessed solid jade ground and raised twin albizia flowers, smaller left and taller right with curled lower stem. Copy its form and material on both full-body figures and in its detail inset, palm-size when worn.
+
+CHARACTER:
+A beautiful adult East Asian woman visually in her mid-thirties. Mature composed presence, slightly elongated face, defined but graceful cheekbones and jaw, straight dark brows, focused dark brown almond eyes of natural modest size, straight nose, relaxed naturally colored lips. Quiet seriousness and restraint, no coquettish smile or angry scowl. Tall lean strong sword-practitioner's physique, upright shoulders and stable stance.
+NO BLUSH whatsoever in any view, especially the large side-profile and hair insets. Natural neutral warm-beige complexion continuous across forehead, cheeks, jaw and neck. Absolutely no pink/red cheek patches, pink under-eye tint, flushed nose, cosmetic rouge or rosy anime face. Model the cheeks with neutral beige and soft umber shadow. Keep natural lip color; do not bleach or flatten the skin.
+
+HAIR:
+Smooth black hair in a neat elevated half-up bun, remaining hair controlled down the upper back to approximately shoulder-blade level. A plain BLACK fabric hair ribbon holds the bun, with short understated BLACK hanging ends. All ribbons are BLACK, never white or lavender. One simple slender WHITE JADE hairpin crosses the bun, with no elaborate crown, flowers, dangling chains, peach comb or ornate jewelry. Consistent in every view.
+
+COSTUME AND PROPS:
+Muted smoky-purple ankle-length Chinese cross-collar robe, fitted practical narrow sleeves, restrained deep purple-gray edging, warm-ivory inner collar and underlayer. Soft draping opaque woven cloth; very sparse decoration. Deep purple-gray plain CLOTH waist sash with small tied knot and short ends, no leather buckle. Divided overlapping lower robe panels allow a natural stride and stable martial stance without revealing upper thighs. Simple muted gray-purple low flat shoes visible beneath the hem.
+White accessories are the white-jade hairpin, warm-white female jade badge on the wearer's right waist, gray-white scabbard and white cord-wrapped sword grip. One elegant straight double-edged Chinese jian of consistent design in all views, silver steel blade, modest pale fittings and compact guard, gray-white sheath; no massive fantasy weapon. The black hair ribbon remains distinct from white jade and white sword accessories.
+
+POSES:
+LEFT FIRST FULL BODY: front view walking calmly toward viewer. Moderate natural step, clear grounded feet, straight head and back, attentive gaze forward. One hand carries the FULLY SHEATHED sword at her side, holding near the sheath mouth so sword and sheath stay together; sheath slopes slightly down beside the leg, blade entirely hidden. Other arm relaxed with subtle walking motion. Robe hem moves gently. Full head-to-toe uncropped view.
+SECOND FULL BODY: same identity and exact costume, three-quarter body facing screen right, feet planted in a modest stable staggered stance, shoulders lowered. Right hand grips the UNSHEATHED sword, blade angled diagonally upward inside her figure slot, clearly visible from hilt to tip without overlapping the neighboring portrait or central insets. She is gathering spiritual energy rather than swinging or attacking: focused face, quiet controlled posture. Left hand forms a compact two-finger sword gesture near the chest. Empty matching scabbard stays secured at left waist. A delicate faint white radiance closely traces the blade, a few soft filaments of light only; no giant magic circles, lightning explosions, neon colors or obscured anatomy. Hands grip the hilt correctly, never the blade.
+LARGE RIGHT PORTRAIT: true SIDE PROFILE looking SCREEN RIGHT, serious concentrated expression, mouth closed. Show the recognizable mature profile cleanly. Her near-side hand rises in FRONT OF her face in a Chinese SWORD FINGER gesture (剑指 / 剑诀): index and middle fingers straight, parallel and pressed TOGETHER, ring and little fingers folded into palm and secured by thumb; exactly five anatomically correct digits, NO V-sign, no single pointing finger, no extra fingers. Two fingertips upright near nose/lower-eye height, positioned slightly forward with clear negative space between fingertips and nose/lips so her facial silhouette stays readable. Include wrist and graceful bent forearm connected correctly to body, not a detached hand. Maintain profile instead of over-the-shoulder flirtatious look. Keep the hand within the portrait area without covering far-right insets or palette.
+
+BACKGROUND:
+Subtle pale Chinese ink-wash sword-practice stone terrace, a quiet roofed corridor and distant pines, moderate atmospheric blur and low contrast. Calm airy warm paper, crisp foreground figures. No peach blossoms, snow, other people or training equipment unrelated to sword practice.
+
+DETAIL PANELS:
+Five boxes in same central column arrangement as Image 1: (1) cross collar and warm-white inner layer; (2) purple-gray cloth sash knot; (3) faithful warm-white female jade badge from Image 2; (4) white-wrapped sword grip and gray-white sheath fittings; (5) divided robe hem and practical flat shoe.
+Two far-right hair insets, same sizes and positions as reference: close-up of simple white jade pin through bun with BLACK ribbon, and back hairstyle showing black ribbon with short black tails and shoulder-blade-length lower hair.
+Bottom-right palette of muted smoky purple, warm ivory, black and jade white.
+
+TEXT ONLY:
+Title “洛云·角色提案 v1”.
+Small boxed full-body labels “行走” and “蓄势”.
+Central detail labels “交领细节”, “布腰带”, “女款腰牌”, “佩剑细节”, “衣摆与鞋”.
+Far-right labels “玉簪与黑发带”, “背面发式”.
+Palette heading “色彩搭配”, swatches “烟紫”, “暖白”, “墨黑”, “玉白”.
+Use elegant readable Chinese FangSong-like lettering and a restrained ink calligraphic title. No label over the large portrait, no exclamations, no sound effects, no age or rank labels, no paragraphs, English, hex codes, watermark or signature.
+
+PRIORITIES: exact Wen Leyao v1 layout and polished art style; mature reserved Luo Yun identity consistent in all views; black understated hair ribbon and simple white accessories; no cheek blush at all; front walking with sheathed sword; planted unsheathed sword gathering subtle white energy; large serious true side profile with correctly joined two-finger sword gesture raised before face. Balanced natural anatomy, clean colors, no speckled noise.

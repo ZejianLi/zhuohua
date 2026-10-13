@@ -1,0 +1,10 @@
+Use case: precise-object-edit.
+Edit the supplied Luo Yun character board v2 with one localized pose correction. Preserve the full original 1536x1024 landscape board and all details outside the changed region.
+
+Change ONLY the LOWER BODY / STANCE of the SECOND FULL-BODY FIGURE, the sword-holding figure under “蓄势” in the middle-left. She must stand quietly upright on BOTH FEET SIDE BY SIDE, feet parallel, naturally hip-width apart underneath her pelvis, both soles fully flat on the ground with weight evenly distributed. The feet are on the same standing line relative to her body, not one advanced and one behind. Remove the existing wide diagonal staggered step completely. No stride, lunge, bow stance, crossed legs, lifted heel or stepping foot. Legs vertical, hips level, knees naturally straight without stiffness. Bring the spread-out feet inward beneath the body, so her lower silhouette becomes a calm narrow standing posture. Redrape only her lower robe panels naturally around this new stationary stance, showing both shoes at the hem; preserve their exact clothing design, smoky-purple fabric, ivory underlayer, patterns and shoes. Preserve her original total height, body proportions, position and scale.
+
+Her upper body, head orientation, mature face, hands, two-finger sword gesture, unsheathed sword angle, subtle white spiritual light, waist badge, scabbard, hair, BLACK ribbon and jade hairpin remain unchanged.
+
+Crucially DO NOT change the FIRST full-body figure labeled “行走”: that figure must still walk forward with the original upright frontal head and original forward step. DO NOT change the large serious side-profile portrait, the hand gesture in front of it, detail boxes, background, hair insets, color palette or text labels.
+
+Update title version only to “洛云·角色提案 v3”. Preserve natural neutral skin color and no blush, mature faces and original painterly rendering. No added decoration or new objects.

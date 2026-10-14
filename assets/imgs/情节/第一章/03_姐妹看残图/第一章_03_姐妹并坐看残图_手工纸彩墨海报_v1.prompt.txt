@@ -1,0 +1,28 @@
+Mode: built-in imagegen, style-transfer.
+Input 1 (content): /root/projects/zhuohua/assets/imgs/情节/第一章/03_姐妹看残图/第一章_03_姐妹并坐看残图_v3.png
+Input 2 (style only): /root/projects/zhuohua/assets/imgs/情节/第一章/02_姐姐帮忙收拾行李/第一章_02_姐姐帮忙收拾行李_手工纸彩墨海报_v1.png
+
+Use case: style-transfer.
+Create Chapter 1 poster 03 in the same premium art-book series.
+IMAGE 1 is the only CONTENT / FACE / POSE / OBJECT source and edit target: two sisters sitting beside each other at a wooden table examining TWO separate aged torn paper sheets.
+IMAGE 2 is STYLE ONLY: match its Chinese colourful ink painting, matte acrylic/gouache shapes, imperfect dry-brush outlines, subtle white handmade paper fibers, four-pigment palette and calm white negative space. Do not transfer its packing action, bed or travel bundle into the foreground of this scene.
+
+Canvas: exact portrait width:height 3:4 (prefer 1536x2048). Center one self-contained illustration of the sisters AND tabletop, with generous unpainted white margins on ALL FOUR sides. Keep the whole painted vignette within about 80% of the width and 65% of the height, with airy top and bottom margins. The artwork itself, no mockup.
+
+CONTENT PRESERVATION:
+Preserve both recognizable faces, ages, proportions, hairstyles, expressions, clothing and all gestures of IMAGE 1.
+Left sister: long smooth black half-up hair, cream cross-collar long-sleeved blouse, red skirt and dark sash; sitting with her cheek in her raised hand, mouth closed, head gently tilted down and eyes looking at the exact spot on the map where her sister points.
+Right sister: pinned-up dark hair, blue-gray outer robe over cream blouse, rolled sleeves, pale jade bangle; lips slightly parted as if explaining, leaning close, right index finger pointing down to the left map sheet and left index finger resting on the right sheet as in image 1. Do not replace either pointing gesture with folding fabric.
+
+The wooden TABLETOP and BOTH paper sheets are ESSENTIAL and must remain clearly visible, large, fully inside the canvas and unobstructed except for the original fingertips. Retain the broad warm wood tabletop plane in correct perspective, visible wood grain rendered with simple brush strokes, plus the front edge. Do not fade away or crop the table plane supporting the papers.
+Exactly TWO distinct separate aged torn paper sheets, SIDE BY SIDE with a visible narrow strip of wood between them, lying FLAT on the table and oriented toward the sisters as in image 1:
+1. Left: wider horizontal old map fragment, irregular torn edges, ochre aged paper, original schematic town diagram toward the left, winding routes and tiny ink annotations toward the right.
+2. Right: separate roughly rectangular old manuscript/remnant, irregular torn edges, round ink diagram near its upper-left and faint vertical annotation columns.
+Preserve each sheet's shape, relative size, location, orientation, creases and distinct visual markings from image 1. Do NOT fuse the papers into one sheet, stack them, substitute blank sheets, turn them into cloth, add extra sheets, invent colorful map icons or rotate their content to face the viewer. Small existing marks on the papers may remain as restrained hand-painted ink marks; no new story information.
+
+BACKGROUND SIMPLIFICATION:
+Behind the sisters use mostly pure unpainted white textured paper. Omit the detailed beds, cabinet, clothes rack, hanging wall pictures, distant luggage, room floor and other furniture. At most keep two very faint incomplete dry-brush strokes hinting at the original window and a tiny loose blossom accent; no fully rendered room, no filled beige backdrop. Simplify secondary foreground props into small understated brush suggestions at the outer table edges, preserving space and visual priority for the two sheets. Do not let foreground flowers, boxes or lantern obscure the table or papers. All surroundings dissolve into white at the vignette edges.
+
+Palette: maximum FOUR pigments from the source: charcoal ink, muted cinnabar red, dusty blue-gray, warm light ochre. Dilute pigments and let white paper show for flesh, cream cloth, pale jade, antique paper and tonal variations; translate green accents into pale gray-blue, no fifth pigment.
+Medium: Chinese colourful ink illustration on handmade paper, simple matte acrylic/gouache color planes, softly broken imperfect brush lines, dry-brush texture, fine paper fibers. Careful recognizable painterly faces and anatomically correct hands. Clean, refined, innocent, premium art-book mood. No photographic rendering, glossy 3D or vector shapes.
+No poster text, title, calligraphy, labels, seals, logo, watermark or border. Existing tiny markings on the two old papers are the ONLY writing-like marks. Opaque white paper background.

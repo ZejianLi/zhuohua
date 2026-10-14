@@ -1,0 +1,19 @@
+Mode: built-in imagegen, style-transfer.
+Input 1 (content): /root/projects/zhuohua/assets/imgs/情节/第一章/02_姐姐帮忙收拾行李/第一章_02_姐姐帮忙收拾行李_v3_重新生成.png
+Input 2 (style only): /root/projects/zhuohua/assets/imgs/情节/第一章/01_收不拢的行囊/第一章_01_收不拢的行囊_手工纸彩墨海报_v1.png
+
+Use case: style-transfer.
+Create the second poster of a consistent premium art-book series, as a direct restyling of IMAGE 1.
+IMAGE 1 is the CONTENT / IDENTITY / POSE reference and edit target: Chapter 1 scene 02, two sisters on opposite sides of a bed, one watching the other pack an open cloth travel bundle, viewed from outside an open window.
+IMAGE 2 is STYLE ONLY: use the same handmade white paper, Chinese colourful ink painting with matte acrylic/gouache color planes, broken dry-brush edges, subtle fiber texture, restrained four-pigment palette, beautiful delicate hand-drawn faces, and generous white margins. Do NOT copy the single-character scene or its pulling pose from image 2.
+
+Output portrait 3:4 canvas, exact width:height 3:4, preferably 1536x2048. Center the two-woman scene as one compact painterly vignette, all painted elements contained inside approximately the central 75% of canvas width and central 60% of its height. Leave clean, uninterrupted, textured white paper on ALL FOUR sides, with especially generous top and bottom space. No border or straight rectangular picture frame.
+
+Preserve BOTH women from image 1, their distinct recognizable faces, hairstyles, proportions, expressions, clothing and poses. Left: long, smooth black half-up hair; cream cross-collar long-sleeved blouse, muted red skirt, dark sash and round pale waist pendant; sitting on the bed with knees folded, chin supported by one hand, looking toward her sister. Right: pinned-up dark hair with loose wisps, blue-gray outer robe over cream inner blouse, sleeves rolled back and pale jade bangle; looking gently down, both hands folding and placing a cream textile into the opened travel bundle; lower body remains hidden by the bed. Keep their gaze directions and intimate, quiet relationship. Precisely preserve hands and their contact with the chin or folded fabric.
+Keep the open pale blue-gray cloth bag and its folded contents in the center foreground, the folded fabrics to the right, small stoppered ceramic bottle, and just enough pale bed surface/pillow to support the poses. Keep main objects and correct spatial relationships.
+
+REDUCE BACKGROUND DETAIL MUCH MORE than either reference: remove the busy rear cabinet, wall scroll, clothes rack, hanging fan, tiny room ornaments and dense fabric patterns. Behind the sisters, leave mostly bare WHITE PAPER, not a filled beige wall. Indicate the outside-window viewpoint with only two or three incomplete light ochre dry-brush strokes suggesting a window edge and sill, dissolved into paper. If any blossom accent remains, limit to one very small loose branch with a few petals at an outer edge, no large floral mass. Do not surround the figures with a fully rendered room. Keep foreground bedding as a few broad soft brush shapes, not elaborate patterned folds.
+
+Palette: maximum FOUR pigments derived from the references: charcoal ink, muted cinnabar red, dusty blue-gray, light warm ochre. Use diluted washes and exposed paper for skin/cream/white and tonal variation; translate tiny green accents to blue-gray so there is no fifth pigment. No added bright colors.
+Style and mood: minimalist handmade paper Chinese colourful ink illustration, simple matte acrylic/gouache shapes, imperfect elegant brushwork, tactile fine paper fibers, clean/refined/innocent/premium art-book aesthetic. Faces carefully preserved in a painterly medium; not photorealistic, not 3D, not vector.
+No text, title, label, lettering, calligraphy, seal, watermark, logo or mockup. Opaque white background. No additional people or invented objects.

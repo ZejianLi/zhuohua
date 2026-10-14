@@ -1,0 +1,19 @@
+Mode: built-in imagegen, style-transfer.
+Edit target: /root/projects/zhuohua/assets/imgs/情节/第一章/04_石阶系桃夭铃/第一章_04_左侧机位系桃夭铃_手工纸彩墨海报_v1.png
+
+Use case: style-transfer.
+Edit the attached poster. PRIMARY REQUEST: turn BOTH HUMAN FIGURES themselves into authentic Chinese colourful ink painting (中国彩墨人物画，写意人物，毛笔勾线与淡彩渲染). The current people still look too smoothly rendered and photographic. Redraw them fully with actual visible expressive brushwork, including their FACES, HAIR, exposed SKIN, HANDS, LEGS and CLOTHING. Applying texture over realistic people is insufficient.
+
+Make the two women convincing hand-painted Chinese ink figures:
+- Faces: retain recognizable face shapes, individual features, age appearance, gentle smiles, head angles and gaze directions, but describe brows, eyes, noses and lips with economical varied-pressure calligraphic fine brush lines and sparse transparent pale-ochre/red washes. Use unpainted paper for skin light, a few soft irregular ink-wash shadows. No porcelain doll rendering, airbrushed skin, realistic pores, sculpted 3D cheeks or glossy anime eyes.
+- Hair: broad flowing black-ink strokes, wet/dry modulation, broken-brush strands, white paper highlights. Preserve the distinct half-up long hair on the right and tied-up hair on the left. No silky individually rendered photographic strands or specular shine.
+- Skin/hands/legs: expressive delicate contour strokes and flat/translucent warm washes with paper showing through; simplify volume but preserve correct anatomy and every gesture.
+- Clothing: flowing calligraphic fold lines, larger simple colour washes, visible pooling and feathered edges on paper. Simplify dense floral embroidery to occasional restrained motifs. No photorealistic fabric or digitally faceted textures.
+Overall hand-painted surface must be cohesive, elegant and lyrical, closer to a traditional Chinese coloured-ink figure painting than a realistic digital portrait. Keep facial identity through shape and feature placement, not through photographic rendering.
+
+LOCK all content and composition of this image: portrait exact 3:4 canvas; two women in the same positions and same relative sizes; right woman seated on the higher stone step, left woman crouching to tie the ankle cord. Preserve clothing colours and design, modest coverage, proportions, smiles, hands, correct left/right limbs. Right woman's near-side LEFT hand beside LEFT ear, near-side LEFT foot bare with bell, far-side RIGHT foot in its boot; ONE removed boot at her side. No pose changes, no swapping feet, no waist pendant, no added objects or characters. Retain existing airy white paper, sparse blossoms, unfinished doorway brush marks, stone steps and margins.
+
+Keep the ONE Taoyao bell on the bare LEFT ankle crisp and identifiable within the ink-painting medium: tiny pale blush-pink near-white jade sphere, shallow five-petal peach-blossom carving, small top eyelet, fine red cord and neat knots. Maintain its small scale, placement and unobstructed visibility. Do not turn it into a metal bell, tassel, giant bead or multiple bells. Fine brushwork may remain around the bell and tying fingers.
+
+Use at most the same FOUR pigments: charcoal ink, muted cinnabar red, dusty blue-gray and light warm ochre, with dilution and white paper creating pale pink and skin tones. White handmade paper texture. Premium, clean, innocent, refined art-book aesthetic. No text, title, stamp, seal, border, watermark, inset or diagram.
+The single major change is stronger genuine Chinese colourful INK PAINTING of the people, especially their faces and skin.

@@ -1,0 +1,24 @@
+{
+  "title": "第一章插图01：收不拢的行囊",
+  "version": "v1",
+  "status": "历史版本",
+  "created_at_utc": "2026-10-13T23:38:20Z",
+  "tool": "内置 imagegen",
+  "use_case": "illustration-story",
+  "image": "第一章_01_收不拢的行囊_温乐瑶近景_v1.png",
+  "prompt": "第一章_01_收不拢的行囊_温乐瑶近景_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-86cba39e-3750-4ec0-bbf3-39beb2aa0508.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "sha256": "f25fabd7767396bda6470e0e977c77ec5e90ae48160a8e9d6d6e7ad9718d5c18",
+  "references": [
+    "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+    "assets/imgs/场景/合欢宗/红鸾峰/红鸾峰_温乐瑶舍房_门口斜视空场景_v1.png",
+    "assets/imgs/温乐瑶/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v2.png"
+  ],
+  "composition": "温乐瑶跪在床上拉紧鼓胀布行囊的两端，纸窗晨光与桃花；温月欣在镜头外；无文字。",
+  "continuity": "室内不穿斗篷，未佩戴桃夭铃；画面中衣装采用现有视觉定稿。",
+  "scope": "仅为插图首版；画面细节不回写正式小说设定。"
+}

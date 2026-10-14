@@ -1,0 +1,23 @@
+{
+  "title": "第一章插图01：收不拢的行囊",
+  "version": "v3",
+  "status": "用户弃用",
+  "created_at_utc": "2026-10-14T00:26:34.095232+00:00",
+  "tool": "内置 imagegen",
+  "image": "第一章_01_收不拢的行囊_温乐瑶近景_v3.png",
+  "prompt": "第一章_01_收不拢的行囊_温乐瑶近景_v3.prompt.txt",
+  "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-61c5e97f-8249-428d-ab4f-cb1d15bb0560.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "sha256": "dd7abdeda025a35dcae8e915193f6a117bd7c74098e4f91890d8f88033c6ae9f",
+  "references": [
+    "第一章_01_收不拢的行囊_温乐瑶近景_v2.png"
+  ],
+  "user_request": "头发更加乌黑柔顺，胸部更大，要有D。",
+  "changes": "以v2为唯一编辑输入，头发加深为乌黑柔顺质感，胸部按用户要求增加至D罩杯视觉体量。保留厚夹衣、动作和构图。",
+  "scope": "仅修改插图，不回写正式设定；v1、v2保留。",
+  "rejection": "不要v3，用v2版本定稿。",
+  "use_as_reference": false
+}

@@ -1,0 +1,27 @@
+{
+  "title": "第一章插图02：姐姐帮忙收拾行李",
+  "version": "v2",
+  "status": "待用户确认",
+  "created_at_utc": "2026-10-14T00:41:04.122139+00:00",
+  "tool": "内置 imagegen",
+  "image": "第一章_02_姐姐帮忙收拾行李_v2.png",
+  "prompts": [
+    "第一章_02_姐姐帮忙收拾行李_v2.prompt.txt",
+    "第一章_02_姐姐帮忙收拾行李_v2_发色修订.prompt.txt"
+  ],
+  "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-17a00b56-4ce1-4f93-83e3-3f89ec6408a0.png",
+  "first_pass_source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-3290a4ab-511f-46cc-9c86-0fdd031b4827.png",
+  "first_pass_archive": "历史版本/第一章_02_姐姐帮忙收拾行李_v2_发色修订前.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "sha256": "234556435d848fcfb8579350418af08524fb4cf957c09712ec58d1ae8730f8bf",
+  "references": [
+    "第一章_02_姐姐帮忙收拾行李_v1.png",
+    "../参考物料/红鸾峰_温乐瑶舍房_门口斜视空场景_v1.png"
+  ],
+  "process": "第一次重构窗外向内的视角、床与小凳位置；第二次仅修订温乐瑶头发为乌黑柔顺，与温月欣低光泽发质形成对比。",
+  "content": "温乐瑶坐在床上看姐姐，温月欣坐在床边小凳上整理床上的药瓶和行囊。无文字。",
+  "scope": "仅修改视觉插图；01 v2定稿状态不变，02 v1保留。"
+}

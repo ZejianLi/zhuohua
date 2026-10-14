@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-14",
+  "timezone": "Asia/Shanghai",
+  "method": "built-in image_gen",
+  "title": "红鸾峰温乐瑶舍房内部视觉设定 v1",
+  "purpose": "第一章插图01—03的舍房背景参考；无人物",
+  "style_references": [
+    "assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+    "assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png"
+  ],
+  "prompts": [
+    "红鸾峰_温乐瑶舍房_门口斜视空场景_v1.prompt.txt",
+    "红鸾峰_温乐瑶舍房_门口斜视空场景_v1_修订.prompt.txt"
+  ],
+  "images": [
+    {
+      "file": "红鸾峰_温乐瑶舍房_门口斜视空场景_v1.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-54016a13-a28f-4e17-acd7-44cbdd4697d9.png",
+      "status": "待评价",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2372891,
+      "sha256": "7490ba6d308cdf00860d3ecf676f10f43ccc7f09e3210977a1eb346201a3af81"
+    },
+    {
+      "file": "历史版本/红鸾峰_温乐瑶舍房_门口视角_v1_首轮.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-f8f16ff5-ccef-43a9-9572-061c29bcd418.png",
+      "status": "过程稿",
+      "size": [
+        1536,
+        1024
+      ],
+      "bytes": 2422744,
+      "sha256": "ce51379d086f551ca82e196e560eab2f23ba866a1710d4d3e17f563622f5c23f"
+    }
+  ],
+  "notes": [
+    "仅视觉草案，未确认定稿，未改正式文字设定。",
+    "左右床位归属、材质、家具花纹和装饰为本轮视觉提案。",
+    "修订后纸窗乳白纸面及斜向透视改善；视角仍较浅，窗边盆栽的阔叶及小花尚非凝露草外形定稿。",
+    "两次内置生图；原始PNG直接复制归档，未重采样或处理像素。"
+  ]
+}

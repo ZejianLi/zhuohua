@@ -1,0 +1,23 @@
+{
+  "title": "第一章插图03：姐妹并坐看残图",
+  "version": "v3",
+  "status": "用户确认定稿",
+  "created_at_utc": "2026-10-14T01:09:13.481525+00:00",
+  "tool": "内置 imagegen",
+  "image": "第一章_03_姐妹并坐看残图_v3.png",
+  "prompt": "第一章_03_姐妹并坐看残图_v3.prompt.txt",
+  "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-57f35a10-424c-4169-841b-a92945f05dfb.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "sha256": "b6e509cf946f47749172815de64d273607af4ec108b6e473c8b7e3f09753cc92",
+  "references": [
+    "第一章_03_姐妹并坐看残图_v2.png"
+  ],
+  "changes": "温乐瑶脸部低转、双眼下看，朝向温月欣右手食指指向的地图位置。",
+  "preserved": "温月欣开口讲解、指图动作，温乐瑶托腮、肤色与身材，床上已扎好的行囊以及整体构图。",
+  "scope": "仅视觉插图修订；v2保留，不改正式文字。",
+  "confirmed_at": "2026-10-14",
+  "confirmation": "好的，定稿。生成04。"
+}

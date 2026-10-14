@@ -1,0 +1,33 @@
+{
+  "title": "第一章插图01：收不拢的行囊",
+  "version": "v2",
+  "status": "用户确认定稿",
+  "created_at_utc": "2026-10-14T00:22:09.061465+00:00",
+  "tool": "内置 imagegen",
+  "image": "第一章_01_收不拢的行囊_温乐瑶近景_v2.png",
+  "prompt": "第一章_01_收不拢的行囊_温乐瑶近景_v2.prompt.txt",
+  "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-dedf7f25-ecd1-4976-8f61-d19cb79b842f.png",
+  "size": [
+    1536,
+    1024
+  ],
+  "sha256": "84ee09a16cf01664005c55302d02cb21e58cfe9bcbde89c21d56ef94f8fc061e",
+  "references": [
+    "/root/projects/zhuohua/assets/imgs/情节/第一章/01_收不拢的行囊/第一章_01_收不拢的行囊_温乐瑶近景_v1.png",
+    "/root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+    "/root/projects/zhuohua/assets/imgs/温乐瑶/身体设定/定稿/01_月白软衫淡杏软裙_v2_散发臀型修订_肤色对齐.png"
+  ],
+  "requested_changes": [
+    "去掉腮红，肤色参考头部V15",
+    "乌黑有光泽的头发",
+    "窗户打开",
+    "人物居中，头顶与画面顶部留出空间",
+    "上衣更厚",
+    "按全身设定增加胸部体积、调整上半身比例",
+    "头上只留花瓣，去掉完整花朵"
+  ],
+  "preserved": "无文字、温月欣不入镜、收拢行囊的动作；v1保留。",
+  "scope": "仅修改插图，不回写正式文字设定。",
+  "confirmed_at": "2026-10-14",
+  "confirmation": "不要v3，用v2版本定稿。"
+}

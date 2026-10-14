@@ -1,0 +1,16 @@
+[
+  {
+    "file": "温乐瑶_旧地图_正反面设定_v1_旋转180度.png",
+    "source": "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.png",
+    "operation": "用户指定整图旋转180度，不裁切、不改内容；Pillow整数像素转置，无插值",
+    "source_sha256": "0e3fcbc5db4afc87477795280eadd2a333e0e5e067c5b41dfa50975a55181b17",
+    "sha256": "6ec4eeb9da1a1913d0c0301c9424ba98ae7ca7805cbc4aba43fdc8e8290e584a"
+  },
+  {
+    "file": "温乐瑶_药簿残页_正面与细节_v1_旋转180度.png",
+    "source": "/root/projects/zhuohua/assets/imgs/温乐瑶/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.png",
+    "operation": "用户指定整图旋转180度，不裁切、不改内容；Pillow整数像素转置，无插值",
+    "source_sha256": "f9caa5d63dc9f9913265df10c805ab88fb07a40e591d1a4384a373ba2da39617",
+    "sha256": "cfc6775d774e32b4e88f97b72648de8d4d65550c7d79fdf4d632fe999dd5bbe5"
+  }
+]

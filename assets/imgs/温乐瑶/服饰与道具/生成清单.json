@@ -3,15 +3,15 @@
   "batch": "第一章服饰与主要随身道具・单件三视图 v1",
   "createdAt": "2026-10-09",
   "status": "partially_approved",
-  "itemCount": 16,
-  "imageCount": 28,
+  "itemCount": 19,
+  "imageCount": 32,
   "views": [
     "正面",
     "左侧面",
     "背面"
   ],
   "generationMode": "built-in imagegen",
-  "scope": "当前共16件：原第一批15件中01上衣、02短裙、03短靴更新为内搭v7拆件v2，另引用1件共用深青布腰带；不表示覆盖全书全部物品。",
+  "scope": "当前共19件：原16件及新增旧地图、药簿残页、缺尾木鱼；18件在本角色目录，另引用1件共用深青布腰带。木鱼留在舍院，不属于离山后随身物品。",
   "notes": [
     "本角色单件目录保存PNG、完整提示词及对应item版本元数据；共用腰带仅引用共用服饰目录中的同一图片、提示词及元数据，生成原图按原始字节保存。",
     "textFacts及textReferences记录已有文字依据；visualChoices记录图像形制补足。桃夭铃v6已由用户确认视觉定稿，其余单件图尚未定稿；第一章裙款的v8确认另见approvedDesignReferences。",
@@ -30,7 +30,10 @@
     "2026-10-10：01暖白交领厚夹衣、02枣红厚褶短裙、03深褐暗红滚边短靴以温乐瑶内搭提案v7为唯一外观来源更新v2，旧条目与文件保留；新增16共用深青布腰带引用。新款均属图像拆件草稿，不继承旧红衣文字依据；桃夭铃v6定稿状态不变。",
     "2026-10-10：共用腰带首版背面两条带尾偏短，经第二步修正后归档；两步提示词、来源与QA只存于共用元数据。新拆件的遮挡处补全属于视觉选择，不是裁剪纸样。",
     "2026-10-10：用户确认内搭v8中的裙子为第一章裙子视觉定稿。当前02单件v2仍对应v7宽厚褶，不代表获批裙款；本轮没有新增或批准独立单件图，条目与图片计数不变。",
-    "2026-10-10：07斗篷更新绯红绣桃超厚兜帽v3，唯一参考为第一章着装提案v1，新增白色蓬松帽口、前襟及下摆绒边；旧藕荷色v1、v2保留，v3待评价。新增本地PNG与提示词各一份，未改人物穿着图或正式文字。"
+    "2026-10-10：07斗篷更新绯红绣桃超厚兜帽v3，唯一参考为第一章着装提案v1，新增白色蓬松帽口、前襟及下摆绒边；旧藕荷色v1、v2保留，v3待评价。新增本地PNG与提示词各一份，未改人物穿着图或正式文字。",
+    "2026-10-14：新增17旧地图正反面与18药簿残页正面及细节，两件均待评价。地图首轮后修正温家屋形和多余支流，过程稿另存历史版本；共新增3张本地PNG，当前增加2件、历史增加1张。残页可读药名为视觉占位，查访短注为既有事实的视觉化改写；未改正式设定和正文。",
+    "2026-10-14：用户“好的，归档。然后是缺尾木鱼”确认保存旧地图与药簿残页当前版本，记录archiveStatus=user_confirmed；图片字节不变，未将归档指令扩大为正式文字设定定稿。",
+    "2026-10-14：新增19缺尾木鱼v1，内置生图一次，待评价；鱼形木质响器的雕刻、色材和声缝是视觉补足。记录其离山前留在林思缈枕下，未随温乐瑶出门。当前19件19图，本地31张PNG及共用1张引用，历史13张。"
   ],
   "items": [
     {
@@ -929,6 +932,238 @@
       "promptPath": "assets/imgs/共用服饰/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.prompt.txt",
       "metadataPath": "assets/imgs/共用服饰/深青布腰带/item.json",
       "usage": "共用深青布腰带款式引用；完整来源、生成步骤与QA仅见共享元数据，不表示与另一角色共用同一条物理腰带。"
+    },
+    {
+      "id": "leyao_item_17_v1",
+      "sequence": "17",
+      "name": "旧地图",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-9ad5b69f-481a-4f36-9d66-127922a6999d.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2373407,
+      "sha256": "0e3fcbc5db4afc87477795280eadd2a333e0e5e067c5b41dfa50975a55181b17",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/item.json",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "既有贴身布封设定图，仅作白底单件版式、精细旧物材质及柔光风格参考；不复制布封本体。"
+      ],
+      "generationMode": "built-in imagegen",
+      "views": [
+        "正面：临水镇旧忆",
+        "背面：离州查访"
+      ],
+      "usage": "第一章第03张姐妹看旧地图的道具参考，同一张纸的两面。",
+      "textFacts": [
+        "第一章69—87行：一幅折过许多次的图，正面是姐妹凭记忆拼出的临水镇，背面是洛云补画的离州城与城西废桑庄，后来有温月欣查访小字。",
+        "正面一条河、一座无名青山、两条旧路，中央温家歪斜小屋及屋后三块薄田；东边应当还有渡口。",
+        "查访仅知庄子已空、相关人员常从离州西门进出、城外三条旧路去向未明；不能把桑庄连回故乡。"
+      ],
+      "visualChoices": [
+        "纸幅比例、浅黄纸色、折痕网格、细部旧斑、墨色与手绘布局为本轮视觉选择；不确定实体尺寸。",
+        "以“渡口？”及虚线保持不确定性；“庄已空”“常由西门进出”“三路未明”为既有查访事实的视觉化短注，并非正文已逐字确认的旧图笔记。",
+        "图内线条和相对位置是记忆示意，不作正式地理测绘；不新增地名、里程或寻亲路线。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "修订后正面为不分叉的单条河道，温家由殿式图标改为简朴小屋，屋后三块田保持。",
+          "正面渡口带问号，背面离州西门及城西桑庄墨点正确，两面未接成一张行路图。",
+          "两栏纸张尺度及主要折痕对应，标题和视图标签可读。"
+        ],
+        "limitations": [
+          "待用户评价，未定稿。",
+          "纸张老旧程度、小屋和地形笔法仍为视觉草案；正反面细部磨损不作为精确实物复刻标准。"
+        ]
+      },
+      "generationSteps": [
+        {
+          "purpose": "首轮生成同纸正反两面",
+          "promptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+          "referenceImages": [
+            "assets/imgs/温乐瑶/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+          ],
+          "path": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png",
+          "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-f7e6aee9-c520-4e12-a2f8-252b273cf6e3.png",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "bytes": 2575275,
+          "sha256": "5cb7b13ce9e4376730ec335e0d8850481aabb33b4a95d1f46fff07544a8a8653"
+        },
+        {
+          "purpose": "改温家为简朴小屋，删除多余支流",
+          "promptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1_修订.prompt.txt",
+          "referenceImages": [
+            "assets/imgs/温乐瑶/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png"
+          ],
+          "path": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.png",
+          "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-9ad5b69f-481a-4f36-9d66-127922a6999d.png",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "bytes": 2373407,
+          "sha256": "0e3fcbc5db4afc87477795280eadd2a333e0e5e067c5b41dfa50975a55181b17"
+        }
+      ],
+      "revisionPromptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1_修订.prompt.txt",
+      "archiveStatus": "user_confirmed",
+      "archiveConfirmation": {
+        "date": "2026-10-14",
+        "timezone": "Asia/Shanghai",
+        "userText": "好的，归档。然后是缺尾木鱼",
+        "scope": "确认保存当前旧地图、药簿残页及其记录；未额外声称正式文字设定或所有视觉细节已定稿。"
+      }
+    },
+    {
+      "id": "leyao_item_18_v1",
+      "sequence": "18",
+      "name": "药簿残页",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "assets/imgs/温乐瑶/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-1ea59ee9-b0f6-4c3a-b418-5d10e3da50c4.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2654011,
+      "sha256": "f9caa5d63dc9f9913265df10c805ab88fb07a40e591d1a4384a373ba2da39617",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.prompt.txt",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/18_药簿残页/item.json",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "既有贴身布封设定图，仅作白底单件版式、精细旧物材质及柔光风格参考；不复制布封本体。"
+      ],
+      "generationMode": "built-in imagegen",
+      "views": [
+        "正面全貌",
+        "水洇字迹细节",
+        "纸角墨迹细节"
+      ],
+      "usage": "第一章第03张及后续寻亲线索中的父亲药簿残页参考。",
+      "textFacts": [
+        "第一章75行：父亲温堂的一本药簿仅存残页，姐妹当年从泥水中捡出，纸张发黄。",
+        "正面列几味寻常草药，字迹清瘦，末尾水洇后只能辨出“沿河向西”四字。",
+        "纸角为五岁弟弟所添的一团像人又像狗的墨迹；温乐瑶一直没有补画。"
+      ],
+      "visualChoices": [
+        "薄纸残边、淡褐水渍、折痕、竖列书写和两处放大布局为视觉方案，不确定纸张实际尺寸。",
+        "图中甘草、枸杞、陈皮、生姜、黄芪、当归、白术、茯苓等可读药名为生成的视觉占位；正式文字仅确定“几味寻常草药”，不将这些名字视为药簿事实或新增药方。",
+        "纸角以稚拙圈线、短笔与洇墨表现模糊人犬形，不补人物姓名或解释。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "主图及放大处“沿河向西”四字可辨，水洇邻近字迹。",
+          "纸角墨迹为模糊人犬形，特写与主图基本对应。",
+          "仅一张残页的正面与两个细节，没有地图、整本药书、手或人物。"
+        ],
+        "limitations": [
+          "待用户评价，未定稿。",
+          "清晰药名仅为视觉占位，不构成正式药簿全文、药方、疗效或新线索。",
+          "纸张残损程度及细节框用于概念展示，不是精确复制扫描。"
+        ]
+      },
+      "generationSteps": [
+        {
+          "purpose": "生成残页正面和关键细节",
+          "promptPath": "assets/imgs/温乐瑶/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.prompt.txt",
+          "referenceImages": [
+            "assets/imgs/温乐瑶/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+          ],
+          "path": "assets/imgs/温乐瑶/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.png",
+          "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-1ea59ee9-b0f6-4c3a-b418-5d10e3da50c4.png",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "bytes": 2654011,
+          "sha256": "f9caa5d63dc9f9913265df10c805ab88fb07a40e591d1a4384a373ba2da39617"
+        }
+      ],
+      "archiveStatus": "user_confirmed",
+      "archiveConfirmation": {
+        "date": "2026-10-14",
+        "timezone": "Asia/Shanghai",
+        "userText": "好的，归档。然后是缺尾木鱼",
+        "scope": "确认保存当前旧地图、药簿残页及其记录；未额外声称正式文字设定或所有视觉细节已定稿。"
+      }
+    },
+    {
+      "id": "leyao_item_19_v1",
+      "sequence": "19",
+      "name": "缺尾木鱼",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "assets/imgs/温乐瑶/服饰与道具/19_缺尾木鱼/温乐瑶_缺尾木鱼_三视图_v1.png",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/19_缺尾木鱼/温乐瑶_缺尾木鱼_三视图_v1.prompt.txt",
+      "metadataPath": "assets/imgs/温乐瑶/服饰与道具/19_缺尾木鱼/item.json",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-2f378c8b-4c8e-440a-991b-6afcddaf5c80.png",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "只参考白底单件版式、柔光及精细旧物材质，不复制布封外形。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1830868,
+      "sha256": "72d507315806aeab3465fb320d5bd0b086447198d912e27147f67c55cf66073c",
+      "views": [
+        "正面斜视",
+        "左侧面",
+        "尾端斜视"
+      ],
+      "usage": "第一章插图01—02整理行囊场景中的旧木鱼；离山前塞入同住师姐林思缈枕下，未随温乐瑶下山。",
+      "textFacts": [
+        "第一章13行：行囊最底下露出半只缺尾木鱼，温月欣取出放到桌上；“露出半只”表示被物品遮挡，不是主体断掉一半。",
+        "温乐瑶本想拿它与路遇和尚换物，温月欣称它为坏木鱼。",
+        "第一章93行：温乐瑶离房前将木鱼塞入林思缈枕下；“临别礼物”是她对师姐反应的预想，不确认为正式赠予。"
+      ],
+      "visualChoices": [
+        "小型圆鼓鱼形木质响器、棕褐旧木、鱼眼鳃线与浅鳞纹、鱼口状声缝及旧尾根断茬为本轮视觉方案；正文未确定树种、尺寸、漆色或雕刻形制。",
+        "不附木槌、垫子、挂绳或断尾零件；图示仅为同一件物品的不同角度。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "尾鳍缺失、旧断口清楚，鱼头与主要鱼腹完整。",
+          "三个视角的整体形状和木色基本一致，无人物和额外配件。",
+          "标题、版本号及三个视角标签清楚。"
+        ],
+        "limitations": [
+          "待用户评价，未定稿。",
+          "侧视略带透视，断口和鳞纹细部并非严格对应；作为外观概念参考，不作精确制作图。"
+        ],
+        "independentReview": "独立只读复核认为可作为待评价草案，缺尾与主体完整均清楚，细纹不作为精确制作依据。"
+      }
     }
   ],
   "historicalVersions": [
@@ -1777,18 +2012,39 @@
       "usage": "第一章斗篷的新视觉方向：藕荷色厚夹棉主体，乳白蓬松毛缘；v2待评价，人物穿着图待后续更新。",
       "supersededBy": "assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png",
       "reason": "用户改用提案v1绯红桃花设计，并要求超厚主体、兜帽及白色绒边。"
+    },
+    {
+      "id": "leyao_item_17_v1_initial",
+      "name": "旧地图首轮过程稿",
+      "character": "温乐瑶",
+      "status": "superseded_draft",
+      "version": "v1_initial",
+      "basedOn": "17",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "path": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-f7e6aee9-c520-4e12-a2f8-252b273cf6e3.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2575275,
+      "sha256": "5cb7b13ce9e4376730ec335e0d8850481aabb33b4a95d1f46fff07544a8a8653",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+      "notes": "温家图标偏殿式、河道多余分支已在当前稿修订；仅供追溯，不作当前参考。"
     }
   ],
-  "currentImageCount": 16,
-  "historicalImageCount": 12,
-  "viewLayoutNotes": "默认正面、左侧面、背面三视图；桃夭铃当前v6增补右侧面及底部音孔视图，以该物品views为准。",
+  "currentImageCount": 19,
+  "historicalImageCount": 13,
+  "viewLayoutNotes": "默认正面、左侧面、背面三视图；桃夭铃当前v6含四主视图及底部；17旧地图为同纸正反两面，18药簿残页为正面及两处细节，以各物品views为准。；19缺尾木鱼为正面斜视、左侧面、尾端斜视。",
   "approvedItemCount": 1,
-  "pendingItemCount": 15,
-  "updatedAt": "2026-10-10",
+  "pendingItemCount": 18,
+  "updatedAt": "2026-10-14",
   "timezone": "Asia/Shanghai",
-  "localImageCount": 27,
+  "localImageCount": 31,
   "sharedImageCount": 1,
-  "currentLocalImageCount": 15,
+  "currentLocalImageCount": 18,
   "currentSharedImageCount": 1,
   "imageCountDefinition": "imageCount为本清单当前与历史条目引用的唯一归档PNG数；localImageCount为角色目录内数量，sharedImageCount为共用目录引用数量。currentLocalImageCount/currentSharedImageCount仅统计当前条目；共享PNG在两个角色清单分别计一次引用，在全库实体文件统计只计一次。",
   "approvedItemCountDefinition": "approvedItemCount与pendingItemCount只统计items中独立单件图的确认状态；人物图中获批裙款另记approvedDesignReferences，不将旧单件裙v2计为approved。",

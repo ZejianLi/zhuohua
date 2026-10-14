@@ -1,0 +1,95 @@
+{
+  "id": "leyao_item_17_v1",
+  "sequence": "17",
+  "name": "旧地图",
+  "character": "温乐瑶",
+  "status": "draft",
+  "version": "v1",
+  "date": "2026-10-14",
+  "timezone": "Asia/Shanghai",
+  "chapter": "第一章",
+  "path": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.png",
+  "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-9ad5b69f-481a-4f36-9d66-127922a6999d.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 2373407,
+  "sha256": "0e3fcbc5db4afc87477795280eadd2a333e0e5e067c5b41dfa50975a55181b17",
+  "promptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+  "metadataPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/item.json",
+  "referenceImages": [
+    "assets/imgs/温乐瑶/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+  ],
+  "referenceRoles": [
+    "既有贴身布封设定图，仅作白底单件版式、精细旧物材质及柔光风格参考；不复制布封本体。"
+  ],
+  "generationMode": "built-in imagegen",
+  "views": [
+    "正面：临水镇旧忆",
+    "背面：离州查访"
+  ],
+  "usage": "第一章第03张姐妹看旧地图的道具参考，同一张纸的两面。",
+  "textFacts": [
+    "第一章69—87行：一幅折过许多次的图，正面是姐妹凭记忆拼出的临水镇，背面是洛云补画的离州城与城西废桑庄，后来有温月欣查访小字。",
+    "正面一条河、一座无名青山、两条旧路，中央温家歪斜小屋及屋后三块薄田；东边应当还有渡口。",
+    "查访仅知庄子已空、相关人员常从离州西门进出、城外三条旧路去向未明；不能把桑庄连回故乡。"
+  ],
+  "visualChoices": [
+    "纸幅比例、浅黄纸色、折痕网格、细部旧斑、墨色与手绘布局为本轮视觉选择；不确定实体尺寸。",
+    "以“渡口？”及虚线保持不确定性；“庄已空”“常由西门进出”“三路未明”为既有查访事实的视觉化短注，并非正文已逐字确认的旧图笔记。",
+    "图内线条和相对位置是记忆示意，不作正式地理测绘；不新增地名、里程或寻亲路线。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "修订后正面为不分叉的单条河道，温家由殿式图标改为简朴小屋，屋后三块田保持。",
+      "正面渡口带问号，背面离州西门及城西桑庄墨点正确，两面未接成一张行路图。",
+      "两栏纸张尺度及主要折痕对应，标题和视图标签可读。"
+    ],
+    "limitations": [
+      "待用户评价，未定稿。",
+      "纸张老旧程度、小屋和地形笔法仍为视觉草案；正反面细部磨损不作为精确实物复刻标准。"
+    ]
+  },
+  "generationSteps": [
+    {
+      "purpose": "首轮生成同纸正反两面",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+      ],
+      "path": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-f7e6aee9-c520-4e12-a2f8-252b273cf6e3.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2575275,
+      "sha256": "5cb7b13ce9e4376730ec335e0d8850481aabb33b4a95d1f46fff07544a8a8653"
+    },
+    {
+      "purpose": "改温家为简朴小屋，删除多余支流",
+      "promptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1_修订.prompt.txt",
+      "referenceImages": [
+        "assets/imgs/温乐瑶/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png"
+      ],
+      "path": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-9ad5b69f-481a-4f36-9d66-127922a6999d.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2373407,
+      "sha256": "0e3fcbc5db4afc87477795280eadd2a333e0e5e067c5b41dfa50975a55181b17"
+    }
+  ],
+  "revisionPromptPath": "assets/imgs/温乐瑶/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1_修订.prompt.txt",
+  "archiveStatus": "user_confirmed",
+  "archiveConfirmation": {
+    "date": "2026-10-14",
+    "timezone": "Asia/Shanghai",
+    "userText": "好的，归档。然后是缺尾木鱼",
+    "scope": "确认保存当前旧地图、药簿残页及其记录；未额外声称正式文字设定或所有视觉细节已定稿。"
+  }
+}

@@ -1,0 +1,23 @@
+Mode: built-in imagegen; new generation without image references.
+Text source: 灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md, 白语方, lines 253-257.
+
+Use case: illustration-story / character head design sheet.
+Create the FIRST HEAD DESIGN SHEET for 白语方 (Bai Yufang), an adult 24-year-old Chinese male scholar-cultivator from the Taihua sect, for a refined Chinese fantasy novel. The user's priority is 清秀帅气，表情平静: delicately handsome and attractive, with a calm neutral expression. This is an original character identity, not a portrait of any existing person.
+
+Landscape 3:2, high resolution premium semi-realistic Chinese historical character concept art. Three large HEAD-AND-SHOULDER portraits of EXACTLY THE SAME MAN at equal head scale: left FRONT VIEW, center THREE-QUARTER VIEW, right TRUE SIDE PROFILE. Show entire hair crown and topknot with comfortable space above, and shoulders with a small amount of upper chest below. Prioritize face clarity and consistent anatomy in every view. All three heads held straight, no tilt or exaggerated chin lift. Pure warm off-white lightly textured background, soft even light, no scenery, no full bodies, no accessories grid.
+
+Identity and face, from the formal character description:
+- Age clearly a young ADULT man, around 24.
+- Slightly elongated oval face with harmonious refined Chinese male proportions, clean gentle contours, subtly defined cheekbones, a natural masculine jawline, graceful chin that is not excessively pointed.
+- White/fair skin with a subtle natural warm tone and lifelike soft skin texture, no pink blush or oily shine.
+- Long relatively STRAIGHT eyebrows, natural dark brows; elongated almond-shaped dark brown eyes with a quiet steady gaze, naturally open eyelids. Attractive, poised, intelligent eyes without a fierce upturn or narrowed glare.
+- Straight refined nose bridge and well-proportioned nose tip.
+- Naturally pale muted lips, relaxed and closed. Calm neutral expression with relaxed eyebrows and cheek muscles, no smile, no smirk, no frown, no pout, no seductive or intimidating expression.
+- Clean-shaven, smooth youthful adult face, no beard or stubble, no scars or decorative facial marks.
+- Handsome through balanced features, clean appearance, composure and cultured bearing. Refined scholarly masculinity, not bulky or rugged, not a child or doll, not an aloof villain.
+- Black hair meticulously combed BACK and gathered neatly into a compact raised bun held by a LOW SMALL XUAN-BLACK HAIR CROWN (玄色小冠), with a discreet dark horizontal securing pin. Crown is a simple understated traditional hairpiece covering the small bun, not imperial headgear, not a hat covering the head, not a tiara or giant tall crown. Clear forehead with a natural hairline, no curtain bangs obscuring the eyes, no messy windblown strands or loose hair ribbons. Show same hairline, bun construction and crown from every angle.
+
+Clothing only at neckline/shoulders: almost-black blue-green XUANQING round-collar robe over a thin gray-white inner collar; an extremely narrow muted antique-copper longitude/latitude grid edging at collar. Plain orderly cloth, not shiny armour, no luxurious gold brocade. Straight poised neck and shoulders, scholarly and composed.
+
+Rendering: exquisite high-end semi-realistic character concept painting, refined believable anatomy, detailed eyes and natural skin shading, subtle painterly finish. Clear consistent recognizable face across all three views. Avoid stylized anime eyes, 3D game screenshot aesthetics, plastic skin, heavy makeup, wet lips or excessive smoothing.
+Layout typography: small elegant title centered above “白语方 · 头部设定 v1”. Short correctly rendered Chinese labels beneath portraits “正面”, “四分之三侧面”, “侧面”. No extra explanatory text, stamps, signatures, watermark, logos, colour swatches or floral ornament. Output the complete finished design sheet.

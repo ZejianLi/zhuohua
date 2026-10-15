@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-14",
+  "status": "用户确认定稿",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-f232e631-e848-486a-9087-c868560c4c1d.png",
+  "reference": "assets/imgs/白语方/人物设定/角色提案/白语方_角色提案_持卷前行与华服正颈_虚化背景_v2.png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "32d19f30031738f0adff4ee949ade5c1d501a433130c63ddbf80ee176832058e",
+  "prompt_file": "白语方_角色提案_斜持大幅地图卷_去表情字样_v3.prompt.txt",
+  "changes": [
+    "卷轴加长加粗，呈大幅地图卷",
+    "双手斜持地图卷",
+    "移除温柔专注字样"
+  ],
+  "formal_setting_modified": false,
+  "confirmed_date": "2026-10-14",
+  "confirmation": "可定稿",
+  "usage": "白语方当前综合角色视觉定稿，后续同类生图以此版为基准"
+}

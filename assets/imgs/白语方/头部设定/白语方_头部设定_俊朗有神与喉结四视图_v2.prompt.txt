@@ -1,0 +1,33 @@
+Mode: built-in imagegen, identity-preserve.
+Input 1 (identity): /root/projects/zhuohua/assets/imgs/白语方/头部设定/白语方_头部设定_清秀平静三视图_v1.png
+Input 2 (layout only): /root/projects/zhuohua/assets/imgs/温乐瑶/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png
+
+Use case: identity-preserve / character head design revision.
+Create 白语方 head design v2 by editing IMAGE 1, using IMAGE 2 ONLY as the FOUR-VIEW LAYOUT reference.
+IMAGE 1 is Bai Yufang's identity, age, hairstyle, hair crown, skin tone and clothing source.
+IMAGE 2 is Wen Leyao's layout reference ONLY. Adopt its portrait 5:6 aspect ratio, 2x2 grid, generous large head-and-shoulder views and clean white background. Do NOT borrow the woman's face, eyes, makeup, hair, ribbons, expression or clothing.
+
+The user requests three changes: MORE SPIRITED EYES, MORE HANDSOME MASCULINE FEATURES, and a PROMINENT ADAM'S APPLE. Keep his expression calm and neutral.
+
+FACE REVISION:
+Recognizably the same 24-year-old adult Chinese man as image 1, more handsome and clearly masculine while retaining his refined scholarly appearance. Preserve slightly elongated oval face and natural warm-fair skin. Refine the bone structure: clearer yet elegant jawline, slightly firmer chin, refined high straight nose bridge, subtle brow-ridge definition and clean cheek contours. Balanced natural proportions, not a broad heavy square jaw, not a gaunt cheek hollow, not an aggressively sharpened V-shaped face.
+EYES are the main focus: long almond-shaped dark brown eyes with a clear, alert, engaged gaze, natural small bright catchlights, crisp iris detail, slightly stronger relaxed upper-lid definition. Let the gaze feel awake, quietly self-assured and intelligent. No sleepy unfocused stare. Natural adult male eye size, not huge round eyes, not squinting, not a harsh glare, not exaggerated eyeliner or lashes. Long mostly straight eyebrows, slightly fuller and neatly shaped. No frown lines.
+Lips naturally pale, CLOSED and RELAXED, NO smile, smirk, pout or parted mouth. Keep composure, calmness and gentle scholarly dignity. Clean-shaven. No added blush or makeup.
+
+NECK / ADAM'S APPLE:
+A CLEARLY PROMINENT, anatomically correct male laryngeal prominence at the center of the throat. Show it in the front and three-quarter views through natural form and subtle light/shadow, especially clearly in the true SIDE PROFILE silhouette. A graceful naturally masculine neck with visible Adam's apple above the collar, not a thin feminine neck. Not a massive lump or overdeveloped neck musculature. Keep the head upright and chin level; do not lift the chin just to expose it. Keep natural gray-white inner collar and dark robe neckline low enough that the actual central throat prominence is visible, while the clothing remains modest and neatly fastened.
+
+HAIR:
+Preserve image 1's neatly combed-back black hair, raised compact bun, small low XUAN-BLACK hair crown and discreet horizontal dark pin. Show matching crown/bun from the BACK in the new fourth view. Hair gathered fully up, no women's low bun, trailing ribbon or long loose mane, no new ornaments. Keep forehead and eyes clear.
+
+LAYOUT exactly four views in a 2 by 2 grid:
+TOP LEFT front face, shoulders front, eyes looking forward.
+TOP RIGHT three-quarter face, head upright, gaze following the head naturally.
+BOTTOM LEFT true side profile facing LEFT as in the layout reference, showing straight nose, refined jaw, ear, high bun/crown and especially clear Adam's apple.
+BOTTOM RIGHT true rear view showing back of head, neatly gathered hair, crown, nape and shoulder collar.
+Each view large, identical head scale, full crown visible, no cropping. Crop figures below shoulders/upper chest; no hands or full bodies. Maintain one identity and consistent neck anatomy across all views.
+
+Style: premium refined semi-realistic Chinese historical character concept illustration, detailed natural skin and dark hair, softly painterly finish, uniform soft studio illumination on a CLEAN WHITE background like image 2. No landscape scenery, no paper yellowing, no portrait frames or grid lines. Small robe shoulder areas: same dark xuanqing nearly-black blue-green and thin antique-copper collar detail, gray-white inner garment. Do not turn this into a uniform design sheet.
+Small elegant title at top “白语方 · 头部设定 v2”.
+Labels beneath the corresponding views, exactly: “正面”, “四分之三侧面”, “正侧面”, “背面”.
+No extra text, colour chips, signatures, stamps, watermark or logos.

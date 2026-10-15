@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-14",
+  "timezone": "Asia/Shanghai",
+  "tool": "built-in imagegen",
+  "calls": 2,
+  "inputs": [
+    "assets/imgs/白语方/头部设定/白语方_头部设定_俊朗有神与喉结四视图_v2.png"
+  ],
+  "text_source": "灼华_第九章样章_v3.0.md:31,89-99,171-177",
+  "file": "服饰设定/深青补袖外袍/白语方_深青补袖外袍_三视图_v1.png",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-e5c6bce7-7b66-4b32-8076-3e611916733d.png",
+  "first_generation_source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-29e0c9fa-7d8c-4b18-a974-32d8913db925.png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "2d64162f530e445d976f955c774e54e0a8f22daf877560ffe877fa00138f2a73",
+  "status": "待用户确认"
+}

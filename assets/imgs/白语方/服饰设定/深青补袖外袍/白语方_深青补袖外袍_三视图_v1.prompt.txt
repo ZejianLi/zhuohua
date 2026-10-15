@@ -1,0 +1,45 @@
+Mode: built-in imagegen, two sequential calls.
+Initial reference (identity): /root/projects/zhuohua/assets/imgs/白语方/头部设定/白语方_头部设定_俊朗有神与喉结四视图_v2.png
+Text source: 灼华_第九章样章_v3.0.md:31,89-99,171-177.
+
+STEP 1
+Use case: illustration-story / costume turnaround.
+Create Bai Yufang's SECOND OUTFIT design sheet: the deep blue-green outer robe whose RIGHT cuff Wen Leyao has repaired in chapter nine. This is the everyday repaired robe, distinct from his formal round-collar Taihua uniform. Landscape 3:2, premium refined semi-realistic Chinese historical costume concept illustration, softly textured warm-white background.
+
+INPUT IMAGE is ONLY the exact character FACE / HAIR / NECK reference. Preserve this same handsome 24-year-old Chinese man: slightly long refined face, alert dark almond eyes, long straight eyebrows, straight handsome nose, calm closed-mouth neutral expression, warm fair skin, clearly visible natural Adam's apple, neatly combed black hair tied into the same small black crown and dark horizontal pin. Do not copy the reference's head-only layout or its round-collar uniform.
+
+CHARACTER BODY: slender tall adult male, upright shoulders and straight back, balanced lean proportions with natural fitness, not bulky or weak. Elegant cultured scholarly bearing. Match one identity and one outfit consistently across every view.
+
+OUTFIT:
+An understated DEEP QING blue-green everyday outer robe, slightly softer and a little lighter in value than almost-black official xuanqing. Plain solid colour, refined durable woven cloth with gentle wear, subtle natural sheen and soft drape. It should feel cared for, not ragged or impoverished.
+Use a modest traditional Chinese CROSS-COLLAR RIGHT-CLOSING WRAP FRONT (交领右衽), pale gray-white inner collar, neat overlapping front, narrow-to-moderate practical sleeves, long hem reaching the lower calves and restrained functional side openings. Soft layered fabric, not armour. Modest closed chest.
+A dark blue-green woven CLOTH SASH, smooth wrap at natural waist, simple flat fabric knot and short neat ends, no leather belt, metal buckle or punched holes.
+Dark tapered trousers and plain dark boots below the robe. No cape, sword, ceremonial grid embroidery, golden trim, large patterns, jewellery, rank insignia, sect waist plaque or bureaucratic pouches. The focus is the personal robe and its repaired sleeve.
+Preserve an understated attractive silhouette suitable for an educated young man; no giant billowing sleeves.
+
+CRITICAL VERIFIED REPAIR DETAILS FROM CHAPTER NINE:
+The defect was a small opened seam at the wearer's ANATOMICALLY RIGHT sleeve CUFF, now mended securely. Beneath/near the right cuff there is a SMALL FAINT WASHED-OUT INK SMUDGE, not a large black stain.
+The new thread is deep blue-green but slightly DARKER than the original fabric, so it is subtly different in colour. Original surrounding stitches are fine and even; the short repaired segment has modestly uneven handmade stitch spacing, solidly closed, very slightly gathered/tighter at the cuff. Thread ends tucked inside. No dangling thread, no remaining hole, no separate sewn-on patch, no embroidered flower or obvious giant contrasting stitch row.
+Only the RIGHT cuff is repaired. The LEFT cuff is plain and intact. Ensure anatomical laterality across views: in the front view the repaired RIGHT cuff appears on the viewer's LEFT. In the side view show the wearer's RIGHT side so the repaired sleeve is visible.
+
+LAYOUT:
+Three large equally scaled full-body views across the LEFT three quarters of the sheet: FRONT, RIGHT SIDE (facing toward page right), BACK. Complete crown-to-boot figures with generous white space; head upright, eyes level, calm neutral expression. Arms relaxed slightly away from body so sleeve shapes and sash can be read, no crossed arms or hands covering cuffs. Same garment construction, hem length and proportions in all views.
+RIGHT quarter: three small coherent detail studies:
+1. Cross-collar overlap, inner layer and fabric sash knot;
+2. Outer face of RIGHT CUFF, showing faint ink smudge and short darker repaired seam at its edge;
+3. Slightly turned-back interior edge of the SAME right cuff, showing secured hand stitches and hidden thread end, not a second garment or open tear.
+If helpful, small restrained colour swatches beneath: 深青, 灰白, 墨色.
+The repair stays subtle in full-body views and clearly inspectable in the close-up. No scene of a woman sewing, no additional characters, no paper maps or background room.
+
+Short accurate Chinese title: “白语方 · 深青补袖外袍 v1”.
+View labels: “正面”, “右侧面”, “背面”.
+Detail labels: “交领与布腰带”, “右袖墨痕与补线”, “袖缘内侧”.
+High-end clear material rendering, coherent design sheet and natural believable anatomy, elegant historical clothing. No watermark, decorative seals, logos or unrelated text.
+
+STEP 2 (input: first generated sheet)
+Precisely edit ONLY the repaired right cuff and its close-up panels in this costume design sheet. Keep all other pixels' visual content as close to input as possible: same face, crown, all three full-body views and poses, collar, robe colour, woven sash, fabric, hem, boots, background, typography and layout.
+
+The repaired cuff currently has overly pale conspicuous whip stitches and appears like a raised dark slit. Correct it to a modest, securely closed repair at the VERY EDGE/HEM seam of the wearer's RIGHT sleeve, about a short 2-3cm repaired section, NOT a new cut drawn across the sleeve above the hem. Fine hand stitches in DEEP BLUE-GREEN THREAD SLIGHTLY DARKER THAN THE FABRIC, with a little irregular spacing; no cream, tan or white thread. The fabric edges meet neatly, with only subtle slight puckering/tightness. No visible open black hole, raw slash, added patch, heavy piping or thick rope stitching. Existing tiny faint washed ink smudge remains beside it and becomes understated, not a large dark spot.
+
+Apply this consistently to the front view's viewer-LEFT cuff, the visible sleeve in the right-side full-body view, the middle-right outside cuff close-up and the bottom-right interior cuff close-up. In the interior detail, retain fingers turning back the edge but show a sound intact lining and small neatly secured dark stitches with the thread ends tucked inside. Repaired seam is secure and wearable.
+Repair should be barely noticeable at full-body scale, clearly legible only in the close-ups. Preserve all Chinese text, entire 3:2 canvas and everything else.

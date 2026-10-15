@@ -1,0 +1,29 @@
+Use case: illustration-story.
+Create a premium Chinese historical fantasy character proposal sheet for 白语方, landscape 3:2, matching the established art-book character sheet series. Two different complete full-body poses at left, three costume detail panels in the middle, a large expressive half-body portrait at right, one small hair-crown inset and a compact four-colour palette. Warm white paper backdrop with softly blurred pale ink-wash academy architecture.
+
+REFERENCE ROLES, strict:
+Image 1 = ONLY authoritative Bai Yufang facial identity, black hair crown and bun. Same handsome 24-year-old adult Chinese male in every appearance. Preserve long refined face, straight brows, clear lively eyes, refined straight nose, clean jaw, prominent natural Adam's apple, warm fair skin. Adjust expression to tender and attentive, warm focused eyes, relaxed brows, slight closed-lip smile. Not stern, bored, sleepy, smug or seductive.
+Image 2 = Taihua sect UNIFORM AND JADE BADGE ONLY, never its model face. Exact dark near-black blue-green ROUND COLLAR narrow-sleeved long robe, gray-white inner collar, slim antique copper grid trim, DARK FABRIC sash and knot, black trousers/boots, rectangular solid white jade badge with 太華門 on front and existing stele-cloud crest engraved on reverse.
+Image 3 = Exact MOON-WHITE LUXURIOUS OUTFIT design. Pearl-white cross-collar inner robe, moon-white bamboo-jacquard layered outer garment, blue-gray collar/edges and woven cloth sash with side knot and controlled ends, delicate champagne-gold bamboo embroidery, pale cloth boots. Preserve recognizable design and textile patterns.
+Image 4 = LAYOUT / SERIES RENDERING AND COLOUR REFINEMENT ONLY. Do not copy woman, female features, red clothing, pink palette, peach flowers, long loose hair, accessories or original text. Use same graceful polished semi-realistic illustrated character presentation, rich but restrained fabrics, softly painted background and clean typography.
+
+BODY AND EXPRESSION:
+Same tall slender adult man with straight shoulders, natural waist and long legs throughout. Male bone structure, neat black hair bundled in low black crown as image 1. Warm focused expression as if attentively listening to someone he cares about. Eyes naturally open and alive, subtle catchlights, natural skin. Keep head upright; no flirtatious exaggerated tilt.
+
+COMPOSITION:
+Title top left in elegant charcoal Chinese calligraphy: “白语方 · 角色提案 v1”.
+Left full-body #1 around first quarter of canvas: Taihua uniform as image 2, front-facing quiet upright stance, full crown through soles visible. One hand holds a small closed thin bound document book down beside outer thigh, other naturally relaxed, chest/sash/white jade badge unobstructed. Gentle attentive face, reliable and composed. Label “宗袍 · 持册静立”.
+Second full-body #2 immediately beside it: moon-white luxurious outfit as image 3, graceful slow-step pose, body slightly turned, head turning naturally toward viewer, one foot slightly advanced, both boots and hem fully visible. One hand softly gathers the opposite sleeve edge LOW in front without hiding sash knot. Tiny closed-lip smile and tender focused gaze. Subtle natural hem movement, no strong wind. Label “华服 · 缓步回望”.
+Both full bodies have similar scale, enough space to read each silhouette, no overlap of legs or clothing.
+Middle narrow column, three rectangular fine-line detail insets from the moon-white outfit only: layered neckline and shoulder jacquard; woven blue-gray cloth sash and fabric knot; ivory bamboo jacquard with delicate pale-gold hem/sleeve embroidery. Labels “层叠领襟”, “织锦布腰带”, “竹纹与浅金绣”.
+Right large half-body close-up from crown to lower chest, wearing the same moon-white outfit, mild three-quarter angle, neck upright and natural. His warm focused eyes and very slight gentle smile are the emotional focus. Show handsome jaw, pronounced Adam's apple and beautiful layered pale collar and shoulder fabric. Face is large and clean, no hairstyle blocking eyes. Caption “温柔 · 专注”.
+Far right a SMALL single inset showing black hair crown and neat bun, label “玄色小冠”. Do not duplicate another full portrait or add long flowing loose hair.
+Bottom right tasteful four-swatch palette, labels “玄青”, “月白”, “青灰”, “浅金”.
+Text sparse, all listed Chinese exact and legible. No lore paragraphs or other writing.
+
+BACKGROUND:
+Cloud-capital Taihua academy courtyard, low contrast and softly blurred watercolor/ink-wash vignette fading into warm-white margins. Pale gray masonry walls, deep blue-green glazed roof tiles, dark wooden columns, broad clean stone platform and orderly roof/corridor lines. Near-ground corridor recedes behind the figures. Distant Jingwei Tower is an OCTAGONAL multi-storey Chinese tower, its silhouette visible in the open background between full bodies, not emerging from a head; subtle muted copper/light traces only if needed. Clearly architectural, no floating magic sphere, planets or huge machinery. This is a restrained precise academy, no blossom framing, mountain fantasy palace or dense city crowd. Buildings should stay pale and subordinate; slightly gray wash behind white robes to retain silhouette, brighter behind dark uniform. Background must never intrude on detail insets or faces.
+
+LIGHTING AND MATERIALS:
+Soft daylight, clean warm skin, restrained high-end costume material rendering, ink-wash environment, gentle ivory paper feel. Strong enough dark/light garment separation, bamboo brocade delicate, gold never glaring.
+No leather belts or metal buckles. No weapons, fans, new jewelry, extra characters, tears, open mouths, exposed chest, heavy blush, heavy makeup, watermarks or stamps. No new sect symbols on white outfit. No cropping of full-body feet/crowns. Keep face fidelity and consistent garments across views.

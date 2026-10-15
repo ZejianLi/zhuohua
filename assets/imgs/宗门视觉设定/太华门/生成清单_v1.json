@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-14",
+  "timezone": "Asia/Shanghai",
+  "assets": [
+    {
+      "file": "宗纹/太华门_六边碑云山宗纹_用户指定_v1.png",
+      "source": "/root/.codex/attachments/9cd4863b-e0b0-4265-b3b8-90ad39a1946e/Hexagonal Stele and Cloud Crest.png",
+      "status": "用户指定宗纹",
+      "inputs": null,
+      "width": 1254,
+      "height": 1254,
+      "sha256": "70ef872fb43b56c760d0e583028ae4088657a0641c972dd9107bbf0bc8d54537",
+      "bytes": 1262640,
+      "tool": "user attachment"
+    },
+    {
+      "file": "腰牌设定/太华门_实心白玉长方腰牌_背刻宗纹三视图_v1.png",
+      "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-fce76f80-3f9d-4876-9ec7-2596ed4d804a.png",
+      "status": "待用户确认",
+      "inputs": [
+        "宗纹/太华门_六边碑云山宗纹_用户指定_v1.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "sha256": "be04a43f0203436456772933cddfe7cb751db8a649acb9ab78f43b50c63d341e",
+      "bytes": 1919843,
+      "tool": "built-in imagegen"
+    },
+    {
+      "file": "宗袍设定/太华门_男弟子玄青圆领常服_三视图_v1.png",
+      "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-606bd7f3-48d9-4cc1-b003-6a99bc234e8d.png",
+      "status": "待用户确认",
+      "inputs": [
+        "腰牌设定/太华门_实心白玉长方腰牌_背刻宗纹三视图_v1.png"
+      ],
+      "width": 1536,
+      "height": 1024,
+      "sha256": "664aca0f9dc0b6a1979ab46e0aac44f335fdc24b50b11de2db6455190789759f",
+      "bytes": 2503049,
+      "tool": "built-in imagegen"
+    }
+  ]
+}

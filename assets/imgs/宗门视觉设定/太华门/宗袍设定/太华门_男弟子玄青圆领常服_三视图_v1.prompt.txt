@@ -1,0 +1,22 @@
+Mode: built-in imagegen.
+Accessory reference: /root/projects/zhuohua/assets/imgs/宗门视觉设定/太华门/腰牌设定/太华门_实心白玉长方腰牌_背刻宗纹三视图_v1.png
+Text source: 灼华_新版总设定与故事线大纲_v3.0/08_其他宗门与修行势力.md, section 9.7, lines 379-383.
+
+Use case: historical-scene / costume design sheet.
+Design the STANDARD MALE EVERYDAY SECT ROBE of 太华门 for a Chinese xianxia novel, using the confirmed textual specification below. Landscape 3:2 costume turnaround sheet on lightly textured warm-white paper, refined realistic costume concept illustration, beautiful clear tailoring, fabric texture and restrained Chinese art-book layout. Show ONE coherent outfit in FRONT, SIDE and BACK full-body views on the SAME anonymous adult Chinese male fit model. This is a clothing design, not a specific novel character and not ceremonial attire. Hands relaxed slightly away from the sides so cut and waist remain visible, head straight, both feet visible, no dramatic poses. Three views must match exactly.
+
+SOURCE-TEXT REQUIREMENTS, highest priority:
+- Sect's uniform colour is XUANQING 玄青: extremely dark blue-green, almost black, showing restrained blue/teal undertones in daylight. All main outer fabric this colour, not light sky-blue, gray or white.
+- Gray-white inner garment.
+- Narrow-sleeved ROUND-COLLAR LONG ROBE (choose the round-collar alternative in the text), extending below the knees to lower calf, with functional SIDE SLITS, orderly long straight silhouette, restrained fabric drape and room to walk. Neat secured round neckline with a discreet side fastening, a thin gray-white inner collar visible. No plunging V, cape or huge billowing sleeves.
+- Black tapered narrow-ankle trousers under the robe, visible below the hem and through the lower side opening when appropriate.
+- Plain BLACK LEATHER BOOTS and a DARK LEATHER BELT. Belt clearly solid leather with a small plain dark bronze fastening, NOT a cloth sash or enormous ornamental buckle.
+- Only a VERY NARROW strip of DARK AGED-COPPER longitude/latitude grid embroidery on the COLLAR EDGE and CUFF EDGES. Thin muted copper intersecting longitudinal/transverse lines, small and precise, matte antique copper thread, not bright gold. No broad embroidered chest, dragons, phoenixes, flamboyant floral brocade, armour, rank medallions, silver collar rank stripe or full giant crest on the back.
+- Hair neatly tied up in a practical compact bun with BLACK WOOD HAIRPIN (or low small black crown), no loose flowing mane, hanging ribbons, long tassels or dangling ornaments.
+- Mood: precise, disciplined, orderly, dignified, practical institution of Taoist learning and state service. Everyday outfit worn by ordinary adult male disciples, neither imperial court regalia nor battle armour. Fabric fine durable tightly woven dark cloth with subtle natural sheen, not shiny satin or leather coat. Straight clean shoulders, fitted enough to be neat yet comfortable; no exaggerated superhero silhouette.
+
+INPUT IMAGE: the NEW USER-REQUESTED WHITE JADE WAIST BADGE, used ONLY to match the accessory on the outfit and in the detail inset. Keep its solid opaque white jade rectangular slab, softly eased corners, single top hole, short dark braided loop and carved faces. Front has vertical 太华门 (the reference has traditional 華門), rear engraved exact hexagon / central stele / symmetrical clouds / layered mountains crest. Hang ONE modest half-palm-length badge from the wearer's belt at the side. It must look small and useful, not a large chest plaque. Show its carved front in the FRONT outfit view. A small detail inset can show both front and reverse, matching input exactly; don't re-design the seal. No other invented badge ranks or personal name.
+
+Layout: left ~75% of sheet is three equally scaled full-length FRONT / SIDE / BACK figures with ample whitespace, no overlapping. Right ~25% is three clear detail studies: collar & thin copper grid edging; narrow cuff & dark leather belt construction; small white jade badge FRONT/BACK. Small palette strip below right: 玄青, 灰白, 墨黑, 暗铜. No scenery, props, weapons, scrolls, pouches, magic effects, flowers or decorative architectural background. Gray-white background with very faint grounding shadows, art stays legible.
+
+Accurate short Chinese title “太华门 · 男弟子常服” and labels “正面”, “侧面”, “背面”, “领缘”, “袖口与革带”, “白玉腰牌”. No long paragraphs, invented measurements, watermark or logo. Show a clean concrete wearable design faithful to the source text, while using the user's new white-jade badge accessory.

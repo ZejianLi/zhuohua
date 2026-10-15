@@ -1,0 +1,13 @@
+Mode: built-in imagegen, precise-object-edit.
+Input: /root/projects/zhuohua/assets/imgs/宗门视觉设定/太华门/宗袍设定/太华门_男弟子玄青圆领常服_三视图_v1.png
+
+Use case: precise-object-edit.
+Edit this Taihua sect male costume turnaround sheet. Change ONLY the WAIST BELT design in every depiction to a traditional Chinese fabric sash (古风织物腰带 / 布质束腰). User explicitly rejects leather belts.
+
+Replace the leather strap and rectangular metal buckle entirely with a refined dark xuanqing woven CLOTH SASH, about 6-7 cm wide on the body, wrapped smoothly around the natural waist with soft fabric folds and subtle woven silk texture. Secure it at the wearer's front slightly to one side with a restrained flat traditional fabric knot and two SHORT neat fabric ends, around 15-20 cm long, practical and dignified. No long trailing streamers. No leather anywhere in the sash, no belt holes, grommets, metal buckle, clasp or modern trouser belt. It should be visibly a tied woven sash, not a belt-shaped leather strap painted blue. The back is a continuous smooth cloth wrap with subtle horizontal folds.
+
+Apply this SAME sash consistently to the front full-body view, side full-body view, back full-body view, and the middle-right waist detail inset. Preserve the white rectangular jade identity plaque, its size, carved text, dark braided cord and hanging position; suspend its short cord naturally from the woven sash. Make the front and enlarged detail show the tying construction clearly. Keep the cuff half of the middle-right inset unchanged.
+Replace the middle-right label “袖口与革带” with exactly “袖口与腰带”. All other lettering remains as it is.
+
+Preserve ALL OTHER details: the same male model's face, physique, tied-up hair, black hairpin, all poses; dark almost-black blue-green narrow-sleeved round-collar robe, gray-white inner layer, slit locations, hem length, dark trousers, black leather BOOTS, narrow antique copper grid edging on collar and cuffs; the entire layout, sizes, paper background, three views, collar close-up, jade plaque front/back close-up, title, palette and colour tones. Leather boots remain leather; only waist belt changes. Do not add weapons, jewellery, chest embroidery, extra robe layers or new ornaments.
+Refined historical Chinese costume design illustration, same realistic material and tailoring detail as input, landscape 3:2.

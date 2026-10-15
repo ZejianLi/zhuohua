@@ -1,0 +1,11 @@
+Use case: precise-object-edit / identity-preserve.
+Edit ONLY two small regions of this supplied chapter 1 scene 05 v3 illustration. This exact image is the sole base. Preserve the composition, faces' identity, outfits, standing walking poses, courtyard, backpack, An Xueqi bubble and everything else.
+
+CHANGE 1 — younger sister Wen Leyao at FRAME RIGHT:
+Correct ONLY her facial expression. Remove the inflated/puffed cheek, distorted bent facial contour and exaggerated puckered lips. Restore natural smooth symmetrical cheek and jaw anatomy, same beautiful refined adult identity. She is slightly embarrassed AND a little annoyed: softly drawn brows, eyes looking at her older sister, lips gently pressed closed in a restrained small pout, a VERY faint warmth on cheeks if needed. No swollen cheek, sucked-in cheek, twisted face, exaggerated cartoon expression, angry snarl, tears, open mouth or smile. Keep her head angle and position the same. Keep her raised little fist, arm pose and playful about-to-tap gesture EXACTLY as in input.
+
+CHANGE 2 — older sister Wen Yuexin at FRAME LEFT:
+Raise HER ANATOMICAL RIGHT HAND (the arm on VIEWER LEFT of her body, currently holding her backpack strap). Keep this arm on the same outer side, bend the elbow naturally and lift this right hand beside her right shoulder, with the index finger lightly raised as a conversational gesture while mentioning An Xueqi. Her right hand is bare, no jade bangle. The backpack strap stays on her shoulder even though she releases it. This is a relaxed speaking gesture, not defense, hitting, waving overhead or military pointing.
+Keep her OTHER hand, anatomical LEFT hand with the white jade bangle at viewer-right side of her body, lowered exactly as in input. Do NOT raise that left hand or move the bracelet. Preserve Yuexin's original smiling face and gaze.
+
+Absolutely unchanged: both sisters' body positions, legs, clothing/hair and skin colours, younger sister's raised fist, older sister's low bun, single moonwhite pack on older sister, left-ankle bell, all courtyard buildings/flowers/lighting, cloud bubble with An Xueqi portrait, 3:2 framing. Do not use any different scene composition. No added writing, titles or watermarks.

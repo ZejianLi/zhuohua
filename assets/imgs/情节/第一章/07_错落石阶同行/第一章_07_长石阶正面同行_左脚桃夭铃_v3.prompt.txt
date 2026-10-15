@@ -1,0 +1,13 @@
+第一步：补左脚桃夭铃
+
+Use case: precise-object-edit.
+Edit image 1, the frontal long stone-stair scene, ONLY to correctly show Wen Leyao's single Taoyao bell on her ANATOMICAL LEFT ANKLE, using image 2 solely as the bell design reference. Preserve every other aspect of scene, characters, faces, gestures, walking poses, clothes, backpack, long stairs, foliage, light and framing.
+
+Precise placement: Wen Leyao is the younger woman in short red skirt on the LEFT HALF OF THE CANVAS. She faces the viewer. Her ANATOMICAL LEFT LEG is the leg on the VIEWER'S RIGHT of her two legs, nearer her older sister, slightly behind in the stride. In this 1536x1024 image the target ankle is approximately x=650 y=744, just ABOVE the top of the rear brown boot, on bare skin. Wrap a very fine red cord naturally around THIS left ankle. Attach ONE SMALL semi-translucent pale-pink jade SPHERICAL bell with a tiny top loop and delicate peach-blossom shallow carving, about fingernail sized / 1.5 cm in real scale. Place it on the outward side of the left ankle (viewer-right edge), visible against the top of boot. Use image 2 proportions/material, but tiny natural scale. No long tassels, metal bell, huge pendant, string of beads or ankle bracelet beads.
+The forward leg on VIEWER'S LEFT (around x=604 y=800) is her ANATOMICAL RIGHT LEG. Remove the erroneous pale dangling ornament and any dangling red tassel/anklet on that right boot. Preserve ordinary red piping sewn into both boots. There must be exactly ONE bell total, only at the LEFT ankle, and no ornament on the right ankle.
+
+Do not move or reshape legs or boots. No new close-up inset, arrows, labels, lettering or watermark. Landscape 3:2 unchanged. The only edit area is the younger woman's two ankle regions to correctly place a single left-ankle bell.
+
+第二步：清理右靴错误挂饰
+
+Edit ONLY the forward brown boot of the younger red-skirted woman, at canvas x580–630 y790–860 (1536x1024 canvas). This is the boot at VIEWER LEFT of her pair of boots. REMOVE the small pale white oval hanging ornament on its outer left edge and REMOVE the red dangling tassel below that ornament. Restore plain brown boot leather and the background behind the removed tassel. Keep the thin red piping sewn along the boot rim/seam. Leave the OTHER rear boot/ankle at x650 y745 completely unchanged: it already has the correct red ankle cord and pink jade bell. Do not remove that left-ankle bell. Preserve the entire illustration otherwise exactly: two sisters, faces, walking poses, costumes, foliage, long staircase, light, framing. No new objects, no duplicate bells, no text. Only erase the incorrect ornament/tassel from the forward viewer-left boot.

@@ -381,7 +381,13 @@ class Audit:
                 self.require(block["action"] == "原文迁移", f"本批不得去重或改写：{block_id}")
                 expected = raw
                 for change in block["transforms"]:
-                    self.require(change["kind"] in ("link_target", "heading"), f"未允许的转换：{block_id}")
+                    self.require(change["kind"] in ("link_target", "heading", "table_context"), f"未允许的转换：{block_id}")
+                    if change["kind"] == "table_context":
+                        hs, he = change["header_source_start_line"], change["header_source_end_line"]
+                        header = "".join(lines[hs - 1:he])
+                        self.require(1 <= hs <= he < start and he - hs == 1, f"表头来源行段不符：{block_id}")
+                        self.require(all(line.startswith("|") for line in lines[hs - 1:he]), f"表头不是原表两行：{block_id}")
+                        self.require(change["before"] == raw and change["after"] == header + raw, f"表格上下文改写了原行：{block_id}")
                     before, after = change["before"], change["after"]
                     if self.require(bool(before) and before in expected, f"转换原文不存在或为空：{block_id}"):
                         expected = expected.replace(before, after)
@@ -409,7 +415,7 @@ class Audit:
         allowed.update(revision_allowed)
         if manifest.get("asset_ledger"):
             allowed.update(self.check_assets(self.path(manifest["asset_ledger"]), baseline, active, snapshots))
-        changed = {name.decode("utf-8") for name in self.git("diff", "--name-only", "-z", "HEAD").split(b"\0") if name}
+        changed = {name.decode("utf-8") for name in self.git("diff", "--name-only", "-z", manifest.get("worktree_baseline_commit", "HEAD")).split(b"\0") if name}
         self.require(changed <= allowed, "存在未允许的已跟踪改动：" + "、".join(sorted(changed - allowed)))
         self.require(not self.git("diff", "--cached", "--name-only", "-z"), "暂存区必须为空")
         for path in sorted(active - snapshots):

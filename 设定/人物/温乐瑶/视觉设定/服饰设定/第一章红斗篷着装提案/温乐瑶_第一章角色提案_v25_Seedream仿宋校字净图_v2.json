@@ -1,0 +1,75 @@
+{
+  "version": "v25-seedream-fangsong-v2",
+  "variant": "v25角色提案历史定稿：Seedream仿宋校字版",
+  "file": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
+  "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
+  "processingScript": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.typeset.py",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "approved",
+  "approvalStatus": "approved",
+  "generationMode": "user-authorized deterministic FangSong typography; inherited watermark restoration",
+  "sourceFile": "/root/.codex/attachments/fda3a3a9-b805-4c24-a752-6f3c538aad6e/图片生成需求.png",
+  "sourceArchive": "历史版本/温乐瑶_第一章角色提案_v25_Seedream用户原图.png",
+  "sourceSha256": "06ac52bb4c9d95b8f4c9800c7a85b11ac36b0545ba44092ea5d4ad3c4f910cc8",
+  "watermarkRestorationIntermediate": "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+  "sourceGeneratedFiles": [
+    "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-25a5c47b-af0c-4f77-842e-50fca3f008b9.png",
+    "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-84eb0fd6-0677-41f6-81b9-f3343da3ee49.png",
+    "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-f0e1c3fe-b2a1-4b37-ae33-c61d93990be8.png"
+  ],
+  "size": {
+    "width": 2576,
+    "height": 1696
+  },
+  "bytes": 5316943,
+  "sha256": "83642355eb758a20942b660211f1311408abd044443a8de7c3517e8bf58e14b6",
+  "userRequest": "不对，使用仿宋体，不要用宋体",
+  "typesettingAuthorization": "不对，使用仿宋体，不要用宋体",
+  "font": "FandolFang Regular（仿宋）",
+  "processing": "沿用v1相同原图、文字清理和去水印区域，仅将16处标签字体从宋体改为Fandol仿宋。保留原书法标题及色彩搭配题字。本轮未调用imagegen。",
+  "correctedLabels": [
+    "外披",
+    "内搭",
+    "回眸·柔顺披发",
+    "桃花刺绣",
+    "交领厚衣",
+    "软褶搭接裙",
+    "绯边短靴",
+    "桃夭铃",
+    "粉玉浅雕·红绳系左踝",
+    "白玉桃花梳",
+    "背面发式",
+    "绯红",
+    "暖白",
+    "深青",
+    "枣红",
+    "暖白玉"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "字体内部名称为FandolFang Regular；所有标签字符均在字体字符表中。",
+      "文字区域外与上一版像素完全一致，原书法标题和插画未修改。",
+      "尺寸2576×1696保持，去水印结果沿用。"
+    ],
+    "limits": [
+      "本次仅确认视觉资产，不同步改写正式人物文字或样章。"
+    ]
+  },
+  "fontFile": "创作工作台/工具资源/字体/fandol/FandolFang-Regular.otf",
+  "fontSource": "https://tug.ctan.org/fonts/fandol/",
+  "basedOn": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png",
+  "approvedAt": "2026-10-11",
+  "approvalSource": "好的，历史版本都存好，上面仿宋体这一版作为定稿版本。",
+  "approvalScope": "温乐瑶第一章角色提案v25整图，以Seedream处理、去水印、仿宋校字v2为当前定稿；保留全部现存历史版本。",
+  "revisionStatus": "historical_approved",
+  "historicalGeneratedArchives": [
+    "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+    "历史版本/温乐瑶_第一章角色提案_v25_Seedream文字修复中间稿.png",
+    "历史版本/温乐瑶_第一章角色提案_v25_Seedream黑体校字中间稿.png"
+  ],
+  "historyIndex": "历史版本/v25_版本沿革.md",
+  "supersededAt": "2026-10-13",
+  "supersededBy": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png"
+}

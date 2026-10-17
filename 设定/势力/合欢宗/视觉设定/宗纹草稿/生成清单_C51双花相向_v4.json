@@ -1,0 +1,39 @@
+{
+  "name": "C51双花相向·v2左右翻转",
+  "version": "v4",
+  "candidateId": "C51",
+  "status": "draft_pending_review",
+  "date": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "userRequest": "V4直接试一下V2的左右翻转",
+  "generationMode": "built-in imagegen",
+  "path": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_v2左右翻转_v4.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_v2左右翻转_v4.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-6bf99daa-ddbf-4a28-8812-9b45ac1cd203.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1545395,
+  "sha256": "9c804fd073c56d7c67de5c4c609379bc801821ee61917e0a86a709e0d2e45c70",
+  "prompt": "Use case: precise-object-edit.\nCreate C51 v4 as a DIRECT HORIZONTAL FLIP of the supplied v2 design, with no redesign.\nMirror both the large black botanical emblem and its small red counterpart horizontally. Preserve EXACTLY the v2 flower shapes, relative sizes, flower-head inclinations, stamen shapes/counts, leaves, stems, curl, root gap, stroke widths, colors and spacing, only reversed left-to-right.\nResult: larger/taller flower on the RIGHT, smaller/lower flower on the LEFT, spiral at LOWER RIGHT, two separate stem bases close together. Keep the original modest flower tilts from v2. DO NOT bend the flowers more inward, rotate either flower head independently, reshape petals, or incorporate any stronger inward-bowing v3 design. This is simply v2 reflected in a vertical mirror.\nKeep the white background, square dimensions and top title placement. Do NOT mirror text. Replace the final title version only so the correctly readable title says exactly “C51 · 双花相向 v4”.\nNo other change, no added details or new layout. Match the reference 1254x1254 native resolution if possible.\n",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_分根近生_v2.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑底图v2；将大幅黑纹与朱色小图左右翻转，标题正向改v4，不参考v3或加强倾角。"
+  ],
+  "visualChoices": [
+    "直接沿用v2结构作镜像对照，右大左小、右下卷枝。",
+    "花头倾角、大小关系、叶枝和两株分根近生结构按v2保持。",
+    "文字不镜像，仅版本改v4；旧v2、v3保留。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "review": "已目视对照v2：花纹左右反向，右侧高大花、左侧小花，卷枝在右下，叶枝分布对应翻转；保留v2较轻的花头倾角与分根白缝，没有沿用v3的大幅内倾。标题保持正向并标v4。",
+    "limits": [
+      "通过内置imagegen完成镜像编辑，经目视核对，不宣称逐像素机械翻转。",
+      "位图草稿，未定稿，非精确矢量或雕刻文件。"
+    ]
+  }
+}

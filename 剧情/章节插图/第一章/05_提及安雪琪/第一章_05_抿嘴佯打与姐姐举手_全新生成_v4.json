@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-14",
+  "scene": "05",
+  "version": 4,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-5efb97b7-d425-4de6-a691-14478fd19442.png",
+  "references": [
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png",
+    "/root/projects/zhuohua/设定/人物/安雪琪/视觉设定/人物设定/角色提案/安雪琪_角色提案_v2_温乐瑶定稿色调_v1.png",
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/场景/红鸾峰/红鸾峰_温乐瑶舍院_房门红檐与系铃石阶_v1.png",
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温乐瑶_行囊_三视图_v2.png"
+  ],
+  "generation_mode": "整合提示词后从原始设定全新生成，未输入05v1—v3或任何旧情节图",
+  "prompt_file": "第一章_05_抿嘴佯打与姐姐举手_全新生成_v4.prompt.txt",
+  "formal_setting_modified": false,
+  "width": 1536,
+  "height": 1024,
+  "sha256": "a87c74e68d55504b25f562839483f48fc3bef4c02107b5cbde1ad8561c8e79a0"
+}

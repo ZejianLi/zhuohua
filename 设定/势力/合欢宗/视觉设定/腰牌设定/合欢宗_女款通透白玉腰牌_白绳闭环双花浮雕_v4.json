@@ -1,0 +1,48 @@
+{
+  "name": "合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4",
+  "version": "v4",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "draft_pending_review",
+  "generationMode": "built-in imagegen",
+  "userRequest": "系绳也变成白色的。玉石材质更通透一点",
+  "path": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-4f1709c7-13e4-4446-ab60-d119e2c9a5e1.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1662728,
+  "sha256": "1d3f95ace61c18b6ea548516f67e733d1050c4206db64f4b82d7c10767c6e7ff",
+  "prompt": "Use case: precise-object-edit.\nInput image 1 is the sole edit target: women's pure-white jade waist badge v3. Produce v4 with ONLY TWO changes: turn the pink braided cord WHITE, and make the white jade noticeably a little more translucent and clear.\n\nCord: neutral white silk/cotton braided suspension cord, retaining the identical braid, knot, loop, thickness and placement in BOTH views. All strands and knots white with soft light-grey textile shadows, no remaining pink, peach, gold or colored fibers.\n\nJade: retain pure WHITE color but increase translucency from the reference. Reduce its dense milkiness and internal haze; show clearer watery optical depth, soft light passing through the carved ground, rim and top eye, subtle internal white wisps and gentle transmitted highlights along edges. Elegant ice-translucent white jade, still slightly milky and warmly lustrous, not completely clear glass and not opaque porcelain. A modest but clearly visible increase in transparency. Keep smooth moist polished sheen, restrained reflections, neutral white/very pale grey shading, no pink or yellow color. Let recessed areas look like thinner solid translucent jade, never holes. Preserve relief readability with delicate edge shadows rather than overexposure.\n\nAbsolute invariants: same pendant geometry and thickness, closed circular rim, integral drilled suspension eye, precise V5CC relief with larger taller right flower, smaller left flower, rounded stamen tips, leaves, stems, lower-right spiral, twin roots meeting ring. Keep flowers raised and the background carved DOWN with a solid floor. Do not add, remove, flip, stretch or redesign anything. Do not change two-view camera angles, object sizes, layout, warm off-white background or shadow placement. No metal, tassels, extra ornaments, colored paint or human figures.\nTop title exactly \"合欢宗 · 女款通透白玉腰牌 v4\". Labels beneath views exactly \"正面\" and \"斜侧面\". No other text.",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款纯白玉腰牌_闭环双花浮雕_v3.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款纯白玉腰牌_闭环双花浮雕_v3.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑输入：女款纯白玉腰牌v3，修改系绳颜色及白玉通透度。"
+  ],
+  "visualChoices": [
+    "编绳和绳结均由粉色改白色，原编织结构保留。",
+    "纯白玉降低乳浊感、增加透光和内部层次，仍保留温润光泽与轻微云雾纹。",
+    "V5CC闭环双花、凹底凸花、牌形、玉耳及两视图构图延续。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "正面和斜侧面均为白绳白玉",
+      "白玉边缘与凹底呈透润层次，凸纹保持可辨",
+      "原有花纹、形制和绳结结构延续"
+    ],
+    "limits": [
+      "视觉材质概念图；透光与细节为图像表现，未经实物验证。"
+    ]
+  },
+  "notes": [
+    "v4待评价，v3及此前粉玉v2保留。",
+    "延续用户暂不修改两个人物设定图的要求；人物图仍佩粉玉版本。"
+  ]
+}

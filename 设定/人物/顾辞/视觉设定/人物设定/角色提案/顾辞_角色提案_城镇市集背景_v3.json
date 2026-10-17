@@ -1,0 +1,35 @@
+{
+  "name": "顾辞_角色提案_城镇市集背景_v3",
+  "version": "composite_v3",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "pending_review",
+  "approvalStatus": "pending",
+  "generationMode": "built-in imagegen",
+  "path": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.png",
+  "promptPath": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.prompt.txt",
+  "reusablePromptPath": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_复用提示词_市集版.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-0fa1a94e-1275-40a7-92d3-ff38aba1d537.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "6c491b9bae141dc2fa4633c6e64c0f97ed363b4e985b0aad9d3f5764d94b4752",
+  "userRequest": "这个背景不要山水，变成城镇市集。帮我总结顾辞的生成提示词。",
+  "referenceImages": [
+    "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png"
+  ],
+  "prompt": "Use case: precise-object-edit. Edit this exact Gu Ci character proposal board. Change ONLY background scenery from mountain landscapes to an ancient Chinese TOWN MARKET, and update title version to v3. Preserve the source layout, every figure and pose, face, copper-brown skin, thick strong build, clothes, horse, whip, recessed-letter wooden badge, all detail tiles, hairstyle panels, palette and labels.\nRemove all distant mountains and ink mountain scenery. Replace with a very light desaturated town-market vignette integrated into the existing warm ivory paper: low tile-roofed shop fronts, wooden stalls with cloth awnings, baskets and goods, a stone-paved street, a few tiny indistinct distant market visitors. Primarily along bottom and side margins and behind the feet/horse, analogous to original faint scenery placement. Historical Chinese architecture only, no modern signs, no readable shop signage, no large foreground people. Keep marketplace subdued, low contrast and softly faded into blank paper so faces, costumes, Chinese labels and board hierarchy remain clear. Avoid a dense full-bleed environmental scene. No flowers, mountains, watermarks, seals or extra captions.\nTitle exactly “顾辞·角色提案 v3”. Retain all existing short labels, try correct simplified Chinese and clear FangSong-style text. Preserve the ink calligraphy title, warm brown/indigo character palette and painterly finish. No changes to clothing wear, smiles, riding pose or greeting.\n",
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "主体背景换为瓦顶店铺、布棚摊位、货筐、行人与石板街。",
+      "宋廷式布局、顾辞三个动作、衣饰与实木牌仍保留。"
+    ],
+    "limits": [
+      "生成式背景编辑并非逐像素保留人物。",
+      "部分字形仍为繁体，仿宋为生成近似字形。",
+      "首稿服装磨损和领口形制沿用，未修改正式文字。"
+    ]
+  }
+}

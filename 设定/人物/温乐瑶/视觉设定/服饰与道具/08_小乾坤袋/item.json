@@ -1,0 +1,34 @@
+{
+  "id": "leyao_item_08_v1",
+  "name": "小乾坤袋",
+  "character": "温乐瑶",
+  "status": "draft",
+  "chapter": "第一章",
+  "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/08_小乾坤袋/温乐瑶_小乾坤袋_三视图_v1.png",
+  "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/08_小乾坤袋/温乐瑶_小乾坤袋_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-888b9b9a-41dc-407d-b8c2-e7e0c4e7ec8b.png",
+  "referenceImages": [],
+  "referenceRoles": [],
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "9339107f2565857cb4ead4979eb901ece7a31dd2b38e481df2bd914901300e36",
+  "textFacts": [
+    "第一章第93、187行出现随身小乾坤袋；本章未明确其颜色、材质与装饰。",
+    "未采用第七章云京新购的黛青缎面、两朵桃花刺绣款式。"
+  ],
+  "visualChoices": [
+    "灰褐棉麻抽绳小袋、圆润袋腹与收口布褶均为视觉草稿。",
+    "前方细绳结与短垂绳，背面无刺绣、无符文；不以发光或空间特效表现乾坤属性。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "views": "正面、左侧面、背面三视图完整，侧视图更窄。",
+    "identity": "朴素小型抽绳袋，与行囊、贴身布封轮廓明显不同。",
+    "excluded": "无桃花刺绣、黛青缎面、发光、金属配件或人体。",
+    "limitation": "颜色、材质及具体形制尚属视觉草稿；独立图没有比例尺。"
+  },
+  "generationMode": "built-in image_gen",
+  "createdAt": "2026-10-09"
+}

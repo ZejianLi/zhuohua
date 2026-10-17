@@ -1,0 +1,55 @@
+{
+  "name": "合欢宗_女性弟子浅红宗袍_布腰带三视图_v1",
+  "version": "v1",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "pending_review",
+  "approvalStatus": "pending",
+  "generationMode": "built-in imagegen",
+  "path": "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_女性弟子浅红宗袍_布腰带三视图_v1.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_女性弟子浅红宗袍_布腰带三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-a2b93c26-1dd7-4b7b-8815-0160fc9e15fd.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 2141144,
+  "sha256": "aa78e4206d0525f2bdb9ddd06ada0b3614817a81e379ac3653a6afd106200ba7",
+  "userRequest": "好的，根据这个出女弟子宗袍设定图。",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.png",
+    "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.png",
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+  ],
+  "referenceRoles": [
+    "男弟子宗袍v2提供交领、缘边叶纹、布腰带结构、三视图与细节栏布局。",
+    "女款暖白玉腰牌v5提供材质、白绳及闭环双花浮雕形制。"
+  ],
+  "textReferences": [
+    "灼华_新版总设定与故事线大纲_v3.0/01_作品定位与世界观.md：服饰处统一采购，女弟子宗袍为浅红色。"
+  ],
+  "prompt": "Use case: stylized-concept / precise-object-edit.\nCreate the matching WOMEN'S DISCIPLE UNIFORM design sheet for the Hehuan Sect, FIRST proposal, based closely on input image 1 (male disciple robe v2). Input image 2 is the exact female warm-white jade pendant reference.\n\nKeep the SAME landscape layout, elegant clean illustration style, front-left / side-center / back-right garment views plus a waist-detail inset on the far right, the same plain ivory-white background, gentle shadows, and consistent construction across all views. Show only garments supported on invisible ADULT FEMALE forms: no head, face, skin, hands, visible mannequin or person. Feminine but practical proportionate tailoring: slightly narrower shoulders and a naturally defined waist, gentle chest shaping through folds, comfortable long sleeves, ankle-length flowing overlapping skirt panels. No exaggerated breasts, corset waist, tight bodycon cut, exposed body or short skirt.\n\nDesign lineage must clearly match the male uniform: traditional Chinese right-fastening wrap cross collar, long relatively narrow sleeves with neat cuffs, long one-piece robe with overlapping front skirt panels and sufficient fullness for walking, warm ivory inner collar and visible inner hem. Substantial opaque matte woven silk/cotton with subtle luxurious weave and soft natural folds. Preserve the flowing leafy embroidery language and the arrangement along collar, cuffs, one long front border and sparse lower hem; elegant restrained ordinary disciple uniform, not imperial or bridal dress.\nChange the garment palette to the canonical WOMEN'S PALE RED (浅红): main cloth a softly muted light rose / pale warm blush red, visibly pink-red but refined and low saturation, NOT white overall, NOT purple, NOT bright scarlet. Collar/cuff/front borders a deeper muted rosewood-red, with slightly lighter tonal leaf stitching. Ivory lining gently separates the layers.\n\nThe waist MUST use a Chinese ancient-style CLOTH SASH, matching the construction of male v2: layered fabric wraps with natural soft diagonal folds, a restrained flat cloth knot and SHORT modest fabric ends. Color muted deeper rosewood-red coordinated with the border. Knot toward the wearer's LEFT, viewer RIGHT in the front view. Absolutely NO leather, rectangular buckle, metal belt hardware, rivets, adjustment holes, rigid keeper loops, huge butterfly bow or very long ribbons. This is the female sect uniform, not the teal everyday sash worn by the existing named characters.\n\nReplace the male blue badge with the reference warm-white JADE female badge, hanging from a WHITE braided cord on the wearer's RIGHT waist (viewer LEFT in the front view), opposite the cloth knot and clearly visible. Match image 2 exactly: a small round closed rim, a solid recessed background field with raised asymmetrical two albizia flowers, larger taller blossom on the RIGHT and smaller on the LEFT, lower-right curled stem, integral top suspension eye. Translucent warm ivory jade with gentle glossy luster and subtle internal clouding, not yellow amber, metal, glass, dark blue or pink jade. Realistic palm-sized wearable scale. Cord tied directly into/around the cloth sash without a metal clip. No additional jewelry.\nThe enlarged detail inset shows the rosewood CLOTH sash weave/folds and white cord suspension with the same warm-white jade badge, not a leather belt.\n\nText only, clean elegant FangSong-style Chinese labels: title “合欢宗·女性弟子宗袍 v1”; beneath views “正面” “侧面” “背面”; inset caption “布带与腰牌”. No extra writing, watermarks, signatures, weapons, flowers in background, or character heads. Preserve the clean polished image quality and layout of image 1.",
+  "visualChoices": [
+    "浅红袍身，较深的豆沙红叶纹缘边与布腰带，暖白内领和里层。",
+    "女性剪裁：肩部较收、自然腰线、交领长袖与及踝衣摆。",
+    "布腰带小结和短垂带，去除皮革、金属扣及孔眼。",
+    "暖白玉女款腰牌以白绳悬在自身右腰，正面图的画面左侧。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "正面、侧面、背面和腰带腰牌细节栏齐全。",
+      "布结、短垂带及叶纹缘边与男款v2保持系列关系。",
+      "女款腰牌暖白玉质、白绳及双花纹样清晰可见。",
+      "标题女性弟子宗袍v1与视图标签正确。"
+    ],
+    "limits": [
+      "首版视觉试作，待用户评价；不等于正式服饰文字已更新。",
+      "立体成衣三视图为概念展示，不是量化制版图。",
+      "整体面料可见细密同色暗纹；实际布料与刺绣工艺未定。"
+    ]
+  }
+}

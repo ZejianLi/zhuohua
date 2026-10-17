@@ -1,0 +1,46 @@
+{
+  "name": "合欢宗_女款纯白玉腰牌_闭环双花浮雕_v3",
+  "version": "v3",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "draft_pending_review",
+  "generationMode": "built-in imagegen",
+  "userRequest": "我们更新一下女版腰牌，变成纯白玉吧。但是先不动两个人的设定图。",
+  "path": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款纯白玉腰牌_闭环双花浮雕_v3.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款纯白玉腰牌_闭环双花浮雕_v3.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-c1a247ea-dccb-46e9-b9c8-95cf1f9e0573.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1648723,
+  "sha256": "b2b20fc087d649af871a00a5c56f92871b8ddddb3808951b11dcb1abe3f4fb6b",
+  "prompt": "Use case: precise-object-edit.\nInput image 1 is the sole edit target: women's icy-pink jade waist badge v2, two-view product sheet. Create v3 by changing ONLY the JADE COLOR to PURE WHITE jade and updating the title. Preserve everything else.\n\nThe entire stone body — front recessed ground, raised flowers/leaves/stems/spiral, closed circular rim, side thickness and integral suspension eye — becomes fine pure WHITE jade, softly translucent and luminous with a smooth warm moist polished luster. Neutral clean white / soft milky white material with very subtle white internal wisps and broad silky highlights. Remove ALL pink, rose, peach, lavender and colored veins from the jade itself, including thick rim and shadows; use neutral light grey shadows to reveal carving. It must visibly read as WHITE JADE, not pink jade washed out by exposure, yellow ivory, ceramic, crystal glass, metallic silver or chalk. Retain gentle light transmission at thinner areas and sufficient jade body to reveal the relief. Avoid heavy opaque patches or exaggerated cracking. Do not overexpose white carving into the white background.\n\nKeep the existing braided suspension CORD PINK with precisely the same cord thickness, loops and knots: the user's change concerns the jade material only. Keep the exact pendant shape and dimensions, top eye, complete closed circular rim and precise V5CC two-flower relief: larger taller right flower, smaller left flower, original rounded stamen tips, leaves and stems, lower-right spiral and distinct roots meeting bottom rim. Preserve recessed SOLID jade ground and raised floral motif. No pierced holes except top eye, no painted colored outlines, no inlays, metal or extra ornaments.\nPreserve both views (large front left, three-quarter right), same angles, scale, thickness, arrangement, gentle studio lighting and warm off-white background.\nTop title exactly \"合欢宗 · 女款纯白玉腰牌 v3\". Bottom labels unchanged \"正面\" and \"斜侧面\". No other text, people or character portraits. This is solely a standalone accessory material edit.",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑输入：女款冰透粉玉腰牌v2，仅改玉体颜色与图上版本标题。"
+  ],
+  "visualChoices": [
+    "全部玉体改为纯白玉，保持温润光泽和柔和透光。",
+    "闭环双花、凹底凸花、形制、玉耳及正面/斜侧面保持，粉色系绳沿用。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "两视图玉体均呈纯白色，未保留粉色玉纹",
+      "V5CC闭环纹样、凹底凸花和粉色系绳延续"
+    ],
+    "limits": [
+      "视觉材质概念图，未作实物玉料或雕刻工艺验证。"
+    ]
+  },
+  "notes": [
+    "v3待评价；v2既有定稿记录与旧图保留。",
+    "按用户要求，不更新温月欣和温乐瑶人物设定图；现有人物图仍佩粉玉版。"
+  ]
+}

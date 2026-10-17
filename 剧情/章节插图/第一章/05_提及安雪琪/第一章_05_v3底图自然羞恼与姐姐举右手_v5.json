@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-14",
+  "scene": "05",
+  "version": 5,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-b5274eb9-41d6-4465-9204-7fcd5ad25bbc.png",
+  "references": [
+    "剧情/章节插图/第一章/05_提及安雪琪/第一章_05_鼓脸佯打姐姐与安雪琪气泡_v3.png"
+  ],
+  "changes": [
+    "回到v3底图局部编辑",
+    "妹妹自然不好意思又生气的表情，去夸张鼓脸",
+    "姐姐举解剖学右手提及安雪琪，左手玉镯保留"
+  ],
+  "width": 1536,
+  "height": 1024,
+  "sha256": "cb3993325d64e4bb53d9e197c9f843ac3a2e58b1edcca855292aa3a2aa5812cb",
+  "prompt_file": "第一章_05_v3底图自然羞恼与姐姐举右手_v5.prompt.txt",
+  "formal_setting_modified": false
+}

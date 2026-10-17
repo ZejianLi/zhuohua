@@ -1,0 +1,491 @@
+{
+  "character": "温月欣",
+  "batch": "现有灰袍视觉版本及第一章随身物品・单件三视图 v1",
+  "createdAt": "2026-10-09",
+  "status": "draft",
+  "itemCount": 7,
+  "imageCount": 8,
+  "currentImageCount": 7,
+  "historicalImageCount": 1,
+  "approvedItemCount": 0,
+  "pendingItemCount": 7,
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "generationMode": "built-in imagegen",
+  "scope": "当前共7件：现有视觉版本衣饰及第一章钱袋、回元丹玉瓶，其中02腰带改为共用深青款式引用；其余6件本地当前图保持，旧灰带作为历史版本保留。",
+  "notes": [
+    "本角色本地单件保留原始PNG、完整提示词及item.json；02腰带引用共用服饰目录中的同一深青腰带图片、提示词及元数据，全部当前条目仍为待评价视觉草稿。",
+    "头部彩色v3已获用户定稿确认；灰袍与束胸短裤两张全身v1仍为草稿，本批拆件不自动使其定稿。",
+    "五件衣饰依据已有灰色视觉物料；第一章第11行另写月白衣裙配青灰短氅，本批不将灰袍回写为第一章正式文字衣装。",
+    "钱袋依据第一章37、39、41行；回元丹玉瓶依据41行。颜色、袋型、瓶型与盖口属于视觉选型，玉瓶玉质和物品归属有原文依据。",
+    "桃夭铃已送给温乐瑶；妹妹的行囊、贴身钱袋、书册与药瓶未移入姐姐名下。",
+    "本批不新增鞋袜或脚饰，沿用现有全身赤脚方向。",
+    "腰带与发带曾分别出现多余带尾、背面遮挡问题，已用内置生图定点修正；完整步骤保存在各自提示词和元信息。",
+    "各单品独立放大展示，不采用跨物品统一比例尺；三视图为美术外观参考，不是工程制造或服装裁剪图。",
+    "本批未修改小说正文、正式设定或既有头部/身体图片。",
+    "2026-10-10：02腰带引用温乐瑶内搭v7与温月欣第一章形象v4拆出的同一共用深青款式；旧灰色布腰带条目移入historicalVersions，旧文件保留。共用指同一款式的视觉资产，不指同一条物理腰带；不改其他服饰或正式文字设定。",
+    "2026-10-10：共用腰带首版背面两条带尾偏短，经第二步修正后归档；两步提示词、来源与QA只存于共用元数据。新拆件的遮挡处补全属于视觉选择，不是裁剪纸样。"
+  ],
+  "outsideThisBatch": [
+    {
+      "name": "月白衣裙与青灰短氅",
+      "source": "灼华_第一章样章_v3.0.md:11",
+      "status": "separate_text_costume",
+      "note": "属于第一章文字衣装，本批先采用已有灰袍视觉版本；未据此修改文字或生成另一套衣装。"
+    },
+    {
+      "name": "合欢宗粉玉腰牌",
+      "source": "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md:220",
+      "status": "shared_emblem_pending",
+      "reference": "设定/势力/宗门视觉索引.md",
+      "note": "依此前先宗纹后腰牌的流程，宗门共用物料待宗纹确认后统一，不为温月欣另造一套宗纹。"
+    },
+    {
+      "name": "浅红宗门袍",
+      "source": "灼华_新版总设定与故事线大纲_v3.0/01_作品定位与世界观.md:129",
+      "status": "shared_uniform_outside_batch",
+      "note": "通用内门女弟子宗门服，非本批现有灰袍拆件。"
+    }
+  ],
+  "items": [
+    {
+      "id": "yuexin_item_01_v1",
+      "sequence": "01",
+      "name": "灰色交领长袍",
+      "character": "温月欣",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-09",
+      "generationMode": "built-in imagegen",
+      "path": "设定/人物/温月欣/视觉设定/服饰与道具/01_灰色交领长袍/温月欣_灰色交领长袍_三视图_v1.png",
+      "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/01_灰色交领长袍/温月欣_灰色交领长袍_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d12b5d1a-78ba-432a-b60d-a8b0065751ad.png",
+      "referenceImages": [
+        "设定/人物/温月欣/视觉设定/身体设定/草稿/温月欣_全身设定_灰袍赤脚三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "现有全身灰袍v1，仅提取长袍配色、交领、长袖、长度及轮廓，不继承人物；该全身图仍为草稿。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "a5627a131f6a0720ac45c4a38931eeefe366e8d9c4d22fd3e0f9083d820ebcea",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "userSpecified": [
+        "用户此前要求温月欣穿灰色长袍；本轮要求将各件衣服与物品独立生成设定。"
+      ],
+      "visualChoices": [
+        "沿用当前灰袍全身草稿的中灰交领长袍、宽松长袖和踝上长度。",
+        "独立展示连续袍身；布腰带另成02单件图，因此本图去掉外部腰带，袍腰自然放松。",
+        "领口和袖口为空，隐藏支撑仅用于悬空展示；内部闭合方式不作制造构造定稿。",
+        "本图属于当前灰袍视觉版本；第一章第11行的月白衣裙与青灰短氅是另一文字衣装，本图不替代正文。"
+      ],
+      "usage": "温月欣当前灰袍视觉版本的外衣单件，配套腰带另见02。",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "正面、左侧面、背面完整，交领与长袍连续，背面素净。",
+          "没有人体、人台、手脚或外部腰带，灰袍形制和配色与参考协调。",
+          "温月欣、物品名、v1及三视图标签正确。"
+        ],
+        "limitations": [
+          "款式来自现有全身草稿，独立图仍待用户评价。",
+          "不作带尺寸的裁剪纸样或精确缝制说明。"
+        ],
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "metadataPath": "设定/人物/温月欣/视觉设定/服饰与道具/01_灰色交领长袍/item.json"
+    },
+    {
+      "id": "yuexin_item_02_shared_sash_v1",
+      "sequence": "02",
+      "name": "共用深青布腰带",
+      "character": "温月欣",
+      "status": "draft",
+      "version": "v1",
+      "assetId": "shared_dark_teal_cloth_sash_v1",
+      "storageScope": "shared",
+      "sharingType": "shared_style",
+      "path": "设定/服饰与物品/共用服饰/视觉设定/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.png",
+      "promptPath": "设定/服饰与物品/共用服饰/视觉设定/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.prompt.txt",
+      "metadataPath": "设定/服饰与物品/共用服饰/视觉设定/深青布腰带/item.json",
+      "usage": "共用深青布腰带款式引用；完整来源、生成步骤与QA仅见共享元数据，不表示与另一角色共用同一条物理腰带。"
+    },
+    {
+      "id": "03",
+      "sequence": "03",
+      "name": "灰色布束胸",
+      "character": "温月欣",
+      "version": "v1",
+      "status": "draft",
+      "date": "2026-10-09",
+      "path": "设定/人物/温月欣/视觉设定/服饰与道具/03_灰色布束胸/温月欣_灰色布束胸_三视图_v1.png",
+      "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/03_灰色布束胸/温月欣_灰色布束胸_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-b56e4d20-5189-401d-8e0d-f02502c09d16.png",
+      "referenceImages": [
+        "设定/人物/温月欣/视觉设定/身体设定/草稿/温月欣_全身设定_灰色束胸短裤三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "当前全身草稿中的灰色布束胸：只参考颜色、布料与服装形制，不复制人物。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "9e0f010f08a232ebf5423e9a3dd6c35db4e349cf7e2eb6aa19e5add0c86f21f1",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "userSpecified": [
+        "从温月欣现有灰色束胸短裤版本拆出灰色布束胸，单件独立三视图。"
+      ],
+      "visualChoices": [
+        "保留全身草稿的素中灰哑光布、连续宽幅围裹结构与自然横褶；侧面缝合线仅用于呈现结构。",
+        "衣物参考来自待评价全身草稿，不是第一章文字规定。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "正面、左侧面、背面齐全，连续灰布围裹结构与参考一致。",
+          "无人物、人台、人体、肩带、罩杯、蕾丝或新装饰。"
+        ],
+        "limitations": [
+          "设定图采用有轻微透视的物品展示，不作为带尺寸的裁剪或制造图。"
+        ],
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "usage": "现有基础服版本的中灰布束胸，单件展示。",
+      "metadataPath": "设定/人物/温月欣/视觉设定/服饰与道具/03_灰色布束胸/item.json"
+    },
+    {
+      "id": "04",
+      "sequence": "04",
+      "name": "灰色宽松短裤",
+      "character": "温月欣",
+      "version": "v1",
+      "status": "draft",
+      "date": "2026-10-09",
+      "path": "设定/人物/温月欣/视觉设定/服饰与道具/04_灰色宽松短裤/温月欣_灰色宽松短裤_三视图_v1.png",
+      "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/04_灰色宽松短裤/温月欣_灰色宽松短裤_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a18c9dee-18e9-4f41-84fc-0305f329c459.png",
+      "referenceImages": [
+        "设定/人物/温月欣/视觉设定/身体设定/草稿/温月欣_全身设定_灰色束胸短裤三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "当前全身草稿中的灰色短裤：只参考颜色、布料、宽松程度和裤腰布带，不复制人物。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "59a198a8df563f1310575123c360b99ba832abcf270a701465ea80674e113277",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "userSpecified": [
+        "从温月欣现有灰色束胸短裤版本拆出灰色宽松短裤，单件独立三视图。"
+      ],
+      "visualChoices": [
+        "保留素中灰软布、松身两裤管、前中细布带及褶皱腰头，裤长按全身草稿的大腿中上段比例。",
+        "衣物参考来自待评价全身草稿，不是第一章文字规定；不赋予实际制造尺寸。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "三视图完整，灰色松身短裤、褶腰头、前中布带结与参考对应。",
+          "背面无误加前系带，无人腿、人台、皮肤、牛仔结构或其他物件。"
+        ],
+        "limitations": [
+          "没有物理比例尺，不能用此图推定实际尺寸；作为待评价服装视觉草稿。"
+        ],
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "usage": "现有基础服版本的中灰宽松短裤，单件展示。",
+      "metadataPath": "设定/人物/温月欣/视觉设定/服饰与道具/04_灰色宽松短裤/item.json"
+    },
+    {
+      "id": "05",
+      "sequence": "05",
+      "name": "灰色发带",
+      "character": "温月欣",
+      "version": "v1",
+      "status": "draft",
+      "date": "2026-10-09",
+      "path": "设定/人物/温月欣/视觉设定/服饰与道具/05_灰色发带/温月欣_灰色发带_三视图_v1.png",
+      "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/05_灰色发带/温月欣_灰色发带_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a8473044-9790-451a-a059-a19b8bf9b61b.png",
+      "referenceImages": [
+        "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+      ],
+      "referenceRoles": [
+        "已定稿头部 v3 的灰色低髻布发带：只参考材质、灰色、素结及带尾，不能画入头部或头发。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "e57ff0c6519d2e0b73552e4b0dd019391d72a157e77e9366776f03a1d35025c8",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "userSpecified": [
+        "将温月欣已定稿头部中的灰色发带拆成单件三视图；不增加发簪、珠饰或流苏。"
+      ],
+      "visualChoices": [
+        "素中灰哑光平布带，以空心小环、普通扎结及两个自然垂落的带尾展示；结与尾在三视图中按同一结构转面。",
+        "发带参考来自已定稿头部 v3；单件独立展示的具体展开幅度是视觉呈现选择，不是第一章文字规定。"
+      ],
+      "generationSteps": [
+        {
+          "type": "generate",
+          "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-5af6c239-9678-45cd-ba86-80fdce9f443f.png",
+          "referenceImages": [
+            "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+          ],
+          "prompt": "Use case: stylized-concept.\nCreate a horizontal 3:2 pure-white SINGLE-OBJECT character accessory sheet for 温月欣 · 灰色发带. Use the input approved head sheet ONLY as reference for its plain gray cloth hair ribbon tied around the low bun. Extract the CLOTH RIBBON as a standalone object. No hair, head, scalp, face, body part, mannequin, hand, bun shape or support object whatsoever.\nThree equal-scale aligned object views in one horizontal row: FRONT, exact LEFT SIDE, BACK. The ribbon itself is arranged as a SMALL EMPTY CLOSED LOOP, loosely oval, formed by a simple plain knot where two flat ribbon tails descend naturally. Clearly show the EMPTY HOLE in the loop. Exactly one continuous ribbon with a simple tied knot and two tails, not multiple ribbons. The ribbon can be slightly opened out for clarity while retaining the reference's modest cloth tie appearance.\nMedium neutral gray, matte flat soft cloth matching the approved head ribbon, clean woven texture and gentle folds. Two plain flat tails of slightly unequal length with simple cut ends, no fringe or tassel. Knot is small and practical, not a large decorative butterfly bow. FRONT is the tied-knot-facing view with the tails below; LEFT SIDE shows thickness and loop depth, BACK shows the opposite side of the same loop, with the knot and same tails correctly turned away as appropriate. All views must depict identical loop size, knot location, tail length and one consistent topology.\nNo hairpins, pearls, metal rings, clasps, beads, flowers, embroidery, jewel ornaments, shiny silk gloss or printed patterns. Do not make a scrunchie, modern elastic hair tie or headband.\nClean high-resolution semi-realistic colored object illustration with restrained fine outlines and diffuse neutral light; pure white background, generous margins, no extra insets or diagrams.\nExact Chinese text: centered heading “温月欣 · 灰色发带”; smaller subtitle “单件三视图 v1”; labels below the views “正面”, “左侧面”, “背面”."
+        },
+        {
+          "type": "precise-object-edit",
+          "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a8473044-9790-451a-a059-a19b8bf9b61b.png",
+          "referenceImages": [
+            "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-5af6c239-9678-45cd-ba86-80fdce9f443f.png"
+          ],
+          "prompt": "Use case: precise-object-edit.\nEdit ONLY the rightmost panel labeled “背面” of this hair-ribbon three-view sheet. The current back panel accidentally duplicates the front structure. Correct it to show the SAME closed-loop ribbon turned 180 degrees and viewed from behind:\nThe broad near-side arc of the gray ribbon loop must be a smooth continuous UNKNOTTED strip across the front of that rightmost view. The single knot belongs on the FAR SIDE of the loop, centered behind the empty hole, not on the near arc. It can be partly visible above/through the empty loop opening at the far top edge. The same two gray tails descend from that far knot BEHIND the near-side arc; the near arc clearly occludes the upper part of those tails. The lower tails emerge below the near arc in the same reversed-left/right order appropriate to the same object seen from behind (longer tail at viewer left in the back view).\nDo not add a second knot, a second closed loop, any new tails or extra fabric strips. Exactly one closed ribbon loop, one knot, two tails total. Empty central hole, no hair or support object.\nPreserve EVERYTHING ELSE exactly: left front view, middle left-side view, title and all labels, v1 subtitle, image size, white background, gray matte cloth color and texture, overall right panel size and tail lengths. No redesign, no additional views."
+        }
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "目视核对正面、左侧面、背面三栏与标题、v1 副标题完整。",
+          "灰色发带为单件空心闭环，一处普通布结、两个带尾，没有头发、人体、人台或新增装饰。",
+          "背视图定点修正后，近侧为无结连续带面，布结在远侧，近侧带面遮挡双尾上段，长短尾左右方向与正面转背一致。",
+          "原始生成 PNG 按字节复制，未使用图像处理改变画面。"
+        ],
+        "limitations": [
+          "属于展示性物品三视图，带有轻微俯视透视，不作为正投影结构或尺寸图。",
+          "灰色发带的布结和展开方式为视觉草稿；未新增第一章文字事实。"
+        ],
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "usage": "依据头部v3定稿拆出的灰色扎髻布带。",
+      "metadataPath": "设定/人物/温月欣/视觉设定/服饰与道具/05_灰色发带/item.json"
+    },
+    {
+      "id": "06",
+      "sequence": "06",
+      "name": "钱袋",
+      "character": "温月欣",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "version": "v1",
+      "chapter": "第一章",
+      "path": "设定/人物/温月欣/视觉设定/服饰与道具/06_钱袋/温月欣_钱袋_三视图_v1.png",
+      "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/06_钱袋/温月欣_钱袋_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-fb200d2e-bf1f-4607-88f4-bb73e919f353.png",
+      "references": [],
+      "referenceImages": [],
+      "referenceRoles": [],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "40b909641dcb34c9c0176db34785c2c30a189a63aabcf28766ae940d4a7175b7",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        "温月欣从袖中取出沉甸甸的钱袋。",
+        "温乐瑶只收部分钱物，温月欣收回钱袋。"
+      ],
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            37,
+            39,
+            41
+          ]
+        }
+      ],
+      "visualChoices": [
+        "原文未规定钱袋颜色、材质、形制，本图的低饱和灰青细棉麻、抽绳口、短绳尾及圆润袋腹均为待评价外观草稿。",
+        "素布与同色绳，未增加花绣、文字或宗纹；闭合袋体不展示钱物。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "core": "正面、左侧面、背面完整；灰青素布袋与同色抽绳一致，侧视图更薄。",
+        "text": "温月欣 · 钱袋、单件三视图 v1、正面/左侧面/背面均正确。",
+        "excluded": "无人手、钱币、银锭、灵石、现代拉链或金属扣。",
+        "limitation": "独立物品图没有实体尺寸参照，不确证可纳袖的具体尺寸；布色材质形制待用户评价。",
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "generationMode": "built-in image_gen",
+      "generationSteps": [
+        {
+          "purpose": "钱袋独立物品三视图",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-fb200d2e-bf1f-4607-88f4-bb73e919f353.png"
+        }
+      ],
+      "usage": "第一章温月欣从袖中取出并收回的钱袋；不与妹妹贴身小袋混同。",
+      "metadataPath": "设定/人物/温月欣/视觉设定/服饰与道具/06_钱袋/item.json"
+    },
+    {
+      "id": "07",
+      "sequence": "07",
+      "name": "回元丹玉瓶",
+      "character": "温月欣",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "version": "v1",
+      "chapter": "第一章",
+      "path": "设定/人物/温月欣/视觉设定/服饰与道具/07_回元丹玉瓶/温月欣_回元丹玉瓶_三视图_v1.png",
+      "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/07_回元丹玉瓶/温月欣_回元丹玉瓶_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-e190e6b1-42b2-494a-89b3-f57d35fd7141.png",
+      "references": [],
+      "referenceImages": [],
+      "referenceRoles": [],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "f1765763d4f2306d60b0b8b6d757aac650f79e63bbd2a989d20c8cf37bd99eee",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        "回元丹装在玉瓶中，玉材质为正文明确事实。",
+        "温乐瑶拒收回元丹，温月欣将玉瓶收回。"
+      ],
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            41
+          ]
+        }
+      ],
+      "visualChoices": [
+        "原文未指定颜色、形状与瓶塞；淡青白玉、窄颈圆肩短瓶、略椭圆横截面与同色玉塞均为待评价视觉草稿。",
+        "素面玉质有克制纹理，闭合展示，不外加药名标签，不显示丹药。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "core": "正面、左侧面、背面完整；乳润淡青白玉质明确，侧视略窄，同色塞盖闭合，三视图一致。",
+        "text": "温月欣 · 回元丹玉瓶、单件三视图 v1、正面/左侧面/背面均正确。",
+        "excluded": "无人手、丹药露出、药名纸签、雕花、宗纹、金属配件、玻璃透明感或现代泵头。",
+        "limitation": "独立物品图没有实体尺寸参照，不确证可纳袖的具体尺寸；玉色、形制和塞盖方案待用户评价。",
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "generationMode": "built-in image_gen",
+      "generationSteps": [
+        {
+          "purpose": "回元丹玉瓶独立物品三视图",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-e190e6b1-42b2-494a-89b3-f57d35fd7141.png"
+        }
+      ],
+      "usage": "第一章妹妹拒收后由温月欣收回的回元丹玉瓶。",
+      "metadataPath": "设定/人物/温月欣/视觉设定/服饰与道具/07_回元丹玉瓶/item.json"
+    }
+  ],
+  "historicalVersions": [
+    {
+      "id": "yuexin_item_02_v1",
+      "sequence": "02",
+      "name": "灰色布腰带",
+      "character": "温月欣",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-09",
+      "generationMode": "built-in imagegen",
+      "path": "设定/人物/温月欣/视觉设定/服饰与道具/02_灰色布腰带/温月欣_灰色布腰带_三视图_v1.png",
+      "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/02_灰色布腰带/温月欣_灰色布腰带_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d8e808a9-36cc-4753-95ab-c90ea85d1edf.png",
+      "referenceImages": [
+        "设定/人物/温月欣/视觉设定/身体设定/草稿/温月欣_全身设定_灰袍赤脚三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "现有全身灰袍v1，仅参考配套灰布腰带、侧腰结及带尾；该全身图仍为草稿。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "201eb73dab943ed686f8e2bc7da70d3c2f9b118309eef47d24a540d4c2c69b3f",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "userSpecified": [
+        "本轮要求将温月欣各件衣服与物品独立生成设定；腰带已在当前灰袍全身图中呈现。"
+      ],
+      "visualChoices": [
+        "将灰袍配套布腰带独立展示为空心绕腰环，含侧腰布结及两条长短带尾。",
+        "结位在穿者左侧，正视图靠观者右、背视图靠观者左；侧视图展示结。",
+        "中灰色平布质感，布面细纹为绘制表现，未确认为专门装饰纹样。"
+      ],
+      "generationSteps": [
+        {
+          "purpose": "参照灰袍全身图提取腰带三视图",
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-4592a810-8f59-43ce-b68a-14dcddeb6db9.png",
+          "promptSection": "完整提示词文件第一段"
+        },
+        {
+          "purpose": "仅去掉正面及侧面的第三条多余短带尾，统一两个带尾",
+          "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d8e808a9-36cc-4753-95ab-c90ea85d1edf.png",
+          "promptSection": "完整提示词文件第二步：仅修正多余带尾"
+        }
+      ],
+      "usage": "当前灰色长袍的配套布腰带，独立放大观察系结与带尾。",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "初图正面和侧面多出第三尾，经独立核对后定点修正；最终三栏均可辨两个自由带尾。",
+          "同灰布环与侧腰结保留，正背结位相对应，无人体或袍身。",
+          "标题物品名、v1及视图标签正确。"
+        ],
+        "limitations": [
+          "美术外观三视图，侧图含展示性转角，不作为精确工程正投影。",
+          "垂带折叠与长度在各视图略有绘制差异，非可直接制造的纸样。"
+        ],
+        "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+      },
+      "metadataPath": "设定/人物/温月欣/视觉设定/服饰与道具/02_灰色布腰带/item.json"
+    }
+  ],
+  "updatedAt": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "localImageCount": 7,
+  "sharedImageCount": 1,
+  "currentLocalImageCount": 6,
+  "currentSharedImageCount": 1,
+  "imageCountDefinition": "imageCount为本清单当前与历史条目引用的唯一归档PNG数；localImageCount为角色目录内数量，sharedImageCount为共用目录引用数量。currentLocalImageCount/currentSharedImageCount仅统计当前条目；共享PNG在两个角色清单分别计一次引用，在全库实体文件统计只计一次。"
+}

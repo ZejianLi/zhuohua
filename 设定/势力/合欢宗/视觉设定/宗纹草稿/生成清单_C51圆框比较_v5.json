@@ -1,0 +1,100 @@
+{
+  "name": "C51圆框两方案比较",
+  "date": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "status": "draft_pending_review",
+  "generationMode": "built-in imagegen",
+  "userRequest": "两个版本都画出来看看",
+  "requestContext": "以v4分别添加完整细圆框和底部略开口的圆框。",
+  "items": [
+    {
+      "version": "v5A",
+      "name": "完整圆框",
+      "status": "draft_pending_review",
+      "path": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_完整圆框_v5A.png",
+      "promptPath": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_完整圆框_v5A.prompt.txt",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-3c2d2335-c4d2-4c51-907f-f25329f16493.png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 1367110,
+      "sha256": "69632f579c3e016aeb4e3f20ef901c9c242c8cffabe71569a2c183a2c7ce49c2",
+      "prompt": "Use case: precise-object-edit.\nCreate C51 v5A FULL CIRCLE variation from the supplied v4 botanical emblem.\nKeep the v4 double-flower motif unchanged in shape: larger taller flower on RIGHT, smaller lower flower on LEFT, same mild head angles, same leaves, stems, right-bottom curl, and TWO separated root ends with a clean small gap. Do not bend, simplify, mirror or redesign the plants.\n\nAdd ONE thin, perfectly round closed circle around the entire main black motif. Circle stroke is slightly thinner than the main plant stems (roughly half their thickness), same charcoal black. Scale the unchanged flower motif uniformly if needed to fit fully INSIDE the circle with generous, balanced clear space. All flower tips, outer leaves, spiral and root tips must stay separated from the border by visible white space, at least two circle-stroke widths at the nearest point. The circle MUST NOT touch or connect to either root, any flower, leaf or curl. No double ring, decorative edge or enclosing text. The circle is a COMPLETE 360-degree unbroken ring.\nPreserve the separation of the two plants; the border is an independent third graphic element.\n\nPresentation: square warm-white sheet, one large black circular emblem, then one small muted cinnabar-red copy of the SAME complete-circle emblem below. Small copy also has a closed circle, root gap and margin between plant and ring. Balanced clean layout and generous margins, crisp flat strokes, no shadows, gradients, material textures or other objects.\nReplace title with exactly “C51 · 完整圆框 v5A”, horizontally centered and readable. No other text.\nUse 1254x1254 or higher native square output. Preserve v4 graphic character faithfully; add only the circle, necessary uniform fit/spacing, and title change.\n",
+      "referenceImages": [
+        "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_v2左右翻转_v4.png"
+      ],
+      "actualInputImages": [
+        "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_v2左右翻转_v4.png"
+      ],
+      "referenceRoles": [
+        "v4作唯一底图，保留花纹形制，均匀缩放留白后加完整细圆框。"
+      ],
+      "visualChoices": [
+        "保留v4右大左小、较轻花头倾角、右下卷枝与两株分根白缝。",
+        "圆框比主茎细，与花头、叶片、卷枝和根部均有留白。",
+        "圆框完整闭合。",
+        "黑色主纹与朱色缩小示意同页。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "目视确认两花位置、初开花形、右下卷枝与分根白缝延续。",
+          "圆框与植物主体分离，文字标签正确。",
+          "黑色主图和红色小图圆框均闭合。"
+        ],
+        "limits": [
+          "位图视觉草稿，非精确矢量圆或制造图；未测量线宽、间距和开口角度。",
+          "两版本主体按目视对照保持，不宣称逐像素一致；均待用户评价。"
+        ]
+      }
+    },
+    {
+      "version": "v5B",
+      "name": "底部开口圆框",
+      "status": "draft_pending_review",
+      "path": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_底部开口圆框_v5B.png",
+      "promptPath": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_底部开口圆框_v5B.prompt.txt",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-f3205147-5ce6-4120-946a-ae26330390b5.png",
+      "dimensions": {
+        "width": 1254,
+        "height": 1254
+      },
+      "bytes": 1580892,
+      "sha256": "4c7ab6cef17a8f81788484371a1cdbb572d6b0e30fc9f7ee3948023b0209245f",
+      "prompt": "Use case: precise-object-edit.\nEdit the supplied C51 complete-circle v5A into the directly comparable bottom-gap v5B. Only TWO changes:\n1. On BOTH the large black circle and the small red circle, erase a SHORT segment of the border at the exact bottom (6 o'clock), creating a clean open gap centered under the separate flower roots. Remove about 22–26 degrees of circular arc total, roughly 11–13 degrees each side of 6 o'clock. Keep about 334–338 degrees of the circle intact. The gap is a subtle bottom opening, not a huge horseshoe. Ends simple and clean, no curl or taper. Keep the circular border's diameter, position, thin line weight and color exactly as in input. The plant roots remain ABOVE and separate from the arc ends; do not extend roots down into the gap or join them to the border.\n2. Title exactly “C51 · 底部开口圆框 v5B”.\nEverything else unchanged: the EXACT same two-flower motif, right flower larger/taller, left smaller/lower, mild head inclinations, leaves, stems, right curl, separated bases, negative space, original emblem size and placement, black main and small red example, white background and square 1254x1254 canvas. No additional differences between A and B. Do not distort the circle into an oval, delete the bottom quarter, change the flower shape or move the emblems. No new elements.\n",
+      "referenceImages": [
+        "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_完整圆框_v5A.png"
+      ],
+      "actualInputImages": [
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-3c2d2335-c4d2-4c51-907f-f25329f16493.png"
+      ],
+      "referenceRoles": [
+        "实际输入为v5A原始生成文件；仅在两处圆框底部开口及修改标题，用于保持对照一致性。"
+      ],
+      "visualChoices": [
+        "保留v4右大左小、较轻花头倾角、右下卷枝与两株分根白缝。",
+        "圆框比主茎细，与花头、叶片、卷枝和根部均有留白。",
+        "圆框在底部正中留短开口，端点不连接植物根部；其余布局沿用v5A。",
+        "黑色主纹与朱色缩小示意同页。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "目视确认两花位置、初开花形、右下卷枝与分根白缝延续。",
+          "圆框与植物主体分离，文字标签正确。",
+          "黑色主图和红色小图均有底部开口，根部没有接到框线。"
+        ],
+        "limits": [
+          "位图视觉草稿，非精确矢量圆或制造图；未测量线宽、间距和开口角度。",
+          "两版本主体按目视对照保持，不宣称逐像素一致；均待用户评价。"
+        ]
+      }
+    }
+  ],
+  "notes": [
+    "两次内置imagegen调用：先以v4生成v5A，再仅编辑v5A圆框底部得到v5B。",
+    "两版分别保存原图与实际提示词，没有生成额外拼接板。",
+    "不制作腰牌、人物v14或更改正式宗名，旧v4及其他方案保留。"
+  ]
+}

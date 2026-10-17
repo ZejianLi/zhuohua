@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-14",
+  "scene": "07",
+  "version": 1,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-43046860-ca19-4639-b895-0b8aa7035c1b.png",
+  "references": [
+    "/root/projects/zhuohua/剧情/章节插图/第一章/06_出舍院左转/第一章_06_姐姐背行囊出门左转_v1.png",
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png",
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温乐瑶_行囊_三视图_v2.png"
+  ],
+  "width": 1536,
+  "height": 1024,
+  "sha256": "270320c2b25d4f29d2f8bd627beb46e657679c70fa5bf5c883ff71a3dd9ffef7",
+  "prompt_file": "第一章_07_姐妹错落石阶山路同行_v1.prompt.txt",
+  "style": "原场景插图风格，精致半写实国风，横幅3:2，非彩墨海报",
+  "formal_setting_modified": false
+}

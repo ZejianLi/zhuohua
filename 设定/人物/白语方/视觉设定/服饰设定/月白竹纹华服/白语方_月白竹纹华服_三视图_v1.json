@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-14",
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-c57ad0f0-c809-4c22-8d9a-bbec15c7d743.png",
+  "image_reference": "设定/人物/白语方/视觉设定/头部设定/白语方_头部设定_俊朗有神与喉结四视图_v2.png",
+  "style_references": {
+    "mode": "检索后提取视觉特征写入提示词，未输入剧照",
+    "齐衡《知否》": "https://wapbaike.baidu.com/tashuo/browse/content?id=91862aba0dafee87950abc59",
+    "裴文宣《度华年》": "https://www.duitang.com/blog/?id=1536895271"
+  },
+  "width": 1536,
+  "height": 1024,
+  "sha256": "c6017dba47531b2b2767e9f4a9f0ef5888162036902504bb9f39d8cb40c4c8fe",
+  "prompt_file": "白语方_月白竹纹华服_三视图_v1.prompt.txt",
+  "purpose": "白语方新增浅色华服视觉提案，三视图及衣料细节",
+  "formal_setting_modified": false
+}

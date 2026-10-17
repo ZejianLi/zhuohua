@@ -1,0 +1,52 @@
+{
+  "id": "04",
+  "name": "桃夭铃",
+  "status": "draft",
+  "date": "2026-10-09",
+  "timezone": "Asia/Shanghai",
+  "chapter": "第一章",
+  "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v1.png",
+  "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-80baad70-629f-4a62-83d4-93c08f66bfae.png",
+  "referenceImages": [],
+  "referenceRoles": [],
+  "generationMode": "built-in imagegen",
+  "dimensions": [
+    1536,
+    1024
+  ],
+  "sha256": "260d70a474ddc4c0c6cfb32efd65f21b3f8e85007e3d15d550ead985d5a44698",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [
+    "淡粉近白",
+    "指节大小",
+    "细红绳",
+    "内壁护神纹",
+    "左脚踝佩戴，两个紧结"
+  ],
+  "textReferences": [
+    {
+      "path": "灼华_第一章样章_v3.0.md",
+      "lines": [
+        115,
+        119,
+        121,
+        127,
+        129
+      ]
+    }
+  ],
+  "visualChoices": [
+    "铃体轮廓、开口与铃舌作视觉草稿",
+    "表面不确定材质，未标为玉铃",
+    "护神纹图形作细微占位，不作为文字设定"
+  ],
+  "qa": {
+    "checked": true,
+    "review": "已查看完整三视图，物品单独展示、结构与色彩对应，没有人体或多余物件；未知细节标为视觉草稿。"
+  }
+}

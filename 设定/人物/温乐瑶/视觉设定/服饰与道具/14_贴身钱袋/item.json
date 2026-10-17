@@ -1,0 +1,44 @@
+{
+  "id": "14",
+  "name": "贴身钱袋",
+  "character": "温乐瑶",
+  "status": "draft",
+  "version": "v1",
+  "chapter": "第一章",
+  "generationMode": "built-in imagegen",
+  "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a40f2feb-6144-4690-8f97-c58471ca1843.png",
+  "referenceImages": [],
+  "referenceRoles": [],
+  "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/14_贴身钱袋/温乐瑶_贴身钱袋_三视图_v1.prompt.txt",
+  "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/14_贴身钱袋/温乐瑶_贴身钱袋_三视图_v1.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "5654cc9ae392c50cfe15d04454f8898ae99f4b1fae5d01b9ee2e80f45ab02237",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [
+    {
+      "source": "灼华_第一章样章_v3.0.md:39",
+      "fact": "温乐瑶挑了两张小额银票和两颗灵石，放进贴身小袋。"
+    }
+  ],
+  "visualChoices": [
+    "材质、色彩、开合方式未定；本图暂用素暖灰粉棉麻布、抽绳闭合、扁小软袋。",
+    "与深灰褐小乾坤袋区分，但不改变任何正式设定；物品实际尺寸未标注。"
+  ],
+  "qa": {
+    "status": "passed",
+    "checks": [
+      "三视图完整，侧面明显窄于正背面。",
+      "闭合态且无外露金币、元宝、银票或灵石；无人体和现代五金。"
+    ],
+    "limitations": [
+      "形态细节为视觉草稿，未经用户确认不作为正式文字设定。"
+    ]
+  }
+}

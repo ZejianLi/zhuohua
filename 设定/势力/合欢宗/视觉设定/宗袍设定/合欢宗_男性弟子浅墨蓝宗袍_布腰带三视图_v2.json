@@ -1,0 +1,43 @@
+{
+  "name": "合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2",
+  "version": "v2",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "pending_review",
+  "approvalStatus": "pending",
+  "generationMode": "built-in imagegen",
+  "path": "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-8bc964bf-183d-41a7-8a99-45bfa4a60891.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 2090267,
+  "sha256": "5b80a92352c18f1190b0dfef523329fb4ffd84249fab700eca9af0f54e272000",
+  "userRequest": "不，宗袍这个腰帶是现代的，改回中式古风的布料腰帶。",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_三视图_v1.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑底图；保留宗袍和男款腰牌，三视图及细节栏同步替换腰带。"
+  ],
+  "prompt": "Use case: precise-object-edit.\nEdit the supplied male sect robe design sheet to create v2. Change ONLY the waist belt design in ALL THREE VIEWS and the enlarged waist detail inset, plus the version and inset label. Preserve the exact robes, light ink-blue color, cross collars, sleeve shapes, leafy embroidery, proportions, camera views, background, layout and opaque navy jade badges.\n\nThe current belts look like modern leather trouser belts. Completely remove all leather, rectangular metal buckles, buckle tongues, rivets, punched adjustment holes, leather keeper loops, rigid sewn straps and metal D-rings. Replace with a historically inspired Chinese male CLOTH waist sash (中式古风布腰带): deep ink-NAVY blue matte woven fabric, slightly structured broad cloth band that wraps snugly around the natural waist with soft overlapping folds, elegant woven texture, secured with a narrower matching textile tie in a restrained small FLAT KNOT at the front slightly toward the wearer's RIGHT. Two SHORT modest fabric ends fall only a little below the waist, no large butterfly bow, no long trailing ribbons, no teal color. It should look refined and practical for a male cultivator, unmistakably folded cloth tied by cloth, with NO metal fastening or leather components. Distinct from a feminine teal bow sash. In the back view show continuous layered fabric with natural tension folds, no buckle or rectangular keeper.\n\nPreserve the palm-sized navy jade circular Hehuan sect badge at the wearer's LEFT waist, viewer RIGHT in the front view. Preserve its navy cord, round closed rim, recessed solid jade background and raised asymmetrical twin-flower carving. Attach the pendant with its navy cord loop tied directly around / secured beneath the cloth sash, not to a metal ring. The detail inset must clearly show the NEW cloth layers, textile knot/attachment, and the SAME navy jade badge; all modern hardware removed.\nKeep the clean white background and the exact three-view+inset layout.\nTitle exactly “合欢宗·男性弟子宗袍 v2”.\nLabels exactly “正面” “侧面” “背面”.\nReplace inset caption “革带与腰牌” with “布带与腰牌”.\nElegant clear FangSong-style Chinese lettering, no other text, no watermark. Do not create a man or add body parts. Do not change the costume anywhere outside the waistbelt region.",
+  "visualChoices": [
+    "深墨蓝织物层叠束腰，以小布结和短垂带固定。",
+    "去掉皮革和现代矩形针扣，保留男款深蓝玉腰牌。",
+    "色彩、结法与短垂带区别于姐妹深青布腰带。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "正侧背及局部展示均已改为织物束腰。",
+      "浅墨蓝宗袍、叶纹缘边、暖白里层和男款蓝玉腰牌保留。",
+      "标题v2和布带与腰牌标签正确。"
+    ],
+    "limits": [
+      "首版修订待用户评价；本次仅修订宗袍单件图，宋廷正面v1仍是原革带版。",
+      "未回写正式小说文字中的革带设定。"
+    ]
+  }
+}

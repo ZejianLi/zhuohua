@@ -1,0 +1,33 @@
+{
+  "id": "leyao_item_09_v1",
+  "name": "行囊",
+  "character": "温乐瑶",
+  "status": "draft",
+  "chapter": "第一章",
+  "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v1.png",
+  "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-ccb4f562-a9a9-415b-b15b-ac4545008411.png",
+  "referenceImages": [],
+  "referenceRoles": [],
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "71ba6d9ce6816c74baea55381ec3f6074d0eced9a463c7e03eb39077321bf17a",
+  "textFacts": [
+    "第一章第5、93、105行出现行囊、系带与背负肩带。"
+  ],
+  "visualChoices": [
+    "暖灰粗布包袱、斜向搭布、朴素布结与两条宽布肩带均为视觉草稿。",
+    "以软布包裹衣物形成方圆轮廓；没有现代背包硬背板、多口袋、拉链或卡扣。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "views": "正面、左侧面、背面三视图完整，背面可辨两条布肩带。",
+    "construction": "布包袱正面斜向折叠、上部布结，侧面体现厚度与背负带弧度。",
+    "excluded": "无现代拉链、塑料卡扣、金属框、品牌、人体。",
+    "limitation": "具体包裹颜色、包扎与肩带结构尚属视觉草稿。"
+  },
+  "generationMode": "built-in image_gen",
+  "createdAt": "2026-10-09"
+}

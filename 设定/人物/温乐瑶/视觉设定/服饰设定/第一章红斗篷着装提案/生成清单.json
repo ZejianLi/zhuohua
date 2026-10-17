@@ -1,0 +1,1350 @@
+{
+  "date": "2026-10-10",
+  "tool": "内置 imagegen",
+  "purpose": "第一章红斗篷着装提案版本归档",
+  "scope": "视觉资产：v8动作内搭三视图、v12穿斗篷动作正面已定稿；v13为副稿。v20因用户指出腿不自然而删除。当前单幅为v22（基于原v14，只改柔顺乌发，不加脚铃）与v23（基于用户修净v17，改柔顺乌发并在自身左脚加桃夭铃）；综合提案v24基于v19，仅内搭加脚铃，道具介绍栏换为桃夭铃，两个人物腰牌保留。v22、v23、v24均待评价，旧版及定稿状态保留，不回写正式小说文字。 当前综合提案更新为v25：按用户要求由不继承历史的新agent仅参考v24成图，保色清杂与增强乌发光泽，待评价；v24保留。 2026-10-11用户确认v25整张角色提案图定稿。 2026-10-11：当前v25按用户要求替换为其上传的清理锐化成图，沿用版号、路径及定稿状态；原生成稿与原元数据另存历史版本。 2026-10-11：用户确认Seedream仿宋校字v2为v25角色提案当前定稿，所有现存历史图保留；当前文件以currentCompositeProposalFile为准。 2026-10-13：用户指定06档饱和度85.0（降低15.0）为v25当前定稿；原仿宋v2原路径存档，其余19张饱和度调整图与对比总览删除。",
+  "images": [
+    {
+      "version": "v1",
+      "file": "温乐瑶_第一章着装提案_v1.png",
+      "promptFile": "温乐瑶_第一章着装提案_v1.prompt.txt",
+      "status": "用户认可的提案归档",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-4f7730a2-19a1-422d-a2ac-e33945a0d7c1.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2264190,
+      "sha256": "972d894fa39ac734c2b47da77b839e31f35b57ddc6c7f650bc753791b47a2c99",
+      "references": []
+    },
+    {
+      "version": "v2",
+      "file": "温乐瑶_第一章着装提案_v2.png",
+      "promptFile": "温乐瑶_第一章着装提案_v2.prompt.txt",
+      "status": "面容对齐版，待用户评价",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-0e56a63a-afd1-48e6-8058-fa519c61b2e8.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2172838,
+      "sha256": "3c376f0b4a11da3079b89456db8b5a0266671beaa9ef1e8103a4686e79ac1973",
+      "references": [
+        {
+          "path": "温乐瑶_第一章着装提案_v1.png",
+          "role": "编辑目标：服装、体型、发型与版式"
+        },
+        {
+          "path": "../../头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+          "role": "唯一人脸与肤色基准；不采用低髻发型"
+        }
+      ]
+    },
+    {
+      "version": "v3",
+      "file": "温乐瑶_第一章内搭提案_v3.png",
+      "promptFile": "温乐瑶_第一章内搭提案_v3.prompt.txt",
+      "status": "独立内搭修订版，待用户评价",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-0b5f36d1-0a96-43fb-a534-977d34bc668f.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1734038,
+      "sha256": "214ee0f0acdb029199e8f121ce91ce361f413ce1a44bd458c0a1524b12058812",
+      "references": [
+        {
+          "path": "温乐瑶_第一章着装提案_v2.png",
+          "role": "内搭服装、半挽发式、玉梳及配件；取中心全身像"
+        },
+        {
+          "path": "../../身体设定/草稿/温乐瑶_全身设定_月白束胸短裤_束发直腿三视图_v1.png",
+          "role": "胸部体积、胸腰比例及直腿轮廓；不采用参考衣物、发型和赤脚"
+        },
+        {
+          "path": "../../头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+          "role": "脸型、五官、肤色、淡妆与面部绘制细节；不采用低髻发型"
+        }
+      ],
+      "changes": [
+        "从v2提案中单独提取内搭，改为单人竖幅全身图",
+        "腰带、绳结和垂带改为与裙子一致的墨青色",
+        "上围及胸腰比例对齐现有身体参考",
+        "站姿改为双腿自然直立，减弱膝内扣",
+        "面容细节按V15头部参考还原"
+      ]
+    },
+    {
+      "version": "v4",
+      "file": "温乐瑶_第一章内搭提案_v4.png",
+      "promptFile": "温乐瑶_第一章内搭提案_v4.prompt.txt",
+      "status": "正脸低髻枣红内搭，待用户评价",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-83ea7406-d5c1-4fbd-9050-dd61782d24a0.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1686650,
+      "sha256": "e302a2204970637a203da02231d19cf6b86de94bc987e513b422d368989d3bb9",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭提案_v3.png",
+          "role": "内搭编辑目标；保留上衣、上围、直腿、短裙结构与短靴"
+        },
+        {
+          "path": "../../头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+          "role": "正面面容、正视角度及低髻浅色发带发型的唯一参考"
+        }
+      ],
+      "changes": [
+        "端正正视镜头，去除侧头与头部倾斜",
+        "按V15复刻正脸和低髻浅色发带；替换半披发并移除玉梳",
+        "收细腰身，保留v3上围与自然直腿",
+        "腰封、结、垂带和短裙统一改为枣红色",
+        "去掉左脚铃铛及其系绳，保留短靴本身滚边"
+      ]
+    },
+    {
+      "version": "v5",
+      "file": "温乐瑶_第一章内搭提案_v5.png",
+      "promptFile": "温乐瑶_第一章内搭提案_v5.prompt.txt",
+      "status": "加厚内搭三视图，待用户评价",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-7e8f0a6d-60e4-49dc-8670-8b5ecb06c3d0.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1814187,
+      "sha256": "855e6a0dd7d7e7126631521abd9a13ec3e4e26c2a3af9a3720df0146571b5c6d",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭提案_v4.png",
+          "role": "服装与体型编辑目标；保持上围、细腰、直腿、枣红腰带及短裙、短靴与无脚铃状态"
+        },
+        {
+          "path": "温乐瑶_第一章着装提案_v1.png",
+          "role": "仅参考半挽长发、编髻与白玉桃花梳妆造，不采用原面容、墨青裙及脚铃"
+        },
+        {
+          "path": "../../头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+          "role": "正面与侧面面容、肤色及淡妆基准；不采用低髻浅色发带"
+        }
+      ],
+      "changes": [
+        "从单人竖幅全身图改为横幅正面、左侧面、背面三视图",
+        "暖白上衣增加领袖边与下摆的厚度、面料褶皱的分量，腰带继续收紧保持细腰",
+        "枣红短裙增加褶裥与裙边的厚实感，保持原短裙长度及暗纹",
+        "恢复v1半挽披发、编髻与白玉桃花梳，面容继续参考V15",
+        "保持枣红腰带和短裙、自然直腿、深色短靴，三视图均无脚铃"
+      ]
+    },
+    {
+      "version": "v6",
+      "file": "温乐瑶_第一章内搭提案_v6.png",
+      "promptFile": "温乐瑶_第一章内搭提案_v6.prompt.txt",
+      "status": "含笑背手站姿三视图，待用户评价",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-c28b5edb-20a8-423a-a015-e3e1f2ece7ec.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1753975,
+      "sha256": "7d293919f9ad413417347f708c8457c92273ff9ed6c676533b6f7babc70a2955",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭提案_v5.png",
+          "role": "编辑目标；人脸、身材、半挽披发玉梳、加厚暖白上衣、枣红腰带及短裙、短靴与无脚铃状态的唯一外观基础"
+        },
+        {
+          "path": "温乐瑶_第一章着装提案_v1.png",
+          "role": "仅参考中间内搭人物的表情、轻微侧头、双手在身后、重心与错步姿态，不移入原面容体型、墨青裙或脚铃"
+        }
+      ],
+      "changes": [
+        "延续v5正面、左侧面、背面三视图，只调整表情与姿态",
+        "借用v1内搭人物的柔和含笑与轻微侧头",
+        "双手从身体两侧移到身后，侧背视图补全轻叠手姿势",
+        "站姿改为轻微重心偏移、双脚前后错位和自然腿部重叠",
+        "保持v5面容、上围细腰与腿长、发型头饰、衣装厚度及配色、无脚铃状态"
+      ]
+    },
+    {
+      "version": "v7",
+      "file": "温乐瑶_第一章内搭提案_v7.png",
+      "promptFile": "温乐瑶_第一章内搭提案_v7.prompt.txt",
+      "status": "无腮红亮发厚衣深青腰带三视图，待用户评价",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-eb797dde-04f2-4632-bf4f-7f72f23df98b.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1753933,
+      "sha256": "5bb377d563ba7ae362cffdf539b46978850138c2c67b9ca343514af9873dbc47",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭提案_v6.png",
+          "role": "编辑目标；保持面容结构、身材与腰线、含笑微侧头背手错步动作、三视图版式、半挽披发玉梳、枣红裙及无脚铃状态"
+        },
+        {
+          "path": "温乐瑶_第一章着装提案_v1.png",
+          "role": "仅取内搭短裙的深青色和墨青色板约#293F43，应用于腰封、绳结及垂带；不采用原人物、衣装或脚铃"
+        }
+      ],
+      "changes": [
+        "去除可见脸部腮红，保留自然肤色、五官、眼唇淡妆和笑意",
+        "半挽披发与编髻更加柔顺亮泽，保持发型结构、长度及玉梳",
+        "衣装加厚，重点增加领袖边、衣摆与袖身分量，同时保持收腰",
+        "腰封、绳结和垂带统一改为v1裙子的深青色，短裙保持枣红",
+        "延续v6三视图的表情姿态、身材及无脚铃状态"
+      ]
+    },
+    {
+      "version": "v8",
+      "file": "温乐瑶_第一章内搭提案_v8.png",
+      "promptFile": "温乐瑶_第一章内搭提案_v8.prompt.txt",
+      "status": "动作版内搭三视图已获用户确认视觉定稿",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-4efe36ae-05ed-498c-9d0e-91f343de6038.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1727842,
+      "sha256": "72571b2679ee4772c610752e8b9ce01e24a4cbda0bc24703189286709c976d76",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭提案_v7.png",
+          "role": "编辑目标；提供裙子枣红配色、长度与腿部覆盖，以及面容、身材、动作、发型、上衣、深青腰带、短靴和三视图版式"
+        },
+        {
+          "path": "../../服饰与道具/02_石榴红高腰短褶裙/温乐瑶_石榴红高腰短褶裙_三视图_v1.png",
+          "role": "仅提供旧单件裙的软褶、围合搭接、弧形裙片及素面方向；不采用鲜亮石榴红和红色外露腰带"
+        }
+      ],
+      "changes": [
+        "三面短裙改为柔软细密垂褶与围合搭接，前侧面可见弧形外层裙片，背面连续软褶",
+        "保持v7枣红配色、短裙长度及搭接下完整内层；裙面大花纹简化为旧款的素面方向",
+        "保留v7深青腰带、布结与双垂带，不新增红色腰结",
+        "保留v7人物面容、身材、含笑微侧头背手错步动作、半挽披发玉梳、暖白厚上衣、短靴及无脚铃状态"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "主代理与独立代理目视核对v7及旧单件裙v1，三面软褶与前侧弧形搭接到位",
+          "枣红配色延续v7，没有移入旧款红腰带；搭接处内层完整、无开衩露腿",
+          "面容、姿态、发型、上衣、深青腰带、短靴和无铃状态均保留"
+        ],
+        "limitations": [
+          "人物三视图为视觉提案，不是服装纸样或严格三维旋转图；原单件裙v2仍对应v7，未另生成v8裙款的单件图"
+        ]
+      },
+      "approvalStatus": "approved",
+      "componentApprovals": [
+        {
+          "component": "skirt",
+          "name": "枣红软褶搭接短裙",
+          "chapter": "第一章",
+          "status": "approved",
+          "date": "2026-10-10",
+          "timezone": "Asia/Shanghai",
+          "userConfirmation": "好的，用这个v8的裙子作为第一章温乐瑶裙子的定稿",
+          "scope": "仅确认v8所示裙子的视觉外观；不将整套人物、其他衣饰或旧单件裙v2自动定稿",
+          "features": [
+            "v7延续的枣红色",
+            "柔软垂褶",
+            "围合搭接与弧形外层裙片",
+            "搭接处有完整内层覆盖"
+          ],
+          "referenceFile": "温乐瑶_第一章内搭提案_v8.png"
+        }
+      ],
+      "approval": {
+        "date": "2026-10-10",
+        "timezone": "Asia/Shanghai",
+        "userConfirmation": "温乐瑶这个动作内搭三视图定稿。",
+        "scope": "内搭v8动作版三视图整图：人物面容、身材、含笑侧头背手错步动作、发型头饰及全套内搭衣装；原先仅裙子的确认记录保留",
+        "usage": "后续第一章动作版内搭形象以v8为基准；新增自然站立v9为配套补图，仍待评价"
+      }
+    },
+    {
+      "version": "v9",
+      "variant": "自然站立无表情配套补图",
+      "file": "温乐瑶_第一章内搭_自然站立无表情三视图_v9.png",
+      "promptFile": "温乐瑶_第一章内搭_自然站立无表情三视图_v9.prompt.txt",
+      "status": "自然站立无表情三视图配套补图，待用户评价",
+      "approvalStatus": "pending_review",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-f8abca25-16dc-4f55-a97d-388682a9e859.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1723371,
+      "sha256": "f7fba304d9a75e4d1830581d39727fa5ff2baf2970eaf12854d80cc79dcfe72f",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭提案_v8.png",
+          "role": "唯一人物和衣装外观基准；保留面容肤色、身材、半挽亮发玉梳、暖白厚上衣、深青腰带、枣红软褶搭接短裙、短靴与无铃状态"
+        },
+        {
+          "path": "温乐瑶_第一章内搭提案_v5.png",
+          "role": "只提供自然垂手、头正直立与双脚自然分开的站姿，不采用v5的枣红腰带、宽厚褶裙或微笑表情"
+        }
+      ],
+      "changes": [
+        "沿用v8外观，将含笑微侧头背手错步改为端正头部、双手自然垂下、双腿自然站立且不交叉",
+        "表情改为眉眼和嘴唇放松的闭口中性表情，无笑意或皱眉",
+        "正面、左侧面、背面保持同一自然站姿，半挽发玉梳、枣红软褶搭接裙和深青腰带仍以v8为准"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "主代理与独立代理已对照v8与v5目视核对",
+          "头正、闭口中性表情、垂手自然站姿与不交叉足位到位",
+          "面容与身体比例、v8发型头饰和衣装保持，未移入v5红腰带或旧宽褶裙",
+          "三面完整无脚铃；侧面一腿自然遮挡另一腿，手指未见明显多指错接"
+        ],
+        "limitations": [
+          "为协调绘制的角色三视图，不宣称严格三维旋转或逐像素复刻；新补图仍待用户评价"
+        ]
+      },
+      "followupFeedback": {
+        "date": "2026-10-10",
+        "userComment": "温乐瑶的v9头正面头歪着，变正，直立",
+        "resolutionVersion": "v10",
+        "note": "此前目视检查未识别正面轻微倾头，本次按用户反馈修正；v9原图保留。"
+      }
+    },
+    {
+      "version": "v10",
+      "variant": "自然站立正头修订补图",
+      "file": "温乐瑶_第一章内搭_自然站立正头三视图_v10.png",
+      "promptFile": "温乐瑶_第一章内搭_自然站立正头三视图_v10.prompt.txt",
+      "status": "正面头部扶正的自然站立三视图，待用户评价",
+      "approvalStatus": "pending_review",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1ee68737-823b-4049-a401-bf12ad7e0981.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1707430,
+      "sha256": "0e0d4b8ff950a71844c576668aa4ef156b30a5ad61cdcbba331d34f74ea8db20",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭_自然站立无表情三视图_v9.png",
+          "role": "唯一编辑底图；仅扶正左侧正面人物头颈，保留面容、无表情站姿、衣装及其余两视图"
+        }
+      ],
+      "changes": [
+        "修正正面头部侧倾，使双眼水平、面部中线与颈部直立对齐",
+        "保持闭口中性表情、同一人物面容、半挽发玉梳和自然垂手站姿",
+        "保持暖白厚上衣、深青腰带、枣红软褶搭接裙、短靴与无铃状态；侧面和背面造型沿用v9"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "已目视对照v9：正面眼线水平，鼻与下巴中线直立，头颈对齐",
+          "人物面容、身材、衣装及侧背视图保持连续，未见需再次修正的问题"
+        ],
+        "limitations": [
+          "为图像局部编辑，保留目标以视觉对照核验，不宣称逐像素不变；待用户评价"
+        ]
+      }
+    },
+    {
+      "version": "v11",
+      "variant": "高清动作正面配套补图",
+      "file": "温乐瑶_第一章内搭_高清动作正面_v11.png",
+      "promptFile": "温乐瑶_第一章内搭_高清动作正面_v11.prompt.txt",
+      "status": "单幅高清动作正面图，待用户评价",
+      "approvalStatus": "pending_review",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-67b2211d-0494-4041-b2cb-b7bf2e9be86a.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1621925,
+      "sha256": "1a468d820ebc8a618d9ef4f24b0292fe6cfbdac8af6938c9ffca8271d2a6b290",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭提案_v8.png",
+          "role": "动作、微侧头含笑表情、半挽披发玉梳、身材及全部衣装基准，仅绘正面人物。"
+        },
+        {
+          "path": "../../头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+          "role": "人脸身份、五官细节与肤色基准，不移入低髻和浅色发带，不替换v8表情。"
+        }
+      ],
+      "views": [
+        "正面"
+      ],
+      "userRequest": "根据温乐瑶动作内搭提案图v8，生成她高清的动作正面设定图，去掉脸上的杂色，进一步参考温乐瑶头部设定，但是保持v8提案图的发型和表情，重新生成她高清的动作正面设定图",
+      "changes": [
+        "以v8正面人物重绘单幅全身动作图，保留微侧头含笑、背手错步及原身材衣装。",
+        "进一步参照头部V15细化五官和肤色，清理面部斑驳杂色，不改用V15的低髻或浅色发带。",
+        "保留v8半挽披发玉梳，第二步清除生成时额外出现的裙面花纹和重复花饰。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "referenceImages": [
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v8.png",
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png"
+          ],
+          "prompt": "Use case: identity-preserve.\nAsset: 温乐瑶 first-chapter inner outfit, high-definition SINGLE FRONTAL FULL-BODY ACTION portrait v11.\nCreate a fresh detailed redraw, not a crop or interpolated enlargement of the reference sheet.\n\nREFERENCE PRIORITIES:\nImage 1 = approved action inner-outfit three-view v8. The LEFTMOST FRONT figure is the exact source for pose, expression, head inclination, hairstyle, body proportions, garment construction and colors. Other views only clarify the same hairstyle and clothing.\nImage 2 = approved head-design reference V15. Use ONLY for her facial identity, fine anatomical structure, eye and lip shapes, and clean complexion. DO NOT copy image 2's low bun, pale ribbon or expression over image 1.\n\nONE adult 温乐瑶, frontal body and frontal gaze, full length from crown to both boot soles. Preserve v8's playful gentle closed-mouth smile and relaxed attentive eyes, subtle head inclination, shoulders, hands held together BEHIND her lower back, slight weight shift and staggered feet. Do not turn this into a walking pose, sleeve-adjusting gesture, neutral expression or straight formal stance. The front-view hands remain naturally hidden behind her; no hands suddenly appearing at the waist. Preserve v8's natural full bust, defined narrow waist, hip proportions, long natural legs, head-to-body ratio and boot design, without further exaggeration.\n\nFACE, HIGH PRIORITY: reconstruct the recognizable V15 face at high detail while retaining v8's expression: soft oval contour and delicate jaw, natural almond-shaped warm brown eyes at the reference size and spacing, subtle brows, small defined nose, softly shaped pale-red lips. Match the identity rather than a generic anime face. Clean even pale skin with coherent subtle light and shadow; remove irregular red/gray/purple/yellow blotches, speckles, color noise and patchy cheek color. No cheek blush, freckles, spots, glitter or oily highlights. Do not flatten the face into featureless plastic; keep precise eyelids, lashes, lip edges, delicate skin shading and small clean catchlights. Retain restrained soft eye makeup from V15 without importing heavier makeup.\n\nHAIR, exactly v8: glossy smooth dark half-up half-down long hair, upper braided/twisted arrangement, loose lower lengths down the back and a narrow lock over the same shoulder, original front parting and face-framing wisps. Preserve its white jade peach-blossom comb and placement as clarified by v8's side view, with only the naturally visible portion shown frontally. NO low nape bun, pale ribbon, high ponytail, new hair ornaments or different hair volume. Separate fine hair strands and controlled silky sheen.\n\nCLOTHES, exactly v8: opaque thick warm-ivory crossover long-sleeved upper garment, subtle tonal woven floral motif, softly substantial collar/cuff/hem, fitted natural waist. Deep dark teal cloth waist sash with matching side knot and two hanging tails at the original location; never red or black belt. Jujube-red short skirt with soft vertical folds, its distinctive CURVED overlapping outer panel and continuous covered inner layer, original length and hem sweep. Not a modern tennis skirt or rigid broad uniform pleats. Dark brown ankle boots with subdued dark-red piping and simple low soles. Preserve garment thickness and full coverage, bare legs, no socks, no ankle bell or cord. No cloak or hood, no new jewelry, weapon or prop.\n\nCOMPOSITION AND FINISH:\nPortrait canvas, request native 2048 × 3072 pixels, maximum fine detail; prioritize a clean face at full-resolution. One figure occupies most of the canvas with comfortable head and foot margins, entirely in frame. White/soft off-white studio background, minimal soft contact shadow, even soft light. Refined semi-realistic Chinese fantasy character illustration consistent with references, detailed but clean; no texture noise or oversharpen halos. No secondary figure, head inset, side/back panel, color chart or scenery. Small unobtrusive title at top exactly “温乐瑶 · 动作正面 v11”, no other text or watermark.\n",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1eae623d-5197-444d-912f-2f04bb50b242.png",
+          "result": "面容和动作完成；出现额外裙纹和小花饰，继续定点修正。"
+        },
+        {
+          "step": 2,
+          "referenceImages": [
+            "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1eae623d-5197-444d-912f-2f04bb50b242.png"
+          ],
+          "prompt": "Use case: precise-object-edit.\nEdit the supplied 温乐瑶 full-body frontal action v11 portrait with TWO tiny continuity corrections only:\n1. Remove the newly visible large floral/leaf patterns from ALL jujube-red skirt fabric, including curved overlapping front panel and side folds. Restore the approved v8 skirt's near-plain cloth, with only very subtle woven texture. Preserve the existing jujube-red color, lighting/shading, curved overlapping construction, soft folds, hem trim, exact length and silhouette. Keep the ivory blouse's tonal floral design unchanged.\n2. There is an extra small pale peach flower on the upper VIEWER-LEFT edge of her hairstyle, near the upper hair silhouette. Remove that extra little flower, replacing it with continuous dark hair. Retain the ONE established white jade peach-blossom comb at upper VIEWER-RIGHT of the hairstyle. Do not add a second ornament.\nPreserve everything else: same precise clean face and even skin, no blush or speckles, same fine eyes and lips, smiling expression, slight head inclination, glossy half-up half-down hairstyle and all main hair strands, body shape, behind-back hands, staggered legs, clothing thickness, teal belt knot/tails, boots, white background, lighting, composition, Chinese title and v11 number. No face repaint or pose change. Entire head and boots remain visible. Return the highest clean native detail supported, prefer 2048x3072, but do not introduce sharpening noise, pattern artifacts or new details.\n",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-67b2211d-0494-4041-b2cb-b7bf2e9be86a.png",
+          "result": "清除裙面明显花纹与多余花饰，选为归档图。"
+        }
+      ],
+      "qa": {
+        "status": "passed",
+        "review": "已目视核对单幅正面全身、v8含笑微侧头与背手错步动作、半挽披发和单枚玉梳；面部肤色干净均匀，未见原先斑驳杂色，保留自然明暗。暖白厚上衣、深青腰带、枣红软褶弧形搭接裙、深褐短靴及无脚铃状态保持。第一步新增的明显裙面花纹与第二枚小花饰已在第二步移除；面容还原与清晰度仍待用户评价。",
+        "limitations": [
+          "提示词请求2048×3072，工具实际原生输出1024×1536；按原始PNG保存，未程序放大。",
+          "属于v8动作版的单幅重绘补图，不替代已确认的v8三视图；非逐像素复制。"
+        ]
+      }
+    },
+    {
+      "version": "v12",
+      "variant": "穿斗篷动作正面",
+      "file": "温乐瑶_第一章形象_穿斗篷动作正面_v12.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷动作正面_v12.prompt.txt",
+      "status": "穿斗篷动作正面设定图已获用户确认定稿",
+      "approvalStatus": "approved",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-ef47ff96-7cdf-4572-abc3-828d80e63eff.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1920535,
+      "sha256": "fc54e9b4d5c6c50d9a4b1ebf1bea68bf52849606200eac540b1723c5e0cbfdb2",
+      "references": [
+        {
+          "path": "温乐瑶_第一章内搭_高清动作正面_v11.png",
+          "role": "人物身份、干净面容肤色、半挽披发玉梳、身材与全部内搭衣装基准。"
+        },
+        {
+          "path": "../../服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png",
+          "role": "唯一斗篷款式来源：绯红超厚主体、疏枝桃花刺绣、连体兜帽、白色绒边及领前系带。"
+        },
+        {
+          "path": "温乐瑶_第一章着装提案_v1.png",
+          "role": "仅参考最左外披人物的微侧头含笑、右手自然垂于前开口旁、左臂遮于斗篷下及错步站姿，不取旧面容、内搭配色、薄斗篷或脚铃。"
+        }
+      ],
+      "views": [
+        "正面"
+      ],
+      "userRequest": "根据温乐瑶v11动作正面图，配合v3版本的温乐瑶斗篷单件三视图，根据提案图v1的动作，形成温乐瑶v12动作穿斗篷正面设定图",
+      "prompt": "Use case: identity-preserve.\nAsset: 温乐瑶 v12 single full-body FRONTAL ACTION portrait wearing her new cloak.\n\nTHREE INPUTS, strict roles:\nImage 1: v11 frontal inner-outfit portrait. This is the SAME adult woman's identity and body reference. Preserve her exact recognizable face, clear even pale skin, eye/lip shapes, subtle closed-mouth smile, glossy half-up half-down hair with ONE white jade peach-blossom comb, natural body proportions, full bust and narrow waist, bare legs, and complete inner outfit.\nImage 2: standalone cloak v3 three-view. This is the ONLY cloak-design source: rich crimson, EXTRA-THICK padded fabric with subtle tonal jacquard, sparse pale ivory/blush five-petal peach flowers on fine branches at wearer's LEFT shoulder/front panel (viewer RIGHT), smaller branch at opposite lower hem, matching crimson cloth neck bow, ATTACHED HOOD, very fluffy white fur trim around hood opening, both front edges and entire curved lower hem.\nImage 3: original proposal v1. Use ONLY the LEFTMOST CLOAKED WOMAN'S POSE and the way the cape opens around the body. NOT the central hands-behind-back inner-outfit figure. Do not import her face, thin untrimmed cloak, red waist sash, dark teal skirt, ankle bell or other old styling.\n\nPOSE:\nTranslate image 3 leftmost cloaked figure's relaxed frontal stance to the woman from image 1. Gentle small head inclination and affectionate closed-mouth smile, eyes toward viewer. Frontal torso, subtle relaxed weight shift, feet lightly staggered as in that clothed figure, one leg slightly forward. Her OWN RIGHT arm (viewer LEFT) drops naturally by the hip through the cape's OPEN FRONT, wrist relaxed, fingers softly down, sleeve cuff visible just above hand. The hand can lightly touch the front edge but does not tightly grip it. Her LEFT arm is relaxed underneath the opposite cape panel and naturally hidden. No symmetric both-hands-behind-back pose, walking swing, raised hand, hand on waist, crossed arms, or sleeve-rolling. Natural anatomy and five fingers on visible hand.\n\nWEAR THE V3 CLOAK:\nThe single attached HOOD is LOWERED behind the neck and shoulders, leaving all of her v11 hair and face visible. Render the hood as real thick folded crimson fabric behind the neck, with its white furry rim turning back around the upper shoulders, naturally visible from the front. It is a hooded cape worn with hood down, NOT a hoodless cloak, NOT a separate fur scarf or second hood.\nHeavy broad padded drape around the shoulders and arms. Neck cloth ties form a modest crimson bow at the upper chest; below the tie the two thick fur-trimmed FRONT EDGES fall apart as in image 3, revealing warm-white blouse, dark teal waist sash, red skirt and bare legs down the center. The cloak fits around her real shoulders and falls approximately to the mid/lower calves as in the original cloaked figure; boots and lower legs remain visible, no floor-length train. Maintain the substantial volume and fluffy white continuous hem of image 2, never paper-thin flapping satin. Embroidery remains sparse and asymmetrical, visibly stitched, with large crimson negative space. Fur appears soft and white, not pink, gray, yellow or feathers. No sleeves or armholes in the cloak; visible hand emerges through the front opening.\n\nINNER OUTFIT LOCKED TO V11:\nOpaque warm-ivory thick crossover blouse with its existing subtle tonal floral weave; deep dark teal sash, side knot and two tails. Jujube-red SHORT soft-pleated overlapping skirt with curved outer panel, near-plain cloth, fully covered inner layer and original short length. Dark brown ankle boots with subdued dark-red piping and low soles. Keep the waist shape and body proportions of v11 even under layered clothing. Do NOT take image3's teal skirt or red belt; do not add large skirt patterns, thigh slit, socks, ankle bell, anklet, jewelry, weapon, bag or new prop.\nFACE: sharp clean v11 facial detail, no blotchy red/gray skin, freckles, spots, blush, noise or heavy makeup. Preserve the same half-up long hair and only ONE existing jade flower comb, do not convert to low bun or add ribbon.\nComposition: one single centered full-length frontal character on clean white background, portrait 1024x1536 or higher native detail, all hair, cloak hem, visible fingers and both boots inside generous margins. Refined semi-realistic Chinese fantasy illustration, matching v11, soft even light and subtle floor contact shadow. No head inset, extra person, side/back view, swatches or landscape.\nSmall title exactly “温乐瑶 · 穿斗篷动作正面 v12”. No other text or watermark.\n",
+      "changes": [
+        "以v11人物及完整内搭为基础，穿上斗篷单件v3。",
+        "采用提案v1最左外披人物的垂手与错步姿态，保留温柔含笑和微侧头。",
+        "兜帽放落肩后以露出既有发型面容；绯红厚主体、桃花刺绣及白绒边按v3表现。"
+      ],
+      "qa": {
+        "status": "passed",
+        "review": "已目视核对：v11面容与干净肤色、半挽发和单枚玉梳延续，暖白上衣、深青腰带、枣红软褶搭接短裙与深褐短靴可见。人物自身右手自然垂于斗篷前开口旁，左臂被遮挡，微侧头含笑、双脚错步。斗篷绯红厚垂、肩前及对侧下摆桃花刺绣、白绒帽缘前襟及下摆对应v3；兜帽放落肩后，露出面容发型。单幅全身，头顶、斗篷下摆与双靴完整，无脚铃；用户已确认整图定稿。",
+        "limitations": [
+          "兜帽放落与穿在人物身上的比例、衣褶遮挡为本次视觉呈现，不是精密裁剪图。",
+          "原生PNG直接归档，未程序修图或插值放大；v12已定稿；v8、v11及独立斗篷单件v3状态另行记录。"
+        ]
+      },
+      "followupFeedback": {
+        "date": "2026-10-10",
+        "userComment": "v13，腿脚的体态改回跟v11里面的动作设定正面的腿脚一样，不要交叠",
+        "resolutionVersion": "v13",
+        "note": "原v12交叠腿脚保留供追溯。"
+      },
+      "approval": {
+        "date": "2026-10-10",
+        "timezone": "Asia/Shanghai",
+        "userConfirmation": "还是用v12作为定稿吧。现在v13作为副稿。",
+        "scope": "v12穿斗篷动作正面整图，含面容发型、表情姿态、内搭与图中斗篷。",
+        "usage": "穿斗篷动作正面主稿与后续视觉基准。"
+      }
+    },
+    {
+      "version": "v13",
+      "variant": "穿斗篷正面腿脚不交叠修订",
+      "file": "温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.prompt.txt",
+      "status": "副稿：不交叠腿脚版本，保留供对照，以v12为穿斗篷主稿",
+      "approvalStatus": "alternate",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-49700c11-93a0-4e69-9f00-f90e16f77ed9.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1861926,
+      "sha256": "053c4331cb0665faa82320881f2d2dade32f334450c02758685b09630156584c",
+      "references": [
+        {
+          "path": "温乐瑶_第一章形象_穿斗篷动作正面_v12.png",
+          "role": "编辑底图，保留人物面容发型、含笑微侧头、垂手上身动作、内搭与斗篷，仅修订腿脚。"
+        },
+        {
+          "path": "温乐瑶_第一章内搭_高清动作正面_v11.png",
+          "role": "仅取腿脚姿态：双腿各在自身一侧、不交叉，双脚轻微前后错开。"
+        }
+      ],
+      "views": [
+        "正面"
+      ],
+      "userRequest": "v13，腿脚的体态改回跟v11里面的动作设定正面的腿脚一样，不要交叠",
+      "prompt": "Use case: precise-object-edit.\nEdit image 1, 温乐瑶's cloaked frontal action v12. Make v13 by changing ONLY the legs and feet to the pose in image 2, her v11 inner-outfit frontal portrait, and updating the title number.\n\nImage 1 is the EDIT TARGET: keep her face, clean skin, smile and head angle, hair and jade comb, body proportions, upper-body pose and visible right hand, all inner clothing, red embroidered thick cloak, lowered hood, white fur, fabric patterns, lighting, background, frame and composition unchanged.\nImage 2 is ONLY the LEG-AND-BOOT POSE reference. Copy the lower-body alignment from this v11 figure below the skirt: both thighs and shins remain on their own side, knees naturally close but NOT crossed, lower legs run almost parallel. Her own RIGHT boot on viewer LEFT is slightly farther back; her LEFT boot on viewer RIGHT is slightly forward. Each boot stays on its own side of the body centerline. Small natural front-back stagger and side separation, not a walking stride. Preserve the visible natural gap/contours between the calves. Do not carry over v12's diagonal leg crossing or stacked ankles.\nImportant user instruction: 腿脚不要交叠. Both lower legs and both boot outlines must read separately; no X-shaped calves, one shin crossing in front of the other, overlapping ankles, or one boot directly blocking the other. Do not overcorrect into a wide stance, bow legs or stiff symmetric military pose. Reproduce v11's natural gentle stance as closely as possible while avoiding overlap.\nKeep same leg length, thickness, skin tone and dark-brown ankle boots with muted red piping; no socks or bells. Do not alter skirt or cloak length to accommodate legs. Preserve cloak hem and front opening, only locally reveal the existing lining/background as needed after moving the legs. DO NOT REMOVE THE CLOAK or change the hand to the hands-behind-back pose of image2.\nTitle should read exactly “温乐瑶 · 穿斗篷动作正面 v13”. Portrait 1024x1536 or higher native detail, complete full body including both boots, clean detailed illustration. No new panels or objects.\n",
+      "changes": [
+        "以v12为底，将腿脚改回参照v11的自然前后错位站姿，双腿不交叉。",
+        "保持人物面容发型、笑意与上身动作，以及内搭和斗篷设计；标题版本改为v13。"
+      ],
+      "qa": {
+        "status": "passed",
+        "review": "已目视对照v12及v11：原交叉小腿已改为各在自身一侧、近乎平行的自然站姿，膝部靠近但小腿不再交叉；画面左靴略后、右靴略前。面容、发型、微侧头笑意、垂手、深青腰带与枣红短裙、绯红绣桃厚斗篷、白绒边和放落兜帽保持。全身与双靴完整，无脚铃；用户指定为副稿，主稿为v12。",
+        "limitations": [
+          "图像编辑按视觉对照核验，不宣称逐像素不变。",
+          "原生PNG直接归档，未程序修图或插值放大；v13按用户指定作为副稿。"
+        ]
+      },
+      "versionRole": "alternate",
+      "roleConfirmation": {
+        "date": "2026-10-10",
+        "timezone": "Asia/Shanghai",
+        "userConfirmation": "还是用v12作为定稿吧。现在v13作为副稿。",
+        "primaryVersion": "v12"
+      }
+    },
+    {
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-635dc890-ced3-43ef-ada9-17a9bc5c3d45.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1627645,
+      "sha256": "780238847a721daf56e78a0b8e0b547837b145338dc8fcd04353f6e0d894ad85",
+      "userRequest": "好的，这个可以。都定稿了。然后温月欣的动作提案正面设定图、温乐瑶的有动作内搭还没斗篷正面设定图都迭代一版增加女版的腰牌。腰牌挂在她们腰帶上。",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nEdit image 1, 温乐瑶's full-body inner-outfit frontal action portrait v11. Make v15 by adding ONE women's jade waist badge from image 2, hung securely from the existing dark teal WAIST SASH. Image 1 is the sole character EDIT TARGET: preserve her completely. Image 2 supplies ONLY the exact badge design and pale icy-pink material. This portrait has NO CLOAK and must stay without a cloak.\n\nPlace the badge at her RIGHT front-side waist (VIEWER LEFT), on the opposite side from the sash knot and hanging cloth tails. Use a short pink braided cord visibly looped around the sash itself, emerging at its lower edge, holding the top jade eye. The disc naturally hangs against the cream top's lower hem / upper hip just below the sash. It is a modest wearable accessory: roughly 4–5 cm diameter, smaller than her palm width, approximately the height of the waist sash. Do not enlarge it to show carving detail. Keep the cord short and plausible, no necklace or long tassel, no floating object, no extra metal clip or belt buckle.\nReproduce image2's round closed rim, integral eye, recessed solid ground, two raised floral branches (larger taller flower right, smaller left), foliage and lower-right curl, twin stems, all in very pale translucent blush-pink polished jade with warm moist luster. Readable miniature bas-relief as appropriate at full-body scale. No black/red painted motif, holes in disc, gold trim or extra badge.\n\nPreserve EXACTLY image1's facial identity, clean complexion, eye shape and eye direction, original gentle smile and slight head tilt, glossy half-up long hair and white jade peach-blossom comb, chest/body proportions and slim waist, hands hidden behind back, shoulders and arms, cream thick crossover floral top, dark teal sash width/knot/tails, jujube-red overlapping soft pleated short skirt, bare legs and original uncrossed gentle staggered feet, dark brown ankle boots. Do not alter face, hair, expression, stance, leg length or clothing patterns; no additional blush, spots, jewelry, bells, socks or cloak. Same full-body portrait composition, white background, grounded soft shadows, complete head and boots. Native 1024x1536 or higher clean detail. Top title exactly \"温乐瑶 · 内搭佩腰牌 v15\". One person one frontal image; no other panels, insets or text.",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_高清动作正面_v11.png",
+        "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png"
+      ],
+      "referenceRoles": [
+        "人物编辑底图，保留面容、发型、神态、动作、身体比例和衣装。",
+        "女款v2定稿，只提供腰牌形制、V5CC纹样、冰透浅粉玉质与粉绳。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "一枚女款粉玉腰牌以短粉绳挂在自身右侧前腰（画面左侧）的现有腰带上。",
+        "腰牌尺度约为腰带高度，保留圆环、双花凸纹及玉质效果；悬挂位置和尺度为本轮视觉补足。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "腰牌由粉绳连接现有腰带，未持在手中",
+          "原人物面容、动作与衣装延续，单幅正面全身完整",
+          "温乐瑶仍为无斗篷背手动作，原腿脚姿态保持",
+          "预留的穿斗篷加腰牌v14未生成；本次内搭使用v15"
+        ],
+        "limits": [
+          "全身图中的小尺寸纹样不用于核验精确雕刻细节，单件图仍为道具细节基准。"
+        ]
+      },
+      "approvalStatus": "draft_pending_review",
+      "version": "v15",
+      "variant": "无斗篷内搭动作正面增加女款腰牌",
+      "file": "温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.png",
+      "promptFile": "温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.prompt.txt",
+      "status": "待评价：v11内搭正面增加女款定稿腰牌",
+      "basedOn": [
+        "v11",
+        "女款冰透粉玉腰牌v2定稿"
+      ]
+    },
+    {
+      "version": "v16",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "userRequest": "好的，v4的腰牌重新给温月欣正面静立和温乐瑶的正面内搭有动作试一下",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-aa368f1e-f0eb-4ad1-b3fe-dbe419ed7b49.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1617523,
+      "sha256": "7d20e74bb6f7129f05a9600860ab28866fd193771179d9e01d8824f6623086da",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nImage 1 is the sole character edit target: 温乐瑶's v15 NO-CLOAK full-body inner-outfit action front portrait. Image 2 is ONLY the reference for the replacement accessory, women's translucent pure-white jade waist badge with WHITE braided cord v4.\nReplace ONLY the existing pink waist badge and pink cord on her own RIGHT waist (viewer LEFT) with the WHITE jade / WHITE cord version. Retain exactly the existing badge diameter, position and orientation, its visible secure connection to the same dark teal sash and short cord length. Copy image2's gently translucent pure-white polished jade, closed round rim and top eye, raised double-flower motif, recessed solid ground, leaves and lower-right spiral; larger flower right, smaller flower left. Soft jade luster and tiny natural relief shadows, NO painted black outlines, pink tint, metal or glowing light. Cord and knot must be white braided textile. Badge unobstructed and wearable-sized, not enlarged to display detail. Only one badge.\n\nLock EVERY other part to image1: same facial identity and facial features, eye direction, gentle smile and slight head angle, skin, glossy half-up long hair with jade peach-flower comb, body and waist proportions, hands behind back, shoulder position, thick cream floral crossover top, teal sash and tails, jujube-red overlapping soft pleated short skirt, bare legs with existing uncrossed gentle stagger, both brown ankle boots, lighting, shadows and background. Do not change head/pose/expression/clothes, add blush or bells, alter boots or introduce a cloak. Preserve complete full body and same framing, 1024x1536 or higher native detail.\nTop title exactly \"温乐瑶 · 内搭佩白玉腰牌 v16\". One frontal portrait, no inset and no other text.",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.png",
+        "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透白玉腰牌_白绳闭环双花浮雕_v4.png"
+      ],
+      "referenceRoles": [
+        "人物编辑底图：保留面容、神态、动作、衣装和原佩饰位置尺度。",
+        "女款白绳通透白玉腰牌v4：只提供腰牌和系绳替换参考。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "原粉玉腰牌和粉绳替换为通透纯白玉与白绳，位置、尺度与连接腰带的关系延续。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "白玉白绳挂在自身右侧前腰（画面左侧），牌面及绳子可见",
+          "原人物面容、发型、动作和衣装延续",
+          "无斗篷背手含笑动作保持"
+        ],
+        "limits": [
+          "全身佩饰较小，雕刻细节以腰牌单件v4为参考，未做像素级一致性检验。"
+        ]
+      },
+      "file": "温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.png",
+      "promptFile": "温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.prompt.txt",
+      "variant": "无斗篷内搭动作正面试戴白绳白玉腰牌",
+      "basedOn": [
+        "v15",
+        "女款通透白玉白绳腰牌v4"
+      ]
+    },
+    {
+      "version": "v17",
+      "variant": "无斗篷内搭动作正面换用v5暖白玉腰牌",
+      "file": "温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+      "promptFile": "温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "user-supplied external restoration",
+      "userRequest": "好的，温乐瑶的v16正面设定动作提案图改成使用这个v5暖白色腰牌，形成v17",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1567860,
+      "sha256": "b455e7320b2f76d49ecf4d38eda4f5357e267c8000f33709793bf20f1b544b0d",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nImage 1 is the sole character edit target: 温乐瑶's inner-outfit full-body action front v16, without a cloak. Image 2 is ONLY the accessory material/design reference: women's translucent WARM-WHITE jade waist badge v5 with white braided cord.\nCreate v17 with one very local change: the badge hanging at her own RIGHT waist (viewer LEFT) uses the exact warm-white jade material from image2 instead of image1's neutral white. Retain the original badge diameter, orientation, placement and cord length. Subtle creamy warm-white jade with gentle translucency, soft internal wisps and a moist polished luster, clearly warm compared with the neutral-white cord, but NOT yellow, gold, pink or beige. Closed round rim and top eye, raised double-flower design with taller larger right flower and smaller left flower, leaves, stems and lower-right spiral above a recessed solid jade ground. Keep fine relief readable naturally at full-body accessory scale; do not enlarge or over-sharpen it. The short braided cord remains WHITE, attached to exactly the same dark teal sash, badge completely visible. No new fastener, tassel or accessory.\n\nLock every other part of image1: exact face and facial proportions, original smile and eye direction, slight head tilt, skin tone, glossy half-up long hair and peach-blossom jade comb, body and slim waist, hands held behind back, shoulder/arm position, thick cream floral crossover top, dark teal sash/knot/tails, jujube-red overlapping pleated short skirt, bare legs and existing uncrossed staggered feet, dark brown ankle boots, background, lighting and composition. Do not tint the overall image to warm the badge. No face regeneration or makeup changes, no pose or clothing changes, no cloak or bells. One person, same full-body frontal portrait, head and feet complete, native 1024x1536 or higher.\nOnly update the top title to exactly \"温乐瑶 · 内搭佩暖白玉腰牌 v17\". No other text, panels or closeups.",
+      "basedOn": [
+        "v16",
+        "女款通透暖白玉腰牌v5"
+      ],
+      "referenceImages": [
+        "/root/.codex/attachments/d75152a7-feea-49d6-a0b0-f8e7d2a606ec/Refined Fantasy Character Sheet Restoration.png"
+      ],
+      "referenceRoles": [
+        "用户上传的外部去杂色修图，原样复制替换当前v17。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "自身右侧前腰（画面左侧）的原白玉腰牌改用v5暖白玉，保持白色系绳和悬挂尺度。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "用户上传图片原样复制，当前v17与附件字节及SHA-256一致",
+          "版本号、文件名和现有引用路径保留，原生1024×1536"
+        ],
+        "limits": [
+          "未进行再次生成或图像处理；外部修图工具与参数未提供。"
+        ]
+      },
+      "sourceFile": "/root/.codex/attachments/d75152a7-feea-49d6-a0b0-f8e7d2a606ec/Refined Fantasy Character Sheet Restoration.png",
+      "revisionDate": "2026-10-11",
+      "revisionTimezone": "Asia/Shanghai",
+      "revisionRequest": "你的v17杂色太多了，我用外部工具去掉杂色变成新的v17。请把v17替换为这张图。",
+      "revisionStatus": "current_user_supplied_replacement",
+      "originalGenerationMetadata": "历史版本/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17_原生成稿.json",
+      "originalGenerationImage": "历史版本/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17_原生成稿.png",
+      "promptRole": "保留的prompt与promptFile仅为原生成稿提示词；用户外部去杂色修图的工具和提示词未提供。",
+      "notes": [
+        "当前v17采用用户提供的去杂色修图；原生成稿与元数据另存历史版本。",
+        "用户要求替换当前图，并未额外声明整图定稿；既有审批状态保留。"
+      ]
+    },
+    {
+      "version": "v14",
+      "variant": "穿斗篷动作正面增加暖白玉腰牌（使用此前预留版号）",
+      "file": "温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "userRequest": "好的，这个v12的穿斗篷大作正面增加暖白色腰牌v5，腰牌位置和v17一致。部分被斗篷遮挡，这个是可以的。",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1b01e9ad-acd1-4298-a780-709573960a1d.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1880524,
+      "sha256": "39e868149b549b96e3501427c04f66a123a2fbfb44426bf46175e14631e0b130",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nCreate v14, the reserved cloak-with-waist-badge variant of 温乐瑶.\nImage 1 is the SOLE CHARACTER EDIT TARGET: approved v12 cloaked full-body action front. Preserve this image entirely apart from adding the waist badge and updating title.\nImage 2 is ONLY the WAIST BADGE PLACEMENT/SIZE reference: current user-restored v17 inner-outfit portrait. Do NOT copy its arm pose or leg pose, do NOT remove the cloak, do NOT alter the face to match it.\nImage 3 is ONLY the exact ACCESSORY reference: women's translucent warm-white jade waist badge v5, white braided cord and V5CC closed-circle raised twin-flower relief.\n\nAdd ONE small warm-white jade badge at her own RIGHT front waist (VIEWER LEFT), attached to the existing dark teal waist sash by the same short WHITE braided cord as image2. Match image2's body-relative attachment location (the right-hand section of sash opposite its knot/tails), badge diameter and vertical drop: the disc sits just below the sash over the lower cream top, well above the skirt. Disc about the sash height, not oversized. White cord, integral jade eye, closed round rim, recessed solid ground, raised two floral branches with larger flower on right and lower-right curl. Gentle translucent creamy warm-white polished jade, no gold metal or pink, no glowing motif.\n\nCRITICAL DEPTH AND OCCLUSION: v12's red cloak and thick white fur opening must stay exactly where they are. At this same right-waist position, the viewer-left front edge/fur trim may naturally overlap a small portion of the badge and/or its upper cord. This partial occlusion is explicitly desired/allowed; the badge is UNDER the cloak, hanging on the INNER waist sash, never pinned to the outside of the cloak or the fur. Allow the existing fur edge to mask the badge's outer upper-left portion naturally. The remaining warm jade portion should be visible in the opening. Do not pull the cloak aside, shift its edge, widen its opening, reposition the badge toward the center for visibility, or draw the whole badge on top of foreground fur. Keep believable soft occlusion shadows.\n\nPreserve v12's exact face, eyes, gentle smile, slightly tilted head, glossy half-up hair and comb, body proportions, lowered hood, red embroidered peach-blossom extra-thick cloak with white fur along hood/opening/hem, chest bow, inner cream floral top, dark teal sash, red short skirt, visible relaxed RIGHT hand on VIEWER LEFT and concealed other arm. Most importantly preserve v12's ORIGINAL CROSSED/STAGGERED LEG POSE and boots exactly. Do not import the uncrossed legs or hands-behind-back pose of image2. No new face spots, color speckles, noise, costume patterns or accessories. Clean illustration with same lighting, white background and full head-to-boots portrait framing.\nTitle exactly \"温乐瑶 · 穿斗篷佩暖白玉腰牌 v14\". One full-body frontal image, native 1024x1536 or higher. No extra panels, detail insets or other text.",
+      "basedOn": [
+        "v12穿斗篷动作正面定稿",
+        "当前v17用户去杂色修图",
+        "女款暖白玉腰牌v5"
+      ],
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷动作正面_v12.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+        "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+      ],
+      "referenceRoles": [
+        "唯一人物编辑底图：保留v12面容、斗篷、垂手动作与交叠腿脚。",
+        "仅取腰牌的右腰悬挂位置和尺度，未采用其背手或不交叠腿脚动作。",
+        "腰牌形制、暖白玉材质、白色系绳与V5CC双花雕刻。"
+      ],
+      "views": [
+        "正面"
+      ],
+      "visualChoices": [
+        "使用此前预留的穿斗篷加腰牌版号v14。",
+        "一枚暖白玉腰牌以短白绳系在自身右侧前腰（画面左侧），位置参照v17。",
+        "允许斗篷自然遮挡，不为露出腰牌扩大斗篷开口；成图牌面大部分可见，外侧贴近毛边。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "暖白玉腰牌位于右腰内搭腰带处，白绳连接腰带",
+          "v12红斗篷、白毛边、放落兜帽、垂手及交叠腿脚保持",
+          "单幅正面全身完整，图上标题v14"
+        ],
+        "limits": [
+          "小尺度腰牌雕刻以单件图为细节基准；未作像素级一致性检验。"
+        ]
+      }
+    },
+    {
+      "version": "v18",
+      "variant": "综合角色提案：外披、内搭、回眸与衣饰细节",
+      "file": "温乐瑶_第一章角色提案_外披内搭与回眸_v18.png",
+      "promptFile": "温乐瑶_第一章角色提案_外披内搭与回眸_v18.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-eeafee69-9703-4f7f-9f4f-d89c1d15a0cc.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2185267,
+      "sha256": "e60e0f6853b70a17755f8fb031d116b1c6992d2c4420bb50aa5dc7de17cb5042",
+      "userRequest": "v14和v17两张设定，联合其他新的物品设定，参考头部设定，参考提案图v1的布局和风格，重新生成温乐瑶角色提案图；回头特写严格参考头部设定重绘，保留面容和肤色，不要太白，全图干净不要有杂色。",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章着装提案_v1.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+        "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+      ],
+      "referenceRoles": [
+        "提案v1仅供布局、风格和半挽发回眸构图，不采用其旧服装配色与脚铃。",
+        "头部V15提供各视图面容与自然肤色，保留人物图的半挽披发。",
+        "v14供外披衣饰和垂手交叠腿姿。",
+        "用户外部修净的当前v17供内搭、身材和背手错步动作。",
+        "女款腰牌v5供暖白玉材质、白绳与闭环双花雕刻。"
+      ],
+      "inspectedObjectReferences": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/05_白玉桃花发梳/温乐瑶_白玉桃花发梳_三视图_v1.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.png",
+        "/root/projects/zhuohua/设定/服饰与物品/共用服饰/视觉设定/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.png"
+      ],
+      "inputNotes": [
+        "已查看斗篷v3、玉梳v1、短靴v2、共用腰带v1和上衣v2单件；这些补充图未直接提交生图工具，其约束写入提示词。",
+        "工具最多接收五张参考图；十图调用在生成前被参数校验拒绝，无输出，随后使用五张主要参考完成生成。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "prompt": "Use case: stylized-concept / identity-preserve.\nCreate a new high-resolution Chinese fantasy CHARACTER PROPOSAL BOARD for 温乐瑶, v18. One landscape illustration, approximately 3:2, ideally 3072x2048 or higher native detail. Meticulously clean polished semi-realistic illustrated finish.\n\nINPUT ROLES, in supplied order:\n1. Original proposal v1: ONLY its landscape layout, elegant Chinese typography, restrained decorative style, half-up hairstyle concept and over-shoulder portrait composition. Its old costume colors, bare cloak edge, old face, ankle bell and old accessory designs are obsolete.\n2. Head design V15: HIGHEST PRIORITY face identity and SKIN COLOR reference for EVERY depiction, especially large right-side over-shoulder portrait. Use all facial views to reconstruct the same person in the new angle.\n3. Cloaked action front v14: exact left full-body costume, pose, proportions, half-up hairstyle, current warm-white waist badge position. Hood down.\n4. Current user-cleaned inner action front v17: exact second full-body outfit, body proportions, hands-behind-back pose, leg pose, smile, half-up hairstyle, and clean rendering quality. Do not reproduce the overbright skin; head V15 is skin authority.\n5. Women's warm-white translucent jade badge v5: exact disc, white braided cord, closed circular rim, recessed solid background and raised twin flowers (right larger, left smaller), jade material.\nSupporting object requirements checked against the existing single-item designs: extra-thick crimson peach-embroidered hooded cloak with white fluffy hood/opening/hem trim; white jade comb bearing carved peach flower, bud and leaves; dark brown soft leather ankle boots with dark-red piping and low soles; deep teal cloth sash with fabric knot and double tails; thick warm-ivory crossover top with subtle tonal floral jacquard. These object shapes are already visible in images3/4; preserve them and show coherent details.\nReference priority: image2 for identity and skin, images3/4 for current full-body silhouettes and poses, image5 for the badge; images3/4 and the object descriptions above for other items, image1 for page layout/style only. The current RED soft-pleated overlapping wrap skirt is taken from images3/4, NOT the obsolete teal skirt in image1.\n\nLAYOUT: Closely echo image1. Large title upper left; leftmost FULL-BODY CLOAKED figure approximately first 31% of width; second FULL-BODY INNER OUTFIT figure next to it, same character and comparable scale. Both head-to-boots uncropped. A narrow vertical material/detail strip between them and the portrait. Large beautifully drawn OVER-THE-SHOULER portrait filling right third, showing upper back, flowing hair, face turned toward viewer-right in three-quarter profile, with enough visible face to verify identity. Far-right small comb and rear hairstyle insets. Bottom-right restrained five-color palette. Airy margins; enough room for each face.\nLeft figure preserves v14 relaxed visible right hand on viewer-left, other arm concealed, original crossed/staggered legs, crimson thick cloak with hood resting behind shoulders, ivory fur border, red chest bow and peach embroidery.\nSecond figure preserves v17 hands behind back, gentle smile, slight head tilt and original staggered legs, visibly thick warm ivory floral wrap top, narrow cinched waist, dark teal sash tied on viewer-right with two tails, jujube-red soft flowing short pleated wrap skirt with curved overlapping outer panel, dark brown ankle boots.\nBoth wear ONE small warm-white jade badge hanging by short white cord from her own RIGHT front waist (viewer LEFT), opposite sash knot, disc over lower blouse. v14 cloak may naturally partially conceal it; no moving it to cloak exterior.\n\nCRITICAL PORTRAIT REDRAW: completely redraw the large over-shoulder FACE from image2; NEVER reuse image1's profile face. Match V15's oval face, eye shape and spacing, brown eyes, soft eyebrows, nose bridge/tip and profile silhouette, chin/jaw, softly smiling light-red lips. Keep head V15's naturally warm peach-beige skin midtones with delicate light/shadow, not porcelain-white, grey, bleached, orange, heavily blushed or uniformly pale. Same skin tone on all faces, neck, hands and legs. Preserve soft subtle eye makeup and natural lip color, no blotchy cheek rouge. Retain current half-up braided/knotted glossy long dark hair and white jade peach comb as in images1/3/4, not V15's low-bun hairdo. Portrait, back inset and full figures must use the SAME half-up hairstyle. Silky neatly grouped lustrous hair, restrained fine strands, no noisy wispy scribbling.\n\nDETAIL STRIP: five clear small framed detail panels: peach embroidery with fur edge; thick crossover collar; red soft pleats and curved wrap hem; dark brown red-piped ankle boot; enlarged warm-white jade badge with white cord (REPLACES v1 ankle-bell panel). Far right comb close-up and back-of-head hairstyle. Show only these relevant costume accessories, no added bags or weapons, no ankle bells anywhere.\nText exactly, minimal clean Chinese type:\nTitle \"温乐瑶 · 第一章角色提案 v18\"\nFigure labels \"外披\" and \"内搭\"\nPortrait label \"回眸 · 半挽发式\"\nDetail labels \"桃花刺绣\" \"交领厚衣\" \"软褶搭接裙\" \"绯边短靴\" \"暖白玉腰牌\"\nFar-right labels \"白玉桃花梳\" \"背面发式\"\nPalette header \"色彩搭配\", swatch labels \"绯红\" \"暖白\" \"深青\" \"枣红\" \"暖白玉\".\nNo hexadecimal codes or tiny prose paragraphs.\n\nFinish: emulate the refined concept-board aesthetic of image1 with a smooth CLEAN warm off-white background, extremely faint peach branch corner accents and almost imperceptible landscape hint only at bottom. No aged parchment grain. Crisp contours, smooth continuous color fields and controlled soft gradients, natural fabric folds and deliberate subtle floral jacquard. No random freckles, colored specks, dirty skin, grey staining, chromatic noise, stippling, blotches, grain, watercolor dirt, scratchy crosshatching or patchy highlights on face/clothes/background. Keep all fine embroidery intentional and readable. Diffuse neutral lighting preserves the warmth and depth of the V15 skin; do not wash it out with high-key exposure. Harmonize all panels as a newly painted coherent board, not a collage of pasted sheets.",
+          "actualInputImages": [
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章着装提案_v1.png",
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/头部设定/当前参考/温乐瑶_头部设定_桃妆浅红唇微笑_v15.png",
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png",
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+            "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款通透暖白玉腰牌_白绳闭环双花浮雕_v5.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-54906e92-586e-456b-bf1e-c362025d5d29.png"
+        },
+        {
+          "step": 2,
+          "prompt": "Use case: precise-object-edit. Edit this v18 character proposal board with TWO TINY REMOVALS ONLY. Keep the entire board identical, especially all faces, skin tones, hairstyle, garment shapes, poses, colors, layout, Chinese text, jade waist pendants and portrait.\n1. On the INNER-OUTFIT FULL-BODY FIGURE in the second column, REMOVE the small round pale dangling ANKLE BELL and its little red fastening loop from the outside of her forward boot, at approximately x=623,y=876 on the 1536x1024 image. Reconstruct clean boot contour and background there. Preserve the boot's dark-red seam/piping, bare ankle and pose.\n2. In the BOOT DETAIL INSET in the narrow middle column, REMOVE the tiny pale bell-like loop/hanging piece at the rear right of the boot shaft, approximately x=874,y=641. Clean unadorned leather boot edge there.\nThere must be NO ankle jewelry, NO dangling ball, NO bell and NO extra loop on ANY boot. Preserve the white-cord circular waist badge in both full figures and in the bottom inset; these are waist badges and MUST NOT be removed.\nEverything else unchanged. Do not redraw the faces, do not whiten skin, do not introduce noise or spots. Same landscape canvas and original resolution.",
+          "actualInputImages": [
+            "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-54906e92-586e-456b-bf1e-c362025d5d29.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-eeafee69-9703-4f7f-9f4f-d89c1d15a0cc.png"
+        }
+      ],
+      "views": [
+        "外披动作全身",
+        "内搭动作全身",
+        "回眸半身特写",
+        "发式背面小图",
+        "衣饰与腰牌细节"
+      ],
+      "visualChoices": [
+        "沿用v1横版提案布局，五色配色栏改为绯红、暖白、深青、枣红、暖白玉。",
+        "原脚铃细节栏替换为暖白玉腰牌，保留当前两套人物均无脚铃。",
+        "回眸重新绘制为露出更多五官的四分之三侧面，肤色以头部V15为基准。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "两套全身衣装、右腰白绳暖白佩牌和回眸大特写均已呈现。",
+          "枣红软褶搭接裙、深青腰带、厚红斗篷白毛边保留。",
+          "第二步已去除内搭人物及短靴细节栏误带入的旧脚铃。",
+          "已目视核对头部参考面容方向和暖肤色；未见明显随机彩点或脏斑。",
+          "原生PNG直接复制，无插值放大或程序修图。"
+        ],
+        "limits": [
+          "实际原生尺寸1536×1024，未达到提示词期望的3072×2048。",
+          "回眸面容为多视图参考重绘，非像素级复刻；人物小图和饰物细节仍以原单件为准。"
+        ]
+      }
+    },
+    {
+      "version": "v19",
+      "variant": "柔顺乌黑披发与桃花梳插入方式修订",
+      "file": "温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+      "promptFile": "温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-a22d21fd-c083-44d2-8743-02223353286a.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2020403,
+      "sha256": "9ebd234b7415bc5a131ef38f1b8f9315740743e9f14bc439cc4b89b5d3ab6a71",
+      "userRequest": "现在的头发显得太毛躁了，参考散发的头部设定，变成柔顺、乌黑、有光泽的秀发。桃花梳直接在插在头发上。不用全部暴露出来。",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/头部设定/草稿/温乐瑶_头部设定_V15淡妆_散发四视图_v1.png"
+      ],
+      "referenceRoles": [
+        "v18综合角色提案为编辑底图，保留人物面容、肤色、动作、衣饰及版式。",
+        "V15淡妆散发四视图供披发结构与发质参考。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "prompt": "Use case: identity-preserve / precise-object-edit.\nEdit image1 (温乐瑶 character proposal board v18) into v19. Image2 is the existing V15 loose-hair head design, the reference for smooth flowing loose hair, identity and natural warm skin. Change HAIR and COMB PLACEMENT across the entire board, and the version/hairstyle labels only. Keep the composition, poses, expressions, face proportions, warm natural skin color, clothes and all other details of image1.\n\nHAIR REDESIGN in both full-body figures, the large over-shoulder portrait, the rear hairstyle inset, and the comb detail inset: use beautifully groomed loose black hair following image2. Remove the bulky braided top buns, woven coils and frizzy half-up nest. Smooth crown, soft side-parted front hair, long flowing loose lengths down the back with only gentle natural large curves, no chaotic crisscrossing flyaways. A small flat sweep of side hair may be held by the comb but no conspicuous bun or braided crown. Rich natural raven BLACK, not brown or grey; silky and supple, neatly aligned flowing strands grouped into smooth coherent locks, broad restrained satin-like highlights that follow curvature, deep black midtones with subtle sheen. Hair should be visibly smoother and BLACKER than image1, without lacquer/plastic appearance. Reduce almost all flyaways and eliminate the pale scratchy threadlike frizz and dry tangled ends. Use image2's streamlined falling hair structure with a cleaner, more polished finish.\n\nPEACH BLOSSOM COMB: keep one white jade peach flower comb on the existing side of the hair, but insert it directly INTO the hair at a believable shallow diagonal. Comb TEETH and most of its base buried under the hair, hidden by overlapping black locks. Only the modest carved peach blossom and part of its curved jade top edge peek out naturally. It must not lie fully exposed flat ON TOP of the hairstyle, not a giant white accessory, no visible row of protruding comb teeth. Flower can itself be partly overlapped by hair. Same placement and concealed insertion in both figures, large portrait, rear inset and comb detail inset. The detail inset shows the comb actually inserted under smooth hair, not a separate fully exposed product photo.\n\nIDENTITY AND SKIN: preserve the same person, original face shapes and gentle expressions in image1, supported by image2 identity. Retain natural warm peach-beige skin in face, neck, hands, legs; do not whiten or bleach skin, no new blush, no new freckles, no dirty/color speckles. Preserve the over-shoulder angle and expression.\nPreserve EXACTLY the crimson thick peach-embroidered hood-down cloak with white fur, ivory thick floral crossover top, deep teal sash, red soft-pleated overlapping short skirt, waist badges of warm-white jade and WHITE cords on own RIGHT waist (viewer LEFT), dark brown red-piped boots, all leg and arm poses and proportions. No bells or ankle jewelry. All material panels, palette, warm off-white background, ornaments and page layout stay unchanged. Don't add accessories.\n\nText edits only: title becomes \"温乐瑶 · 第一章角色提案 v19\"; portrait vertical label becomes \"回眸 · 柔顺披发\". Keep other labels unchanged, including \"白玉桃花梳\" and \"背面发式\".\nVery clean high-quality illustration, crisp controlled edges, smooth color fields without grain, no scratchy hair scribbles, no random color flecks, no dirty texture. Maintain landscape 1536x1024 or higher, full board uncropped.",
+          "actualInputImages": [
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png",
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/头部设定/草稿/温乐瑶_头部设定_V15淡妆_散发四视图_v1.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-664f679f-a77a-42c6-85fc-93ef00e3cb33.png"
+        },
+        {
+          "step": 2,
+          "prompt": "Precisely edit ONLY hair and comb occlusion on this v19 character board. Keep ALL faces, warm skin colors, bodies, clothes, poses, layout, text and other panels unchanged.\nThe long hair STILL looks brown, dry, wispy and tangled, and the comb teeth are STILL exposed. Correct these visibly:\nA. REPAINT the long lengths in the large right portrait and back-view inset as SLEEK STRAIGHT RAVEN BLACK HAIR. It should hang in broad smooth parallel flowing sections, like freshly brushed lustrous black silk. Make hair 30% darker with rich true black shadow/midtones and neutral soft silvery sheen. Replace the dozens of crossing individual scribble strands with a few unified large flowing locks. Eliminate ALL scattered flyaway threads and wispy grey hair halo at the edges and bottom. Ends gather neatly into several clean tapered broad sections with gently curved smooth outlines, NOT loose swirls, fuzz, tangles or spiderweb-like lines. The entire silhouette must be clean and continuous. Natural supple glossy black hair, not plastic, not a wig, not brown. Make full-body figure hair equally sleek and black. Preserve current smooth loose-hair structure, crown shape, side sweep and approximate length. No bun, no braid, no ponytail.\nB. BURY EVERY comb tooth under black hair in both the main portrait and upper-right comb inset. Paint an overlapping smooth black lock directly OVER the lower 70% of each white comb. Show only the small white peach flower and a very narrow edge of jade above the hair, while comb teeth and base completely disappear UNDER the hair. The flower may be partially overlapped at its lower edge. This is an inserted hair comb with hidden teeth, not a comb placed on the outside. Preserve accessory position and flower motif. Do this consistently in the small full figures and rear view too.\nThese corrections must be obvious on the long hair and accessory detail. Preserve face identity and exact natural warm skin. No added blushing or color speckle. Keep title v19 and everything else exactly unchanged. Same landscape dimensions.",
+          "actualInputImages": [
+            "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-664f679f-a77a-42c6-85fc-93ef00e3cb33.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-a22d21fd-c083-44d2-8743-02223353286a.png"
+        }
+      ],
+      "visualChoices": [
+        "以v18为底，参考V15淡妆散发四视图，将两套人物、回眸特写及背面小图的头发调整为柔顺、乌黑、有光泽的披发，简化原盘编发髻和散乱发尾。桃花梳缩小外露范围，自然插入发间；保留原面容、自然暖肤色、服饰、腰牌与布局。",
+        "标签改为“回眸 · 柔顺披发”，标题改v19。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "回眸大图和背面小图发丝更顺直、发色更深，去掉首步明显散乱发尾。",
+          "发梳外露面积缩小，花饰保留；发饰细节栏同步调整。",
+          "原人物面容、暖肤色、两套衣饰、右腰暖白玉腰牌、无脚铃状态与布局延续。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "部分短梳齿仍可见，未宣称全部隐藏；首步发饰仍过于外露，第二步已加强遮挡。",
+          "人物面容与原图为生成式保持，非像素级一致。"
+        ]
+      }
+    },
+    {
+      "version": "v21",
+      "variant": "内搭佩桃夭铃：自身左脚踝可见淡粉玉铃",
+      "file": "温乐瑶_第一章内搭_佩桃夭铃动作正面_v21.png",
+      "promptFile": "温乐瑶_第一章内搭_佩桃夭铃动作正面_v21.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "basedOn": "v17",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-6727cf9c-6c7d-47a1-bc18-7fe2df7ab56e.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1599116,
+      "sha256": "9e3db0b5fa226c1fe92d9ee0c9106b154b2b5d59c439b6f5b268647f2a159b35",
+      "userRequest": "v14和v17两张设定分别增加桃夭铃，系在自身左脚，参考桃夭铃定稿；穿斗篷交叉腿时允许遮挡，仅露红绳。",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nEdit image1, the CURRENT USER-CLEANED 温乐瑶 v17 inner-outfit full-body action front, into v21 by adding one small 桃夭铃 on HER LEFT ANKLE only. Image2 is the approved 桃夭铃 v6 object reference.\nHer anatomical LEFT leg is the leg on VIEWER RIGHT in this uncrossed/staggered pose, ending in the viewer-right/forward boot. Add a fine RED cord around the bare skin of that LEFT ankle immediately ABOVE the boot opening, about x=516,y=1295 in the 1024x1536 reference. Do not tie anything on the other ankle (viewer-left/rear boot). It is an ankle cord on skin, NOT a boot decoration or a cord around the boot shaft.\nSuspend ONE tiny knuckle-sized PALE PINK translucent JADE SPHERICAL BELL at the outer/viewer-right side of the left ankle from its small jade top eye. Scale it appropriately: about 16–20 pixels diameter in the 1024x1536 full-body frame, approximately one quarter of ankle width, not a large ball. A short drop next to the very top outer boot edge; no long dangling string. Fine red cord with two compact knots. Preserve the exact approved v6 round polished pale-pink jade body with delicate peach blossom low relief around the sides and three little petal sound holes on its UNDERSIDE only, as much as the small scale permits. No metallic slit, no brass, no ordinary silver jingle bell, no tassels. One bell only. Natural tiny contact shadows and physical attachment.\nPreserve the entire image otherwise: exact face and clean skin, original half-up hairstyle and peach jade comb, soft smile/head tilt, hands behind back, chest/waist proportions, legs and original staggered pose, ivory thick floral crossover blouse, deep teal sash, red curved overlapping pleated short skirt, brown dark-red-piped ankle boots, warm-white round jade waist badge with WHITE waist cord in original own-right-waist location (viewer LEFT), white background. Do not import v19's loose hairstyle. Do not bleach skin, add facial noise, recolor fabric, move or widen legs, alter boots or change waist badge.\nOnly update title to \"温乐瑶 · 内搭佩桃夭铃 v21\". Full-body 1024x1536 portrait, no added detail insets. Clean smooth rendered color with no random specks, blemishes or grain.",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+      ],
+      "referenceRoles": [
+        "v17为唯一人物编辑底图，保持原发型、衣饰、暖白玉腰牌及动作。",
+        "桃夭铃已定稿单件v6：半透明淡粉玉球形、四面桃花浅雕、底部三个音孔、小顶耳和细红绳双结。"
+      ],
+      "views": [
+        "动作正面"
+      ],
+      "visualChoices": [
+        "在自身左脚踝、短靴上方的裸露皮肤系细红绳。",
+        "内搭版自身左脚位于画面右侧，脚踝外侧露出指节大小的淡粉玉球铃。",
+        "本轮不套用v19新发型，也不改动v19综合提案。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视检查左脚归属、红绳位置与遮挡关系。",
+          "右脚未增加脚饰；暖白腰牌和白色腰绳保留。",
+          "人物发型、面容、衣饰与原动作延续。",
+          "原生1024×1536 PNG直接保存，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "人物图中铃体很小或被遮挡，四面雕刻、底部音孔与双结细节仍以桃夭铃v6单件定稿为准。"
+        ]
+      }
+    },
+    {
+      "version": "v22",
+      "variant": "穿斗篷柔顺乌发",
+      "file": "温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.png",
+      "promptFile": "温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "basedOn": "v14",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5e3a624e-31e0-41b8-8d81-3b83c12a2bdd.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1837155,
+      "sha256": "6de02ab18972f7bba0bfbc064cf9104cca7a49bbe3bb5ec5ea5463b9d7def787",
+      "userRequest": "删除腿不自然的v20；v14和v17分别改为v19那样柔顺乌黑有光泽的头发，v17再增加脚铃；v19只给内搭形象加脚铃，外披不管，将腰牌介绍栏换成桃夭铃介绍。",
+      "prompt": "Use case: identity-preserve / precise-object-edit.\nImage1 is the ONLY edit target: 温乐瑶 cloaked full-body v14. Image2 (v19 board) is ONLY a HAIRSTYLE, HAIR TEXTURE and COMB reference, especially the smooth black hair of its two full-body figures and large right portrait.\nCreate v22. Change only hair and title. Convert original brown braided bun/crown to the v19 smooth loosely swept-back long black hairstyle: sleek crown with a modest flat side sweep, no conspicuous braided bun; long glossy raven-black loose hair, aligned smooth locks, soft broad satin sheen, neat supple tapered ends, no frizz or tangled flyaway strands. The white jade peach comb is inserted into the side hair, mostly concealed, only its little flower and a narrow edge peeking out, teeth covered by hair. Match image2's hairstyle in a frontal view. Hair behind shoulders may naturally be partly hidden by the cloak.\nEXTREMELY IMPORTANT: freeze everything BELOW THE HEAD exactly as image1. Preserve the original v14 crossed legs, their exact outlines, knee positions, calf thickness, overlapping ankles, boot positions and pose. DO NOT redraw, straighten, uncross, retouch, shift, lengthen or reinterpret legs. Do not use the v19 board's leg pose. Do not add ANY ankle cord, bell or jewelry. The deleted bell experiment is not a reference.\nKeep exact face identity, facial proportions, expression, skin color, slightly tilted head, posture, visible hand, red extra-thick peach-embroidered hood-down cloak and white fur, red bow, ivory top, deep teal sash, red skirt, boots, warm-white jade waist badge with white cord at original right waist. Do not lighten skin or add complexion noise. White background, original framing and composition unchanged.\nTitle exactly \"温乐瑶 · 穿斗篷柔顺乌发 v22\". Single full-body portrait, 1024x1536, no additional panels. Only hair and title edited; clean color and no random speckles.",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png"
+      ],
+      "visualChoices": [
+        "以原v14为底，采用v19柔顺乌黑披发及半藏发间的桃花梳；不加脚铃，不以已删除v20为底。",
+        "保留v14原交叉腿和衣饰，腿脚不作为本轮调整目标。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视核对乌黑顺滑发质、自然肤色与原衣饰。",
+          "穿斗篷图未增加脚铃或脚踝红绳，仍用原v14为基准。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "生成式编辑并非像素级锁定；未声称腿脚或其他部位与输入逐像素一致。",
+          "人物图中小铃的雕刻与底部音孔仍以桃夭铃v6单件定稿为准。"
+        ]
+      }
+    },
+    {
+      "version": "v23",
+      "variant": "内搭柔顺乌发、左脚佩桃夭铃",
+      "file": "温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.png",
+      "promptFile": "温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "basedOn": "v17",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-de0e7519-92d8-4964-b7bf-50ca44f9e398.png",
+      "size": {
+        "width": 1024,
+        "height": 1536
+      },
+      "bytes": 1581756,
+      "sha256": "2291b64a75006883bd928b71df4d65f14194928ff707a7ed93f31d8be06c2ace",
+      "userRequest": "删除腿不自然的v20；v14和v17分别改为v19那样柔顺乌黑有光泽的头发，v17再增加脚铃；v19只给内搭形象加脚铃，外披不管，将腰牌介绍栏换成桃夭铃介绍。",
+      "prompt": "Use case: identity-preserve / precise-object-edit.\nCreate v23 by editing image1, the CURRENT USER-CLEANED v17 温乐瑶 inner-outfit full-body portrait. Image2 (v19 board) supplies ONLY the sleek black hairstyle, hair texture and partly concealed peach comb. Image3 is approved 桃夭铃 v6.\nTWO CHANGES plus title:\n1. Hair: match v19's smooth loosely swept-back loose long raven-black hair. Remove original bulky braided bun/crown; sleek crown, small flat side sweep, no topknot, aligned flowing long locks down shoulders/back with neat edges, broad subtle satin shine. Visibly black, silky, soft, not brown, not grey, no wiry flyaways or frizzy dry ends. Insert one white jade peach comb into side hair, mostly buried with only a small peach flower and a narrow jade edge exposed. Same frontal arrangement as v19's full-body inner figure; not the head angle of its large profile portrait.\n2. Add ONE tiny knuckle-sized 桃夭铃 on HER ANATOMICAL LEFT ANKLE, which is VIEWER-RIGHT and above the forward boot in image1. A thin RED cord tied around BARE SKIN just above the boot rim; tiny two knots. Suspend a pale-pink translucent JADE SPHERE on outer/viewer-right side, about 16–20 pixels diameter at native1024x1536, small integral top eye, peach blossom shallow relief all around, only three small underside petal holes. Natural short drop close to ankle, no long tassels. Not a generic silver jingle bell or metallic slitted sphere. Her other ankle remains bare. Cord is around skin, not around boot shaft.\nFreeze image1's existing legs and feet; adding accessory must not move, resize or re-pose any leg, knee, ankle or boot. Preserve exact face, expression, head tilt, warm skin, body proportions, hands behind back, cream thick floral blouse, deep teal sash, red pleated overlapping skirt, dark boots, warm-white waist badge and WHITE waist cord. Do not replace waist badge with bell. Keep white background and clean rendering without spots.\nTitle exactly \"温乐瑶 · 柔顺乌发内搭佩铃 v23\". Single full-body 1024x1536, head to boots uncropped, no insets.",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+      ],
+      "visualChoices": [
+        "以用户修净v17为底，采用v19柔顺乌黑披发；自身左脚（画面右侧）短靴上方系红绳小粉玉铃。",
+        "暖白玉腰牌和白色腰绳保持，未把腰牌换成铃。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视核对乌黑顺滑发质、自然肤色与原衣饰。",
+          "保留暖白腰牌及白绳；内搭脚铃为自身左脚。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "生成式编辑并非像素级锁定；未声称腿脚或其他部位与输入逐像素一致。",
+          "人物图中小铃的雕刻与底部音孔仍以桃夭铃v6单件定稿为准。"
+        ]
+      }
+    },
+    {
+      "version": "v24",
+      "variant": "综合提案：内搭加脚铃、桃夭铃介绍栏",
+      "file": "温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.png",
+      "promptFile": "温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "draft_pending_review",
+      "approvalStatus": "draft_pending_review",
+      "generationMode": "built-in imagegen",
+      "basedOn": "v19",
+      "sourceGeneratedFile": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-72b23c3f-38b6-4f02-b5a4-586a4db0747f.png",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1946513,
+      "sha256": "d3e4705f7cf27d2589d049d97916474884ef6df5aef405d26cd96bc34d04911b",
+      "userRequest": "删除腿不自然的v20；v14和v17分别改为v19那样柔顺乌黑有光泽的头发，v17再增加脚铃；v19只给内搭形象加脚铃，外披不管，将腰牌介绍栏换成桃夭铃介绍。",
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nEdit image1, 温乐瑶 v19 composite character proposal board. Image2 is the approved 桃夭铃 v6 object reference. Create v24 with ONLY two local content changes and title:\n1. Add a single SMALL 桃夭铃 to the INNER-OUTFIT full-body figure (the SECOND standing figure from left). Tie a fine RED cord around her own LEFT ankle, which is viewer-right/forward ankle just above boot opening at approximately x=604,y=855 of the1536x1024 board. Bell hangs at outer/viewer-right ankle, approximately 10–13px in diameter, knuckle-sized: translucent pale pink jade SPHERE, tiny top eye, peach flower low relief, red cord two tiny knots, no tassels or metal slit. Cord on bare skin above boot, not on boot shaft. Her other ankle stays bare. Preserve exact leg contours, lengths, stance and boots; do NOT change or regenerate the pose.\n2. REPLACE the bottom-most central detail panel that currently shows the warm-white waist badge (around x=730–895,y=770–937) with an enlarged PRODUCT DETAIL of 桃夭铃 from image2. Show the spherical pale-pink translucent jade bell with top eye, RED cord and two compact knots, carved peach blossom and delicate sparse leaves, soft glossy polished jade, three little sound holes on UNDERSIDE only. A clear frontal/three-quarter product view within this same rectangle, no extra panel. Change the old label \"暖白玉腰牌\" to \"桃夭铃\", with one small readable line underneath \"粉玉浅雕 · 红绳系左踝\". This is a change to the DETAIL INTRODUCTION PANEL ONLY.\nCRITICAL: KEEP the actual worn WARM-WHITE CIRCULAR JADE WAIST BADGES and WHITE waist cords on BOTH full-body figures EXACTLY unchanged. Do not replace their waist pendants with pink balls. They wear waist badge plus (inner figure only) ankle bell. Only the standalone bottom detail panel changes from waist badge to bell.\nDO NOT CHANGE the leftmost CLOAKED figure at all, including both ankles/legs. Add NO red cord and NO bell to cloaked figure. Leave its pose and original body contours untouched.\nFreeze the entire rest of image1: both faces and warm skin, smooth raven-black loose hair and partly concealed combs, large over-shoulder portrait, rear hairstyle inset, comb inset, four upper material panels, furred crimson cloak, ivory blouse, deep teal sash, red pleated wrap skirt, boots, palette, background, ornaments, every other label and page layout.\nTitle exactly \"温乐瑶 · 第一章角色提案 v24\". Landscape1536x1024, clean smooth illustration without grain, speckles or dirty colors. No new hairstyle or face changes. No leg alterations.",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+      ],
+      "visualChoices": [
+        "以v19为底，仅给内搭人物自身左脚加铃，外披人物不加铃。",
+        "中央最下方腰牌细节栏改为桃夭铃放大图和“粉玉浅雕 · 红绳系左踝”说明；两个人物实际佩戴的暖白腰牌均保留。",
+        "第二步缩小首步偏大的佩戴铃体，产品放大细节不缩小。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视核对乌黑顺滑发质、自然肤色与原衣饰。",
+          "保留暖白腰牌及白绳；内搭脚铃为自身左脚。",
+          "原生PNG直接复制，无程序修图或插值放大。"
+        ],
+        "limits": [
+          "生成式编辑并非像素级锁定；未声称腿脚或其他部位与输入逐像素一致。",
+          "人物图中小铃的雕刻与底部音孔仍以桃夭铃v6单件定稿为准。"
+        ]
+      },
+      "generationSteps": [
+        {
+          "step": 1,
+          "prompt": "Use case: precise-object-edit / identity-preserve.\nEdit image1, 温乐瑶 v19 composite character proposal board. Image2 is the approved 桃夭铃 v6 object reference. Create v24 with ONLY two local content changes and title:\n1. Add a single SMALL 桃夭铃 to the INNER-OUTFIT full-body figure (the SECOND standing figure from left). Tie a fine RED cord around her own LEFT ankle, which is viewer-right/forward ankle just above boot opening at approximately x=604,y=855 of the1536x1024 board. Bell hangs at outer/viewer-right ankle, approximately 10–13px in diameter, knuckle-sized: translucent pale pink jade SPHERE, tiny top eye, peach flower low relief, red cord two tiny knots, no tassels or metal slit. Cord on bare skin above boot, not on boot shaft. Her other ankle stays bare. Preserve exact leg contours, lengths, stance and boots; do NOT change or regenerate the pose.\n2. REPLACE the bottom-most central detail panel that currently shows the warm-white waist badge (around x=730–895,y=770–937) with an enlarged PRODUCT DETAIL of 桃夭铃 from image2. Show the spherical pale-pink translucent jade bell with top eye, RED cord and two compact knots, carved peach blossom and delicate sparse leaves, soft glossy polished jade, three little sound holes on UNDERSIDE only. A clear frontal/three-quarter product view within this same rectangle, no extra panel. Change the old label \"暖白玉腰牌\" to \"桃夭铃\", with one small readable line underneath \"粉玉浅雕 · 红绳系左踝\". This is a change to the DETAIL INTRODUCTION PANEL ONLY.\nCRITICAL: KEEP the actual worn WARM-WHITE CIRCULAR JADE WAIST BADGES and WHITE waist cords on BOTH full-body figures EXACTLY unchanged. Do not replace their waist pendants with pink balls. They wear waist badge plus (inner figure only) ankle bell. Only the standalone bottom detail panel changes from waist badge to bell.\nDO NOT CHANGE the leftmost CLOAKED figure at all, including both ankles/legs. Add NO red cord and NO bell to cloaked figure. Leave its pose and original body contours untouched.\nFreeze the entire rest of image1: both faces and warm skin, smooth raven-black loose hair and partly concealed combs, large over-shoulder portrait, rear hairstyle inset, comb inset, four upper material panels, furred crimson cloak, ivory blouse, deep teal sash, red pleated wrap skirt, boots, palette, background, ornaments, every other label and page layout.\nTitle exactly \"温乐瑶 · 第一章角色提案 v24\". Landscape1536x1024, clean smooth illustration without grain, speckles or dirty colors. No new hairstyle or face changes. No leg alterations.",
+          "actualInputImages": [
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png",
+            "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-9c3df93d-f270-422c-963e-3095125e4e7d.png"
+        },
+        {
+          "step": 2,
+          "prompt": "Precise small-object correction ONLY. Keep this v24 board identical except the tiny bell worn on the SECOND full-body figure's viewer-right ankle.\nThe worn ankle bell is currently too big and the red cord too high on the lower leg. SHRINK this worn pink bell to HALF its current diameter, about 11–12 pixels on this1536x1024 board. Move the fine red cord and its attached tiny bell DOWN toward the boot opening: cord on bare ankle about 8–12 pixels ABOVE the boot rim, around y=852–857 instead of current y=810. The tiny bell hangs at the OUTER viewer-right side of this same ankle, near x=621,y=866, next to the upper boot rim. Erase old high cord and old oversized ball, reconstruct clean original skin. No change at all to leg shapes or boot positions.\nDo NOT shrink or edit the large enlarged product bell in the lower central inset. That is a correct magnified detail panel. Do NOT change any waist badge, cloaked figure, face, hair, skin color, clothing, pose, labels, title v24, material panels, background or layout. Only correct size and height of inner figure's worn ankle bell. Maintain small pale-pink jade sphere and red cord, not metal.",
+          "actualInputImages": [
+            "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-9c3df93d-f270-422c-963e-3095125e4e7d.png"
+          ],
+          "output": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-72b23c3f-38b6-4f02-b5a4-586a4db0747f.png"
+        }
+      ]
+    },
+    {
+      "version": "v25",
+      "variant": "用户提供清理锐化替换版，沿用v25定稿",
+      "file": "温乐瑶_第一章角色提案_净色亮发_v25.png",
+      "promptFile": "温乐瑶_第一章角色提案_净色亮发_v25.prompt.txt",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "approved",
+      "approvalStatus": "approved",
+      "generationMode": "user-supplied cleaned and sharpened image",
+      "basedOn": "v25原定稿的用户清理锐化版本",
+      "size": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2112842,
+      "sha256": "700f1336ec2addd32b234282c5abdee831e718440b3899d50724868f31bc5006",
+      "userRequest": "用户提供v25清理锐化版，要求替换并记录。",
+      "referenceImages": [
+        "/root/.codex/attachments/9d9130d7-a20d-411a-a92b-b4e2ade70c9d/codex-clipboard-e54f34f8-5268-4b1f-8a72-5b211d208a40.png"
+      ],
+      "referenceRoles": [
+        "用户上传的替换成图，按原始字节直接复制，无再次生图、重采样或额外锐化。"
+      ],
+      "approvedAt": "2026-10-11",
+      "approvalSource": "好的吧，温乐瑶角色提案图定稿25了。",
+      "approvalScope": "v25整张温乐瑶角色提案图定稿；不自动改变其他单幅、物品或正式文字设定状态。",
+      "sourceFile": "/root/.codex/attachments/9d9130d7-a20d-411a-a92b-b4e2ade70c9d/codex-clipboard-e54f34f8-5268-4b1f-8a72-5b211d208a40.png",
+      "revisionStatus": "historical",
+      "replacedAt": "2026-10-11",
+      "replacementRequest": "这个是温乐瑶v25变干净锐化之后的版本，请替换并记录吧",
+      "promptRole": "本提示词文件仅对应历史原生成稿；用户外部清理锐化所用工具、参数或提示词未提供。",
+      "originalGeneratedArchive": "历史版本/温乐瑶_第一章角色提案_净色亮发_v25_原生成稿.png",
+      "originalMetadataArchive": "历史版本/温乐瑶_第一章角色提案_净色亮发_v25_原生成稿.json",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "确认上传图标题为v25及既有角色提案内容。",
+          "当前PNG与用户附件字节完全一致。",
+          "原生成稿与原元数据完整另存历史版本。",
+          "沿用v25已确认定稿状态及原引用路径。"
+        ],
+        "limits": [
+          "用户未提供外部处理工具、参数或提示词，不推测处理流程。"
+        ]
+      },
+      "supersededBy": "v25-seedream-fangsong-v2"
+    },
+    {
+      "version": "v25-seedream-cleantext-v1",
+      "variant": "v25的Seedream处理稿去水印与宋体校字副本",
+      "file": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png",
+      "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
+      "processingScript": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.typeset.py",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "pending_review",
+      "approvalStatus": "pending",
+      "generationMode": "builtin imagegen watermark restoration + user-authorized deterministic typography",
+      "sourceFile": "/root/.codex/attachments/fda3a3a9-b805-4c24-a752-6f3c538aad6e/图片生成需求.png",
+      "sourceArchive": "历史版本/温乐瑶_第一章角色提案_v25_Seedream用户原图.png",
+      "sourceSha256": "06ac52bb4c9d95b8f4c9800c7a85b11ac36b0545ba44092ea5d4ad3c4f910cc8",
+      "watermarkRestorationIntermediate": "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+      "sourceGeneratedFiles": [
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-25a5c47b-af0c-4f77-842e-50fca3f008b9.png",
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-84eb0fd6-0677-41f6-81b9-f3343da3ee49.png",
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-f0e1c3fe-b2a1-4b37-ae33-c61d93990be8.png"
+      ],
+      "size": {
+        "width": 2576,
+        "height": 1696
+      },
+      "bytes": 5307582,
+      "sha256": "3d91289ed3c64f2a369b3c2b31014d00ef18311cd8fae00c3ca27af76224aa1a",
+      "userRequest": "去掉右下角水印，保留画面其他内容，并且让文字正确且清晰。",
+      "typesettingAuthorization": "可以，沿用原图的书法标题和宋体标签",
+      "font": "Noto Serif CJK SC Regular；原书法标题和色彩搭配题字保留",
+      "processing": "以用户上传原图为底；第一次imagegen结果仅用于右下角水印区域背景重建；标签按准确Unicode字符串用宋体重新排字。后两次生图不用于最终画面。",
+      "correctedLabels": [
+        "外披",
+        "内搭",
+        "回眸·柔顺披发",
+        "桃花刺绣",
+        "交领厚衣",
+        "软褶搭接裙",
+        "绯边短靴",
+        "桃夭铃",
+        "粉玉浅雕·红绳系左踝",
+        "白玉桃花梳",
+        "背面发式",
+        "绯红",
+        "暖白",
+        "深青",
+        "枣红",
+        "暖白玉"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "水印移除，完整画幅保留。",
+          "文字按准确字符串重排，含夭、眸、披、褶、梳、绯、踝。",
+          "最终尺寸与用户原图一致。",
+          "文字和水印处理区域外像素与用户原图完全一致；全图98.44%像素未变化。"
+        ],
+        "limits": [
+          "水印遮挡的局部背景为重建内容。",
+          "本图单独归档待用户评价，不覆盖既有v25定稿。"
+        ]
+      },
+      "revisionStatus": "historical",
+      "supersededBy": "v25-seedream-fangsong-v2"
+    },
+    {
+      "version": "v25-seedream-fangsong-v2",
+      "variant": "v25角色提案历史定稿：Seedream仿宋校字版",
+      "file": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
+      "promptFile": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.prompt.txt",
+      "processingScript": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.typeset.py",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "approved",
+      "approvalStatus": "approved",
+      "generationMode": "user-authorized deterministic FangSong typography; inherited watermark restoration",
+      "sourceFile": "/root/.codex/attachments/fda3a3a9-b805-4c24-a752-6f3c538aad6e/图片生成需求.png",
+      "sourceArchive": "历史版本/温乐瑶_第一章角色提案_v25_Seedream用户原图.png",
+      "sourceSha256": "06ac52bb4c9d95b8f4c9800c7a85b11ac36b0545ba44092ea5d4ad3c4f910cc8",
+      "watermarkRestorationIntermediate": "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+      "sourceGeneratedFiles": [
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-25a5c47b-af0c-4f77-842e-50fca3f008b9.png",
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-84eb0fd6-0677-41f6-81b9-f3343da3ee49.png",
+        "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-f0e1c3fe-b2a1-4b37-ae33-c61d93990be8.png"
+      ],
+      "size": {
+        "width": 2576,
+        "height": 1696
+      },
+      "bytes": 5316943,
+      "sha256": "83642355eb758a20942b660211f1311408abd044443a8de7c3517e8bf58e14b6",
+      "userRequest": "不对，使用仿宋体，不要用宋体",
+      "typesettingAuthorization": "不对，使用仿宋体，不要用宋体",
+      "font": "FandolFang Regular（仿宋）",
+      "processing": "沿用v1相同原图、文字清理和去水印区域，仅将16处标签字体从宋体改为Fandol仿宋。保留原书法标题及色彩搭配题字。本轮未调用imagegen。",
+      "correctedLabels": [
+        "外披",
+        "内搭",
+        "回眸·柔顺披发",
+        "桃花刺绣",
+        "交领厚衣",
+        "软褶搭接裙",
+        "绯边短靴",
+        "桃夭铃",
+        "粉玉浅雕·红绳系左踝",
+        "白玉桃花梳",
+        "背面发式",
+        "绯红",
+        "暖白",
+        "深青",
+        "枣红",
+        "暖白玉"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "字体内部名称为FandolFang Regular；所有标签字符均在字体字符表中。",
+          "文字区域外与上一版像素完全一致，原书法标题和插画未修改。",
+          "尺寸2576×1696保持，去水印结果沿用。"
+        ],
+        "limits": [
+          "本次仅确认视觉资产，不同步改写正式人物文字或样章。"
+        ]
+      },
+      "fontFile": "创作工作台/工具资源/字体/fandol/FandolFang-Regular.otf",
+      "fontSource": "https://tug.ctan.org/fonts/fandol/",
+      "basedOn": "温乐瑶_第一章角色提案_v25_Seedream校字净图_v1.png",
+      "approvedAt": "2026-10-11",
+      "approvalSource": "好的，历史版本都存好，上面仿宋体这一版作为定稿版本。",
+      "approvalScope": "温乐瑶第一章角色提案v25整图，以Seedream处理、去水印、仿宋校字v2为当前定稿；保留全部现存历史版本。",
+      "revisionStatus": "historical_approved",
+      "historicalGeneratedArchives": [
+        "历史版本/温乐瑶_第一章角色提案_v25_Seedream去水印中间稿.png",
+        "历史版本/温乐瑶_第一章角色提案_v25_Seedream文字修复中间稿.png",
+        "历史版本/温乐瑶_第一章角色提案_v25_Seedream黑体校字中间稿.png"
+      ],
+      "historyIndex": "历史版本/v25_版本沿革.md",
+      "supersededAt": "2026-10-13",
+      "supersededBy": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png"
+    },
+    {
+      "version": "v25-saturation85",
+      "variant": "v25角色提案当前定稿：饱和度85.0，降低15.0",
+      "file": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+      "date": "2026-10-13",
+      "timezone": "Asia/Shanghai",
+      "status": "approved",
+      "approvalStatus": "approved",
+      "revisionStatus": "current_approved",
+      "approvedAt": "2026-10-13",
+      "approvalSource": "现在请使用饱和度为 06_饱和度85.0_降低15.0 的作为定稿吧。但是之前的v25还是存档。其他的饱和度调整图可以删除。",
+      "basedOn": "温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png",
+      "sourceSha256": "83642355eb758a20942b660211f1311408abd044443a8de7c3517e8bf58e14b6",
+      "originalSelectedFile": "饱和度20档_97.5至50_20261012/06_饱和度85.0_降低15.0.png",
+      "generationMode": "user-provided saturation adjustment; archived without changing image bytes",
+      "processing": {
+        "method": "ImageMagick HSL modulate",
+        "command": "magick SOURCE -define modulate:colorspace=HSL -modulate 100,S,100 OUTPUT",
+        "saturation_percent": 85.0,
+        "reduction_percent": 15.0
+      },
+      "size": {
+        "width": 2576,
+        "height": 1696
+      },
+      "bytes": 5230446,
+      "sha256": "17e14bf21f54e35949278d6a612d7b375a337c938bb5a8eef96f7ba16aac39ff",
+      "historyIndex": "历史版本/v25_版本沿革.md"
+    }
+  ],
+  "notes": [
+    "v1为上一轮第二次生图输出，按用户所指的最终提案图原样复制归档。",
+    "v2以v1为编辑目标、V15为面容参考；原生PNG直接保存，没有程序修图或插值放大。",
+    "v1—v3的桃夭铃与玉梳为穿搭示意，单件细节仍查各自物品索引；v4按用户要求采用V15低髻浅色发带，不佩玉梳或脚铃。",
+    "v5恢复原提案v1的半挽披发与白玉桃花梳，V15只提供面容淡妆；三视图继续不佩脚铃。图中服装厚度与发饰细节为造型示意，非量化尺寸或单件定稿。",
+    "v6仅以v1中心内搭人物作为表情姿态参考，人物外观保持v5；侧背手势从正面参考补全，为绘制造型图，不宣称严格三维旋转一致。",
+    "v7腰带颜色取v1裙子墨青色板约#293F43；色板为配色参考，图中有正常明暗变化。短裙仍枣红，头发亮泽调整不改变半挽披发结构。",
+    "v8只将裙款换为旧单件裙v1的软褶与弧形搭接，枣红及其余外观沿用v7。旧单件裙v1与本提案v1分别编号；本轮未更新单件裙图。",
+    "2026-10-10：用户确认v8中的裙子为温乐瑶第一章裙子视觉定稿，后续裙款以v8为准。确认仅限裙子；不扩展到整套人物或其他衣饰，原图与提示词不改。",
+    "2026-10-10：用户进一步确认v8整个动作版内搭三视图定稿，覆盖原先仅裙子的确认范围；原v8 PNG与提示词未改动。v9为沿用v8外观、借v5自然站姿并改无表情的配套补图，待评价，不取代动作版v8。",
+    "2026-10-10：用户指出v9正面头部仍歪，v10以v9为唯一输入局部扶正头颈；v8动作版定稿状态不变，v9保留，v10为当前自然站立补图、待评价。",
+    "2026-10-10：新增v11单幅动作正面，v8提供造型动作表情，头部V15提供五官肤色；内置imagegen两步生成，清除面部杂色及首步额外裙纹花饰，实际1024×1536。v8定稿、v10自然站立补图入口保留，v11待评价。",
+    "2026-10-10：新增v12穿斗篷动作正面，v11供人物与内搭、斗篷单件v3供绯红绣桃超厚兜帽白绒边、提案v1最左外披人物供姿态；兜帽放落肩后，单幅正面，待评价。内置imagegen一次生成，原生1024×1536。",
+    "2026-10-10：v13以v12为底，参照v11修正交叠腿脚，保留斗篷及上身造型；内置imagegen一次编辑，原生1024×1536，待评价，v12保留。",
+    "2026-10-10：用户确认v12为穿斗篷动作正面定稿，v13作为副稿。本次仅登记版本状态，不新增图片。"
+  ],
+  "currentApprovedVersion": "v8",
+  "currentSupplementaryVersion": "v10",
+  "currentActionFrontVersion": "v23",
+  "currentCloakedActionFrontVersion": "v22",
+  "approvedCloakedActionFrontVersion": "v12",
+  "alternateCloakedActionFrontVersions": [
+    "v13"
+  ],
+  "currentCompositeProposalVersion": "v25-saturation85",
+  "withdrawnVersions": [
+    {
+      "version": "v20",
+      "date": "2026-10-11",
+      "reason": "用户认为腿不自然，明确要求删除此版本。",
+      "action": "删除项目内PNG与提示词、移除有效图片条目和链接；历史生成记录加注撤回。"
+    }
+  ],
+  "approvedCompositeProposalVersion": "v25-saturation85",
+  "currentCompositeProposalFile": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+  "approvedCompositeProposalFile": "温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png"
+}

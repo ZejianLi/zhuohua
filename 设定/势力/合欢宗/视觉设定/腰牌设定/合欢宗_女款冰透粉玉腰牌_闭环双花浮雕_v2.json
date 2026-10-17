@@ -1,0 +1,47 @@
+{
+  "name": "合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2",
+  "version": "v2",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "approved",
+  "generationMode": "built-in imagegen",
+  "userRequest": "v5cc定稿。女款的腰牌玉石材质改得更加通透、温润、有光泽，冰透粉，颜色更浅。",
+  "path": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-6368855c-26f6-4e08-bd50-bc17e99f8a41.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1778702,
+  "sha256": "696e26b1eb5c5a8fa783a7e1e3e4fad99cc637b4c8756ea231c666e8a59eaf7d",
+  "prompt": "Use case: precise-object-edit.\nInput image 1 is the sole edit target: the women's pale pink jade sect waist pendant v1 with a front view on the left and three-quarter view on the right. Produce material refinement v2.\n\nChange ONLY the jade material and the title version. User asks for much more translucent, luminous, smoothly lustrous and warm-to-the-touch jade, \"冰透粉\", with a LIGHTER paler pink color. Replace the current cloudy opaque milky pink with very pale icy translucent blush-pink jade, almost colorless at thin areas with a delicate pink tint pooling softly in the thick rim and edge. Clearly increase light transmission, optical depth and clarity. Reduce chalkiness and dense cloudy inclusions substantially. Show delicate watery translucency within the jade, broad silky polished highlights on round edges and relief, soft transmitted light at the rims and carved surfaces, subtle very sparse internal wisps. Luxurious finely polished jade with gentle moist luster, restrained realistic light refraction, not opaque ceramic/plastic, not glittering cut crystal or completely colorless glass. Keep sufficient soft jade body and faint blush color. Recessed ground also becomes more translucent and smoother, not rough opaque stone. The change in transparency and pale color should be clearly visible in BOTH views.\n\nKeep absolutely the same object design, scale, thickness, front and oblique view placement, camera angles, warm off-white background and pink braided suspension cord: circular closed rim, top jade eye, exact asymmetric two-flower V5CC motif with larger flower on RIGHT and smaller on LEFT, stamen tips, all leaves and stems and lower-right spiral, distinct roots meeting bottom rim. Preserve the raised floral relief and the LOWERED SOLID jade ground filling all negative spaces. The carved-down regions remain a jade floor, NOT holes or openwork; flowers are raised, never engraved below the ground. Maintain carving readability using gentle edge shadows even in translucent stone. No mirror flip, added ornaments, redesigned flowers, changed cord, or dark paint. No glare that erases relief.\nKeep same graphic layout. Top title exactly \"合欢宗 · 女款冰透粉玉腰牌 v2\". Bottom labels unchanged \"正面\" and \"斜侧面\". No other writing or watermark.",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款浅粉玉腰牌_闭环双花浮雕_v1.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款浅粉玉腰牌_闭环双花浮雕_v1.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑底图：女款浅粉玉腰牌v1"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "正面与斜侧面延续同一圆牌形制、花纹、玉耳与系绳",
+      "玉色更浅，边缘透光与抛光高光增强",
+      "保留凹下的实心玉底与凸起花纹，未变镂空"
+    ],
+    "limits": [
+      "成图仍保留内部云雾纹理，非完全透明。",
+      "视觉材质试作，未作真实玉料、尺寸或工艺验证。"
+    ]
+  },
+  "notes": [
+    "2026-10-11用户确认女款v2定稿，旧v1保留。"
+  ],
+  "approvedDate": "2026-10-11",
+  "approvalTimezone": "Asia/Shanghai",
+  "approvalQuote": "好的，这个可以定稿了。",
+  "approvalScope": "女款腰牌v2视觉定稿：冰透浅粉玉、V5CC闭环双花、凹底凸花、圆牌玉耳与粉色系绳。"
+}

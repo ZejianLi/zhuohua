@@ -1,0 +1,48 @@
+{
+  "currentVersion": "v1",
+  "approvedVersion": null,
+  "items": [
+    {
+      "name": "散修盟_实木阴刻腰牌_三视图_v1",
+      "version": "v1",
+      "date": "2026-10-12",
+      "timezone": "Asia/Shanghai",
+      "status": "pending_review",
+      "approvalStatus": "pending",
+      "generationMode": "built-in imagegen",
+      "path": "设定/势力/散修盟/视觉设定/腰牌设定/散修盟_实木阴刻腰牌_三视图_v1.png",
+      "promptPath": "设定/势力/散修盟/视觉设定/腰牌设定/散修盟_实木阴刻腰牌_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1dc4c2df-4180-4426-a3e3-dc0c4b0272a5.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "6019d6009137a5bf5723cae53453e11854204a6910e7e4c186b61f9b84c65b92",
+      "userRequest": "另外设计散修盟腰牌设定图并归档。就按照估计顾辞现在这个就好了。",
+      "referenceImages": [
+        "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.png"
+      ],
+      "referenceRoles": [
+        "顾辞当前v3中的腰牌形制、木色、木纹、系绳与阴刻文字。"
+      ],
+      "prompt": "Use case: stylized-concept / prop reference sheet.\nCreate a standalone prop design sheet for the SAN XIU MENG WOODEN WAIST TOKEN based precisely on the WOODEN TOKEN visible in the attached Gu Ci character board, especially its enlarged central detail tile. The board is a source for the token only. No character or horse in the new image.\nReplicate its modest thick vertical rectangular dark warm brown solid wood shape, rounded corners, slightly irregular worn bevels, clear vertical wood grain, darkened recessed carving, small drilled suspension hole centered near the top, and short knotted dark brown braided cord. It is the everyday worn but cared-for token of a traveling cultivator. No jade, no metal trim, no lacquer shine, no gold, no new crest or patterns.\nThe front has EXACTLY three large vertically stacked simplified Chinese characters: “散” at the top, “修” in the middle, “盟” at the bottom. They read “散修盟”. Incised INTAGLIO carving: each calligraphic stroke is carved below the surrounding wood surface, with visible inner bevel and soft shadow in grooves. Same wood material within the carved strokes, naturally darker recesses, not painted black calligraphy, not embossed raised lettering. Deep enough to be legible but not cut through.\nBack is plain solid wood with same worn texture and grain, no invented inscription or logo. Side view clearly shows continuous thick wood slab, rounded edges, drilled upper hole and shallow recessed front lettering. All three views depict the same exact token and cord consistently.\n\nLandscape 3:2 clean artifact reference sheet. Left-to-right primary panels: large straight-on front view with whole cord, smaller accurate narrow side view, large straight-on back view with whole cord. Rightmost detail strip: two closeups of carved characters/groove cross-lighting and top cord-hole/worn wood grain. All objects floating against clean warm ivory paper with soft understated contact shadows, no character, no landscape or market, no other props. Warm true wood color, realistic tactile painterly rendering consistent with reference, crisp product detail, natural subdued sheen. No measurements or invented size numbers.\nTitle in dark brown restrained Chinese calligraphy exactly “散修盟·实木腰牌 v1”. Short clear FangSong-style simplified Chinese labels: “正面”, “侧面”, “背面”, “阴刻细节”, “穿孔系绳”. Minimal material annotation “实木 · 褐绳 · 阴刻”. Exact badge lettering “散修盟” with all three correct characters. No additional prose, ornamental border, flowers, watermark or seal. Maintain a practical simple travel token rather than a luxury amulet.\n",
+      "design": [
+        "厚实竖长方实木牌，边角磨圆，表面有木纹和使用磨痕。",
+        "褐色编绳穿过顶部孔洞，正面竖排阴刻散修盟三字。",
+        "背面素木无字；正面、略带透视的侧面、背面及阴刻和穿绳细节。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "正面散修盟三字完整正确，凹刻深度清楚。",
+          "实木材质、褐绳、素木背面和细节栏齐全。"
+        ],
+        "limits": [
+          "侧面为略带透视的厚度展示，不是尺寸工程图。",
+          "背面素木为本轮补全的视觉提案，整图尚未定稿。",
+          "未修改顾辞人物图或正式文字。"
+        ]
+      }
+    }
+  ]
+}

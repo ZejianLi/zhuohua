@@ -1,0 +1,36 @@
+{
+  "name": "宋廷_角色提案_沉稳侧望去花饰_v3",
+  "version": "composite_v3",
+  "displayVersion": "角色提案v3",
+  "date": "2026-10-11",
+  "status": "pending_review",
+  "approvalStatus": "pending",
+  "generationMode": "built-in imagegen",
+  "path": "设定/人物/宋廷/视觉设定/人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.png",
+  "promptPath": "设定/人物/宋廷/视觉设定/人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-7f9dd9c0-5d69-4ff2-98fd-f0c9835e1f9e.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "4c801b355fbb6966132b66b0637d5538492d6f24c5fcda25bb2b41d30441fbb1",
+  "userRequest": "做掉左右两侧的花，",
+  "referenceImages": [
+    "设定/人物/宋廷/视觉设定/人物设定/角色提案/宋廷_角色提案_沉稳侧望与短发_v2.png"
+  ],
+  "prompt": "Use case: precise-object-edit. Edit this exact Song Ting character proposal board. Remove all flowering branches / blossom decorations along BOTH the left and right outer edges, including the upper-left blue-white blossoms and the lower-right blue-white blossoms. Fill only these decorative areas with matching clean pale paper background and preserve the existing faint landscape wash. Keep EVERYTHING ELSE unchanged: all male figures and portraits, facial identity, upright frontal head, sharp calm mature expression, shoulder-length dark hair, navy cloth sash, pale blue robe and embroidery, jade badge, sword, all inset panels, borders, labels, palette and composition. No replacement ornaments or flowers. Update only the title version from '宋廷·角色提案 v2' to '宋廷·角色提案 v3'; preserve all other Chinese text exactly. Clean localized removal, do not redesign or beautify the people or alter color balance.\n",
+  "changes": [
+    "删除左右两侧背景花枝装饰，标题版号更新为v3。",
+    "保留人物、服饰、腰牌、佩剑、文字标签与细节版式。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "左右两侧装饰花枝已去除。",
+      "人物、细节栏、配色栏与山水淡底仍在。"
+    ],
+    "limits": [
+      "生成式编辑，不保证非目标区域逐像素一致。"
+    ]
+  }
+}

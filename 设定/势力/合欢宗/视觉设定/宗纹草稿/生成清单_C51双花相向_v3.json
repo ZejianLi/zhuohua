@@ -1,0 +1,40 @@
+{
+  "name": "C51双花相向·右大左小",
+  "version": "v3",
+  "candidateId": "C51",
+  "status": "draft_pending_review",
+  "date": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "userRequest": "这个双向做的更加明显。并且镜像一下，变成右边花大左边的小。",
+  "generationMode": "built-in imagegen",
+  "path": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_右大左小_v3.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_右大左小_v3.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-b34f039b-292b-4156-b439-34f907263e90.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1579635,
+  "sha256": "1fe0b7cf79b409febf9fce4d8738ee71250611a6e2b4fd3366d6f7e29cb5523c",
+  "prompt": "Use case: precise-object-edit.\nEdit the supplied C51 v2 botanical emblem into C51 v3 with TWO changes:\n(1) Mirror the whole plant emblem LEFT TO RIGHT, including stems, leaves and bottom curl, but not the typography. After mirroring, the LARGE/TALL flower is on VIEWER RIGHT and the SMALL/LOW flower is on VIEWER LEFT. The ornamental bottom spiral is now on the RIGHT, attached only to the right plant.\n(2) Make both flower heads unmistakably lean TOWARD EACH OTHER, substantially more than in v2. The right large flower's entire center axis points diagonally UP-LEFT, approximately 35 degrees left of vertical. The left small flower's entire center axis points diagonally UP-RIGHT, approximately 35 degrees right of vertical. Rotate the WHOLE HEAD, including the central pointed lobes and all stamens, not merely the stem. Bend the final portion of each neck inward so the two flowers look toward one another across a clear air gap. The taller right flower should gently bow toward the lower left flower; neither head may continue facing vertically upward. Keep the natural unequal heights, but slightly reduce the height difference if needed so the inward dialogue is visible. No overlapping flower heads or touching stamens.\n\nIMPORTANT invariants:\nExactly TWO partly-open flowers using the same C2-style central pointed lobes and curled elongated rounded-tip stamens. Preserve their relative large/small size difference. Do not turn them into a wide fan, lotus, daisy, fully closed bud or extra bloom.\nTwo SEPARATE root/stem bases remain very close near bottom center, separated by a clean narrow white gap. No common root, crossing stems, connecting leaves, or hidden bridge. The left plant and right plant remain two disconnected silhouettes, not one joined symbol.\nMaintain the mirrored v2 leaf distribution and overall visual complexity: short outer leaf sprig on left, larger featherlike outer sprig on right, lower-right spiral. Do not add extra ornament, heart outline, enclosing circle, person, badge or text inside emblem.\nKeep crisp flat charcoal-black large emblem and a SMALL muted cinnabar-red copy of the SAME new mirrored inward-bowing emblem below. The small copy must also have right-large/left-small flowers and separated roots. Same clean warm-white background, square canvas, generous margins, no texture, gradients or shadows.\nTitle, readable and NOT mirrored, exactly “C51 · 双花相向 v3”. No other text or panels.\nPrioritize OBVIOUS INWARD HEAD TILT on both blossoms and RIGHT BIG / LEFT SMALL over unnecessary redesign. Clean polished raster emblem, native square resolution around 1254x1254 or higher.\n",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_分根近生_v2.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑输入：C51v2，整枚花枝左右镜像并增强两花头内倾；文字保持正向、版本改v3。"
+  ],
+  "visualChoices": [
+    "右侧大花高、左侧小花低；叶枝与卷枝随主体镜像，卷枝位于右下。",
+    "加大花头本身向内倾斜的方向感，保持初开花形、中央留白和两朵花不相碰。",
+    "保留两株根部靠近但分离的白缝；黑色主纹与朱色缩小示意均更新。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "review": "已目视核对：大花及较长枝位于右侧，小花位于左侧，原左下卷枝移至右下；右花明显向左倾，左花向右倾，整体相向感比v2更强。两株底端仍以白缝分开，未共根、交叉或增加第三朵花；黑色大图与朱色小图均呈右大左小布局。",
+    "limits": [
+      "图像镜像与角度调整经目视核对，不是像素级机械翻转或精确角度测量。",
+      "位图草稿，非矢量及制造文件；小图只作视觉对照。",
+      "待用户评价，未定稿或更改正式宗名。"
+    ]
+  }
+}

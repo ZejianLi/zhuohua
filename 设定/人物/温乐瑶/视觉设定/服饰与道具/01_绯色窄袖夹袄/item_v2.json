@@ -1,0 +1,72 @@
+{
+  "id": "leyao_item_01_v2",
+  "sequence": "01",
+  "name": "暖白交领厚夹衣",
+  "character": "温乐瑶",
+  "version": "v2",
+  "status": "draft",
+  "date": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "chapter": "第一章",
+  "basisType": "image-derived_visual_proposal",
+  "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
+  "generationMode": "built-in imagegen",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1356cab5-f04f-448a-8e7b-ef223078897b.png",
+  "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.png",
+  "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.prompt.txt",
+  "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/item_v2.json",
+  "referenceImages": [
+    "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+  ],
+  "referenceRoles": [
+    "温乐瑶第一章内搭提案v7是本版暖白交领厚夹衣唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
+  ],
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 1800525,
+  "sha256": "b7aadc981d0351685f1e561a9e58062830cdbfad3c3d1b4de37813c48e8f7858",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [],
+  "textReferences": [],
+  "userSpecified": [
+    "依据温乐瑶内搭提案v7，将暖白交领厚夹衣独立绘成单件三视图，保留旧文件。"
+  ],
+  "visualChoices": [
+    "唯一上衣外观来源为温乐瑶第一章内搭提案v7：暖白交领、窄灰白领缘、同色浅桃花纹、厚夹层、长袖及收腰短下摆。",
+    "独立展示时让空袖自然下垂，保留胸部衣物容积和窄腰轮廓；不画入人体、人台或另件深青腰带。",
+    "人物图遮挡的后片与内衬仅以同色素布、最少缝线补全，属于视觉选择，不增写正式衣物结构。",
+    "沿用旧01目录存放v2以保持链接稳定，目录中的旧色名不代表本版暖白上衣颜色。"
+  ],
+  "generationSteps": [
+    {
+      "step": 1,
+      "purpose": "依据内搭v7拆出暖白交领厚夹衣单件三视图",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1356cab5-f04f-448a-8e7b-ef223078897b.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+      ],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.prompt.txt",
+      "promptSection": "完整提示词全文"
+    }
+  ],
+  "qa": {
+    "status": "passed",
+    "reviewed": true,
+    "checks": [
+      "独立QA通过：正面、左侧面、背面完整，厚领袖边、暖白配色与收腰轮廓对应v7。",
+      "无人体、人台、裙子或重复画入的深青腰带，领口与袖口为衣物空口。"
+    ],
+    "limitations": [
+      "被人体姿态及头发遮挡的背片、内衬和缝线为视觉补全，不是带尺寸的裁剪纸样。",
+      "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+    ]
+  },
+  "supersedesMetadata": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/item.json",
+  "usage": "温乐瑶内搭提案v7的暖白厚夹衣单件外观参考；与独立深青腰带分开归档。"
+}

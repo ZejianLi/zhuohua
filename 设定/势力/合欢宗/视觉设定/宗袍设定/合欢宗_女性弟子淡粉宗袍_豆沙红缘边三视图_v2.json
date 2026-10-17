@@ -1,0 +1,43 @@
+{
+  "name": "合欢宗_女性弟子淡粉宗袍_豆沙红缘边三视图_v2",
+  "version": "v2",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "pending_review",
+  "approvalStatus": "pending",
+  "generationMode": "built-in imagegen",
+  "path": "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_女性弟子淡粉宗袍_豆沙红缘边三视图_v2.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_女性弟子淡粉宗袍_豆沙红缘边三视图_v2.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-6ec8fefd-d695-487d-9661-68c030f70a7c.png",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 1917498,
+  "sha256": "1f7f81716f733a92f2ff6404d5f4029ff7d8b3833f47d01c02015c4e92361985",
+  "userRequest": "保持边缘的豆沙红，宗袍其他部分的浅红色变浅",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/宗袍设定/合欢宗_女性弟子浅红宗袍_布腰带三视图_v1.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑底图女弟子v1，局部调浅袍身，保留豆沙红边缘与腰带。"
+  ],
+  "prompt": "Use case: precise-object-edit, localized color adjustment.\nEdit this exact female Hehuan disciple robe three-view design sheet to v2. ONLY lighten the pale red main robe fabric to a distinctly paler, softer blush pink, retaining a subtle warm pink hue rather than pure white. Make the broad body fabric, sleeves outside the cuff bands, and long skirt panels roughly 30–40% lighter in visual tone, with lower saturation, like very pale peach-blossom pink. Preserve natural fabric shading, tonal woven floral texture and clean details; do not blow out highlights.\nCRITICAL: Preserve the existing deeper muted rosewood / dusty red (豆沙红) trim EXACTLY in color and intensity: cross-collar edging, sleeve cuffs, long vertical embroidered front border and the lower leaf motifs. Also keep the cloth waist sash, knot and short ends the same original dusty red. Do not globally brighten or recolor the image. Ivory inner collar and lining stay the same warm ivory. Warm-white jade badge and white cord stay unchanged.\nApply the lightened main fabric consistently in the FRONT, SIDE, BACK views and the fabric background of the waist-detail inset. Keep all garment construction, silhouette, drape, seams, embroidery placement, sash knot, badge positions, relative sizes, layout, camera angles and white background unchanged. No added elements.\nChange only the title version to exactly “合欢宗·女性弟子宗袍 v2”. Keep the labels “正面” “侧面” “背面” and “布带与腰牌” unchanged in the same typography. No extra text, watermark or signatures.",
+  "visualChoices": [
+    "主体浅红调为更淡的暖粉，正侧背与细节栏同步。",
+    "豆沙红领缘、袖缘、前襟叶纹边、下摆叶纹与布腰带保留。",
+    "暖白里层、白绳玉腰牌及版式保持。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "主体比v1明显更浅，仍保留粉红色调和面料明暗。",
+      "豆沙红缘边及布腰带仍与主体形成清楚对比。",
+      "三视图和细节栏一致，标题为v2。"
+    ],
+    "limits": [
+      "内置imagegen局部调色，非像素锁定的程序换色。",
+      "视觉试作待评价，不同步正式服饰文字。"
+    ]
+  }
+}

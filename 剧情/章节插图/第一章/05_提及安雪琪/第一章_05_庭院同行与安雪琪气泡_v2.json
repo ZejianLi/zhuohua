@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-14",
+  "scene": "05",
+  "version": 2,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-13d8829e-3199-4c4e-95ae-ead7c65486ad.png",
+  "references": [
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温乐瑶_第一章角色提案_v25_饱和度85.0_降低15.0_定稿.png",
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png",
+    "/root/projects/zhuohua/设定/人物/安雪琪/视觉设定/人物设定/角色提案/安雪琪_角色提案_v2_温乐瑶定稿色调_v1.png",
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/场景/红鸾峰/红鸾峰_温乐瑶舍院_房门红檐与系铃石阶_v1.png",
+    "/root/projects/zhuohua/剧情/章节插图/第一章/参考物料/温乐瑶_行囊_三视图_v2.png"
+  ],
+  "generation_mode": "按修改后的提示词从原始人物、场景和道具设定全新生成，未输入05v1或任何旧情节图",
+  "prompt_file": "第一章_05_庭院同行与安雪琪气泡_v2.prompt.txt",
+  "formal_setting_modified": false,
+  "width": 1536,
+  "height": 1024,
+  "sha256": "30f32b250c6a857dd61f062587666b52125afacb61beb69cef65e18f53db9409"
+}

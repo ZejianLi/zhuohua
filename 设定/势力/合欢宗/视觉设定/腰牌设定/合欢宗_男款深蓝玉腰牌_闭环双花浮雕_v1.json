@@ -1,0 +1,51 @@
+{
+  "name": "合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1",
+  "version": "v1",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "approved",
+  "generationMode": "built-in imagegen",
+  "userRequest": "好的，这个可以定稿了。接下来是男款的，深蓝色不透明玉石材质。",
+  "path": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-8e0f9e88-e21d-4611-a217-37823fdea13e.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 2010383,
+  "sha256": "4e4b657870a801c9d8e0179ac7ab415a6bb9d454e714733dd443be1142f232f6",
+  "prompt": "Use case: precise-object-edit.\nAsset type: men's deep-blue opaque jade waist badge for the Hehuan sect, v1.\nInput image 1 is the sole edit target, the approved women's icy-pink jade badge v2. Create the MATCHING MEN'S VARIANT by changing material and color while preserving the exact object geometry, carving and two-view layout.\n\nChange the entire jade body, eye, closed circular rim and raised floral design to deep navy / ink-blue OPAQUE jade. Rich dark blue, clearly readable as blue rather than black, with very subtle natural tonal mottling and a dense fine-grained stone body. NO translucency, see-through regions, luminous edges, transparent glass, ice, glowing interiors or clear resin. Surface should have a gentle warm waxy polished jade luster with controlled broad satin-gloss highlights, enough definition to reveal the relief but not mirror-metal reflections. Raised and recessed regions are the SAME solid blue jade, not inlay or painted flowers. Use soft side lighting to make the lower background and higher floral edges legible, without light transmitting through the stone. Match the braided cord to a restrained dark navy blue, retaining its existing braid, loop and knot geometry.\n\nPreserve the precise V5CC carving and all structural details: complete round rim, recessed SOLID background floor with raised two-flower bas-relief, larger taller flower on the RIGHT and smaller lower flower on LEFT, every stamen and round tip, pointed flower lobes, original leaves and branching stems, spiral lower RIGHT, separated roots meeting bottom inner rim, integral top jade suspension eye. No new motifs, lettering on the stone, metal trim, gold flecks, beads, tassels, or altered thickness. Do not mirror the motif. Do not carve the flowers down or cut holes through the design. Only the suspension eye is drilled.\nKeep the same warm off-white studio background, object-only composition, large straight-on FRONT view left and THREE-QUARTER view right showing the same object, same angles and scale and margins, gentle cast shadows.\nReplace title with exactly \"合欢宗 · 男款深蓝玉腰牌 v1\". Bottom labels exactly \"正面\" and \"斜侧面\". No other text or watermark.",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑底图：已定稿女款冰透粉玉腰牌v2，沿用形制和V5CC纹样"
+  ],
+  "visualChoices": [
+    "用户指定深蓝色不透明玉石。",
+    "系绳配套改为深蓝色，保留原编绳与绳结形态；为本轮待评价的配色补足。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "正面及斜侧面均为深蓝色不透明玉质，表面有抛光高光",
+      "闭环、右大左小双花、右下卷枝和根茎延续",
+      "下凹区域有实心玉底，花叶凸起，未做镂空"
+    ],
+    "limits": [
+      "成图有可见细密石纹。",
+      "视觉试作，未作真实玉料、尺寸或雕刻工艺验证。"
+    ]
+  },
+  "notes": [
+    "2026-10-11用户确认男款v1定稿；女款v2及V5CC此前已定稿。"
+  ],
+  "approvedDate": "2026-10-11",
+  "approvalTimezone": "Asia/Shanghai",
+  "approvalQuote": "好的，这个可以。都定稿了。",
+  "approvalScope": "男款深蓝色不透明玉质腰牌v1整图，V5CC闭环双花、凹底凸花及深蓝系绳；与已定稿女款v2配套。"
+}

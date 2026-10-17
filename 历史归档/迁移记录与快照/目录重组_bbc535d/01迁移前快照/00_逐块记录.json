@@ -1,0 +1,1670 @@
+{
+  "batch": "00",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/00_目录.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/00_目录.md",
+  "source_sha256": "085846ceabff024e2c6e796eb7d632f8345f4fc653c54765d8308c29e492a679",
+  "source_line_count": 166,
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D00-001",
+      "source_start_line": 1,
+      "source_end_line": 6,
+      "source_sha256": "ef527f4b7db5dd79aae700f0ab15f40a195857b9740fd212ecd3c34b3db4f544",
+      "target": "设定/设定索引.md",
+      "target_heading": "版本与连续性说明",
+      "target_sha256": "6af4a8400b6bad88ff5fd16c55c963cfc3bbbb3777435bd51b28ff25154a24ac",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 《灼华》故事大纲与设定 v3.0",
+          "after": "### 《灼华》故事大纲与设定 v3.0"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-002",
+      "source_start_line": 7,
+      "source_end_line": 8,
+      "source_sha256": "984fff271faae39bd81ceccc6d5a7125f8b42c76925ec2692e64c265e4971f30",
+      "target": "剧情/剧情索引.md",
+      "target_heading": "日常推进与当前章节状态",
+      "target_sha256": "428a07971c9143349f0fd0fde0b5bcac871e8f274bcf92c0bdd6d103b6d84acd",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](写作推进看板_TODO.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/写作推进看板_TODO.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-003",
+      "source_start_line": 9,
+      "source_end_line": 10,
+      "source_sha256": "e6aae6414ef736fac8c7048e8e3abd7dd852c6886986dbf34d9fd8a213f72832",
+      "target": "设定/设定索引.md",
+      "target_heading": "原文件导航标题",
+      "target_sha256": "81d6ea86c5f3f530044770ee9035aadea53a499cd8075cbd48c3f99ddb6b0ab4",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 文件导航",
+          "after": "### 文件导航"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-004",
+      "source_start_line": 11,
+      "source_end_line": 20,
+      "source_sha256": "537b005442a2d20c533585083bfb68797cf08ddfb6a1cc1d6150085884e57f3f",
+      "target": "设定/设定索引.md",
+      "target_heading": "作品定位与世界规则导航",
+      "target_sha256": "2461fd40e2243897831f2e857897f4ca177844afeef954eb03dfcf758ef375e2",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](01_作品定位与世界观.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/01_作品定位与世界观.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-005",
+      "source_start_line": 21,
+      "source_end_line": 26,
+      "source_sha256": "81e72215ae9e3ca90afee0815c8a849bd50de2faa83c5e6a88cffbd105229759",
+      "target": "设定/设定索引.md",
+      "target_heading": "人物设定导航",
+      "target_sha256": "d6d1e7dd17de8ba686bc1f0a091a87728f62fff617d28effe25131e43233ad13",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](02_人物设定.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-006",
+      "source_start_line": 27,
+      "source_end_line": 31,
+      "source_sha256": "d75c266751b18b3c9e9743bd0c474b10df46d60951b79b8f9004d69a54bb45f0",
+      "target": "剧情/剧情索引.md",
+      "target_heading": "情感成长与任务时间导航",
+      "target_sha256": "6a9c0475447e00bd913876d3f7c620a11f5b84c2178ccfc18773b33714461c3f",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](03_情感成长线与时间线.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/03_情感成长线与时间线.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-007",
+      "source_start_line": 32,
+      "source_end_line": 35,
+      "source_sha256": "de627e250c516653ddd5bbe681f8c846497f2158570e97f8e5840ff3bc259ea0",
+      "target": "剧情/剧情索引.md",
+      "target_heading": "离山至鸣锋城事件导航",
+      "target_sha256": "5024739256ae041644e18dbe1039d9bcd0fe9b1a7ae7f401bc627cc0b0aeff14",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](04_章节大纲_第一至二卷.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/04_章节大纲_第一至二卷.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-008",
+      "source_start_line": 36,
+      "source_end_line": 39,
+      "source_sha256": "db3ddb9a7478e608b2b01e80ca3ca9deed80225390f3f4969613fb85fc22ebaa",
+      "target": "剧情/剧情索引.md",
+      "target_heading": "寻乡事件导航",
+      "target_sha256": "10d93f92545ab5302e41810e5303cc4a92163e022b52a9f81249b28eb1fda496",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](05_章节大纲_第三至五卷.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/05_章节大纲_第三至五卷.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-009",
+      "source_start_line": 40,
+      "source_end_line": 44,
+      "source_sha256": "af25d686cc88eef8ddb68f722a14c72b49359c8430ab298e9844ad30f37345f0",
+      "target": "剧情/剧情索引.md",
+      "target_heading": "回宗与多域危机导航",
+      "target_sha256": "0ce8805e77890b15c8b2d8f429bf9aeea768f563d7bbbd56a48818d557b5db2e",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](06_章节大纲_第六至七卷.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/06_章节大纲_第六至七卷.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-010",
+      "source_start_line": 45,
+      "source_end_line": 49,
+      "source_sha256": "45da5df745f3026e8c225cd49c915a2b7a8f4e32c0c0b9a6f97fdf1c3ba9aa30",
+      "target": "剧情/剧情索引.md",
+      "target_heading": "后续天魔线与写作规则导航",
+      "target_sha256": "35aa072b2683331646d62209cae716e054a970ef54496d0ddef7ced9e3d0a099",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](07_后续天魔线与写作规则.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/07_后续天魔线与写作规则.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-011",
+      "source_start_line": 50,
+      "source_end_line": 59,
+      "source_sha256": "64cac25345b3062753a3375094ff6588680e1d0e02a7bee02b6b241bc657ba5b",
+      "target": "设定/设定索引.md",
+      "target_heading": "宗门与修行势力导航",
+      "target_sha256": "2eac0ac327709a884a97fe5570a29adb998cd4a355836ccfb65755d83943fa76",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](08_其他宗门与修行势力.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/08_其他宗门与修行势力.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-012",
+      "source_start_line": 60,
+      "source_end_line": 66,
+      "source_sha256": "cb519a3c4fc7a7369c5f0c24d6cccad08b83ce73c408ca619c7cdef788744962",
+      "target": "设定/设定索引.md",
+      "target_heading": "妖怪妖邪与邪修导航",
+      "target_sha256": "d05008cf5ce6a82b88df8aa60505cd735f5b242ff7eaeafc6dfd6e613c7baf05",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](09_妖怪、妖邪与邪修.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/09_妖怪、妖邪与邪修.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-013",
+      "source_start_line": 67,
+      "source_end_line": 70,
+      "source_sha256": "df0d39e9bb12c38c2ce78ff92b443e434c97e407820970afd9c26d3060d75675",
+      "target": "剧情/章节大纲/章节准备索引.md",
+      "target_heading": "开章状态卡导航与用途",
+      "target_sha256": "5612c31b1269a22741ceeffd919574457a4a14a9a84f0ff6ca96f937bfd09a72",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](10_样章开章状态卡.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/10_样章开章状态卡.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-014",
+      "source_start_line": 71,
+      "source_end_line": 77,
+      "source_sha256": "8b3e98eb64a8a415ff203eb0d7fc964353953039faf5b574d4a5ca9fd8a35ab1",
+      "target": "设定/设定索引.md",
+      "target_heading": "十三域地理内容导航",
+      "target_sha256": "f1fbee6d0f4df03a7678b63016efc666a0d1af258d10a8d53cd6b30be74c1a1e",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](11_神州十三域地理.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/11_神州十三域地理.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-015",
+      "source_start_line": 78,
+      "source_end_line": 79,
+      "source_sha256": "38533526b30dc1a2acd907b30561e040e7100233b6270c8bab71a556c3457513",
+      "target": "剧情/剧情索引.md",
+      "target_heading": "旧文件名与叙事单元说明",
+      "target_sha256": "38533526b30dc1a2acd907b30561e040e7100233b6270c8bab71a556c3457513",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-016",
+      "source_start_line": 80,
+      "source_end_line": 81,
+      "source_sha256": "63d426baa410a07446d7711a61812e1236610cfd0414aa6bb28f13423126e57c",
+      "target": "创作工作台/生图模板与参考/视觉物料使用规则.md",
+      "target_heading": "原视觉导航标题",
+      "target_sha256": "7567d1819a8fd348ce58ed4bf737e8073e9a7b380369fc18c2f6be916583c610",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 视觉设定图与归档",
+          "after": "### 视觉设定图与归档"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-017",
+      "source_start_line": 82,
+      "source_end_line": 83,
+      "source_sha256": "a3dfe88eee9f23e774fdf7f474eaa3cb38377d502c2d8ebf320df621fac37170",
+      "target": "创作工作台/生图模板与参考/视觉物料使用规则.md",
+      "target_heading": "视觉物料存放与旧版本规则",
+      "target_sha256": "d496dc9f24b7e23ed46da3b9fac7361bf5680257af2f0fbca1367808e24e0461",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/record.md)",
+          "after": "](../../assets/imgs/record.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../assets/imgs/record.md)",
+          "after": "](生图物料总记录.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-018",
+      "source_start_line": 84,
+      "source_end_line": 84,
+      "source_sha256": "57039f2cbbf6bfc37e788b1db9afffa078e7297936fcf709a8fef7f83decf256",
+      "target": "创作工作台/生图模板与参考/视觉物料使用规则.md",
+      "target_heading": "角色视觉用途分类",
+      "target_sha256": "ad8316fb5eff63e86afd545cf87f6f70bb9c39fd680ec4d5d49ee11084243637",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/README.md)",
+          "after": "](../../assets/imgs/温乐瑶/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温月欣/README.md)",
+          "after": "](../../assets/imgs/温月欣/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../assets/imgs/温乐瑶/README.md)",
+          "after": "](../../设定/人物/温乐瑶/视觉设定/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../assets/imgs/温月欣/README.md)",
+          "after": "](../../设定/人物/温月欣/视觉设定/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-019",
+      "source_start_line": 85,
+      "source_end_line": 85,
+      "source_sha256": "9c265c772dbb5904816bff8e0249c5201fce83c181ea22bb7b49a053291a0500",
+      "target": "设定/势力/合欢宗/视觉设定/合欢宗视觉记录.md",
+      "target_heading": "主题目录与宗纹腰牌定稿记录",
+      "target_sha256": "a9fca868b23542b6c5c8a4221e4b7b418de93d5e56343ba931531c035c27097c",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/README.md)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/README.md)",
+          "after": "](../../宗门视觉索引.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.png)",
+          "after": "](宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.png)",
+          "after": "](宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png)",
+          "after": "](腰牌设定/合欢宗_女款冰透粉玉腰牌_闭环双花浮雕_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png)",
+          "after": "](腰牌设定/合欢宗_男款深蓝玉腰牌_闭环双花浮雕_v1.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-020",
+      "source_start_line": 86,
+      "source_end_line": 86,
+      "source_sha256": "e6f04c358c73b09c1895c7304f4b5fac5ce5d19200c4e437125b1b3258c40221",
+      "target": "设定/服饰与物品/共用服饰视觉记录.md",
+      "target_heading": "共用深青布腰带记录",
+      "target_sha256": "67c9fd3d2bcff3c0ee50e7252082354297ba1ed742f47e476a60fd0abafc745c",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/共用服饰/README.md)",
+          "after": "](../../assets/imgs/共用服饰/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../assets/imgs/共用服饰/README.md)",
+          "after": "](共用服饰/视觉设定/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-021",
+      "source_start_line": 87,
+      "source_end_line": 87,
+      "source_sha256": "a602f0eb40d575e8618e893f69e901d7d5e1996363030a627d817a42b5860f80",
+      "target": "创作工作台/生图模板与参考/视觉物料使用规则.md",
+      "target_heading": "查图顺序与确认状态规则",
+      "target_sha256": "a602f0eb40d575e8618e893f69e901d7d5e1996363030a627d817a42b5860f80",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-022",
+      "source_start_line": 88,
+      "source_end_line": 88,
+      "source_sha256": "e2d0d6e15bef4fc94e507fb8292e5c26a740e9d3bd6101ffecd60ece252ffb7d",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "内搭三视图v8与v10",
+      "target_sha256": "2c867358f47e4df402a12f5267c6acdefa02006f5df2ba2d3ab3e36a96b65819",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v8.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v8.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_自然站立正头三视图_v10.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_自然站立正头三视图_v10.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/README.md)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v8.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v8.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_自然站立正头三视图_v10.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_自然站立正头三视图_v10.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/README.md)",
+          "after": "](服饰设定/第一章红斗篷着装提案/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-023",
+      "source_start_line": 89,
+      "source_end_line": 90,
+      "source_sha256": "2a0d6b59a57085185d36524f320acd90ccf268f8555f96151a97b3a2509d7a05",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "高清动作正面v11",
+      "target_sha256": "7d5eae8516599e0359c18b1f429e66ea84a56fe6dd263e4ec37d9770bc51e75b",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_高清动作正面_v11.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_高清动作正面_v11.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_高清动作正面_v11.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_高清动作正面_v11.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-024",
+      "source_start_line": 91,
+      "source_end_line": 92,
+      "source_sha256": "d9b50050840518982179d4ae352f154b6a141c684ad94d9a685aa4fc8489ab20",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "斗篷动作定稿v12与副稿v13",
+      "target_sha256": "9b7b1afaf0a3f843ba5ec3c6ee856533c55755a8e825fc157806e348e8c76a1e",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷动作正面_v12.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷动作正面_v12.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷动作正面_v12.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷动作正面_v12.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷不交叠腿脚正面_v13.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-025",
+      "source_start_line": 93,
+      "source_end_line": 93,
+      "source_sha256": "d4547b7fbd1bf704a4cad8ba41ad8b948169945ef76596f56ad4baea0d09c6a3",
+      "target": "设定/人物/温月欣/视觉设定/温月欣视觉记录.md",
+      "target_heading": "挽袖走来动作定稿v6",
+      "target_sha256": "09ecb2d0a0eb1a0418b65956edfc7ee118974b9523c126cdfc5a72da2ea5bbdd",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_正面挽袖走来_v6.png)",
+          "after": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_正面挽袖走来_v6.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温月欣/服饰设定/README.md)",
+          "after": "](../../../../assets/imgs/温月欣/服饰设定/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_正面挽袖走来_v6.png)",
+          "after": "](服饰设定/草稿/温月欣_第一章形象_正面挽袖走来_v6.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温月欣/服饰设定/README.md)",
+          "after": "](服饰设定/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-026",
+      "source_start_line": 94,
+      "source_end_line": 95,
+      "source_sha256": "d180f2abe0754c37304a5aa6723d6374f4483d5b7cbf172d10842c0439ab3452",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "内搭v7对应单件衣物",
+      "target_sha256": "ac2b3997f87b84b150a24616633bc005fdff09ca849c2e4eb4149671d88a762f",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰与道具/README.md)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰与道具/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰与道具/README.md)",
+          "after": "](服饰与道具/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-027",
+      "source_start_line": 96,
+      "source_end_line": 97,
+      "source_sha256": "a438c25b483e2c8c9094a48eaca50d80b76a23f8e2ddb44001ba243b33d7579b",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "斗篷单件v3",
+      "target_sha256": "d537c7e155b8570a1700126f5e0d775f8a8d58521167eff1670fb52e58920142",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png)",
+          "after": "](服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-028",
+      "source_start_line": 98,
+      "source_end_line": 99,
+      "source_sha256": "5c0d10890dea9cb4ad4df990ad1b752f37a4cfe67bdb00f9b58340300585a5e3",
+      "target": "设定/地理/地理与地图索引.md",
+      "target_heading": "地图原存放位置说明",
+      "target_sha256": "5c0d10890dea9cb4ad4df990ad1b752f37a4cfe67bdb00f9b58340300585a5e3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-029",
+      "source_start_line": 100,
+      "source_end_line": 100,
+      "source_sha256": "12164e5ba954f0a8439aaa04040c666da9308589d1485d1aa8771b9f09ec71af",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "两人粉玉腰牌试戴记录",
+      "target_sha256": "18f2462c77bf5d529ec27b50c8ef44aa4b2cf2117fde487cd7aad0b8a19d5f51",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_挽袖佩女款腰牌正面_v7.png)",
+          "after": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_挽袖佩女款腰牌正面_v7.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_挽袖佩女款腰牌正面_v7.png)",
+          "after": "](../../温月欣/视觉设定/服饰设定/草稿/温月欣_第一章形象_挽袖佩女款腰牌正面_v7.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩女款腰牌动作正面_v15.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-030",
+      "source_start_line": 101,
+      "source_end_line": 101,
+      "source_sha256": "0bf7ab71c254f3b36ab3860081a5612c2e0e6e989bb7c464ff7649e95914f9c4",
+      "target": "设定/人物/温月欣/视觉设定/温月欣视觉记录.md",
+      "target_heading": "静立佩女款腰牌v8",
+      "target_sha256": "9be7581775a20d21053ab2e135536533e3ffea38960fe8dd24c9d238535f0644",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩女款腰牌正面_v8.png)",
+          "after": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩女款腰牌正面_v8.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩女款腰牌正面_v8.png)",
+          "after": "](服饰设定/草稿/温月欣_第一章形象_静立佩女款腰牌正面_v8.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-031",
+      "source_start_line": 102,
+      "source_end_line": 102,
+      "source_sha256": "e5a8369d5b4d693681702a54a1d337ce9a8d266a14ee6e543ae5b9ea91654c0d",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "两人白玉腰牌试戴记录",
+      "target_sha256": "3eda06de25d1b2db66c3043c6a1a3a34df9427d489a882f759300ca61fc18ff3",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.png)",
+          "after": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.png)",
+          "after": "](../../温月欣/视觉设定/服饰设定/草稿/温月欣_第一章形象_静立佩白玉腰牌正面_v9.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩白玉腰牌动作正面_v16.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-032",
+      "source_start_line": 103,
+      "source_end_line": 103,
+      "source_sha256": "7121f12de5bf9071edc09aa565b93816b7bf2d055af40da942ed8fdfd6473e27",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "内搭暖白玉腰牌v17",
+      "target_sha256": "b4d2e562f5ecb395196d6fc96815278f523d1e13d36addc41ecb1b7d2688e620",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_佩暖白玉腰牌动作正面_v17.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-033",
+      "source_start_line": 104,
+      "source_end_line": 104,
+      "source_sha256": "f90376b874545edccc2c05daebb05b3bab68e845d18e98876b1c2a780659fabf",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "斗篷佩腰牌试作v14",
+      "target_sha256": "4eaf51c8c6e85077dde769403603d236d2bfe8f277b9339cb59660424a9dd1cf",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷佩暖白玉腰牌正面_v14.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-034",
+      "source_start_line": 105,
+      "source_end_line": 105,
+      "source_sha256": "2e1b9f226a524747c02ce31eb5bb233684a7432601b9266ce1fc851e7ede6e2e",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "综合角色提案v18",
+      "target_sha256": "1d5ad2414d79e4d4ddac8cbeb59c4674f8f35adaedb1cfeca3faac2fba580f17",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_外披内搭与回眸_v18.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-035",
+      "source_start_line": 106,
+      "source_end_line": 106,
+      "source_sha256": "dca0432541092f4d0a9ac6ba3b4222ead9c45da8005d0fd018e54716b9c03498",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "柔顺乌发提案v19",
+      "target_sha256": "d2ddb2c4f2320179d4e727c83bbda401ed8186052b8fb1095234ba77afb05f42",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃花梳_v19.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-036",
+      "source_start_line": 107,
+      "source_end_line": 107,
+      "source_sha256": "9760a0b9c80e178781a53f8b31b3c89336bb8fd76d829adf8e02990ff3347204",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "佩铃v20删除与v21保留记录",
+      "target_sha256": "9760a0b9c80e178781a53f8b31b3c89336bb8fd76d829adf8e02990ff3347204",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-037",
+      "source_start_line": 108,
+      "source_end_line": 108,
+      "source_sha256": "73e378ca82f7301143fdafb762cbe7c984c72d7525913e687b25b0f4f50a338e",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "乌发单幅v22与v23及综合v24",
+      "target_sha256": "fe486235e1f453aec0494c358f847e81613a1bbdc99bbcd3ff4816bf7dbcafb9",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章形象_穿斗篷柔顺乌发正面_v22.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭_柔顺乌发佩桃夭铃正面_v23.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-038",
+      "source_start_line": 109,
+      "source_end_line": 109,
+      "source_sha256": "0643faf0f6b34a54f2db165ba94a49365d32e49d98ce77a11b1dea96786a2c9f",
+      "target": "设定/人物/温乐瑶/视觉设定/温乐瑶视觉记录.md",
+      "target_heading": "仿宋校字v25历史确认记录",
+      "target_sha256": "c326bd11e7e02b9bf0857aff7b7d41c4470a4bcde63c267b67d0753024ce8c99",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/历史版本/v25_版本沿革.md)",
+          "after": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/历史版本/v25_版本沿革.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png)",
+          "after": "](服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_v25_Seedream仿宋校字净图_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温乐瑶/服饰设定/第一章红斗篷着装提案/历史版本/v25_版本沿革.md)",
+          "after": "](服饰设定/第一章红斗篷着装提案/历史版本/v25_版本沿革.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-039",
+      "source_start_line": 110,
+      "source_end_line": 111,
+      "source_sha256": "5df5dd054bfe5ab48cb89f7b9a75d88fb2381cfe6f073a13340b9f67e6e0cbf8",
+      "target": "设定/人物/温月欣/视觉设定/温月欣视觉记录.md",
+      "target_heading": "角色提案定稿v10",
+      "target_sha256": "6215c0ed43f87e5e98d08c26c318cb112b204c3e874bb1b15526c2871e2d2436",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png)",
+          "after": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/温月欣/服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png)",
+          "after": "](服饰设定/草稿/温月欣_第一章角色提案_挽袖与侧身拢氅_v10.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-040",
+      "source_start_line": 112,
+      "source_end_line": 113,
+      "source_sha256": "00bcc364440c5b8a19555a48385be13fac10167ff8a6a7671c051d1f3ce7ba37",
+      "target": "设定/势力/合欢宗/视觉设定/合欢宗视觉记录.md",
+      "target_heading": "男性宗袍v1与宋廷单幅删除记录",
+      "target_sha256": "c08b276fac8e8497483dfb7b701cdad8d1e7d40087bd4164549434e0aa0ca2d5",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_三视图_v1.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_三视图_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宋廷/README.md)",
+          "after": "](../../../../assets/imgs/宋廷/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_三视图_v1.png)",
+          "after": "](宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_三视图_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宋廷/README.md)",
+          "after": "](../../../人物/宋廷/视觉设定/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-041",
+      "source_start_line": 114,
+      "source_end_line": 115,
+      "source_sha256": "4fc33775d44d2b2492e25dcd1cb8c0441d6df4adc6c2bfd52610861f68e32bf7",
+      "target": "设定/势力/合欢宗/视觉设定/合欢宗视觉记录.md",
+      "target_heading": "男性布腰带宗袍v2",
+      "target_sha256": "ebaa01ff341e8ab9bec165bddda22128246c99114e99aa8ffbfc25ae9a96b8ed",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.png)",
+          "after": "](宗袍设定/合欢宗_男性弟子浅墨蓝宗袍_布腰带三视图_v2.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-042",
+      "source_start_line": 116,
+      "source_end_line": 117,
+      "source_sha256": "98566f41041e9391424899331cf2d6b9cbae4d713331f43f5d0f740a2ae5f59a",
+      "target": "设定/势力/合欢宗/视觉设定/合欢宗视觉记录.md",
+      "target_heading": "女性浅红宗袍v1",
+      "target_sha256": "2bbb550e322b55d0b45e989e7da6972e618e85c79de0afee527c9f6d30feaffe",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_女性弟子浅红宗袍_布腰带三视图_v1.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_女性弟子浅红宗袍_布腰带三视图_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_女性弟子浅红宗袍_布腰带三视图_v1.png)",
+          "after": "](宗袍设定/合欢宗_女性弟子浅红宗袍_布腰带三视图_v1.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-043",
+      "source_start_line": 118,
+      "source_end_line": 119,
+      "source_sha256": "5b6fb15f53c9239afc64871a32a3d756bb144ff217c0ca8a36a66bf7e62ff9a9",
+      "target": "设定/势力/合欢宗/视觉设定/合欢宗视觉记录.md",
+      "target_heading": "女性淡粉宗袍v2",
+      "target_sha256": "413d9629b7a00d66931809d501c2f43882720f1563858308ac6dbd7651cac15a",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_女性弟子淡粉宗袍_豆沙红缘边三视图_v2.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_女性弟子淡粉宗袍_豆沙红缘边三视图_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/合欢宗/宗袍设定/合欢宗_女性弟子淡粉宗袍_豆沙红缘边三视图_v2.png)",
+          "after": "](宗袍设定/合欢宗_女性弟子淡粉宗袍_豆沙红缘边三视图_v2.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-044",
+      "source_start_line": 120,
+      "source_end_line": 121,
+      "source_sha256": "ba3e79e7945c3721b7ef38849b8644f989274277d4c0d229586406e5494a4bd1",
+      "target": "设定/人物/宋廷/视觉设定/宋廷视觉记录.md",
+      "target_heading": "布腰带角色提案v1",
+      "target_sha256": "b8575947ebedf172101258bcf4f316f1004173a910537585a988698efaee76d1",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_布腰带宗袍与回眸_v1.png)",
+          "after": "](../../../../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_布腰带宗袍与回眸_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_布腰带宗袍与回眸_v1.png)",
+          "after": "](人物设定/角色提案/宋廷_角色提案_布腰带宗袍与回眸_v1.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-045",
+      "source_start_line": 122,
+      "source_end_line": 123,
+      "source_sha256": "743fb04e7d2dbf401253d09369dd9995d1fe213b355786ff97022df72165c5eb",
+      "target": "设定/人物/宋廷/视觉设定/宋廷视觉记录.md",
+      "target_heading": "沉稳侧望角色提案v2",
+      "target_sha256": "9d4527bb30cb514d07cbbbbc273a518b17346de9c4fff574075932f801a2e01f",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_沉稳侧望与短发_v2.png)",
+          "after": "](../../../../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_沉稳侧望与短发_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_沉稳侧望与短发_v2.png)",
+          "after": "](人物设定/角色提案/宋廷_角色提案_沉稳侧望与短发_v2.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-046",
+      "source_start_line": 124,
+      "source_end_line": 125,
+      "source_sha256": "fb33d4da517e5e6e55ab0fc0e2f3181d8247fbe020f0574b62211add0f81e01d",
+      "target": "设定/人物/宋廷/视觉设定/宋廷视觉记录.md",
+      "target_heading": "去花饰角色提案v3",
+      "target_sha256": "066c961d398d12d41ba7ea5e0a03196142e54dff199e10bb0f0344fb333d961b",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.png)",
+          "after": "](../../../../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宋廷/人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.png)",
+          "after": "](人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-047",
+      "source_start_line": 126,
+      "source_end_line": 127,
+      "source_sha256": "3cd8207d4968253aa7517c01dd62d853665f036d880833fc2859a65774a1d5d2",
+      "target": "设定/人物/顾辞/视觉设定/顾辞视觉记录.md",
+      "target_heading": "骑马与招呼角色提案v1",
+      "target_sha256": "05f2a3ec4bbbfaa7df69a837aebc75e5f3d3203a4affc9f19a10b5cc6dbeb545",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png)",
+          "after": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/顾辞/README.md)",
+          "after": "](../../../../assets/imgs/顾辞/README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/模板/人物角色提案_最小提示词_v1.txt)",
+          "after": "](../../../../assets/imgs/模板/人物角色提案_最小提示词_v1.txt)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png)",
+          "after": "](人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/顾辞/README.md)",
+          "after": "](README.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/模板/人物角色提案_最小提示词_v1.txt)",
+          "after": "](../../../../创作工作台/生图模板与参考/人物角色提案_最小提示词_v1.txt)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-048",
+      "source_start_line": 128,
+      "source_end_line": 129,
+      "source_sha256": "58eab66e10f219a447a53a5286a70e9151caaada8e4454165093fb932ce833cf",
+      "target": "设定/人物/顾辞/视觉设定/顾辞视觉记录.md",
+      "target_heading": "宋廷版式角色提案v2",
+      "target_sha256": "5ab01cd34731711a144208bba53c3c8ede8b648fc552edabee9573f40736d609",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png)",
+          "after": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png)",
+          "after": "](人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-049",
+      "source_start_line": 130,
+      "source_end_line": 131,
+      "source_sha256": "cd9037aa23662e0f196e95fdbdf1cc346118cc1081130b420059c4b7194e9b6c",
+      "target": "设定/人物/顾辞/视觉设定/顾辞视觉记录.md",
+      "target_heading": "城镇市集角色提案v3",
+      "target_sha256": "4e0f5bcd1c71ab2b9480be6885d18b9252d2c69e81c8a5d57f1d5f5bbf46c0f0",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.png)",
+          "after": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_复用提示词_市集版.txt)",
+          "after": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_复用提示词_市集版.txt)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.png)",
+          "after": "](人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/顾辞/人物设定/角色提案/顾辞_角色提案_复用提示词_市集版.txt)",
+          "after": "](人物设定/角色提案/顾辞_角色提案_复用提示词_市集版.txt)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-050",
+      "source_start_line": 132,
+      "source_end_line": 133,
+      "source_sha256": "275c5384c38a72f47e41c0564cba0a76ad2e9f7b003b978d923fa9a67c89705a",
+      "target": "设定/势力/散修盟/视觉设定/散修盟视觉记录.md",
+      "target_heading": "实木阴刻腰牌v1",
+      "target_sha256": "608250a2dd405167861ddb96b0d52c35b047e580d4ee896768e401bd72f87c9b",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](../assets/imgs/宗门视觉设定/散修盟/腰牌设定/散修盟_实木阴刻腰牌_三视图_v1.png)",
+          "after": "](../../../../assets/imgs/宗门视觉设定/散修盟/腰牌设定/散修盟_实木阴刻腰牌_三视图_v1.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../../../assets/imgs/宗门视觉设定/散修盟/腰牌设定/散修盟_实木阴刻腰牌_三视图_v1.png)",
+          "after": "](腰牌设定/散修盟_实木阴刻腰牌_三视图_v1.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-051",
+      "source_start_line": 134,
+      "source_end_line": 135,
+      "source_sha256": "9a429daabf6a23fe87fc1c5272bf291d9ba5032dfc36a22647d9497bb5652028",
+      "target": "设定/地理/地理与地图索引.md",
+      "target_heading": "原地理导航标题",
+      "target_sha256": "707a8d1f196da82e470821c3a5319afda5b25d7c52ccc0b86dcc497810689b8b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 当前地理基准与地图",
+          "after": "### 当前地理基准与地图"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-052",
+      "source_start_line": 136,
+      "source_end_line": 136,
+      "source_sha256": "f533149478b20c8a3b823571277017f884482d36f29604fec0e999fc0ef596dd",
+      "target": "设定/地理/地理与地图索引.md",
+      "target_heading": "正式文字与临时稿边界",
+      "target_sha256": "8e5dac5524a93f5386b48391cb3ea0b8b58638353fb9c2194c7ac66a716b4a35",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](11_神州十三域地理.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/11_神州十三域地理.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](临时讨论_神州十三域文字草案.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/临时讨论_神州十三域文字草案.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-053",
+      "source_start_line": 137,
+      "source_end_line": 137,
+      "source_sha256": "01cd514bb652601a89cc053be79c5acbc7750444737a866bcb0f38d12fc8baa2",
+      "target": "设定/地理/地理与地图索引.md",
+      "target_heading": "当前十三域地图与行期边界",
+      "target_sha256": "958e9627936a5178704fbe630cf295c926366c221a6e2daedda24e02c144ff58",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](assets/神州十三域地理示意图_v2.svg)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/assets/神州十三域地理示意图_v2.svg)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](assets/神州十三域地理示意图_v2.png)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/assets/神州十三域地理示意图_v2.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-054",
+      "source_start_line": 138,
+      "source_end_line": 138,
+      "source_sha256": "c9e8b72c32858383892fbb10defeced8fe0efcfeb33e0a8bf077a20ee336d185",
+      "target": "设定/地理/地理与地图索引.md",
+      "target_heading": "旧地图使用边界",
+      "target_sha256": "751d4b8c77d8d7b83c0fbdf09c43d1af12d39b06e2d73be03d81d6623e9a27da",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](archive/地理过渡稿/README.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/archive/地理过渡稿/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-055",
+      "source_start_line": 139,
+      "source_end_line": 140,
+      "source_sha256": "7645c95cec61b341f098960010f149536cc356f5892644180e34b5167b7ed7c9",
+      "target": "设定/地理/地理与地图索引.md",
+      "target_heading": "日期通信与跨域行期联动",
+      "target_sha256": "7645c95cec61b341f098960010f149536cc356f5892644180e34b5167b7ed7c9",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-056",
+      "source_start_line": 141,
+      "source_end_line": 142,
+      "source_sha256": "7147aa2c76425044e59a1061af9676c041a7d1037ca18199feb4e31b957b3390",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "原参考导航标题",
+      "target_sha256": "0b3f2a1ca01d7bd160186a70f1fb9930813e6434091c3a8f73312bf71e248cda",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 迁移核对与临时创作参考",
+          "after": "### 迁移核对与临时创作参考"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-057",
+      "source_start_line": 143,
+      "source_end_line": 143,
+      "source_sha256": "8ba682980411dc911bf1e6a406db11139f86d88181d1e7e67a9074733760b762",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧世界设定迁移核对表",
+      "target_sha256": "60f1a6b4c029a8289f9fdd1dfb057ffac03bc9867db70eedade285cb920670ce",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](世界设定迁移核对表.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/世界设定迁移核对表.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-058",
+      "source_start_line": 144,
+      "source_end_line": 144,
+      "source_sha256": "cda735ce774553b64e71738ba1e4490d98362cd570cf1a27e9300cd919967d39",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧世界设定迁移前快照",
+      "target_sha256": "f9046e7e1398995c023bf06c698df220438ed7e85098f25afa80170e62954009",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](archive/世界设定迁移前_ced6f41/README.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/archive/世界设定迁移前_ced6f41/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-059",
+      "source_start_line": 145,
+      "source_end_line": 145,
+      "source_sha256": "895f8ce8eb080f8212abf6190023ed97075e8ee8a2f34a13a1661e2959668d2a",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧人物第一批核对表",
+      "target_sha256": "e19ac5f48b232c989ef398738c29ea5fbc986b19ac0a3d09518e54d0f1b5f8b1",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](人物设定第一批迁移核对表.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/人物设定第一批迁移核对表.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-060",
+      "source_start_line": 146,
+      "source_end_line": 146,
+      "source_sha256": "808115d54156194d3416f0e51cf562c0b0c37fd176e6b3e3ffb56cee8cca2ee4",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧人物第一批迁移前快照",
+      "target_sha256": "001276d199892db6c376aee8c144f8fe72cf21723069125c15e6b8714157f487",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](archive/人物设定第一批迁移前_3ca1716/README.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/archive/人物设定第一批迁移前_3ca1716/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-061",
+      "source_start_line": 147,
+      "source_end_line": 147,
+      "source_sha256": "fc184c09973693d6defcb148882a38f1e2567622509eaf765608c1118e910879",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧人物第二批核对表",
+      "target_sha256": "a9dbf3aba81eb1751437f0e2710fa1b3479038840df45a6da96d52b0b52b33f7",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](人物设定第二批迁移核对表.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/人物设定第二批迁移核对表.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-062",
+      "source_start_line": 148,
+      "source_end_line": 148,
+      "source_sha256": "881227598099ed85811051d62d16f8e7e536e747b8636048a3059b883991cc94",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧人物第二批迁移前快照",
+      "target_sha256": "b550e221e6d887e69c8c140dd961a4c69ee419e76459f2d3c8d4fd93faf60c8e",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](archive/人物设定第二批迁移前_9b31f9e/README.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/archive/人物设定第二批迁移前_9b31f9e/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-063",
+      "source_start_line": 149,
+      "source_end_line": 149,
+      "source_sha256": "0962a39fa18e409538c25369cb3069cba84cdc27382b6ce6c96c5af2b8da55a0",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧任务与认知核对表",
+      "target_sha256": "89647f08119cafc5863686689462b6b43b34492d7f0e9f7abea5b01aa94751ce",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](任务与认知迁移核对表.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/任务与认知迁移核对表.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-064",
+      "source_start_line": 150,
+      "source_end_line": 150,
+      "source_sha256": "583ace8d7b42d3196ff50529aad053bd10eb27aea4c28058c19b20bf4c89bf34",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧任务与认知迁移前快照",
+      "target_sha256": "a5aec282adfe3e268a518d7403492790239c084e9162cf0632e8231c5e8fbda0",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](archive/任务与认知迁移前_15087d2/README.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/archive/任务与认知迁移前_15087d2/README.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-065",
+      "source_start_line": 151,
+      "source_end_line": 151,
+      "source_sha256": "ebd07474d0f328c9775639129c61047393006bbfe65b5f92d85620b1bb3551b8",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "旧情节时间与样章核对表",
+      "target_sha256": "b572cc15649f8526e332190bedb95aea21fa43640731496752d6035e2dac57e2",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](情节时间与样章迁移核对表.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/情节时间与样章迁移核对表.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-066",
+      "source_start_line": 152,
+      "source_end_line": 153,
+      "source_sha256": "d10a155cddd9ae7a7eb8eb1198907d880f1a45b58aebc8b289c2978f61cecb4d",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "读者评审入口与使用边界",
+      "target_sha256": "848ca97631191a11bc070685b3f6d6e703a0ac1877fb5c16607c5f26de48d7e3",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](第一至七章读者评审处理表.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/第一至七章读者评审处理表.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-067",
+      "source_start_line": 154,
+      "source_end_line": 154,
+      "source_sha256": "1328f9c2da590851656846cad5c728b227ea5bee3dc766ea7e6f00b1e5777fb1",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "临时讨论分类稿与已定事项边界",
+      "target_sha256": "38e5681525a99f8526ee0a45a593f5a8712492a8cb7823d0244cbd8eef3d4bf0",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](临时讨论_设定与剧情分类整理_v1.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/临时讨论_设定与剧情分类整理_v1.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-068",
+      "source_start_line": 155,
+      "source_end_line": 155,
+      "source_sha256": "8df460db9f3430d4073ceb16c096ff22921f7010414f7baf462f1d7ba95af4a9",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "原始主线讨论稿",
+      "target_sha256": "60d76198cc1aee7e9eaa1fbd2dd4bd0d152b3aaca6de8ee489e0b8e360107426",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](临时讨论_第四章以后主线构想.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/临时讨论_第四章以后主线构想.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-069",
+      "source_start_line": 156,
+      "source_end_line": 157,
+      "source_sha256": "f9df99267244db4ab9fc156b97c52aa4a517528ce12538921ce56492d5507d75",
+      "target": "创作工作台/待办与评审/旧迁移与创作参考索引.md",
+      "target_heading": "人物取名参考池与使用边界",
+      "target_sha256": "b1b354dfc0202804508701b0058102c0a51324f06908574e71eca887379aad81",
+      "transforms": [
+        {
+          "kind": "link_target",
+          "before": "](临时讨论_人物取名参考池.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/临时讨论_人物取名参考池.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-070",
+      "source_start_line": 158,
+      "source_end_line": 159,
+      "source_sha256": "6edd3ea8a82316e0fb610f57c4a6238fc6ac09d3b04f8112d2430a00030d18ba",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "原联动规则标题",
+      "target_sha256": "12959d114253ec2d02b273322598c0d61e5e1aad2282738c6edd90c80b611f6e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 联动修改规则",
+          "after": "### 联动修改规则"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-071",
+      "source_start_line": 160,
+      "source_end_line": 160,
+      "source_sha256": "dbb91f41e353387a5cf60cb7924bd9c2b3c53909f679999cdeb7a038515cda6a",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "修为年龄与地点变更",
+      "target_sha256": "dbb91f41e353387a5cf60cb7924bd9c2b3c53909f679999cdeb7a038515cda6a",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-072",
+      "source_start_line": 161,
+      "source_end_line": 161,
+      "source_sha256": "8a0ab80546f06391ac45a6737321f8ae62e1970fdfc99b0777da6c7886553d6c",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "灵印机制与认知变更",
+      "target_sha256": "8a0ab80546f06391ac45a6737321f8ae62e1970fdfc99b0777da6c7886553d6c",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-073",
+      "source_start_line": 162,
+      "source_end_line": 162,
+      "source_sha256": "94ac67b45ef45c598e91dc2203ce8b4fe71b0429e46ecfcee8dca825259b068a",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "人物关系称呼经历与服饰变更",
+      "target_sha256": "94ac67b45ef45c598e91dc2203ce8b4fe71b0429e46ecfcee8dca825259b068a",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-074",
+      "source_start_line": 163,
+      "source_end_line": 163,
+      "source_sha256": "a2f3c479ae3aad9c8980439c510745364373ecb25c5534816045aba0e7a7df04",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "拆章增章与顺序调整",
+      "target_sha256": "a2f3c479ae3aad9c8980439c510745364373ecb25c5534816045aba0e7a7df04",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-075",
+      "source_start_line": 164,
+      "source_end_line": 164,
+      "source_sha256": "d3b0808e16dfba0157f86203369adc87b990d3df644e4b12103858e6d59a3efd",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "外部宗门与阵营变更",
+      "target_sha256": "d3b0808e16dfba0157f86203369adc87b990d3df644e4b12103858e6d59a3efd",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-076",
+      "source_start_line": 165,
+      "source_end_line": 165,
+      "source_sha256": "bcfd4c69a9ebc80ed09ff0f5c3ca635b89de9a6d9618be29e8922a65afbd59fa",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "妖怪驱邪与邪修变更",
+      "target_sha256": "bcfd4c69a9ebc80ed09ff0f5c3ca635b89de9a6d9618be29e8922a65afbd59fa",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    },
+    {
+      "id": "D00-077",
+      "source_start_line": 166,
+      "source_end_line": 166,
+      "source_sha256": "c88e9b202094231f97a58279a357fc3f532331522daecf6ee63d3ed03a13faf3",
+      "target": "创作工作台/写作规范与模板/联动修改规则.md",
+      "target_heading": "样章写作前的状态卡要求",
+      "target_sha256": "c88e9b202094231f97a58279a357fc3f532331522daecf6ee63d3ed03a13faf3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查"
+    }
+  ],
+  "resource_relocation_ledger": "历史归档/迁移记录与快照/目录重组_bbc535d/assets_逐文件记录.json"
+}

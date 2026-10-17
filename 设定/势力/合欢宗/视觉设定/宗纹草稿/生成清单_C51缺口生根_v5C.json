@@ -1,0 +1,46 @@
+{
+  "name": "C51双花相向：缺口生根 v5C",
+  "date": "2026-10-10",
+  "status": "approved",
+  "generationMode": "built-in imagegen",
+  "userRequest": "好的，帮我生成出来，这个就是V5C吧。",
+  "requestContext": "以V5B为底，将两朵花各自的根茎拉长至圆形缺口，显得从缺口生长。",
+  "version": "v5C",
+  "path": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_缺口生根_v5C.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1c768a5d-8807-429f-91f1-6fa1836f0445.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1663485,
+  "sha256": "8da0697914d2a4955db557af60ecba144e6add6e4cc1c6d334c574bd9c45bed1",
+  "prompt": "Use case: precise-object-edit\nAsset type: Chinese fantasy botanical sect emblem concept sheet, version V5C.\nInput image 1 is the sole edit target: existing C51 bottom-open circular frame v5B.\nKeep the entire design and layout faithful to this input. Modify ONLY the bottom extensions of the two plant stems and the version title, applying the same modification to BOTH the large black emblem and the smaller cinnabar-red emblem below.\n\nRequested change: extend each of the two existing separate stems downward, following their own gentle natural curves, all the way into the circular frame's bottom gap. Currently their roots stop high above that gap; in V5C their two lower tips must reach the lowest circumference level, within the center of the opening, so the two plants visibly grow UP FROM the opening. Extend the existing stems continuously; do not add detached lines. Keep two separate slender roots close together with a clearly visible narrow white slit between them. Taper the roots subtly, preserve a little organic curvature rather than making two stiff straight rods. Leave clear white space between each root and the circular arc endpoints. Do not join the stems to each other or to the ring; do not close the opening, add soil, or form a common base.\n\nInvariants: keep right flower larger and taller, left flower smaller and lower, original modest inward-facing pose, identical partly-opening flowerheads with rounded stamen tips, all existing leaves and right lower spiral flourish, same circular outline size, position, thin stroke and opening width. Do not scale or relocate the flowerheads or stretch the entire plant; edit the lower root segments only. Preserve ample white negative space and crisp flat silhouette, black main mark, red small mark, white background and square sheet layout. The two marks must represent the same revised design.\nReplace the title at the top with exactly: \"C51 · 缺口生根 v5C\". No other text, watermark or objects.",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_底部开口圆框_v5B.png"
+  ],
+  "actualInputImages": [
+    "/root/projects/zhuohua/设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_底部开口圆框_v5B.png"
+  ],
+  "referenceRoles": [
+    "唯一编辑底图：v5B底部开口圆框"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "主纹和朱色小图的两根茎均向下延长至圆框缺口",
+      "双根分离并保留白缝，与圆弧端点留空",
+      "右大左小、初开花形、叶枝与右下卷枝延续",
+      "标题标注v5C"
+    ],
+    "limits": [
+      "位图视觉草稿，未作矢量制图或实体雕刻测试"
+    ]
+  },
+  "notes": [
+    "原生PNG直接复制归档。2026-10-11用户确认视觉定稿，原图和旧版本保留。"
+  ],
+  "approvedDate": "2026-10-11",
+  "approvalScope": "用户确认V5C为合欢宗宗纹视觉定稿；开口外圈与分根构图保留。V5CC仅为腰牌应用的闭环副稿。",
+  "approvalQuote": "很好这个定稿为合欢宗宗纹。"
+}

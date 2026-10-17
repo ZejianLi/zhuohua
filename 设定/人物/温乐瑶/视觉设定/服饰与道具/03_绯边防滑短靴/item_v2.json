@@ -1,0 +1,72 @@
+{
+  "id": "leyao_item_03_v2",
+  "sequence": "03",
+  "name": "深褐暗红滚边短靴",
+  "character": "温乐瑶",
+  "version": "v2",
+  "status": "draft",
+  "date": "2026-10-10",
+  "timezone": "Asia/Shanghai",
+  "chapter": "第一章",
+  "basisType": "image-derived_visual_proposal",
+  "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
+  "generationMode": "built-in imagegen",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5b237c1a-e8cf-4378-8fdb-26981e5c0bc7.png",
+  "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.png",
+  "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.prompt.txt",
+  "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/item_v2.json",
+  "referenceImages": [
+    "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+  ],
+  "referenceRoles": [
+    "温乐瑶第一章内搭提案v7是本版深褐暗红滚边短靴唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
+  ],
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 1828525,
+  "sha256": "573c07a196763eb440968ebf9af45e84c331b5be33c42523cb71428909d78731",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [],
+  "textReferences": [],
+  "userSpecified": [
+    "依据温乐瑶内搭提案v7，将深褐暗红滚边短靴独立绘成单件三视图，保留旧文件。"
+  ],
+  "visualChoices": [
+    "唯一短靴外观来源为温乐瑶第一章内搭提案v7：深褐柔革、低短靴筒、窄暗红滚边、暖褐薄底及参考可见的小低跟。",
+    "一只左靴以正面、左外侧面、背面展示，保留空靴口；不混入旧版高靴筒、宽红边或侧系结。",
+    "人物图中不清楚的后跟及后缝仅以素深褐皮革最少补全，不新增脚铃、脚绳、拉链或金属配件。"
+  ],
+  "generationSteps": [
+    {
+      "step": 1,
+      "purpose": "依据内搭v7拆出深褐暗红滚边短靴单件三视图",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5b237c1a-e8cf-4378-8fdb-26981e5c0bc7.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+      ],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.prompt.txt",
+      "promptSection": "完整提示词全文"
+    }
+  ],
+  "qa": {
+    "status": "passed",
+    "reviewed": true,
+    "checks": [
+      "独立QA通过：单只短靴三视图完整，深褐柔革、窄暗红滚边与低筒轮廓对应v7。",
+      "无人腿、脚、袜、桃夭铃、脚绳或第二只靴子。"
+    ],
+    "limitations": [
+      "靴图带轻微展示透视，不是精密工程正投影；后缝与内衬补全不代表已确认制作结构。",
+      "无物理比例尺，不作为鞋楦、制造图或裁剪纸样。",
+      "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+    ]
+  },
+  "supersedesMetadata": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/item.json",
+  "usage": "温乐瑶内搭提案v7的深褐暗红滚边短靴单件外观参考。"
+}

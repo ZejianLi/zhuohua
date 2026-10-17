@@ -1,0 +1,54 @@
+{
+  "name": "合欢宗宗纹三方向候选",
+  "version": "v1",
+  "status": "draft",
+  "date": "2026-10-09",
+  "path": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_宗纹三方向候选_v1.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_宗纹三方向候选_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-e7f93055-f676-4190-bd77-8e074b790ef1.png",
+  "generationMode": "built-in imagegen",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "cdea4b43839a73938a7720cc5317e77da85a9e7751bf8463b8e0535420da0a1b",
+  "referenceImages": [
+    "创作工作台/生图模板与参考/宗纹研究/参考资料/贵州省博物馆_蝴蝶妈妈袖片_1.jpg"
+  ],
+  "referenceRoles": [
+    "只参考中轴、成对曲线与花叶组织，不复刻人形祖先图、整套宗教纹样或多色刺绣"
+  ],
+  "candidates": [
+    {
+      "id": "A",
+      "name": "蝶形抱珠",
+      "status": "candidate",
+      "structure": "双侧蝶翼、内收下翼与中心椭圆"
+    },
+    {
+      "id": "B",
+      "name": "双鱼相合",
+      "status": "candidate",
+      "structure": "相向双鱼围合中心椭圆；成图为双侧对称，不是提示词预想的旋转对称"
+    },
+    {
+      "id": "C",
+      "name": "双枝合生",
+      "status": "candidate",
+      "structure": "对称卷枝、两叶与中央花苞"
+    }
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "三方向各有黑色主纹、朱色展开纹和缩小主纹",
+      "标题及候选标签清晰，背景干净",
+      "没有直接复制参考袖片人物或完整叙事图案",
+      "未画腰牌，未把任何候选标为定稿"
+    ],
+    "limits": [
+      "位图视觉探索，未建立精确矢量路径和制造尺寸",
+      "缩小示意供目测，未进行指定像素尺寸的标志测试"
+    ]
+  }
+}

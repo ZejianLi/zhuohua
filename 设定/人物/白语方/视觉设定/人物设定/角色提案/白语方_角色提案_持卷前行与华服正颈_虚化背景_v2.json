@@ -1,0 +1,18 @@
+{
+  "date": "2026-10-14",
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-cbb8df53-3521-424a-9751-987876efeebf.png",
+  "reference": "设定/人物/白语方/视觉设定/人物设定/角色提案/白语方_角色提案_宗袍与月白华服_温柔专注_v1.png",
+  "width": 1536,
+  "height": 1024,
+  "sha256": "1e8ce293d0e472bf8a6f199057a1832073618104d638b489f181c6555d95dcaa",
+  "prompt_file": "白语方_角色提案_持卷前行与华服正颈_虚化背景_v2.prompt.txt",
+  "changes": [
+    "背景进一步虚化",
+    "宗袍全身双手持卷轴朝镜头行走递送资料",
+    "华服全身头颈端正、目光平视",
+    "旁侧标签改为太华门宗袍与日常华服"
+  ],
+  "formal_setting_modified": false
+}

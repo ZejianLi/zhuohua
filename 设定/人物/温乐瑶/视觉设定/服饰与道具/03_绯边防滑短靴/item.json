@@ -1,0 +1,64 @@
+{
+  "id": "leyao_item_03_short_boots_v1",
+  "name": "绯边防滑短靴",
+  "character": "温乐瑶",
+  "status": "draft",
+  "chapter": "第一章",
+  "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.png",
+  "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png",
+  "referenceImages": [
+    "设定/人物/温乐瑶/视觉设定/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+  ],
+  "referenceRoles": [
+    "只参考靴筒相对高度与绯色包边；结构重新调整，去除现代短靴元素。"
+  ],
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "98e1485eed3ebdad04492ad32e66494c38f05ee3fe21651acc4cef436815a280",
+  "textFacts": [
+    "第一章第15行：绯边防滑短靴。",
+    "第一章第19行：靴子侧边暗绑带。"
+  ],
+  "visualChoices": [
+    "乌褐偏深棕柔革主体、绯红窄口边，为视觉草稿主色与材质。",
+    "下小腿短筒，稍松直筒与柔软褶皱，弱化现代收紧鞋楦。",
+    "侧皮片下暗绑带，仅口边小系结可见。",
+    "薄连续缝合底，取消独立方跟、拉链、金属扣与现代橡胶厚底。",
+    "单一左靴的正面、左外侧面、背面；背面系结已修至观者左侧。"
+  ],
+  "historicalReferences": [
+    {
+      "title": "中国丝绸博物馆：汉晋云纹麻布靴",
+      "url": "https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=30794",
+      "use": "参考皮革、织物、毡与系带制作感；非文物复原。"
+    },
+    {
+      "title": "故宫：唐代三彩骑马狩猎俑",
+      "url": "https://www.dpm.org.cn/collection/ceramic/246345.html",
+      "use": "乌皮靴整体古风轮廓参考；不据此断言内部穿脱细节。"
+    }
+  ],
+  "qa": {
+    "reviewed": true,
+    "views": "正面、左侧面、背面三视图完整，物品等高。",
+    "style": "柔革窄绯边，现代拉链、独立方跟已去除。",
+    "laterality": "首图背面系结左右错误；定点修正后与左靴一致。",
+    "excluded": "无人体、袜子、裙摆、桃夭铃、金属配件。",
+    "limitation": "防滑用途用粗糙缝合底边暗示，未增加鞋底第四视图；属于视觉草稿，尚未获用户定稿。"
+  },
+  "generationMode": "built-in image_gen",
+  "generationSteps": [
+    {
+      "purpose": "独立物品三视图初稿",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-e69f4ae6-ee6e-4a33-9733-acba198dc991.png"
+    },
+    {
+      "purpose": "仅修正背面视图系结方位",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png"
+    }
+  ],
+  "createdAt": "2026-10-09"
+}

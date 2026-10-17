@@ -1,0 +1,2070 @@
+{
+  "character": "温乐瑶",
+  "batch": "第一章服饰与主要随身道具・单件三视图 v1",
+  "createdAt": "2026-10-09",
+  "status": "partially_approved",
+  "itemCount": 19,
+  "imageCount": 32,
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "generationMode": "built-in imagegen",
+  "scope": "当前共19件：原16件及新增旧地图、药簿残页、缺尾木鱼；18件在本角色目录，另引用1件共用深青布腰带。木鱼留在舍院，不属于离山后随身物品。",
+  "notes": [
+    "本角色单件目录保存PNG、完整提示词及对应item版本元数据；共用腰带仅引用共用服饰目录中的同一图片、提示词及元数据，生成原图按原始字节保存。",
+    "textFacts及textReferences记录已有文字依据；visualChoices记录图像形制补足。桃夭铃v6已由用户确认视觉定稿，其余单件图尚未定稿；第一章裙款的v8确认另见approvedDesignReferences。",
+    "腰牌宗纹和铃内护神纹的具体图形为临时视觉示意，不是已确定的正式纹样。",
+    "各图按物品独立放大展示，不采用跨物品统一比例尺；不是带尺寸的制造或裁剪图。",
+    "本批未改写正式文字设定，未替换已有整身人物图。",
+    "2026-10-09：桃夭铃更新球形v2，原v1保留；合欢宗腰牌待宗纹确认后重做。",
+    "2026-10-09：桃夭铃更新镂空球铃v3，依据原文恢复内壁微弱灵光；花窗来自用户视觉要求，具体花瓣图形与光色为视觉选型。v1、v2保留。",
+    "2026-10-09：桃夭铃更新v4，移除长条音缝及端孔，花瓣镂空覆盖球身上下；v1—v3保留。",
+    "2026-10-09：桃夭铃更新v5；依用户要求改半透明淡粉玉，大面积光洁玉面配疏朗桃花浅雕和少量小音孔。参考台北故宫玉桃形佩的浅雕与留白，未复制文物形状。v1—v4保留。",
+    "2026-10-09：桃夭铃当前更新v6；四周均有桃花浅雕，音孔集中底部，增加右侧面和底部小图。半透明粉玉与红绳双结延续v5，旧v1—v5保留。",
+    "2026-10-09：用户确认“好的，很好，桃夭铃可以定稿了。”桃夭铃v6标记approved，后续该道具生图以四面与底部设定v6为基准。其余14件状态不变，历史v1—v5保留；本轮只确认视觉物料，没有重绘图片或回写正式文字设定。",
+    "2026-10-09：《净魂洗心诀》更新v2，按用户要求缩小并减薄为随身小册子；保留青皮、书名签及线装，旧v1保留。本版待评价；桃夭铃v6定稿状态不变。",
+    "2026-10-09：行囊更新月白色v2，包身、双肩布带与布结统一配色，原形制和三视图保留。旧v1保留，v2待评价；桃夭铃v6定稿及其他物品状态不变。",
+    "2026-10-09：07斗篷更新厚绒边v2，按用户要求增加蓬松毛边与主体厚实感，沿用藕荷色；旧v1保留。第一章人物v3穿披风图仍为旧v1外观，待后续同步；本轮仅生成单件，未改小说文字。",
+    "2026-10-10：01暖白交领厚夹衣、02枣红厚褶短裙、03深褐暗红滚边短靴以温乐瑶内搭提案v7为唯一外观来源更新v2，旧条目与文件保留；新增16共用深青布腰带引用。新款均属图像拆件草稿，不继承旧红衣文字依据；桃夭铃v6定稿状态不变。",
+    "2026-10-10：共用腰带首版背面两条带尾偏短，经第二步修正后归档；两步提示词、来源与QA只存于共用元数据。新拆件的遮挡处补全属于视觉选择，不是裁剪纸样。",
+    "2026-10-10：用户确认内搭v8中的裙子为第一章裙子视觉定稿。当前02单件v2仍对应v7宽厚褶，不代表获批裙款；本轮没有新增或批准独立单件图，条目与图片计数不变。",
+    "2026-10-10：07斗篷更新绯红绣桃超厚兜帽v3，唯一参考为第一章着装提案v1，新增白色蓬松帽口、前襟及下摆绒边；旧藕荷色v1、v2保留，v3待评价。新增本地PNG与提示词各一份，未改人物穿着图或正式文字。",
+    "2026-10-14：新增17旧地图正反面与18药簿残页正面及细节，两件均待评价。地图首轮后修正温家屋形和多余支流，过程稿另存历史版本；共新增3张本地PNG，当前增加2件、历史增加1张。残页可读药名为视觉占位，查访短注为既有事实的视觉化改写；未改正式设定和正文。",
+    "2026-10-14：用户“好的，归档。然后是缺尾木鱼”确认保存旧地图与药簿残页当前版本，记录archiveStatus=user_confirmed；图片字节不变，未将归档指令扩大为正式文字设定定稿。",
+    "2026-10-14：新增19缺尾木鱼v1，内置生图一次，待评价；鱼形木质响器的雕刻、色材和声缝是视觉补足。记录其离山前留在林思缈枕下，未随温乐瑶出门。当前19件19图，本地31张PNG及共用1张引用，历史13张。"
+  ],
+  "items": [
+    {
+      "id": "leyao_item_01_v2",
+      "sequence": "01",
+      "name": "暖白交领厚夹衣",
+      "character": "温乐瑶",
+      "version": "v2",
+      "status": "draft",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "basisType": "image-derived_visual_proposal",
+      "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1356cab5-f04f-448a-8e7b-ef223078897b.png",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.prompt.txt",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/item_v2.json",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+      ],
+      "referenceRoles": [
+        "温乐瑶第一章内搭提案v7是本版暖白交领厚夹衣唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1800525,
+      "sha256": "b7aadc981d0351685f1e561a9e58062830cdbfad3c3d1b4de37813c48e8f7858",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "textReferences": [],
+      "userSpecified": [
+        "依据温乐瑶内搭提案v7，将暖白交领厚夹衣独立绘成单件三视图，保留旧文件。"
+      ],
+      "visualChoices": [
+        "唯一上衣外观来源为温乐瑶第一章内搭提案v7：暖白交领、窄灰白领缘、同色浅桃花纹、厚夹层、长袖及收腰短下摆。",
+        "独立展示时让空袖自然下垂，保留胸部衣物容积和窄腰轮廓；不画入人体、人台或另件深青腰带。",
+        "人物图遮挡的后片与内衬仅以同色素布、最少缝线补全，属于视觉选择，不增写正式衣物结构。",
+        "沿用旧01目录存放v2以保持链接稳定，目录中的旧色名不代表本版暖白上衣颜色。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "purpose": "依据内搭v7拆出暖白交领厚夹衣单件三视图",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-1356cab5-f04f-448a-8e7b-ef223078897b.png",
+          "referenceImages": [
+            "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+          ],
+          "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_暖白交领厚夹衣_三视图_v2.prompt.txt",
+          "promptSection": "完整提示词全文"
+        }
+      ],
+      "qa": {
+        "status": "passed",
+        "reviewed": true,
+        "checks": [
+          "独立QA通过：正面、左侧面、背面完整，厚领袖边、暖白配色与收腰轮廓对应v7。",
+          "无人体、人台、裙子或重复画入的深青腰带，领口与袖口为衣物空口。"
+        ],
+        "limitations": [
+          "被人体姿态及头发遮挡的背片、内衬和缝线为视觉补全，不是带尺寸的裁剪纸样。",
+          "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+        ]
+      },
+      "supersedesMetadata": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/item.json",
+      "usage": "温乐瑶内搭提案v7的暖白厚夹衣单件外观参考；与独立深青腰带分开归档。"
+    },
+    {
+      "id": "leyao_item_02_v2",
+      "sequence": "02",
+      "name": "枣红厚褶短裙",
+      "character": "温乐瑶",
+      "version": "v2",
+      "status": "draft",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "basisType": "image-derived_visual_proposal",
+      "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-90fc3e3f-8504-4ae4-be87-7d738c4c614f.png",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_枣红厚褶短裙_三视图_v2.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_枣红厚褶短裙_三视图_v2.prompt.txt",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/item_v2.json",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+      ],
+      "referenceRoles": [
+        "温乐瑶第一章内搭提案v7是本版枣红厚褶短裙唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1812335,
+      "sha256": "33038b2f28ba188097a9e9894495f61c0a8319390f81bac3ab6802491389ad54",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "textReferences": [],
+      "userSpecified": [
+        "依据温乐瑶内搭提案v7，将枣红厚褶短裙独立绘成单件三视图，保留旧文件。"
+      ],
+      "visualChoices": [
+        "唯一裙装外观来源为温乐瑶第一章内搭提案v7：枣红厚褶短裙、宽褶、厚实裙边与同色植物暗纹。",
+        "衣摆遮挡的腰头以同色窄枣红布边最少补全；深青腰带另作共用单件，不并入裙子。",
+        "褶面暗纹按人物参考作展示性延续，不补造精确纹样展开或裁片拼接方案。",
+        "沿用旧02目录存放v2以保持链接稳定，目录中的旧色名不代表本版枣红裙色。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "purpose": "依据内搭v7拆出枣红厚褶短裙单件三视图",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-90fc3e3f-8504-4ae4-be87-7d738c4c614f.png",
+          "referenceImages": [
+            "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+          ],
+          "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_枣红厚褶短裙_三视图_v2.prompt.txt",
+          "promptSection": "完整提示词全文"
+        }
+      ],
+      "qa": {
+        "status": "passed",
+        "reviewed": true,
+        "checks": [
+          "独立QA通过：三视图齐全，枣红配色、短A形轮廓、厚布褶面与叠层下摆对应v7。",
+          "无人体、腿部、暖白衣摆或重复画入的深青腰带。"
+        ],
+        "limitations": [
+          "裙纹为外观示意，不是三面严格连续的精密纹样展开；遮挡腰头的补全为视觉选择。",
+          "无实体尺寸参照，不作为服装裁剪纸样或据图推定实际裙长。",
+          "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+        ]
+      },
+      "supersedesMetadata": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/item.json",
+      "usage": "温乐瑶内搭提案v7的枣红厚褶短裙单件外观参考。"
+    },
+    {
+      "id": "leyao_item_03_v2",
+      "sequence": "03",
+      "name": "深褐暗红滚边短靴",
+      "character": "温乐瑶",
+      "version": "v2",
+      "status": "draft",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "basisType": "image-derived_visual_proposal",
+      "canonScope": "仅视觉提案拆件；不修改小说正文、正式设定或物品的剧情状态。",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5b237c1a-e8cf-4378-8fdb-26981e5c0bc7.png",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.prompt.txt",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/item_v2.json",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+      ],
+      "referenceRoles": [
+        "温乐瑶第一章内搭提案v7是本版深褐暗红滚边短靴唯一外观来源；只取图像款式、配色、厚度与轮廓，不引用旧红衣文字作为新款依据。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1828525,
+      "sha256": "573c07a196763eb440968ebf9af45e84c331b5be33c42523cb71428909d78731",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "textReferences": [],
+      "userSpecified": [
+        "依据温乐瑶内搭提案v7，将深褐暗红滚边短靴独立绘成单件三视图，保留旧文件。"
+      ],
+      "visualChoices": [
+        "唯一短靴外观来源为温乐瑶第一章内搭提案v7：深褐柔革、低短靴筒、窄暗红滚边、暖褐薄底及参考可见的小低跟。",
+        "一只左靴以正面、左外侧面、背面展示，保留空靴口；不混入旧版高靴筒、宽红边或侧系结。",
+        "人物图中不清楚的后跟及后缝仅以素深褐皮革最少补全，不新增脚铃、脚绳、拉链或金属配件。"
+      ],
+      "generationSteps": [
+        {
+          "step": 1,
+          "purpose": "依据内搭v7拆出深褐暗红滚边短靴单件三视图",
+          "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-5b237c1a-e8cf-4378-8fdb-26981e5c0bc7.png",
+          "referenceImages": [
+            "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v7.png"
+          ],
+          "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_深褐暗红滚边短靴_三视图_v2.prompt.txt",
+          "promptSection": "完整提示词全文"
+        }
+      ],
+      "qa": {
+        "status": "passed",
+        "reviewed": true,
+        "checks": [
+          "独立QA通过：单只短靴三视图完整，深褐柔革、窄暗红滚边与低筒轮廓对应v7。",
+          "无人腿、脚、袜、桃夭铃、脚绳或第二只靴子。"
+        ],
+        "limitations": [
+          "靴图带轻微展示透视，不是精密工程正投影；后缝与内衬补全不代表已确认制作结构。",
+          "无物理比例尺，不作为鞋楦、制造图或裁剪纸样。",
+          "本图仍为待用户评价的视觉草稿，不因目视检查通过而自动定稿。"
+        ]
+      },
+      "supersedesMetadata": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/item.json",
+      "usage": "温乐瑶内搭提案v7的深褐暗红滚边短靴单件外观参考。"
+    },
+    {
+      "id": "04_v6",
+      "name": "桃夭铃",
+      "character": "温乐瑶",
+      "status": "approved",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "version": "v6",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-60ecaf2d-58a4-483d-8159-fb2002de151b.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v5.png"
+      ],
+      "referenceRoles": [
+        "v5为唯一编辑输入，保留半透明淡粉玉球体、顶耳与红绳双结；增加四周桃花浅雕，将音孔移至底部。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "b8ebc85307607298af28f9d62afc4177b0582a5e0b59613d5150bdbd88911f95",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面",
+        "右侧面",
+        "底部音孔"
+      ],
+      "viewLayout": "四个完整主视图横排，下方附铃壳底部视图，不作内部剖面。",
+      "designReferenceMetadata": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/item_v5.json",
+      "referenceNote": "传统玉饰参考与材质方向承接v5；本轮没有新增外部参考图，生图仅输入v5。",
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:115",
+          "fact": "淡粉近白，指节大小，细红绳；内壁隐约透出一线护神纹的灵光。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:119",
+          "fact": "改系左脚踝、短靴上方。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:121",
+          "fact": "红绳两个紧结；注灵时咒纹微亮，转眼隐入铃腹。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:127",
+          "fact": "唐砚秋炼制铃身、刻护神纹，温月欣亲自封入灵力。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:145",
+          "fact": "姐姐嘱咐咒纹暗下来便写信；未指定固定灵光颜色。"
+        },
+        {
+          "source": "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md:211",
+          "fact": "温月欣封入灵力和一缕神识；护身信物，铃声很轻。"
+        }
+      ],
+      "userSpecified": [
+        "本轮要求铃身四面都有桃花浅雕，底部有音孔。",
+        "延续v5的半透明粉玉外观与球形铃体。"
+      ],
+      "visualChoices": [
+        "前、左、后、右四周各配置一朵完整桃花浅浮雕与细枝叶，花间保留光洁玉面。",
+        "取消v5朝前下方可见的小孔；音孔集中于朝下的底面，本轮以三个分散瓣形小孔展示。三个音孔的数量和排列随本版获得视觉定稿确认。",
+        "为展示四周雕刻与底部孔位，本图在原三视图基础上增加右侧面和底部小图。",
+        "半透明淡粉玉、柔和内含质感、球形小顶耳与细红绳每图双结延续v5。",
+        "图上标题为“温乐瑶 · 粉玉球铃”，副标题“四面与底部设定 v6”。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "四个主视图都可见一朵正对视角的完整桃花浅雕，背面不再留成空白面。",
+          "四主视图的旧朝前小孔已移除，底部视图清楚显示三个独立小音孔。",
+          "没有密集镂空与长条音缝，花间光洁玉面保留。",
+          "半透明粉玉球体、各两个红绳紧结、标题版本号及五个标签完整。"
+        ],
+        "limitations": [
+          "美术外观设定图，不是精确正投影、内部剖面或可直接制造的结构图。",
+          "粉玉内部朦胧亮部与灵光未作单独细节区分，护神纹没有清晰展开。"
+        ],
+        "independentReview": "独立目视复核通过：四面都有完整桃花浅雕，侧壁未见音孔，底部图显示三个音孔，粉玉、球形、红绳双结及文字保持。底孔深度和四面纹样的精确衔接未由此图验证。"
+      },
+      "approvedAt": "2026-10-09",
+      "approvalSource": "好的，很好，桃夭铃可以定稿了。",
+      "approvalScope": "桃夭铃v6视觉外观设定：半透明淡粉玉球形、四面桃花浅雕、底部三个音孔、小顶耳与细红绳双结；后续该道具生图以此版为基准。",
+      "sequence": "04",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/item_v6.json",
+      "usage": "已定稿：四周桃花浅雕的半透明粉玉球铃v6；底部三小音孔，四面及底部外观设定。"
+    },
+    {
+      "id": "05",
+      "name": "白玉桃花发梳",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/05_白玉桃花发梳/温乐瑶_白玉桃花发梳_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/05_白玉桃花发梳/温乐瑶_白玉桃花发梳_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-05fd6204-bf46-47e7-99b6-3c8606edde78.png",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+      ],
+      "referenceRoles": [
+        "第一章v2发梳的外观与人物尺度，仅参考物品，不生成人物"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "91784c1ef8acc78ccd1bd8ae9fa1c4a4fcf331d269982501672dd73354cafd86",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        "白玉",
+        "发梳",
+        "刻初绽桃花",
+        "一枚固定低髻"
+      ],
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            25,
+            27
+          ]
+        }
+      ],
+      "visualChoices": [
+        "梳齿数量、背部弧度与雕刻布局作单件视觉草稿"
+      ],
+      "qa": {
+        "checked": true,
+        "review": "已查看完整三视图，物品单独展示、结构与色彩对应，没有人体或多余物件；未知细节标为视觉草稿。"
+      },
+      "sequence": "05",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/05_白玉桃花发梳/item.json",
+      "usage": "第一章低髻使用的单枚白玉桃花发梳。"
+    },
+    {
+      "id": "06",
+      "name": "合欢宗粉玉腰牌",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/06_合欢宗粉玉腰牌/温乐瑶_合欢宗粉玉腰牌_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/06_合欢宗粉玉腰牌/温乐瑶_合欢宗粉玉腰牌_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-9067134f-7190-4637-b6ff-a2040c75a8be.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "generationMode": "built-in imagegen",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "0cdc3782e00f086865abf96c2fd598a024cb5e1f11f7c01ceba76c0b4a646c94",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        "玉质",
+        "粉色玉面",
+        "刻合欢宗宗纹",
+        "内门女弟子腰牌"
+      ],
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            185
+          ]
+        },
+        {
+          "path": "灼华_新版总设定与故事线大纲_v3.0/01_作品定位与世界观.md",
+          "lines": [
+            125
+          ]
+        }
+      ],
+      "visualChoices": [
+        "牌形、穿孔与绳色作视觉草稿",
+        "宗纹未有正式图形，采用简化双叶纹临时示意",
+        "不加姓名、阶级或编号铭文"
+      ],
+      "qa": {
+        "checked": true,
+        "review": "已查看完整三视图，物品单独展示、结构与色彩对应，没有人体或多余物件；未知细节标为视觉草稿。"
+      },
+      "sequence": "06",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/06_合欢宗粉玉腰牌/item.json",
+      "usage": "旧占位草稿；待合欢宗宗纹确定后重做。",
+      "reviewStatus": "needs_emblem_redesign",
+      "reviewNote": "用户要求先确定合欢宗宗纹，再设计腰牌；当前双叶占位纹停止沿用，待宗纹确认后重做。"
+    },
+    {
+      "id": "07_v3",
+      "sequence": "07",
+      "name": "绯红绣桃超厚兜帽斗篷",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v3",
+      "chapter": "第一章",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "basisType": "image-derived_visual_proposal",
+      "canonScope": "仅更新视觉资产，不改写小说正文或正式文字设定。",
+      "userRequest": "重新设计温乐瑶的斗篷图，采样着装提案图v1里面的绯红色带桃花刺绣的设计，加超厚，变成有兜帽的，配有白色毛茸茸的边。",
+      "userSpecified": [
+        "采样着装提案v1的绯红配色及桃花刺绣。",
+        "主体加超厚，增加兜帽。",
+        "配白色毛茸茸镶边。"
+      ],
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-ea511078-eff4-4b52-b2bc-1c0c66d1887c.png",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.prompt.txt",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/item_v3.json",
+      "prompt": "Use case: stylized-concept.\nAsset: 温乐瑶 crimson peach-blossom winter cloak, standalone garment three-view sheet v3.\n\nThe supplied image is a DESIGN REFERENCE ONLY. Sample the crimson red cloak on the LEFT of the reference and its peach-blossom embroidery close-up: rich clear crimson (reference palette #B52438 as a guide, with natural cloth shading), delicate ivory/pale blush FIVE-PETAL peach blossoms on fine muted brown branches, sparse asymmetric placement at one shoulder/front panel and near the opposite lower front hem. Retain the elegant long flared cape silhouette, small matching crimson cloth neck ties and subtle tonal woven fabric pattern. Do not copy the reference woman, face, hair, inner clothing, shoes, composition or accessories.\n\nRedesign this cloak into an EXTRA-THICK winter cloak WITH ONE ATTACHED HOOD and fluffy WHITE FUR TRIM. The cloth must look substantially heavier than the reference: dense padded body, rounded substantial shoulders, broad deep weighty folds, thick rounded front edges and thick hem, softly lofted insulating lining visible inside the hood and along front opening. Thick padded woven fabric, NOT a thin satin sheet or modern quilted puffer jacket; no horizontal channels. Keep graceful continuous drape rather than stiff armor.\nA generously sized rounded attached hood rises above the neckline in ALL THREE VIEWS, shown UP in a hollow garment display, clearly continuous with the back neckline. No head inside. The hood interior is softly padded crimson. Plush soft white fur borders the ENTIRE hood opening, continues down BOTH front opening edges and runs continuously around the curved bottom hem, including the back hem. The white fibers should be soft, abundant, fluffy and individually resolved with soft shadows; white/ivory neutral fur, not gray, pink or metallic. Fur is a wide substantial edging, not an all-fur body; leave large crimson fabric fields and keep embroidery unobscured. No animal head or tail, no claim about fur species.\nKeep the reference's recognizable sparse branching peach-blossom embroidered design and colors. Front: prominent diagonal blossom branch on wearer's left upper panel (viewer right), smaller branch near wearer's right lower hem (viewer left), large crimson negative spaces. Side shows the corresponding pattern where visible. Back: predominantly crimson with subtle woven texture, at most a restrained continuation of a lower branch around the same hem position; no new huge centered bouquet. Stitches softly raised, not printed flowers or dense gold brocade.\nSleeveless continuous cape, front opening held near collar by plain crimson cloth ties; no sleeves, arm holes, waist belt, modern zipper, metal clasp or extra trim.\n\nComposition: one clean landscape 1536x1024 white-background character wardrobe concept sheet. Three equally sized views of the SAME SINGLE GARMENT arranged FRONT, LEFT SIDE facing left, BACK. Full garment from hood crown to bottom fur in every view, aligned tops and hem baselines, generous margins, no cropping. Invisible support for natural worn volume, but absolutely NO visible mannequin, human body, face, hair, hands, legs, feet or underwear. Front opening reveals only the cloak lining and empty white background. Same hood-up state and matching thickness, fur extent, length and seams in all views. Refined semi-realistic Chinese fantasy costume illustration consistent with reference, clean soft studio lighting and subtle ground shadows. No extra detail panels, swatches, scenery, duplicate garment or decorative props.\nSmall clear Chinese title exactly “温乐瑶 · 绯红绣桃兜帽斗篷 v3”.\nLabels below, left to right exactly “正面” “左侧面” “背面”. No other text or watermark.\n",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章着装提案_v1.png"
+      ],
+      "referenceRoles": [
+        "唯一视觉参考：提案v1左侧外披的绯红颜色、疏朗不对称桃花刺绣、长摆轮廓与领前系带。不取人物或内搭，不输入旧藕荷色斗篷。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1994527,
+      "sha256": "2f4a3697c6a87fa90d1b5a59f7049fe65e3cc08f4a76f74f00eda6dc6573579a",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [],
+      "textReferences": [],
+      "visualChoices": [
+        "无袖长斗篷改为超厚夹棉垂感，以饱满肩部、宽厚垂褶、帽内夹层及圆厚边缘体现。",
+        "连体兜帽三面均立起，白色绒毛连续包覆帽口、两条前襟缘及整圈下摆；未设定毛料物种或具体厚度。",
+        "浅白淡粉五瓣桃花配细枝，主要落于左肩前及对侧下摆，背面以绯红留白及少量下摆延续为主。",
+        "原编号目录保留以保持旧链接稳定；目录的藕荷色旧名不代表v3颜色。"
+      ],
+      "qa": {
+        "status": "passed",
+        "reviewed": true,
+        "review": "已目视核对：正面、左侧面、背面均为独立无人物斗篷；绯红主体、疏枝浅色桃花刺绣、立起的连体兜帽、白色蓬松帽缘与前襟及整圈下摆均可见。主体呈宽厚垂褶，帽内夹层与厚圆下摆强化厚实感，保留领前同色布带。刺绣布局三面按可见位置表现，不作为精密纹样展开或裁剪纸样；仍待用户评价。",
+        "limitations": [
+          "尚未用户确认定稿。",
+          "仅单件三视图；既有人物穿着图未同步重绘。"
+        ]
+      },
+      "usage": "第一章绯红桃花斗篷的最新单件视觉草稿，超厚、有兜帽及白绒边；v3待评价。",
+      "supersedesMetadata": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/item_v2.json"
+    },
+    {
+      "id": "leyao_item_08_v1",
+      "name": "小乾坤袋",
+      "character": "温乐瑶",
+      "status": "draft",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/08_小乾坤袋/温乐瑶_小乾坤袋_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/08_小乾坤袋/温乐瑶_小乾坤袋_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-888b9b9a-41dc-407d-b8c2-e7e0c4e7ec8b.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "9339107f2565857cb4ead4979eb901ece7a31dd2b38e481df2bd914901300e36",
+      "textFacts": [
+        "第一章第93、187行出现随身小乾坤袋；本章未明确其颜色、材质与装饰。",
+        "未采用第七章云京新购的黛青缎面、两朵桃花刺绣款式。"
+      ],
+      "visualChoices": [
+        "灰褐棉麻抽绳小袋、圆润袋腹与收口布褶均为视觉草稿。",
+        "前方细绳结与短垂绳，背面无刺绣、无符文；不以发光或空间特效表现乾坤属性。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "views": "正面、左侧面、背面三视图完整，侧视图更窄。",
+        "identity": "朴素小型抽绳袋，与行囊、贴身布封轮廓明显不同。",
+        "excluded": "无桃花刺绣、黛青缎面、发光、金属配件或人体。",
+        "limitation": "颜色、材质及具体形制尚属视觉草稿；独立图没有比例尺。"
+      },
+      "generationMode": "built-in image_gen",
+      "createdAt": "2026-10-09",
+      "sequence": "08",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/08_小乾坤袋/item.json",
+      "usage": "第一章随身小乾坤袋；不是第七章新购桃花绣袋。"
+    },
+    {
+      "id": "leyao_item_09_v2",
+      "name": "行囊",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v2",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v2.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v2.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-4d5164d4-a3e7-43b2-a9d8-20d9a8a0b924.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "v1为编辑目标；行囊整体由灰褐色改月白色，保留包袱形制、双肩布带、布结及三视图。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "73aa245f2512d9ccbe1c814c3cb94dc37754f3f22f1db29e1653615a681e48e9",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        "第一章第5、93、105行出现行囊、系带与背负肩带。"
+      ],
+      "userSpecified": [
+        "用户明确“行囊改成月白色的”，修改对象为09行囊。"
+      ],
+      "visualChoices": [
+        "包身、斜向搭布、上部布结和垂布、两条肩带、底部布结统一改成月白色，白色为主，带极浅青灰阴影。",
+        "保留织布纹理和自然褶皱，用柔和明暗表现布带层次。",
+        "延续原有方圆软包袱轮廓、正面斜向包布、上部布结、双肩布带及底部固定方式。",
+        "正面、左侧面、背面布局和大小保持；副标题改为“单件三视图 v2”，未增加刺绣、饰物、现代五金或口袋。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "三视图整体已由灰褐改成月白，包身、肩带和布结同色，布褶层次可辨。",
+          "双肩布带、包袱布结与斜向包裹形制保持。",
+          "标题“温乐瑶 · 行囊”、v2与三视图文字正确。"
+        ],
+        "limitations": [
+          "属于视觉配色修订，未指定实体面料色号或制造结构；当前待用户评价。"
+        ],
+        "independentReview": "独立目视复核通过：包身、双肩带和布结统一月白，原折叠包扎与背负结构保留，标题、v2和三个视图标签正确。"
+      },
+      "sequence": "09",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/item_v2.json",
+      "usage": "第一章背负行李的布包袱；v2按用户要求改月白色，双肩布带与布结保留。"
+    },
+    {
+      "id": "leyao_item_10_v1",
+      "name": "贴身布封",
+      "character": "温乐瑶",
+      "status": "draft",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-49f6309e-1bdd-48f5-8b56-148f16cc3f54.png",
+      "referenceImages": [
+        "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-040748aa-5d0f-4a15-8abc-8795c6abb0fa.png"
+      ],
+      "referenceRoles": [
+        "编辑目标：第一步初稿，仅去除被误画在内部的黄色油纸边。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "cc1bed89d2c0a48c1def4aca6612a036b1481f6c737ed150d098350e1a3fa311",
+      "textFacts": [
+        "第一章第67、87、91行：旧布封边角磨白、系口反复补缝。",
+        "第一章第87行：油纸裹在布封外面；并非布封内衬。布封用于保存药簿残页与旧图。"
+      ],
+      "visualChoices": [
+        "灰米色扁平可折封口旧棉布文书套，两处短布绳收口，少量补片和不均匀手工缝线，为视觉草稿。",
+        "展示去掉外包油纸后的闭合布封本体；所有视图均不画油纸或内部文件边。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "views": "正面、左侧面、背面三视图完整；左侧为薄扁层叠轮廓。",
+        "details": "磨白旧布、封口补缝和两处短系绳保留；初稿错误的内层黄色油纸已移除。",
+        "excluded": "无现代信封胶条、按钮、拉链、可读文书内容、地图、人体或错误内层油纸。",
+        "limitation": "布封具体形制、底色、补片位置尚属视觉草稿；外包油纸为展示结构暂时拆去。"
+      },
+      "generationMode": "built-in image_gen",
+      "createdAt": "2026-10-09",
+      "displayState": "拆去外层油纸后的闭合布封本体；本图不展示外层油纸包装，以显露旧布和补缝结构。",
+      "generationSteps": [
+        {
+          "purpose": "三视图初稿，油纸误置内层，未作为最终图交付",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-040748aa-5d0f-4a15-8abc-8795c6abb0fa.png",
+          "prompt": "Use case: stylized-concept. Asset type: 中国古风小说单件物品设定。生成高清横向白底半写实彩色物品三视图，横向约3:2，细腻柔和的写实手绘质感，清楚显示材质与构造，白底均匀，轻微接地淡影。三栏都是同一件物体的严格正面、左侧面、背面，物体等高、底部同一基线、配色与结构严格一致，不要3/4角度。画面中只有三个不同投影的同一物件，不画人、手、人体、场景、装饰框、比例尺和其他物件。仅图上标题、版本、视图标签可出现文字，不在物体上增加文字。标题用黑色端正中文宋体或楷体，顶部居中，版本小一号，底部视图标签从左到右为“正面”“左侧面”“背面”。只保留这三栏，不加第四图或局部细节图。不做现代商品包装照，不加logo、水印或英文。材质细节清晰，颜色纯净无杂色。\nPrimary request: 温乐瑶第一章珍藏旧文书的“贴身布封”独立三视图。画一只能够贴身藏入夹袄的旧棉布文书封套，不是现代邮政信封，也不是荷包或背包。\nSubject: 扁平横向小长方形旧棉布封套，容量仅容薄薄药簿残页与折叠旧图。灰米色旧布，局部略陈旧发黄，边角磨白、纤维柔软起毛，色调克制干净，绝不血污或腐烂。上沿较长布片折下来作为封口，折口用两根细短布绳系结收住，系口根部和周边能看到反复补缝留下的不均匀细线与一小块同类布补强；不要夸张成破烂乞丐袋。袋内另包有淡黄褐色油纸保护文件，在折叠封口下方只微露一小段薄薄油纸折边，不露出药簿或图的内容，不画可读文字或地图。左侧面清楚表现它是仅少量层厚的薄扁软套，背面是同一块有少量手工合缝、磨白边角的平整旧布。正面、侧面、背面必须同一尺寸同一老旧程度，薄软而能携带，有关合的布片和系口，完全没有胶黏封条或现代文具按钮。\nText (verbatim): 顶部“温乐瑶 · 贴身布封”，下一行“单件三视图 v1”，底部“正面”“左侧面”“背面”。\nConstraints: 不露信件文字、古地图、印章、姓名、符文；无皮革、无硬壳、无拉链、无按扣、无信封胶条、无邮票。无铃、无花饰。只画装好并闭合的同一只布封三视图，不画内容物摊开。形制和底色是视觉草稿；陈旧、磨白边角、反复补缝、油纸保护层是关键特征。"
+        },
+        {
+          "purpose": "删除错误内层油纸，展示拆去外层油纸后的闭合布封本体",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-49f6309e-1bdd-48f5-8b56-148f16cc3f54.png",
+          "referenceImage": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-040748aa-5d0f-4a15-8abc-8795c6abb0fa.png",
+          "prompt": "Use case: precise-object-edit.\nEdit target: 输入图为“温乐瑶 · 贴身布封”单件三视图 v1。只修正一处内容错误：去掉布封内部显露的黄色油纸。正文的正确状态是油纸包在布封外面，本张物品图要展示已经拆去外层油纸后的“闭合布封本体”，因此所有三个投影里都不应出现任何油纸、黄色纸边或文件边。\nExact local change: 左栏正面，上方旧布翻盖下沿露出了一长条黄褐色薄纸，删掉这条黄色纸边；露出的区域改成下层封套本身的灰米色旧棉布连续表面与翻盖自然投影，材质应与封套主体一致。中栏左侧面，删去层缝中任何黄色薄纸边，让它只见灰米色旧布翻盖和封套主体的贴合层次。右栏背面保持不变。\nInvariants: 严格保持全部三个旧布封本体、磨白边角、旧布质感、两处系口补缝、补片、两根系绳与结、正侧背视角、形状尺寸、位置比例、白背景、淡接地阴影、所有中文文字与文字位置和整体画面不变。不能加外层包纸，因为会遮住要展示的布封构造；不能画展开的油纸、文件、地图或第四小图，不能加其他物品、箭头、注释或人体。不改图上标题、版本号和底部视图标签。只删除错误的内层油纸表现并恢复灰米色旧布。"
+        }
+      ],
+      "sequence": "10",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/item.json",
+      "usage": "第一章贴身保存药簿残页与旧图的旧布封；展示拆去外层油纸后的闭合本体。"
+    },
+    {
+      "id": "11",
+      "name": "水囊",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-880cda24-565d-4b01-83ee-56d4eda31093.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/11_水囊/温乐瑶_水囊_三视图_v1.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/11_水囊/温乐瑶_水囊_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "417f2d12423f462bf84fce21c6c5b97e790d412379444586b9777bd2ec0f1fc5",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:41",
+          "fact": "温月欣换掉早已漏水的水囊；本图展示换好后的完好水囊。"
+        }
+      ],
+      "visualChoices": [
+        "正文未规定材质、颜色或盖口；本图暂用传统哑光棕色柔革、木塞、系绳和缝合边。",
+        "三个视图展示同一水囊的正面、侧面厚度和背面，不画旧囊或漏水状态。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "三视图完整，无人体或其他物件。",
+          "水囊完好，柔革与木塞明确，无塑料卡扣、现代螺旋瓶盖或拉链。"
+        ],
+        "limitations": [
+          "形态细节为视觉草稿，未经用户确认不作为正式文字设定。"
+        ]
+      },
+      "sequence": "11",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/11_水囊/item.json",
+      "usage": "第一章温月欣替换后的完好水囊。"
+    },
+    {
+      "id": "12_符纸皮夹",
+      "name": "符纸皮夹",
+      "source": "/root/.codex/generated_images/01a11f5c-fcaf-7f00-a369-f012ae58120c/exec-ba71e297-e094-46e6-af2b-3ddb538e9f07.png",
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:41",
+          "fact": "温月欣把怕潮的符纸收入皮夹。正文未指定颜色、尺寸、折叠结构或具体闭合方式。"
+        }
+      ],
+      "visualChoices": [
+        "深棕软皮折叠夹、朴素翻盖、细皮绳系结与手缝边线，均为本次生图的视觉草稿补足。",
+        "正面、左侧面、背面均闭合；侧面仅露出少量素纸边，不添加符文。",
+        "单件三视图，不出现人体、拉链、按扣、金属角或现代钱包卡槽。"
+      ],
+      "qa": [
+        "目视检查完成：单一物品正面、左侧面、背面三视图，前后大小、厚度和主体造型一致。",
+        "物品标题、副标题及三个视图标签准确；白底干净，无人体。",
+        "皮夹翻盖闭合、前方细皮绳打结，侧面能见薄纸叠；无现代拉链或五金。"
+      ],
+      "status": "draft",
+      "chapter": "第一章",
+      "character": "温乐瑶",
+      "version": "v1",
+      "generationMode": "built-in image_gen",
+      "createdAt": "2026-10-09",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/12_符纸皮夹/温乐瑶_符纸皮夹_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/12_符纸皮夹/温乐瑶_符纸皮夹_三视图_v1.prompt.txt",
+      "referenceImages": [],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "dimensions": {
+        "width": 1448,
+        "height": 1086
+      },
+      "sha256": "cafd08903515f747102ece4a73e8e17d74b33bde55698457dd3d164ff32bb169",
+      "sequence": "12",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/12_符纸皮夹/item.json",
+      "usage": "第一章用于收存怕潮符纸的皮夹；不展示符文。"
+    },
+    {
+      "id": "13_药瓶",
+      "name": "药瓶",
+      "source": "/root/.codex/generated_images/01a11f5c-fcaf-7f00-a369-f012ae58120c/exec-64f2634a-fac0-4318-9000-2ee533c7a2bb.png",
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:41",
+          "fact": "温乐瑶留下解瘴丸和护脉丹；温月欣收回最珍贵的回元丹玉瓶，并为留下药瓶垫软布。正文未指定留下药瓶的材质、颜色或形状。"
+        }
+      ],
+      "visualChoices": [
+        "此处提供可由解瘴丸、护脉丹复用的同款朴素小药瓶外观，不将两种药物分别编造不同瓶型。",
+        "暖灰米白釉陶瓷、短颈小口、腹微鼓和平底，均属视觉草稿补足。",
+        "口部以木塞加布覆口、细麻绳系结表现；木塞藏于布下，成图不可直接检查其形状。",
+        "只在正面设无字小纸签，不写药名；非被姐姐拿走的贵重玉瓶。"
+      ],
+      "qa": [
+        "目视检查完成：单一瓶型的正面、左侧面、背面三视图，三视图釉色、瓶形、布盖与绳结位置连贯。",
+        "标题、副标题及视图标签准确；前面空白纸签，侧面和背面无药名、无额外标签。",
+        "无现代螺纹盖、玻璃药瓶、塑料、金属盖；不出现人体或多瓶组合。"
+      ],
+      "status": "draft",
+      "chapter": "第一章",
+      "character": "温乐瑶",
+      "version": "v1",
+      "generationMode": "built-in image_gen",
+      "createdAt": "2026-10-09",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/13_药瓶/温乐瑶_药瓶_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/13_药瓶/温乐瑶_药瓶_三视图_v1.prompt.txt",
+      "referenceImages": [],
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "dimensions": {
+        "width": 1448,
+        "height": 1086
+      },
+      "sha256": "80beeb610f2f6214be4f54de25d39c8651c7b1294cbf868dcadd7d716acdc48e",
+      "sequence": "13",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/13_药瓶/item.json",
+      "usage": "第一章留下的解瘴丸、护脉丹可共用的瓶型草稿；不标药名。"
+    },
+    {
+      "id": "14",
+      "name": "贴身钱袋",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a40f2feb-6144-4690-8f97-c58471ca1843.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/14_贴身钱袋/温乐瑶_贴身钱袋_三视图_v1.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/14_贴身钱袋/温乐瑶_贴身钱袋_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "5654cc9ae392c50cfe15d04454f8898ae99f4b1fae5d01b9ee2e80f45ab02237",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:39",
+          "fact": "温乐瑶挑了两张小额银票和两颗灵石，放进贴身小袋。"
+        }
+      ],
+      "visualChoices": [
+        "材质、色彩、开合方式未定；本图暂用素暖灰粉棉麻布、抽绳闭合、扁小软袋。",
+        "与深灰褐小乾坤袋区分，但不改变任何正式设定；物品实际尺寸未标注。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "三视图完整，侧面明显窄于正背面。",
+          "闭合态且无外露金币、元宝、银票或灵石；无人体和现代五金。"
+        ],
+        "limitations": [
+          "形态细节为视觉草稿，未经用户确认不作为正式文字设定。"
+        ]
+      },
+      "sequence": "14",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/14_贴身钱袋/item.json",
+      "usage": "第一章收存少量银票、灵石的贴身小袋。"
+    },
+    {
+      "id": "15_v2",
+      "name": "净魂洗心诀",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v2",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-f12c3053-4d12-4c6d-a0c0-5e333d6d7599.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/温乐瑶_净魂洗心诀_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "v1为编辑目标；保留青皮封面、窄竖书名签、线装和三视图，缩小册子、减薄书页与封皮的观感。"
+      ],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/温乐瑶_净魂洗心诀_三视图_v2.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/温乐瑶_净魂洗心诀_三视图_v2.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "185e4fd4ce959eb233441ed230d99b4b097e4907e9cfbafc3ce7ebd14e80aa49",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:55",
+          "fact": "青皮册子，书名《净魂洗心诀》。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:57",
+          "fact": "顾怀章亲手抄给温乐瑶的册子，不是藏经阁原本。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:59",
+          "fact": "扉页有顾怀章署名，装订牢固，温月欣用防潮油纸包好。"
+        }
+      ],
+      "userSpecified": [
+        "《净魂洗心诀》只是一本小册子，薄一点小一点，不必太厚。"
+      ],
+      "visualChoices": [
+        "册子在同尺寸图版中的高度与宽度约缩至v1的三分之二，增加留白，作为随身小册子的大小观感。",
+        "中央侧面的米白页块明显变窄，减少厚书页堆叠感，青皮封面与线装配合缩小。",
+        "保留闭册本体、青色封皮、窄米白竖书名签；正面右侧装订、背面左侧装订，背面无字。",
+        "封面书名仍为“净魂洗心诀”，没有把扉页署名移到封面，没有新增内文或油纸包装。",
+        "图版副标题改为“随身薄册三视图 v2”，保留正面、左侧面、背面。",
+        "提示词约12×8厘米、厚2—3毫米仅用于引导便携薄册观感；图中没有比例尺，不作为已确认物理尺寸或正式文字设定。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "对比v1，新图册子占画面尺寸缩小，侧面页块变薄，正背视图同高。",
+          "青皮、竖向书名签、右侧线装与背面左侧线装保留，书名与版本、视图标签正确。",
+          "闭册背面无字，无新增人手、外包装、署名或道具。"
+        ],
+        "limitations": [
+          "无人体或比例尺，图像表达便携小薄册的外观，不证明绝对尺寸、页数或精确装订构造。",
+          "当前为用户待评价的视觉修订，尚未定稿。"
+        ],
+        "independentReview": "独立目视对照v1通过：新图册子占画面宽高缩小、侧视页块变薄，青皮、书名、v2和三视图标签正确；只能确认视觉上更小更薄，不能确认绝对物理尺寸。"
+      },
+      "sequence": "15",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/item_v2.json",
+      "usage": "第一章收到的青皮抄本；v2缩小减薄为随身小册子，展示揭去油纸后的闭册本体。"
+    },
+    {
+      "id": "leyao_item_16_shared_sash_v1",
+      "sequence": "16",
+      "name": "共用深青布腰带",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "assetId": "shared_dark_teal_cloth_sash_v1",
+      "storageScope": "shared",
+      "sharingType": "shared_style",
+      "path": "设定/服饰与物品/共用服饰/视觉设定/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.png",
+      "promptPath": "设定/服饰与物品/共用服饰/视觉设定/深青布腰带/温乐瑶与温月欣_深青布腰带_三视图_v1.prompt.txt",
+      "metadataPath": "设定/服饰与物品/共用服饰/视觉设定/深青布腰带/item.json",
+      "usage": "共用深青布腰带款式引用；完整来源、生成步骤与QA仅见共享元数据，不表示与另一角色共用同一条物理腰带。"
+    },
+    {
+      "id": "leyao_item_17_v1",
+      "sequence": "17",
+      "name": "旧地图",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-9ad5b69f-481a-4f36-9d66-127922a6999d.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2373407,
+      "sha256": "0e3fcbc5db4afc87477795280eadd2a333e0e5e067c5b41dfa50975a55181b17",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/item.json",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "既有贴身布封设定图，仅作白底单件版式、精细旧物材质及柔光风格参考；不复制布封本体。"
+      ],
+      "generationMode": "built-in imagegen",
+      "views": [
+        "正面：临水镇旧忆",
+        "背面：离州查访"
+      ],
+      "usage": "第一章第03张姐妹看旧地图的道具参考，同一张纸的两面。",
+      "textFacts": [
+        "第一章69—87行：一幅折过许多次的图，正面是姐妹凭记忆拼出的临水镇，背面是洛云补画的离州城与城西废桑庄，后来有温月欣查访小字。",
+        "正面一条河、一座无名青山、两条旧路，中央温家歪斜小屋及屋后三块薄田；东边应当还有渡口。",
+        "查访仅知庄子已空、相关人员常从离州西门进出、城外三条旧路去向未明；不能把桑庄连回故乡。"
+      ],
+      "visualChoices": [
+        "纸幅比例、浅黄纸色、折痕网格、细部旧斑、墨色与手绘布局为本轮视觉选择；不确定实体尺寸。",
+        "以“渡口？”及虚线保持不确定性；“庄已空”“常由西门进出”“三路未明”为既有查访事实的视觉化短注，并非正文已逐字确认的旧图笔记。",
+        "图内线条和相对位置是记忆示意，不作正式地理测绘；不新增地名、里程或寻亲路线。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "修订后正面为不分叉的单条河道，温家由殿式图标改为简朴小屋，屋后三块田保持。",
+          "正面渡口带问号，背面离州西门及城西桑庄墨点正确，两面未接成一张行路图。",
+          "两栏纸张尺度及主要折痕对应，标题和视图标签可读。"
+        ],
+        "limitations": [
+          "待用户评价，未定稿。",
+          "纸张老旧程度、小屋和地形笔法仍为视觉草案；正反面细部磨损不作为精确实物复刻标准。"
+        ]
+      },
+      "generationSteps": [
+        {
+          "purpose": "首轮生成同纸正反两面",
+          "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+          "referenceImages": [
+            "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+          ],
+          "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png",
+          "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-f7e6aee9-c520-4e12-a2f8-252b273cf6e3.png",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "bytes": 2575275,
+          "sha256": "5cb7b13ce9e4376730ec335e0d8850481aabb33b4a95d1f46fff07544a8a8653"
+        },
+        {
+          "purpose": "改温家为简朴小屋，删除多余支流",
+          "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1_修订.prompt.txt",
+          "referenceImages": [
+            "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png"
+          ],
+          "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.png",
+          "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-9ad5b69f-481a-4f36-9d66-127922a6999d.png",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "bytes": 2373407,
+          "sha256": "0e3fcbc5db4afc87477795280eadd2a333e0e5e067c5b41dfa50975a55181b17"
+        }
+      ],
+      "revisionPromptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1_修订.prompt.txt",
+      "archiveStatus": "user_confirmed",
+      "archiveConfirmation": {
+        "date": "2026-10-14",
+        "timezone": "Asia/Shanghai",
+        "userText": "好的，归档。然后是缺尾木鱼",
+        "scope": "确认保存当前旧地图、药簿残页及其记录；未额外声称正式文字设定或所有视觉细节已定稿。"
+      }
+    },
+    {
+      "id": "leyao_item_18_v1",
+      "sequence": "18",
+      "name": "药簿残页",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-1ea59ee9-b0f6-4c3a-b418-5d10e3da50c4.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2654011,
+      "sha256": "f9caa5d63dc9f9913265df10c805ab88fb07a40e591d1a4384a373ba2da39617",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.prompt.txt",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/18_药簿残页/item.json",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "既有贴身布封设定图，仅作白底单件版式、精细旧物材质及柔光风格参考；不复制布封本体。"
+      ],
+      "generationMode": "built-in imagegen",
+      "views": [
+        "正面全貌",
+        "水洇字迹细节",
+        "纸角墨迹细节"
+      ],
+      "usage": "第一章第03张及后续寻亲线索中的父亲药簿残页参考。",
+      "textFacts": [
+        "第一章75行：父亲温堂的一本药簿仅存残页，姐妹当年从泥水中捡出，纸张发黄。",
+        "正面列几味寻常草药，字迹清瘦，末尾水洇后只能辨出“沿河向西”四字。",
+        "纸角为五岁弟弟所添的一团像人又像狗的墨迹；温乐瑶一直没有补画。"
+      ],
+      "visualChoices": [
+        "薄纸残边、淡褐水渍、折痕、竖列书写和两处放大布局为视觉方案，不确定纸张实际尺寸。",
+        "图中甘草、枸杞、陈皮、生姜、黄芪、当归、白术、茯苓等可读药名为生成的视觉占位；正式文字仅确定“几味寻常草药”，不将这些名字视为药簿事实或新增药方。",
+        "纸角以稚拙圈线、短笔与洇墨表现模糊人犬形，不补人物姓名或解释。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "主图及放大处“沿河向西”四字可辨，水洇邻近字迹。",
+          "纸角墨迹为模糊人犬形，特写与主图基本对应。",
+          "仅一张残页的正面与两个细节，没有地图、整本药书、手或人物。"
+        ],
+        "limitations": [
+          "待用户评价，未定稿。",
+          "清晰药名仅为视觉占位，不构成正式药簿全文、药方、疗效或新线索。",
+          "纸张残损程度及细节框用于概念展示，不是精确复制扫描。"
+        ]
+      },
+      "generationSteps": [
+        {
+          "purpose": "生成残页正面和关键细节",
+          "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.prompt.txt",
+          "referenceImages": [
+            "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+          ],
+          "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/18_药簿残页/温乐瑶_药簿残页_正面与细节_v1.png",
+          "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-1ea59ee9-b0f6-4c3a-b418-5d10e3da50c4.png",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "bytes": 2654011,
+          "sha256": "f9caa5d63dc9f9913265df10c805ab88fb07a40e591d1a4384a373ba2da39617"
+        }
+      ],
+      "archiveStatus": "user_confirmed",
+      "archiveConfirmation": {
+        "date": "2026-10-14",
+        "timezone": "Asia/Shanghai",
+        "userText": "好的，归档。然后是缺尾木鱼",
+        "scope": "确认保存当前旧地图、药簿残页及其记录；未额外声称正式文字设定或所有视觉细节已定稿。"
+      }
+    },
+    {
+      "id": "leyao_item_19_v1",
+      "sequence": "19",
+      "name": "缺尾木鱼",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/19_缺尾木鱼/温乐瑶_缺尾木鱼_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/19_缺尾木鱼/温乐瑶_缺尾木鱼_三视图_v1.prompt.txt",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/19_缺尾木鱼/item.json",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-2f378c8b-4c8e-440a-991b-6afcddaf5c80.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/10_贴身布封/温乐瑶_贴身布封_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "只参考白底单件版式、柔光及精细旧物材质，不复制布封外形。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 1830868,
+      "sha256": "72d507315806aeab3465fb320d5bd0b086447198d912e27147f67c55cf66073c",
+      "views": [
+        "正面斜视",
+        "左侧面",
+        "尾端斜视"
+      ],
+      "usage": "第一章插图01—02整理行囊场景中的旧木鱼；离山前塞入同住师姐林思缈枕下，未随温乐瑶下山。",
+      "textFacts": [
+        "第一章13行：行囊最底下露出半只缺尾木鱼，温月欣取出放到桌上；“露出半只”表示被物品遮挡，不是主体断掉一半。",
+        "温乐瑶本想拿它与路遇和尚换物，温月欣称它为坏木鱼。",
+        "第一章93行：温乐瑶离房前将木鱼塞入林思缈枕下；“临别礼物”是她对师姐反应的预想，不确认为正式赠予。"
+      ],
+      "visualChoices": [
+        "小型圆鼓鱼形木质响器、棕褐旧木、鱼眼鳃线与浅鳞纹、鱼口状声缝及旧尾根断茬为本轮视觉方案；正文未确定树种、尺寸、漆色或雕刻形制。",
+        "不附木槌、垫子、挂绳或断尾零件；图示仅为同一件物品的不同角度。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "尾鳍缺失、旧断口清楚，鱼头与主要鱼腹完整。",
+          "三个视角的整体形状和木色基本一致，无人物和额外配件。",
+          "标题、版本号及三个视角标签清楚。"
+        ],
+        "limitations": [
+          "待用户评价，未定稿。",
+          "侧视略带透视，断口和鳞纹细部并非严格对应；作为外观概念参考，不作精确制作图。"
+        ],
+        "independentReview": "独立只读复核认为可作为待评价草案，缺尾与主体完整均清楚，细纹不作为精确制作依据。"
+      }
+    }
+  ],
+  "historicalVersions": [
+    {
+      "id": "04",
+      "name": "桃夭铃",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-80baad70-629f-4a62-83d4-93c08f66bfae.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "260d70a474ddc4c0c6cfb32efd65f21b3f8e85007e3d15d550ead985d5a44698",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        "淡粉近白",
+        "指节大小",
+        "细红绳",
+        "内壁护神纹",
+        "左脚踝佩戴，两个紧结"
+      ],
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            115,
+            119,
+            121,
+            127,
+            129
+          ]
+        }
+      ],
+      "visualChoices": [
+        "铃体轮廓、开口与铃舌作视觉草稿",
+        "表面不确定材质，未标为玉铃",
+        "护神纹图形作细微占位，不作为文字设定"
+      ],
+      "qa": {
+        "checked": true,
+        "review": "已查看完整三视图，物品单独展示、结构与色彩对应，没有人体或多余物件；未知细节标为视觉草稿。"
+      },
+      "sequence": "04",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/item.json",
+      "usage": "第一章在舍院内获得，系左脚踝、短靴上方；不属于佩铃前造型。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v2.png",
+      "reason": "用户要求球状铃体，v1敞口钟形不符"
+    },
+    {
+      "id": "04_v2",
+      "name": "桃夭铃",
+      "character": "温乐瑶",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "version": "v2",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v2.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v2.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-b0350838-c2fe-4ee3-9822-cd9df2b2e867.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v1.png",
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/参考/百妖谱_桃夭球铃_动画截图_搜狐转载.jpg"
+      ],
+      "referenceRoles": [
+        "编辑目标：原v1颜色、红绳双结与三栏布局；原敞口钟形结构被本版取代。",
+        "辅助结构参考：只观察小顶耳与球状铃腹；不复制金色、图案、人物或画风。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "cf6a7e7c219e437f305d13ca467b44e9cf42ec6d1158fabcd062a94b0df07bcf",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        "淡粉近白",
+        "指节大小",
+        "细红绳，两个紧结",
+        "左脚踝佩戴",
+        "内壁护神纹"
+      ],
+      "textReferences": [
+        {
+          "path": "灼华_第一章样章_v3.0.md",
+          "lines": [
+            115,
+            119,
+            121,
+            127,
+            129
+          ]
+        }
+      ],
+      "userSpecified": [
+        "用户明确要求铃体类似《百妖谱》桃夭佩戴的球状铃铛。"
+      ],
+      "sourceObservations": [
+        {
+          "title": "百妖谱·司府篇：桃夭特别PV 金铃送福，感谢相伴！",
+          "type": "哔哩哔哩官方作品页与PV封面",
+          "url": "https://www.bilibili.com/bangumi/play/ep747281",
+          "imageUrl": "https://i0.hdslb.com/bfs/archive/74f8fe69778075aa87955f62accddf4543d7e7c8.jpg",
+          "localImage": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/参考/百妖谱_桃夭特别PV_官方封面.jpg",
+          "observed": "已查看封面，人物腕部可见小金铃；铃体显示很小，不据此断言底部开缝或内部构造。",
+          "usedFor": "官方作品来源核验，不作为生成输入。",
+          "sha256": "9dc06a3513373bd0f53ce33e32439e8f36cd8f628f54ee14026fba7a854e514c"
+        },
+        {
+          "title": "《百妖谱》女主桃夭是什么品种妖怪？如画中仙女，答案可能不是妖",
+          "type": "搜狐二次转载动画截图，非官方设定图",
+          "url": "https://www.sohu.com/picture/391289385",
+          "imageUrl": "https://5b0988e595225.cdn.sohucs.com/images/20200426/6e6fa4b1e8014c3d85095db1ca575564.jpeg",
+          "localImage": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/参考/百妖谱_桃夭球铃_动画截图_搜狐转载.jpg",
+          "observed": "已查看截图，红色细绳悬挂金色球状小铃，具有圆润封闭铃腹和小顶耳。画面不是构造剖面，不能证明内置丸和完整开音缝细节。",
+          "usedFor": "仅球铃外轮廓辅助参考；球形修订首先遵从用户明确要求。",
+          "sha256": "ed765724a87fc45e449203194eed27fd7eddd049e8d89c2b3cbe6f9d7e3a87c9"
+        }
+      ],
+      "visualChoices": [
+        "封闭中空近球形铃腹、小顶耳、下部窄开音缝和小圆端孔，为本次结构草稿。",
+        "以内部活动丸发声的结构意图写入提示词，丸在封闭壳内不可见；未画外露铃舌。",
+        "淡粉近白壳体保留柔和光泽，未指定为玉、瓷或金属。",
+        "护神纹留在不可见内壁，不新增外部宗纹或花饰。",
+        "红绳柔软展开展示，每一视图均保留两个紧结；独立图为放大查看结构，并非实际尺寸比例尺。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "shape": "三个视图均为封闭球状铃，已消除原敞口钟形与外露铃舌。",
+        "color": "淡粉近白球腹与细红绳双结保留，未复制参考的金色。",
+        "views": "正面、左侧面、背面完整；侧面顶耳与开音缝角度有别。",
+        "title": "前三步标题中“夭”仍被误生成成“天”。第四步改用准确结构标题“温乐瑶 · 球铃结构”规避错字；版本行和视图标签保留。文件名及物品名仍为桃夭铃。",
+        "limitation": "不可见内部丸与护神纹仅作为结构意图保留，图片不以剖面展示。"
+      },
+      "generationMode": "built-in image_gen",
+      "generationSteps": [
+        {
+          "purpose": "封闭球状结构修订",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-ecf41e33-68d4-400d-925b-5541b0fe66b6.png",
+          "prompt": "Use case: precise-object-edit.\nAsset type: Chinese historical fantasy novel individual prop turnaround sheet, 温乐瑶第一章桃夭铃三视图 v2.\nPrimary request: 修正输入图1“桃夭铃”造型，把目前敞口的钟形铃重画为封闭中空的球状小铃。用户明确指定类似《百妖谱》桃夭佩戴那种球形铃铛的结构。只改铃体的形状与相应视图，延续原图干净的白底、精细半写实物品设定质感、细红绳与两处紧结。\nInput images: 图1为待编辑的原v1三视图，提供温乐瑶的淡粉近白颜色、细红绳、双紧结和排版风格。图2为《百妖谱》动画截图的公开转载，是球状悬铃轮廓的辅助参考；只借鉴圆球腹与小顶耳的结构，不复制其中金色、外部刻线装饰、人物、服装、手腕、场景或动画画风。\n\nSubject and strict structure: 三个视图是同一个指节大小的小球铃。铃体外轮廓必须是圆润饱满、接近正球体的封闭薄壳，任何视角都不是圆锥、吊钟、钟罩、花苞或葫芦。顶部仅一个小巧一体成型的穿绳耳，细红绳穿过顶耳自然悬挂。球腹淡粉接近白色，柔和有光泽但不透明，不标定玉、瓷或金属材质。球体底面只有一道窄窄的开音缝，沿下半球弧面走向，缝两端是很小的圆孔；开音缝提供唯一发声开口，绝没有敞开的喇叭口或翻边。球壳内部装活动小丸子，内置完全不可见，绝不能画外露悬垂铃舌。表面简洁，内壁已有护神纹留在不可见内壁，不为了展示内壁而剖开球体，也不在球表另造宗纹或花饰。铃壳没有两层悬挂珠、没有额外珠串。\nFine red cord: 保留一根细红绳的佩戴圈与左右两处紧结，结要紧小，没有流苏，不增加粗编织、蝴蝶结、金属链或配珠。这是单件脚踝护身铃，球铃实际为指节大小；为了看清结构放大绘制。球体大小与红绳圈比例协调，不变成大项链坠子。三个视图的铃球、顶耳与开音缝几何对应一致。\n\nComposition and views: 横向约3:2白底，三栏严格是球铃本体的正面、左侧面、背面，等大、球体同高、下沿在同一基线。正面和背面主要可看见下半球的窄弧形开音缝，左侧能看出顶耳侧向厚度与缝的端部。每栏同一球铃配同样的细红绳和两个紧结，左侧视角中顶耳应与正面方向不同，允许柔软绳圈自然展开展示便于阅读，但铃体不可都使用相同的三分之四角度。保留均匀留白、轻微阴影，不增加局部图、剖面图、第四视图、比例尺或道具。\nText (verbatim): 顶部居中“温乐瑶 · 桃夭铃”，下一行“单件三视图 v2”，底部三栏依次“正面”“左侧面”“背面”。“桃夭”的“夭”不可误写成“天”。字体端正清晰，除此不加文字、logo或水印。\nAvoid: 敞口钟、钟形吊坠、喇叭裙摆形铃口、外露铃舌、金色外壳、桃花图案、宗门徽记、发光魔法、内部可视剖面、透明玻璃球、人物、脚踝、手、脸、其他物品。"
+        },
+        {
+          "purpose": "标题字形修正尝试",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-414d2326-48b9-458d-a87d-94ef6c4e88b3.png",
+          "prompt": "Use case: precise-object-edit.\n只修正本图最上方标题的一个汉字。现在图上铃名被写成“桃天铃”，正确是“桃夭铃”。请把顶部完整标题重排成准确的“温乐瑶 · 桃夭铃”：这里“夭”字第一笔是短撇，不是“天”字的水平横画，下面才是横、撇、捺；必须是“夭”。标题可以使用清晰标准印刷宋体保证汉字准确。其他所有部分完全不动，包括下一行“单件三视图 v2”、底部三视图标签、三只淡粉近白球形铃的形状与开音缝、顶耳、三条细红绳圈与双结、白底和阴影、颜色比例与布局。只更正标题里的“夭”，不添加任何其他字或图形。"
+        },
+        {
+          "purpose": "标题字形改为清晰黑体",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-0f6a8b2a-65f3-4f9c-bc07-30fa5f704c60.png",
+          "prompt": "只更改整张图最上方的中文标题，其他任何像素内容与构图不要变化。将原来细宋体标题完全删除，重新以清晰、粗一些的标准黑体大字写：\n温乐瑶 · 桃夭铃\n此处“夭”是“桃之夭夭”的“夭”，不是“天空”的“天”。“夭”的顶部第一笔必须明显向右上倾斜成撇，绝对不能水平横写；示例词语是桃夭。新标题允许字宽和字号略微扩大，用无衬线黑体来确保夭与天的区别。不加解释、不加拼音、不加英文，图上只有这句新标题、原有版本行和原有三个视图标签。其余三个球铃、细红绳两结、颜色、窄开音缝、比例、白底以及“单件三视图 v2”全部原样不变。"
+        },
+        {
+          "purpose": "采用“温乐瑶 · 球铃结构”标题规避夭字误生成，保留球壳结构",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-b0350838-c2fe-4ee3-9822-cd9df2b2e867.png",
+          "referenceImage": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-0f6a8b2a-65f3-4f9c-bc07-30fa5f704c60.png",
+          "prompt": "Use case: precise-object-edit.\n只替换整张图最上方黑体标题，其他任何部分完全不变。\n删除当前整句顶部标题，改成准确的新标题：\n温乐瑶 · 球铃结构\n新标题完整内容就是这七个汉字加中间分隔点。它必须只写“温乐瑶 · 球铃结构”，不要出现“桃”“夭”“天”任何一个字，也不要出现括号补充。采用原来的清晰黑体，顶部居中，字号和占位协调。\n第二行“单件三视图 v2”原样保留，底部“正面”“左侧面”“背面”原样保留。三只淡粉近白的封闭球铃、顶耳、开音缝、红绳和各两个结、所有物体的大小位置、颜色光泽、白底与阴影全都完全原样不变。这是纯标题更正，绝对不能改变球壳外观和三视图结构。"
+        }
+      ],
+      "sequence": "04",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/item_v2.json",
+      "usage": "第一章左脚踝护身铃；按用户纠正改为球状，当前v2，旧v1保留。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v3.png",
+      "reason": "用户要求贯通镂空花纹及隐约灵力；v2封闭壳体遮住了原文已有的内壁灵光。"
+    },
+    {
+      "id": "04_v3",
+      "name": "桃夭铃",
+      "character": "温乐瑶",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "version": "v3",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v3.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v3.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-3071bbc3-4326-4e7a-a94f-e9bc7b6656ab.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v2.png"
+      ],
+      "referenceRoles": [
+        "编辑目标；保留球形、小顶耳、淡粉近白、细红绳双结、正面/左侧面/背面布局；增加镂空和内壁微光"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "ab78e85c5a7b55c9b7ff15a9115e68fef144b7d6733f462cddf1c1f1b7dbc546",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:115",
+          "fact": "淡粉近白，指节大小，细红绳；内壁隐约透出一线护神纹的灵光。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:119",
+          "fact": "改系左脚踝、短靴上方。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:121",
+          "fact": "红绳两个紧结；注灵时咒纹微亮，转眼隐入铃腹。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:127",
+          "fact": "唐砚秋炼制铃身、刻护神纹，温月欣亲自封入灵力。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:145",
+          "fact": "姐姐嘱咐咒纹暗下来便写信；未指定固定灵光颜色。"
+        },
+        {
+          "source": "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md:211",
+          "fact": "温月欣封入灵力和一缕神识；护身信物，铃声很轻。"
+        }
+      ],
+      "userSpecified": [
+        "沿用前轮要求的球形铃体。",
+        "本轮要求有镂空花纹，内部隐隐透出一点灵力，对照原文生成v3。"
+      ],
+      "visualChoices": [
+        "在球壳中上部使用五瓣花窗及少量弯叶形贯通孔；图案与数量为本轮选型，原文没有指定桃花或花窗。",
+        "孔缘显示壳体厚度，保留连接桥、下部音缝及小顶耳；结构未给出制造尺寸。",
+        "孔内以暗部为主，仅局部内壁护神微刻显出细弱近白暖粉光；具体光色为视觉选择。",
+        "外部花窗是装饰性镂空，内壁护神纹是细微灵纹，两者不是同一个图案。",
+        "铃壳保持淡粉近白光泽，不确认其为玉、瓷或金属；神识不具象化为人像或灵体。",
+        "图上使用准确的结构标题“温乐瑶 · 镂空球铃”，文件名和道具名保持桃夭铃。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "shape": "球形三视图完整，花瓣与叶形窗口具孔缘和内部阴影，区别于表面花纹。",
+        "light": "少量孔内可见极弱细白纹光；大部分腔体保持阴影，无强光晕或外泄光束。",
+        "invariants": "淡粉近白、小顶耳、红绳每图两个紧结及三视图布局保持。",
+        "limitations": [
+          "指节大小为文字尺度，图像放大展示，无比例尺。",
+          "护神纹非常细小，图像用于外观参考，不是内部结构剖面或可制造模型。"
+        ],
+        "independentReview": "独立代理核对球形、实际镂空、孔内微光、两绳结和v3文字通过；中间视图略带转角，不作为精确90度工程正投影。"
+      },
+      "sequence": "04",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/item_v3.json",
+      "usage": "镂空球铃v3；孔内微透护神纹灵光，系左脚踝、短靴上方。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v4.png",
+      "reason": "用户要求去掉长条开口，整个球铃均采用花瓣状镂空。"
+    },
+    {
+      "id": "04_v4",
+      "name": "桃夭铃",
+      "character": "温乐瑶",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "version": "v4",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v4.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v4.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-d1b1d29d-b83c-4b43-8e4f-1513b516630d.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v3.png"
+      ],
+      "referenceRoles": [
+        "编辑目标v3；去掉下部长条音缝及其端孔，花瓣镂空延续到整个球身；保留球形、微光、配色、绳结和三视图"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "c1d747c35fd4c58835614cdcd9a50115cf23496bba6406eaf37833e176afd93a",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:115",
+          "fact": "淡粉近白，指节大小，细红绳；内壁隐约透出一线护神纹的灵光。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:119",
+          "fact": "改系左脚踝、短靴上方。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:121",
+          "fact": "红绳两个紧结；注灵时咒纹微亮，转眼隐入铃腹。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:127",
+          "fact": "唐砚秋炼制铃身、刻护神纹，温月欣亲自封入灵力。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:145",
+          "fact": "姐姐嘱咐咒纹暗下来便写信；未指定固定灵光颜色。"
+        },
+        {
+          "source": "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md:211",
+          "fact": "温月欣封入灵力和一缕神识；护身信物，铃声很轻。"
+        }
+      ],
+      "userSpecified": [
+        "沿用球形、镂空及内部隐约灵力的既有视觉要求。",
+        "本轮明确去掉长条开口，整个铃铛均采用花瓣状镂空。"
+      ],
+      "visualChoices": [
+        "移除三个视图下部长条音缝及两端圆孔，原光滑下半圈补入花瓣镂空。",
+        "五瓣花窗围绕球壳上下及前后分布，以圆润连接部分维持完整球形；具体花窗排列仍属视觉选型。",
+        "孔内以暗部为主，局部保留极细护神纹微光；光色与强度延续v3。",
+        "淡粉近白光泽未确认具体材质，内部结构未提供工程剖面。",
+        "准确图上标题为“温乐瑶 · 镂空球铃”，副标题更新为“单件三视图 v4”。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "已目视确认三个视图均没有长条开口及原端孔。",
+          "花瓣镂空延伸到下半球，未保留原光滑下环带。",
+          "球形、小顶耳、淡粉近白、红绳每图两结、孔内微光保持。",
+          "v4文字与三视图标签正确。"
+        ],
+        "limitations": [
+          "球铃以放大外观图展示，未给制造尺寸。",
+          "侧向视图略带转角，不是精确工程正投影。"
+        ]
+      },
+      "sequence": "04",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/item_v4.json",
+      "usage": "花瓣镂空球铃v4；无下部长条音缝，内壁微透灵光，系左脚踝。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v5.png",
+      "reason": "用户认为全表面花瓣镂空过于密集，要求参考传统饰品改为更美观的半透明粉玉。"
+    },
+    {
+      "id": "04_v5",
+      "name": "桃夭铃",
+      "character": "温乐瑶",
+      "status": "draft",
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "version": "v5",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v5.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v5.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-c978d4be-17a3-4af3-8119-7d8fbb59d19b.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_三视图_v4.png",
+        "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/参考/传统玉饰_v5/台北故宫_玉桃形佩.jpg"
+      ],
+      "referenceRoles": [
+        "编辑目标v4；保留球形、小顶耳、细红绳双结和三视图布局，替换密集镂空壳体。",
+        "传统玉饰工艺参考；借鉴光洁圆润玉面、浅雕植物纹和小穿绳部位，不复制桃实轮廓、流苏或展陈背景。"
+      ],
+      "generationMode": "built-in imagegen",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "3987f96d19f9c0b5a999de7fb6270c6d53dd06c8e7c834db11a1f42464bccb50",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:115",
+          "fact": "淡粉近白，指节大小，细红绳；内壁隐约透出一线护神纹的灵光。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:119",
+          "fact": "改系左脚踝、短靴上方。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:121",
+          "fact": "红绳两个紧结；注灵时咒纹微亮，转眼隐入铃腹。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:127",
+          "fact": "唐砚秋炼制铃身、刻护神纹，温月欣亲自封入灵力。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:145",
+          "fact": "姐姐嘱咐咒纹暗下来便写信；未指定固定灵光颜色。"
+        },
+        {
+          "source": "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md:211",
+          "fact": "温月欣封入灵力和一缕神识；护身信物，铃声很轻。"
+        }
+      ],
+      "userSpecified": [
+        "用户认为v4密集镂空引起不适，提出改为半透明粉玉。",
+        "搜索、参考中国传统饰品，重新生成更美观的设计。",
+        "延续此前球形铃、细红绳和内部隐约灵力的方向，不恢复长条开口。"
+      ],
+      "visualChoices": [
+        "壳体改为淡粉近白、半透明且带柔和内含质感的粉玉外观，保留大面积光洁玉面；粉玉材质来自本轮用户的视觉要求，未据此修改正式文字设定。",
+        "正面一枝桃花浅浮雕与细枝叶，侧面随物体转角延续，背面只在边缘留下少量枝叶，去掉重复花窗。",
+        "下部仅少量分散瓣形小音孔，每个视图可见一个明显小孔；取消v4全表面密孔，不恢复下部长条音缝。",
+        "半透明玉质内以朦胧亮部暗示灵力；没有强光核、光束或外部发光宗纹。",
+        "细红绳改为较柔和的纤维质感，每图保留两个紧结及小顶耳。",
+        "图上标题为“温乐瑶 · 粉玉球铃”，副标题“单件三视图 v5”，道具正式名称和文件名仍为桃夭铃。"
+      ],
+      "historicalReferences": [
+        {
+          "title": "玉桃形佩",
+          "institution": "国立故宫博物院，台北",
+          "url": "https://digitalarchive.npm.gov.tw/Collection/Detail/58692?dep=U",
+          "period": "时代待订",
+          "use": "已查阅并将文物图片作为辅助输入；借鉴阴线浅雕、圆润玉面与装饰留白。",
+          "localImage": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/参考/传统玉饰_v5/台北故宫_玉桃形佩.jpg"
+        },
+        {
+          "title": "碧玉镂雕石榴式香囊",
+          "institution": "故宫博物院，北京",
+          "url": "https://www.dpm.org.cn/collection/jade/232340.html",
+          "use": "已查阅并存参考图，观察小型玉饰与光泽；不采用密集镂雕，未作为生成输入。",
+          "localImage": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/参考/传统玉饰_v5/北京故宫_碧玉石榴式香囊.jpg"
+        },
+        {
+          "title": "玉镂雕牡丹纹香熏",
+          "institution": "中国国家博物馆",
+          "url": "https://www.chnmuseum.cn/zp/zpml/201812/t20181218_24640.shtml",
+          "use": "仅查阅工艺文字，参考器腹浅浮雕与其他部分镂雕的区别；此物为陈设香熏，不是佩铃，未输入文物图片。"
+        }
+      ],
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "正面、左侧面、背面三栏及v5标题完整。",
+          "三个视图已去掉密集镂空，球形外轮廓和大面积连续玉面清楚。",
+          "粉玉有半透明层次，正面桃花浅雕、背面留白，与v4外观明显不同。",
+          "保留各两个红绳结、顶耳及少量独立小孔，无长条音缝。"
+        ],
+        "limitations": [
+          "图像为美术外观参考，未提供制造尺寸或内部发声构造。",
+          "灵力的微光与半透明玉材的内部亮部在全览图上不易区分，护神纹细节未定稿。",
+          "侧面略有展示性转角，并非精确工程正投影。"
+        ],
+        "independentReview": "独立目视复核通过：玉面连续、乳雾半透明，开孔稀疏，无长条音缝；球形、红绳双结和文字正确。内部是朦胧透润柔亮，不能明确认定独立发光点。"
+      },
+      "sequence": "04",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/item_v5.json",
+      "usage": "半透明粉玉球铃v5；疏朗桃花浅雕、少量底部小音孔，细红绳系左脚踝。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png",
+      "reason": "用户要求四面均有桃花浅雕，并把音孔设置在底部；v6补出右侧及底部视图。"
+    },
+    {
+      "id": "15",
+      "name": "净魂洗心诀",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-d4ece8be-f5a4-4e39-a24e-73682ad184f4.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/温乐瑶_净魂洗心诀_三视图_v1.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/温乐瑶_净魂洗心诀_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "d61ec1f0a461d185864dbc25ce44088a11982f258bb3fdf4a3765e75c184a3f6",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:55",
+          "fact": "青皮册子，书名《净魂洗心诀》。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:57",
+          "fact": "顾怀章亲手抄给温乐瑶的册子，不是藏经阁原本。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:59",
+          "fact": "扉页有顾怀章署名，装订牢固，温月欣用防潮油纸包好。"
+        }
+      ],
+      "visualChoices": [
+        "展示打开外部油纸包装后的闭册本体，油纸不另画为附加物品。",
+        "薄青色纸封面、米白纸页、右侧传统线装与窄书名签是视觉草稿选择；未展示扉页或臆造内文。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "三视图完整；正面书名净魂洗心诀准确，背面无字。",
+          "右侧线装与背面左侧线装一致；侧面显示薄册页口。",
+          "闭册无作者署名，避免把扉页署名误画到封面。"
+        ],
+        "limitations": [
+          "形态细节为视觉草稿，未经用户确认不作为正式文字设定。"
+        ]
+      },
+      "sequence": "15",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/item.json",
+      "usage": "第一章收到的青皮抄本；展示揭去油纸后的闭册本体。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/15_净魂洗心诀/温乐瑶_净魂洗心诀_三视图_v2.png",
+      "reason": "用户明确这是小册子，要求更小、更薄，减少厚书观感。"
+    },
+    {
+      "id": "leyao_item_09_v1",
+      "name": "行囊",
+      "character": "温乐瑶",
+      "status": "draft",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-ccb4f562-a9a9-415b-b15b-ac4545008411.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "71ba6d9ce6816c74baea55381ec3f6074d0eced9a463c7e03eb39077321bf17a",
+      "textFacts": [
+        "第一章第5、93、105行出现行囊、系带与背负肩带。"
+      ],
+      "visualChoices": [
+        "暖灰粗布包袱、斜向搭布、朴素布结与两条宽布肩带均为视觉草稿。",
+        "以软布包裹衣物形成方圆轮廓；没有现代背包硬背板、多口袋、拉链或卡扣。"
+      ],
+      "qa": {
+        "reviewed": true,
+        "views": "正面、左侧面、背面三视图完整，背面可辨两条布肩带。",
+        "construction": "布包袱正面斜向折叠、上部布结，侧面体现厚度与背负带弧度。",
+        "excluded": "无现代拉链、塑料卡扣、金属框、品牌、人体。",
+        "limitation": "具体包裹颜色、包扎与肩带结构尚属视觉草稿。"
+      },
+      "generationMode": "built-in image_gen",
+      "createdAt": "2026-10-09",
+      "sequence": "09",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/item.json",
+      "usage": "第一章背负行李的布包袱。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/09_行囊/温乐瑶_行囊_三视图_v2.png",
+      "reason": "用户明确要求行囊改为月白色。"
+    },
+    {
+      "id": "07",
+      "name": "藕荷色夹棉斗篷",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-b83cc924-c495-45ad-aed4-99b8200e7f0d.png",
+      "referenceImages": [],
+      "referenceRoles": [],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "ae9265de3c4e3b25544ddb2f6f612557e5a4d3d790eab3290f40efbfbd791093",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:23",
+          "fact": "藕荷色夹棉斗篷。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:207",
+          "fact": "斗篷拢住肩背，系好领口。"
+        }
+      ],
+      "visualChoices": [
+        "未有定稿视觉参照；以朴素布带领口、双层边缘和柔和藕荷色作视觉草稿。",
+        "小立领、无帽、圆弧下摆、小腿中段长度均为本次视觉选择，并非正文新增事实。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "正面、左侧面、背面完整，无人体或模特。",
+          "藕荷色、夹棉层次和领口系带可见；无毛领、帽兜、金扣或徽章。"
+        ],
+        "limitations": [
+          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
+        ]
+      },
+      "sequence": "07",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/item.json",
+      "usage": "第一章携带、出护山阵后披上的藕荷色夹棉斗篷。",
+      "supersededBy": "07_v2",
+      "reason": "用户要求披风边缘毛茸茸且主体很厚，更新为厚绒边v2；原图及元信息保留。"
+    },
+    {
+      "id": "01",
+      "name": "绯色窄袖夹袄",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-348cda8d-087f-4f9c-8f79-a153e0743023.png",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+      ],
+      "referenceRoles": [
+        "第一章全身古风修订 v2；仅作单件服装的款式、颜色与结构参考"
+      ],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_绯色窄袖夹袄_三视图_v1.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/温乐瑶_绯色窄袖夹袄_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "5b505d3dbd47fa0456424dcaf967e84b311805c7ec9c128df79b5ae385143f94",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:15",
+          "fact": "绯色窄袖夹袄，收紧腰身。"
+        }
+      ],
+      "visualChoices": [
+        "以现有第一章整身 v2 的斜襟、侧系带、独立下摆和双层边缘为款式参考。",
+        "米白色窄领缘表现为夹袄内衬，不单列新增内衣。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "正面、左侧面、背面完整；未出现人物或人体。",
+          "红色窄袖斜襟与 v2 一致；单件空心领口袖口明确。"
+        ],
+        "limitations": [
+          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
+        ]
+      },
+      "sequence": "01",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/01_绯色窄袖夹袄/item.json",
+      "usage": "第一章出行上衣；延续整身古风修订 v2 的斜襟夹袄。"
+    },
+    {
+      "id": "02",
+      "name": "石榴红高腰短褶裙",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v1",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-db754c5d-984d-4e73-88dc-de08b85ff04f.png",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+      ],
+      "referenceRoles": [
+        "第一章全身古风修订 v2；仅作单件服装的款式、颜色与结构参考"
+      ],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_石榴红高腰短褶裙_三视图_v1.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/温乐瑶_石榴红高腰短褶裙_三视图_v1.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "8f27b8947dc12334a376ebe1a47f0a07c3d3bac6cf8e0b7cb0f2f0ddda251d8e",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:15",
+          "fact": "石榴红高腰短褶裙只到膝上，里层窄裙片不妨碍赶路。"
+        }
+      ],
+      "visualChoices": [
+        "延续整身 v2 围合搭接和柔软垂褶，独立展示时补足被夹袄遮住的布腰头与系带。",
+        "裙子长度按成人膝上比例示意；单件图没有人体量尺，实际穿着长度需以整身图校验。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "正面、左侧面、背面完整；未出现腿、人体或其他物件。",
+          "软褶与围合搭接明确，无现代刀褶、拉链或金属扣。"
+        ],
+        "limitations": [
+          "单件图为视觉草稿；不是带尺寸的服装裁剪纸样。"
+        ]
+      },
+      "sequence": "02",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/02_石榴红高腰短褶裙/item.json",
+      "usage": "第一章高腰膝上短裙；延续围合裙片与柔褶。"
+    },
+    {
+      "id": "leyao_item_03_short_boots_v1",
+      "name": "绯边防滑短靴",
+      "character": "温乐瑶",
+      "status": "draft",
+      "chapter": "第一章",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.png",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/温乐瑶_绯边防滑短靴_三视图_v1.prompt.txt",
+      "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png",
+      "referenceImages": [
+        "设定/人物/温乐瑶/视觉设定/服饰设定/草稿/温乐瑶_第一章服饰_束发佩铃前三视图_古风修订_v2.png"
+      ],
+      "referenceRoles": [
+        "只参考靴筒相对高度与绯色包边；结构重新调整，去除现代短靴元素。"
+      ],
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "98e1485eed3ebdad04492ad32e66494c38f05ee3fe21651acc4cef436815a280",
+      "textFacts": [
+        "第一章第15行：绯边防滑短靴。",
+        "第一章第19行：靴子侧边暗绑带。"
+      ],
+      "visualChoices": [
+        "乌褐偏深棕柔革主体、绯红窄口边，为视觉草稿主色与材质。",
+        "下小腿短筒，稍松直筒与柔软褶皱，弱化现代收紧鞋楦。",
+        "侧皮片下暗绑带，仅口边小系结可见。",
+        "薄连续缝合底，取消独立方跟、拉链、金属扣与现代橡胶厚底。",
+        "单一左靴的正面、左外侧面、背面；背面系结已修至观者左侧。"
+      ],
+      "historicalReferences": [
+        {
+          "title": "中国丝绸博物馆：汉晋云纹麻布靴",
+          "url": "https://www.chinasilkmuseum.com/gskt/info_319.aspx?itemid=30794",
+          "use": "参考皮革、织物、毡与系带制作感；非文物复原。"
+        },
+        {
+          "title": "故宫：唐代三彩骑马狩猎俑",
+          "url": "https://www.dpm.org.cn/collection/ceramic/246345.html",
+          "use": "乌皮靴整体古风轮廓参考；不据此断言内部穿脱细节。"
+        }
+      ],
+      "qa": {
+        "reviewed": true,
+        "views": "正面、左侧面、背面三视图完整，物品等高。",
+        "style": "柔革窄绯边，现代拉链、独立方跟已去除。",
+        "laterality": "首图背面系结左右错误；定点修正后与左靴一致。",
+        "excluded": "无人体、袜子、裙摆、桃夭铃、金属配件。",
+        "limitation": "防滑用途用粗糙缝合底边暗示，未增加鞋底第四视图；属于视觉草稿，尚未获用户定稿。"
+      },
+      "generationMode": "built-in image_gen",
+      "generationSteps": [
+        {
+          "purpose": "独立物品三视图初稿",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-e69f4ae6-ee6e-4a33-9733-acba198dc991.png"
+        },
+        {
+          "purpose": "仅修正背面视图系结方位",
+          "source": "/root/.codex/generated_images/01a11f5e-719c-7a72-8adf-bdeda819b073/exec-1bc9cfac-4e42-4532-99dd-7737317869ca.png"
+        }
+      ],
+      "createdAt": "2026-10-09",
+      "sequence": "03",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/03_绯边防滑短靴/item.json",
+      "usage": "第一章短靴；单独展示左靴，修正此前现代短靴观感。"
+    },
+    {
+      "id": "07_v2",
+      "name": "藕荷色厚绒边斗篷",
+      "character": "温乐瑶",
+      "status": "draft",
+      "version": "v2",
+      "chapter": "第一章",
+      "generationMode": "built-in imagegen",
+      "source": "/root/.codex/generated_images/01a11b87-2885-7df1-b327-77013a36ce1a/exec-cc4592a5-2306-4738-8fe9-a4191934ea33.png",
+      "referenceImages": [
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色夹棉斗篷_三视图_v1.png"
+      ],
+      "referenceRoles": [
+        "旧斗篷v1作为唯一编辑底图，保留藕荷色、无袖无帽、领口系带、长摆轮廓与单件三视图；改为厚实主体及蓬松绒边。"
+      ],
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色厚绒边斗篷_三视图_v2.prompt.txt",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_藕荷色厚绒边斗篷_三视图_v2.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "32f596ff331b41efb5327ba3dfd728204718bef0e8af1e1acbc01e58dd70c10f",
+      "views": [
+        "正面",
+        "左侧面",
+        "背面"
+      ],
+      "textFacts": [
+        {
+          "source": "灼华_第一章样章_v3.0.md:23",
+          "fact": "藕荷色夹棉斗篷。"
+        },
+        {
+          "source": "灼华_第一章样章_v3.0.md:207",
+          "fact": "斗篷拢住肩背，系好领口。"
+        }
+      ],
+      "visualChoices": [
+        "保留藕荷色主体，以饱满圆厚肩部、较宽垂褶、厚实前襟及下摆表现厚夹棉与布重。",
+        "毛边取柔和乳白近月白色，连续包覆领缘、双前襟与整圈圆弧下摆；绒毛柔软蓬松，藕荷色主布面仍占主要面积。",
+        "继续同色素布带领结、无帽无袖、约小腿中段的长摆比例；颜色、毛边宽度及具体厚度为视觉选择，不是已定裁剪尺寸。"
+      ],
+      "qa": {
+        "status": "passed",
+        "checks": [
+          "已目视核对正面、左侧面、背面均只有斗篷，无人体、袖子或帽兜。",
+          "领缘、两条前襟和整圈下摆出现乳白蓬松绒边，背面下摆同样连贯；主体保留藕荷色。",
+          "相比v1，肩部与衣摆更饱满，褶皱更宽厚，领口布结及夹层内衬仍可辨。",
+          "三视图文字与v2标记正确，背景干净。"
+        ],
+        "limitations": [
+          "待用户评价，未定稿。毛边具体来源与实际厚度未设定，单件图不作为裁剪纸样。"
+        ]
+      },
+      "date": "2026-10-09",
+      "timezone": "Asia/Shanghai",
+      "basedOn": "07",
+      "userRequest": "首先，我们要不重新设定披风，这个披的边风是毛茸茸的，披风本身是很厚的那种。",
+      "userSpecified": [
+        "披风边缘毛茸茸。",
+        "披风主体很厚实。"
+      ],
+      "prompt": "Use case: precise-object-edit\nAsset type: 温乐瑶第一章披风重新设计，厚夹棉绒边版单件三视图 v2。\n\nImage1 is the existing 藕荷色斗篷 object sheet, used as the base design for shape, color, length and three-view layout.\n用户最新要求：披风的边缘是毛茸茸的，披风本体是很厚实的那种。Make the actual garment much heavier, warmer and substantially padded, and add a soft fluffy fur trim around its edges.\n\n主体仍是藕荷色（柔和低饱和灰粉、微带紫调），面料细密哑光，表面干净，面里之间充实厚夹棉。轮廓明显更饱满，肩部圆厚、前襟厚度可辨、下摆有有分量的圆厚折边。用较少的宽大深褶与缓慢垂坠表现布重，不能仍像薄垂纱或轻薄披肩。厚实保暖但裁剪仍优雅，避免现代羽绒服横条鼓包、紧身轮廓、僵硬毡板或盔甲感。\n毛茸茸的包边采用柔和乳白近月白绒毛，干净无黄斑。领口环绕一圈饱满柔软的毛缘，两条前开襟边及整圈圆弧下摆也有连贯同材质的绒边。每段绒边有足够蓬松体积，细软短中绒毛方向清楚，边缘自然错落，柔软细腻但不杂乱、不结团、不像羽毛或棉花球。主布面仍然占绝大部分，保持藕荷色织物主体，毛边宽度适中精致，不变成整件白色皮草。保留毛缘之间可见的布带领结，不添加毛球装饰。\n保留原无帽、无袖的斗篷结构，小领口与同色素布带系结，整片肩背、对襟开口、宽下摆，长度按成人约小腿中段的现有比例。不要加帽兜、袖子、袖口、臂孔、手洞、额外腰带、金属扣、金饰、胸针、宗纹或绣花。前襟张开少许，展示厚实淡藕灰内衬及夹棉边缘；内衬干净，不画全面露棉絮。\n\nThree matched views of ONE OBJECT: FRONT on left, exact LEFT SIDE in center, BACK on right. Same material, fur band width, padding thickness and hem geometry in each view. Back hem must also have the full continuous fluffy trim. In side view the collar fur and lower hem fur follow the garment volume, not floating.\nGarment only, supported invisibly in natural wearable volume, hollow neckline. No model, mannequin, person, neck, head, limbs, skin or hanger.\nSame landscape object-sheet layout as reference, full garments in frame, large clean white margins. High-resolution detailed semi-realistic Chinese fantasy costume illustration. Soft diffuse light makes pale fur legible against pure white background; neutral faint contact shadows. Clean consistent colors, defined fine fur fibers, rich but controlled fabric volume. No dirt, colored patches, grain, mosaic, blurry smudges or overwhelming microtexture.\n\nText exact: 顶部“温乐瑶 · 藕荷色绒边斗篷”；副标题“厚夹棉 · 单件三视图 v2”；底部“正面”“左侧面”“背面”。No other text, no dimension callouts or extra panels.",
+      "sequence": "07",
+      "metadataPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/item_v2.json",
+      "usage": "第一章斗篷的新视觉方向：藕荷色厚夹棉主体，乳白蓬松毛缘；v2待评价，人物穿着图待后续更新。",
+      "supersededBy": "设定/人物/温乐瑶/视觉设定/服饰与道具/07_藕荷色夹棉斗篷/温乐瑶_绯红绣桃超厚兜帽斗篷_三视图_v3.png",
+      "reason": "用户改用提案v1绯红桃花设计，并要求超厚主体、兜帽及白色绒边。"
+    },
+    {
+      "id": "leyao_item_17_v1_initial",
+      "name": "旧地图首轮过程稿",
+      "character": "温乐瑶",
+      "status": "superseded_draft",
+      "version": "v1_initial",
+      "basedOn": "17",
+      "date": "2026-10-14",
+      "timezone": "Asia/Shanghai",
+      "generationMode": "built-in imagegen",
+      "path": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/历史版本/温乐瑶_旧地图_正反面设定_v1_首轮.png",
+      "source": "/root/.codex/generated_images/01a13638-5e70-73b1-b972-f10b065b5067/exec-f7e6aee9-c520-4e12-a2f8-252b273cf6e3.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "bytes": 2575275,
+      "sha256": "5cb7b13ce9e4376730ec335e0d8850481aabb33b4a95d1f46fff07544a8a8653",
+      "promptPath": "设定/人物/温乐瑶/视觉设定/服饰与道具/17_旧地图/温乐瑶_旧地图_正反面设定_v1.prompt.txt",
+      "notes": "温家图标偏殿式、河道多余分支已在当前稿修订；仅供追溯，不作当前参考。"
+    }
+  ],
+  "currentImageCount": 19,
+  "historicalImageCount": 13,
+  "viewLayoutNotes": "默认正面、左侧面、背面三视图；桃夭铃当前v6含四主视图及底部；17旧地图为同纸正反两面，18药簿残页为正面及两处细节，以各物品views为准。；19缺尾木鱼为正面斜视、左侧面、尾端斜视。",
+  "approvedItemCount": 1,
+  "pendingItemCount": 18,
+  "updatedAt": "2026-10-14",
+  "timezone": "Asia/Shanghai",
+  "localImageCount": 31,
+  "sharedImageCount": 1,
+  "currentLocalImageCount": 18,
+  "currentSharedImageCount": 1,
+  "imageCountDefinition": "imageCount为本清单当前与历史条目引用的唯一归档PNG数；localImageCount为角色目录内数量，sharedImageCount为共用目录引用数量。currentLocalImageCount/currentSharedImageCount仅统计当前条目；共享PNG在两个角色清单分别计一次引用，在全库实体文件统计只计一次。",
+  "approvedItemCountDefinition": "approvedItemCount与pendingItemCount只统计items中独立单件图的确认状态；人物图中获批裙款另记approvedDesignReferences，不将旧单件裙v2计为approved。",
+  "approvedDesignReferences": [
+    {
+      "sequence": "02",
+      "name": "枣红软褶搭接短裙",
+      "status": "approved",
+      "date": "2026-10-10",
+      "timezone": "Asia/Shanghai",
+      "chapter": "第一章",
+      "userConfirmation": "好的，用这个v8的裙子作为第一章温乐瑶裙子的定稿",
+      "referencePath": "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章内搭提案_v8.png",
+      "approvalMetadataPath": "设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/生成清单.json",
+      "approvalLocator": {
+        "version": "v8",
+        "component": "skirt"
+      },
+      "scope": "第一章裙子视觉定稿，限人物v8中所示裙子；现有单件v2不是本次定稿图",
+      "standaloneImageStatus": "not_generated"
+    }
+  ]
+}

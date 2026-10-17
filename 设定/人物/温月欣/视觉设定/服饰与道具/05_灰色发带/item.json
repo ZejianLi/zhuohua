@@ -1,0 +1,70 @@
+{
+  "id": "05",
+  "sequence": "05",
+  "name": "灰色发带",
+  "character": "温月欣",
+  "version": "v1",
+  "status": "draft",
+  "date": "2026-10-09",
+  "path": "设定/人物/温月欣/视觉设定/服饰与道具/05_灰色发带/温月欣_灰色发带_三视图_v1.png",
+  "promptPath": "设定/人物/温月欣/视觉设定/服饰与道具/05_灰色发带/温月欣_灰色发带_三视图_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a8473044-9790-451a-a059-a19b8bf9b61b.png",
+  "referenceImages": [
+    "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+  ],
+  "referenceRoles": [
+    "已定稿头部 v3 的灰色低髻布发带：只参考材质、灰色、素结及带尾，不能画入头部或头发。"
+  ],
+  "generationMode": "built-in imagegen",
+  "dimensions": {
+    "width": 1536,
+    "height": 1024
+  },
+  "sha256": "e57ff0c6519d2e0b73552e4b0dd019391d72a157e77e9366776f03a1d35025c8",
+  "views": [
+    "正面",
+    "左侧面",
+    "背面"
+  ],
+  "textFacts": [],
+  "userSpecified": [
+    "将温月欣已定稿头部中的灰色发带拆成单件三视图；不增加发簪、珠饰或流苏。"
+  ],
+  "visualChoices": [
+    "素中灰哑光平布带，以空心小环、普通扎结及两个自然垂落的带尾展示；结与尾在三视图中按同一结构转面。",
+    "发带参考来自已定稿头部 v3；单件独立展示的具体展开幅度是视觉呈现选择，不是第一章文字规定。"
+  ],
+  "generationSteps": [
+    {
+      "type": "generate",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-5af6c239-9678-45cd-ba86-80fdce9f443f.png",
+      "referenceImages": [
+        "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+      ],
+      "prompt": "Use case: stylized-concept.\nCreate a horizontal 3:2 pure-white SINGLE-OBJECT character accessory sheet for 温月欣 · 灰色发带. Use the input approved head sheet ONLY as reference for its plain gray cloth hair ribbon tied around the low bun. Extract the CLOTH RIBBON as a standalone object. No hair, head, scalp, face, body part, mannequin, hand, bun shape or support object whatsoever.\nThree equal-scale aligned object views in one horizontal row: FRONT, exact LEFT SIDE, BACK. The ribbon itself is arranged as a SMALL EMPTY CLOSED LOOP, loosely oval, formed by a simple plain knot where two flat ribbon tails descend naturally. Clearly show the EMPTY HOLE in the loop. Exactly one continuous ribbon with a simple tied knot and two tails, not multiple ribbons. The ribbon can be slightly opened out for clarity while retaining the reference's modest cloth tie appearance.\nMedium neutral gray, matte flat soft cloth matching the approved head ribbon, clean woven texture and gentle folds. Two plain flat tails of slightly unequal length with simple cut ends, no fringe or tassel. Knot is small and practical, not a large decorative butterfly bow. FRONT is the tied-knot-facing view with the tails below; LEFT SIDE shows thickness and loop depth, BACK shows the opposite side of the same loop, with the knot and same tails correctly turned away as appropriate. All views must depict identical loop size, knot location, tail length and one consistent topology.\nNo hairpins, pearls, metal rings, clasps, beads, flowers, embroidery, jewel ornaments, shiny silk gloss or printed patterns. Do not make a scrunchie, modern elastic hair tie or headband.\nClean high-resolution semi-realistic colored object illustration with restrained fine outlines and diffuse neutral light; pure white background, generous margins, no extra insets or diagrams.\nExact Chinese text: centered heading “温月欣 · 灰色发带”; smaller subtitle “单件三视图 v1”; labels below the views “正面”, “左侧面”, “背面”."
+    },
+    {
+      "type": "precise-object-edit",
+      "source": "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-a8473044-9790-451a-a059-a19b8bf9b61b.png",
+      "referenceImages": [
+        "/root/.codex/generated_images/01a11f5e-12be-7550-b88d-b2f15ac92370/exec-5af6c239-9678-45cd-ba86-80fdce9f443f.png"
+      ],
+      "prompt": "Use case: precise-object-edit.\nEdit ONLY the rightmost panel labeled “背面” of this hair-ribbon three-view sheet. The current back panel accidentally duplicates the front structure. Correct it to show the SAME closed-loop ribbon turned 180 degrees and viewed from behind:\nThe broad near-side arc of the gray ribbon loop must be a smooth continuous UNKNOTTED strip across the front of that rightmost view. The single knot belongs on the FAR SIDE of the loop, centered behind the empty hole, not on the near arc. It can be partly visible above/through the empty loop opening at the far top edge. The same two gray tails descend from that far knot BEHIND the near-side arc; the near arc clearly occludes the upper part of those tails. The lower tails emerge below the near arc in the same reversed-left/right order appropriate to the same object seen from behind (longer tail at viewer left in the back view).\nDo not add a second knot, a second closed loop, any new tails or extra fabric strips. Exactly one closed ribbon loop, one knot, two tails total. Empty central hole, no hair or support object.\nPreserve EVERYTHING ELSE exactly: left front view, middle left-side view, title and all labels, v1 subtitle, image size, white background, gray matte cloth color and texture, overall right panel size and tail lengths. No redesign, no additional views."
+    }
+  ],
+  "qa": {
+    "status": "passed",
+    "checks": [
+      "目视核对正面、左侧面、背面三栏与标题、v1 副标题完整。",
+      "灰色发带为单件空心闭环，一处普通布结、两个带尾，没有头发、人体、人台或新增装饰。",
+      "背视图定点修正后，近侧为无结连续带面，布结在远侧，近侧带面遮挡双尾上段，长短尾左右方向与正面转背一致。",
+      "原始生成 PNG 按字节复制，未使用图像处理改变画面。"
+    ],
+    "limitations": [
+      "属于展示性物品三视图，带有轻微俯视透视，不作为正投影结构或尺寸图。",
+      "灰色发带的布结和展开方式为视觉草稿；未新增第一章文字事实。"
+    ],
+    "rootReview": "主代理已查看最终原图，核对单件展示、三视图、文字、人物与物品归属；仍为待用户评价草稿。"
+  },
+  "usage": "依据头部v3定稿拆出的灰色扎髻布带。"
+}

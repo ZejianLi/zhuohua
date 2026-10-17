@@ -1,0 +1,44 @@
+{
+  "name": "合欢宗_女款浅粉玉腰牌_闭环双花浮雕_v1",
+  "version": "v1",
+  "date": "2026-10-11",
+  "timezone": "Etc/UTC",
+  "status": "draft_pending_review",
+  "generationMode": "built-in imagegen",
+  "path": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款浅粉玉腰牌_闭环双花浮雕_v1.png",
+  "promptPath": "设定/势力/合欢宗/视觉设定/腰牌设定/合欢宗_女款浅粉玉腰牌_闭环双花浮雕_v1.prompt.txt",
+  "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-91ce2435-3066-4c43-813c-344192848219.png",
+  "dimensions": {
+    "width": 1254,
+    "height": 1254
+  },
+  "bytes": 1715859,
+  "sha256": "278d48554b5b5c6b37a880aed589eed95dbffe0eaba0ad023aeec52acf016fd6",
+  "prompt": "Use case: product-mockup.\nAsset type: Chinese historical fantasy sect waist identification pendant, women's pale pink jade variant, first material concept v1.\nInput image 1 is the exact ornamental design reference: C51 closed ring companion V5CC. Translate this specific emblem into a single carved jade object, not a new floral pattern.\nCreate a refined high-resolution product concept sheet on a warm off-white background with TWO views of the SAME pendant: a large straight-on front view on the left, and a slightly smaller three-quarter oblique view on the right showing the carving depth and solid edge thickness. Small restrained top title exactly \"合欢宗 · 女款浅粉玉腰牌 v1\"; labels below views \"正面\" and \"斜侧面\". No other writing, rulers or branding.\n\nPendant: round solid pale blush-pink jade disc, a continuous thin raised circular rim tracing the V5CC circle, softly rounded outer edge, compact elegant waist-badge proportions. A tiny integral jade suspension eye at twelve o'clock outside the design circle with a simple thin muted blush-pink braided cord loop, no metal hardware, no elaborate tassel, no gems, no extra dangling ornaments. The central circular face uses the full exact supplied emblem composition. Retain bigger taller flower on the RIGHT and smaller lower flower on LEFT, the original stamens with round terminal dots, pointed inner flower lobes, all leaves, the lower RIGHT spiral, and the two separate curved stems connecting to the bottom inner rim. Preserve reference shapes, orientations, counts and relative scale. No mirroring, extra flowers, phoenixes or lettering on the jade.\n\nCRITICAL CARVING INSTRUCTION: every WHITE region INSIDE the reference circle is carved DOWN into a shallow recessed jade background; every BLACK flower, stamen, leaf, stem, spiral and circular rim is reserved jade at the original higher surface, forming a coherent low bas-relief. The original black is a HEIGHT MASK, not black paint. Everything including the recessed base and raised flowers is the SAME pale pink jade stone. The recessed areas have a visible solid jade floor with gently matte finish, crisp shallow sidewalls and soft occlusion shadows; raised floral faces are smooth and softly polished with subtle rounded bevels. Recess depth is clearly legible but restrained. NO cut-through holes in the decorated disc, no pierced openwork, no white background visible through recesses, no inverted engraving where the flowers are sunk, no applied metal/inlay/colored paint, no tall sculptural petals. Only the top suspension eye has a drilled hole. Lower root white slit is also a shallow recess; the two stems remain visibly distinct above the rim.\nMaterial: delicate cool pale pink, nearly white milky jade with modest translucency and quiet internal cloudiness, enough body to read as carved jade rather than clear glass, plastic or candy. Natural soft studio light from upper left and a gentle raking component emphasize relief shadows, preserve pink in both raised and recessed planes. Clean accurate edges, elegant restrained realism, understated shadows beneath each object. Object only, no people, hands, scenes, packaging or display stand.",
+  "referenceImages": [
+    "设定/势力/合欢宗/视觉设定/宗纹草稿/合欢宗_C51双花相向_闭环副稿_v5CC.png"
+  ],
+  "actualInputImages": [
+    "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-617e86f2-bfc5-40a1-813a-9e5d7c5a35ef.png"
+  ],
+  "referenceRoles": [
+    "唯一图像输入：合欢宗_C51双花相向_闭环副稿_v5CC"
+  ],
+  "visualChoices": [
+    "用户指定女款浅粉色、白地刻低、双花凸起。",
+    "圆牌厚度、抛光倒角、顶端玉质悬挂耳及粉色编绳为本次待评价的视觉补足。",
+    "本轮未生成背面、男款或人物佩戴图；男款墨蓝色按用户要求保留为后续方向。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "正面和斜侧面显示同款浅粉玉圆牌",
+      "圆环闭合，留白区域为有底的凹面，双花枝叶和圆环凸起",
+      "右大左小、右下卷枝，浅粉色玉质贯穿纹样与底面",
+      "未将留白做成镂空或将花纹涂黑"
+    ],
+    "limits": [
+      "位图概念图，未作矢量制图、尺寸或实物雕刻验证。"
+    ]
+  }
+}

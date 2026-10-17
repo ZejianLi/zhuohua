@@ -1,0 +1,120 @@
+{
+  "currentCompositeProposal": "composite_v3",
+  "approvedCompositeProposal": null,
+  "items": [
+    {
+      "name": "顾辞_角色提案_骑马持鞭与熟络招呼_v1",
+      "version": "composite_v1",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "pending_review",
+      "approvalStatus": "pending",
+      "generationMode": "built-in imagegen",
+      "path": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png",
+      "promptPath": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.prompt.txt",
+      "templatePath": "创作工作台/生图模板与参考/人物角色提案_最小提示词_v1.txt",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-7d75bc13-aaf5-485d-8655-f5abc2a9c99f.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "98d9a045f2ddbfd10f039121ecfd86df6231d255910a32b988526fb7f27be09b",
+      "referenceImages": [],
+      "textReference": "灼华_新版总设定与故事线大纲_v3.0/02_人物设定.md：顾辞",
+      "userRequests": [
+        "顾辞应该有点社会气，散修盟的腰牌是实木木牌，上面有散修盟三个字的阴刻。",
+        "正面全身：骑马上手握马鞭；第二张：熟络招呼确认；特色半身：正面看人自信带点匪气地笑。"
+      ],
+      "prompt": "Use case: stylized-concept.\nCreate an original landscape Chinese fantasy CHARACTER PROPOSAL BOARD titled “顾辞·角色提案 v1”. No reference image; design this man independently. Clean polished painterly illustration, realistic adult anatomy and textured cloth, pale warm ivory background with ample negative space, no floral borders, no background story scene or decorative slogans.\n\nCHARACTER: Gu Ci, adult Chinese itinerant caravan guide and independent cultivator, appears 28–29. A very tall, broad-shouldered, thick-waisted powerful man with notably thick strong thighs and legs, robust working strength from riding and handling freight. Broad squarish face, rich sun-tanned copper-brown skin, slightly darker forehead/nose/cheekbones, thick mostly straight eyebrows, slightly narrow dark eyes. Confident, worldly, socially at ease, a touch of roguish outlaw swagger in his smile. Healthy white teeth and warm lively expression. Maintain an appealing distinctive sturdy face, NOT a pale slender idol. Black hair tied high with a simple black wooden hairpin, some natural loose strands. No extravagant crown or facial scars. Same unmistakable man in every view.\n\nCLOTHES: grey-white cross-collar inner layer, deep indigo round-neck narrow-sleeve padded outer robe, worn tea-brown SHORT shoulder cloak, deep grey trousers, old black leather boots. Practical densely woven cloth, modest neatly repaired seams and slightly faded cloak edges, cared for rather than filthy. Plain black leather waist belt with traditional discreet fastening, no modern rectangular buckle. Small money pouch, fire starter and several modest wooden travel tokens secured at waist; a short blade fully sheathed in a black scabbard lies horizontally behind waist, not a long sword. No sect floral embroidery, no armor.\nIMPORTANT wooden identity token: a thick solid rectangular dark brown REAL WOOD tablet with rounded worn corners, visible wood grain, small top hole with brown cord. On its face exactly three vertical Chinese characters “散修盟” carved INTO the wood in recessed intaglio strokes, with shadow in grooves. Not painted lettering, not gold, not raised letters, not jade. Hang visibly near front-side waist and show enlarged in detail inset.\n\nCOMPOSITION, exactly three character depictions:\nLEFT main full-body figure RIDING A HORSE, facing forward toward viewer, head upright and level, calm alert confidence with a faint smile. Both man and entire sturdy brown horse visible, all hooves in frame. Horse standing quietly, not rearing. Practical ancient Chinese saddle and bridle, rider sits naturally with sturdy thighs straddling saddle, boots supported by stirrups. Left hand holds reins; right hand holds a short riding whip upright/obliquely beside his body at a relaxed low height. Whip is resting, not striking. Clear believable rider/horse anatomy. This mounted figure is slightly wider than standing figure but must leave ample room for the portrait.\nCENTER LEFT second FULL-BODY figure on foot, same character/outfit/build. A familiar confident greeting: feet comfortably apart, weight slightly on one leg, head upright, one hand loosely resting by belt, other hand raised to chest height with open palm in a relaxed greeting. Friendly smile with a little visible teeth, eyes looking at a person in front of him. Strong thick calves/thighs and substantial waist remain evident, no model-like skinny proportions.\nRIGHT large HALF-BODY PORTRAIT, facing DIRECTLY FORWARD at the viewer with head perfectly upright, shoulders broadly square. Confident charismatic smile with a hint of roguish swagger and shrewdness, narrowed smiling eyes, slight asymmetry of mouth corners and a little visible teeth; natural self-assurance, not malicious menace or exaggerated villain grimace. Same tanned broad-faced sturdy man, show upper chest and short cloak to emphasize robust proportions.\nUse a narrow column / small inset group in remaining space for 3 details: wooden identity tablet, whip and waist travel gear, faded repaired cloak edge. Add four small palette swatches indigo, tea brown, charcoal, grey-white. Preserve clean balanced hierarchy and breathing room; no overlap across figures; avoid decorative filler.\n\nTEXT ONLY: title “顾辞·角色提案 v1”; scene labels “骑马持鞭”, “熟络招呼”, “正面神态”; detail labels “散修盟木牌”, “行路随身物”, “短氅补缝”; palette title “色彩搭配”, palette labels “深靛”, “茶褐”, “乌黑”, “灰白”. Actual badge reads “散修盟”. Title restrained dark ink calligraphy, all short labels legible FangSong-style Chinese. Exact correct Chinese glyphs, no age text, watermarks, signature or seal. Keep all skin and fabrics clean of colored noise; original character design independent of other boards.\n",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "三个指定动作均已呈现，骑马图完整展示马匹。",
+          "铜褐肤色、壮实体型、高束发与木簪已呈现。",
+          "实木散修盟牌及凹刻文字在细节栏展示。",
+          "不使用其他人物图片为参考。"
+        ],
+        "limits": [
+          "画面衣料磨损较明显；外袍领口呈交叠结构，未严格实现文字中的圆领。",
+          "部分标题和标签使用繁体字形；图内仿宋为生成近似字形。",
+          "本图为视觉首稿，人物、马匹与道具细节待评价，未修改正式设定。"
+        ]
+      }
+    },
+    {
+      "name": "顾辞_角色提案_宋廷版式骑马与招呼_v2",
+      "version": "composite_v2",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "pending_review",
+      "approvalStatus": "pending",
+      "generationMode": "built-in imagegen",
+      "path": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png",
+      "promptPath": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.prompt.txt",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-20b0584a-b171-4bfc-950d-45781ac77a04.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "a4192450bce2ab386e0d18f15a9614d279a1b76b68975f4c9c5fc32d776ffce4",
+      "userRequest": "不对，布局还是参考宋廷的角色提案图",
+      "referenceImages": [
+        "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_骑马持鞭与熟络招呼_v1.png",
+        "设定/人物/宋廷/视觉设定/人物设定/角色提案/宋廷_角色提案_沉稳侧望去花饰_v3.png"
+      ],
+      "referenceRoles": [
+        "顾辞v1提供人物身份、面容、衣装、三个动作和马匹道具。",
+        "宋廷v3仅提供版面布局。"
+      ],
+      "prompt": "Use case: compositing.\nRe-layout Gu Ci's character proposal as v2 using image 2, SONG TING's v3 board, as the explicit PAGE LAYOUT reference. Image 1 is the source for GU CI's identity, copper-brown skin, broad sturdy physique, clothes, horse, expressions, poses, wooden badge and gear. Image 2 provides ONLY layout and spacing, never Song Ting's face, slim physique, skin, blue uniform, jade badge or sword. The user specifically rejects image 1's far-right stacked prop tiles and wants image 2's arrangement.\n\nSTRICT LAYOUT matching image 2:\n- Landscape 3:2 board, title across upper left.\n- LEFT zone roughly x=2%–48%: two full-body character panels side by side. First panel far left: Gu Ci RIDING HIS BROWN HORSE, upright frontal seated rider with whip in his right hand and reins in his left; entire horse and all hooves visible. Second panel center-left: Gu Ci STANDING ON FOOT greeting with raised open palm, friendly familiar smile, same broad body. Scale to fit these two full-body views within left half while keeping the mounted man and horse anatomically correct.\n- Narrow CENTRAL DETAILS COLUMN x=49%–61%, approximately same size and placement as Song Ting's four stacked tiles. Four thin-bordered detail tiles arranged top to bottom: worn tea-brown short cloak seam; practical waist belt and travel pouches; thick wooden “散修盟” badge with three recessed intaglio characters; riding whip detail. Short FangSong-style labels under each tile.\n- Large RIGHT portrait x=62%–88%, upper area down to y=83%, matching Song Ting's dominant portrait placement. Gu Ci's HEAD AND UPPER CHEST DIRECTLY FRONTAL looking at viewer, upright head, confident smile with a hint of roguish swagger and visible white teeth. Preserve exactly Gu Ci's broad squarish face, dark copper-tan skin, sturdy neck and thick eyebrows from image 1. NOT a side portrait: only position/scale/layout come from Song Ting.\n- FAR RIGHT x=89%–98%: TWO small thin-bordered hairstyle panels arranged vertically, matching Song Ting's far-right insets. Upper: black wooden hairpin in high hair knot. Lower: back view of same practical tied-up black hairstyle. No prop tiles here.\n- LOWER RIGHT beneath portrait, x=64%–89%, y=84%–96%: four tidy rectangular color swatches and short labels like Song Ting board; indigo, tea brown, black, grey-white.\n- Background quiet warm paper, extremely faint mountain wash only at bottom, no flower branches, no seals, no slogans.\n\nKeep Gu Ci's exact source costume: deep indigo practical cloth, tea-brown short cloak with worn repaired edges, grey trousers, black worn boots, plain dark belt and small travel gear, wood badge on cord. Do not change his face or make skin lighter. Preserve original rugged texture and strong thighs/thick waist. No new armor or weapons. Standing pose remains familiar greeting, mounted pose remains riding whip, portrait remains confident frontal roguish smile, as user confirmed.\n\nText: “顾辞·角色提案 v2”; full-body labels “骑马持鞭” and “熟络招呼”; portrait label “正面神态”; detail labels “短氅补缝”, “行路随身物”, “散修盟木牌”, “马鞭”; hair labels “木簪束发”, “背面发式”; palette title “色彩搭配”, swatches “深靛”, “茶褐”, “乌黑”, “灰白”. Badge itself exactly “散修盟” carved into solid real wood. Use correct simplified Chinese, ink calligraphy title and legible FangSong-style labels. Clean crisp readable page, all full bodies uncropped.\n",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "左侧双全身、中间四格细节、右侧大肖像、最右发式与右下色板均已呈现。",
+          "保留骑马持鞭、熟络招呼、正面自信笑容。",
+          "木牌仍为实木凹刻散修盟。"
+        ],
+        "limits": [
+          "沿用v1较重的衣料磨损与交叠领口。",
+          "部分字形仍使用繁体；仿宋为生成近似字形。",
+          "整图待评价，未回写正式文字。"
+        ]
+      }
+    },
+    {
+      "name": "顾辞_角色提案_城镇市集背景_v3",
+      "version": "composite_v3",
+      "date": "2026-10-11",
+      "timezone": "Asia/Shanghai",
+      "status": "pending_review",
+      "approvalStatus": "pending",
+      "generationMode": "built-in imagegen",
+      "path": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.png",
+      "promptPath": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_城镇市集背景_v3.prompt.txt",
+      "reusablePromptPath": "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_复用提示词_市集版.txt",
+      "source": "/root/.codex/generated_images/01a1234c-2edf-7fe1-8b53-4debd01f91cb/exec-0fa1a94e-1275-40a7-92d3-ff38aba1d537.png",
+      "dimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "sha256": "6c491b9bae141dc2fa4633c6e64c0f97ed363b4e985b0aad9d3f5764d94b4752",
+      "userRequest": "这个背景不要山水，变成城镇市集。帮我总结顾辞的生成提示词。",
+      "referenceImages": [
+        "设定/人物/顾辞/视觉设定/人物设定/角色提案/顾辞_角色提案_宋廷版式骑马与招呼_v2.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Edit this exact Gu Ci character proposal board. Change ONLY background scenery from mountain landscapes to an ancient Chinese TOWN MARKET, and update title version to v3. Preserve the source layout, every figure and pose, face, copper-brown skin, thick strong build, clothes, horse, whip, recessed-letter wooden badge, all detail tiles, hairstyle panels, palette and labels.\nRemove all distant mountains and ink mountain scenery. Replace with a very light desaturated town-market vignette integrated into the existing warm ivory paper: low tile-roofed shop fronts, wooden stalls with cloth awnings, baskets and goods, a stone-paved street, a few tiny indistinct distant market visitors. Primarily along bottom and side margins and behind the feet/horse, analogous to original faint scenery placement. Historical Chinese architecture only, no modern signs, no readable shop signage, no large foreground people. Keep marketplace subdued, low contrast and softly faded into blank paper so faces, costumes, Chinese labels and board hierarchy remain clear. Avoid a dense full-bleed environmental scene. No flowers, mountains, watermarks, seals or extra captions.\nTitle exactly “顾辞·角色提案 v3”. Retain all existing short labels, try correct simplified Chinese and clear FangSong-style text. Preserve the ink calligraphy title, warm brown/indigo character palette and painterly finish. No changes to clothing wear, smiles, riding pose or greeting.\n",
+      "qa": {
+        "reviewed": true,
+        "checks": [
+          "主体背景换为瓦顶店铺、布棚摊位、货筐、行人与石板街。",
+          "宋廷式布局、顾辞三个动作、衣饰与实木牌仍保留。"
+        ],
+        "limits": [
+          "生成式背景编辑并非逐像素保留人物。",
+          "部分字形仍为繁体，仿宋为生成近似字形。",
+          "首稿服装磨损和领口形制沿用，未修改正式文字。"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "version": "v25",
+  "variant": "独立新agent仅看成图：保色清理与发丝光泽增强",
+  "file": "温乐瑶_第一章角色提案_净色亮发_v25_原生成稿.png",
+  "promptFile": "../温乐瑶_第一章角色提案_净色亮发_v25.prompt.txt",
+  "date": "2026-10-11",
+  "timezone": "Asia/Shanghai",
+  "status": "approved",
+  "approvalStatus": "approved",
+  "generationMode": "built-in imagegen",
+  "basedOn": "v24",
+  "sourceGeneratedFile": "/root/.codex/generated_images/01a1295a-8841-7831-8b0f-da1ce1a5cf4b/exec-c8851e23-cf9c-4bba-af50-78d5955cf9fa.png",
+  "size": {
+    "width": 1536,
+    "height": 1024
+  },
+  "bytes": 1995798,
+  "sha256": "44aa96ee984aaa861cedea88df820402096ff6b3a1131a484b16725afcf9a445",
+  "userRequest": "新开一个agent，不看提示词，保留v24画作内容和文字，清理杂色，使画面干净清爽，保持色彩，让头发更有光泽，作为v25。",
+  "referenceImages": [
+    "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰设定/第一章红斗篷着装提案/温乐瑶_第一章角色提案_柔顺乌发与桃夭铃_v24.png"
+  ],
+  "referenceRoles": [
+    "唯一图像参考兼编辑底图：v24现有成图。"
+  ],
+  "freshAgent": {
+    "taskName": "v25_clean_image",
+    "forkTurns": "none",
+    "oldPromptsRead": false,
+    "method": "仅根据v24原图和当前清理要求独立编写新提示词；未读取旧提示词、旧生成清单或含提示词的历史记录。"
+  },
+  "prompt": "Use case: identity-preserve.\nEdit target: the single supplied character costume presentation sheet. This is a conservative cleanup of this exact finished artwork for version v25, not a redesign.\n\nPreserve the entire original canvas, composition and every existing element in its exact position: both full-length figures on the left, all costume and accessory detail panels, the large over-the-shoulder portrait, the small rear hair view, color swatches, decorative peach branches, pale landscape, panel borders and all Chinese text. Keep the same character face, expression, gaze, pose, proportions, skin color, hairstyle, hair length, peach hair ornament, red fur-trimmed embroidered cloak, warm ivory patterned top, deep teal sash, red skirt, ankle boots, round waist jade pendant, and pink bell tied with red cord on her LEFT ankle. Do not remove, simplify, move or redesign any garment pattern, accessory or illustration.\n\nPrimary changes: delicately remove accidental multicolored speckles, dirty blotches and random color noise so the artwork looks clean, fresh and polished while preserving the exact original red / ivory / deep teal / black / blush palette, lighting, intentional fabric texture, embroidery, fine fur, patterned cloth, strands and painted shadows. Keep the present skin tone; no whitening, hue shift, saturation shift, flat plastic smoothing or new lighting.\n\nMake the existing soft black long hair a little more lustrous in all its current views, especially the large portrait: natural restrained continuous silky highlights following the current strand flow, smoothly blended dark reflections, still richly black rather than gray or brown. Preserve the exact hair silhouette, part, swept-back upper sections, visible hair structure and face.\n\nText: preserve EVERY original label, caption and character exactly as in the image, in the same font, size, color and position. The only text edit is the title's version suffix: change “v24” to “v25”. Retain the rest of the title “温乐瑶·第一章角色提案” unchanged. Do not rewrite, correct, translate, remove or add any other text. Keep the whole sheet uncropped at the original 3:2 landscape aspect ratio.",
+  "visualChoices": [
+    "保留人物、动作、脸部与肤色、服饰、腰牌、内搭脚铃、回眸特写、细节图、配色及版式。",
+    "清理杂色并提高乌发自然连续高光，保留有意绘制的织纹、刺绣、阴影和背景装饰。",
+    "标题版号v24更新为v25，其余文字按原图保留。"
+  ],
+  "qa": {
+    "reviewed": true,
+    "checks": [
+      "已用 view_image 目视对照唯一输入 v24 和生成输出。",
+      "标题已更新为 v25，其余可见文字、各面板内容及布局保持一致。",
+      "红斗篷、暖白内搭及原有织纹、桃花刺绣、深青腰带、短裙、短靴、腰牌、左踝红绳粉铃均保留。",
+      "面容、肤色、发型轮廓及姿态未见明显改变。",
+      "清理幅度克制，画面更平整清爽；大肖像发丝连续高光略有增强，保持乌黑发色。"
+    ],
+    "limits": [
+      "生成式编辑不能声称逐像素完全一致；目视未发现内容删减、文字变化（版本号除外）或明显颜色漂移。",
+      "高光增强和去杂色均较轻微，未追求明显重绘效果。"
+    ]
+  },
+  "approvedAt": "2026-10-11",
+  "approvalSource": "好的吧，温乐瑶角色提案图定稿25了。",
+  "approvalScope": "v25整张温乐瑶角色提案图定稿；不自动改变其他单幅、物品或正式文字设定状态。",
+  "revisionStatus": "superseded_by_user_cleaned_sharpened_v25",
+  "supersededAt": "2026-10-11",
+  "archiveNote": "用户于2026-10-11上传清理锐化版本替换当前v25；本记录对应原生成稿，保留其当时的定稿确认与生成信息。"
+}

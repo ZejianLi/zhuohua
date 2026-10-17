@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-14",
+  "scene": "07",
+  "version": 3,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-6adb8123-cfc1-4fa2-9757-b258bc8abb35.png",
+  "steps": [
+    {
+      "references": [
+        "/root/projects/zhuohua/剧情/章节插图/第一章/07_错落石阶同行/第一章_07_长石阶正面并排行走_v2.png",
+        "/root/projects/zhuohua/设定/人物/温乐瑶/视觉设定/服饰与道具/04_桃夭铃/温乐瑶_桃夭铃_四面与底部设定_v6.png"
+      ],
+      "output": "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-1b3f3588-5f74-4efe-aafd-b1cdb18c5c51.png"
+    },
+    {
+      "references": [
+        "/root/.codex/generated_images/01a13890-c221-7662-9553-5837c6d7b323/exec-1b3f3588-5f74-4efe-aafd-b1cdb18c5c51.png"
+      ],
+      "purpose": "清除右靴错误挂饰，仅保留左踝桃夭铃"
+    }
+  ],
+  "prompt_file": "第一章_07_长石阶正面同行_左脚桃夭铃_v3.prompt.txt",
+  "formal_setting_modified": false,
+  "width": 1536,
+  "height": 1024,
+  "sha256": "2a3545aa4b4ab20ca41580d2e6ba6de9e43ac83d54108579fc6ea0090a05d526"
+}

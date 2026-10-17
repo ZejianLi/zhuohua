@@ -5,7 +5,7 @@
   "source_sha256": "d50a23a3646116c8ab06ebadcc037f86b69bdb11062e4f48a8662a6661df5cff",
   "source_line_count": 496,
   "start_commit": "f4779f616e015d096e825206557a8cfcfca23e87",
-  "status": "待用户检查",
+  "status": "用户已检查",
   "blocks": [
     {
       "id": "D02-001",
@@ -23,7 +23,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-002",
@@ -35,7 +35,7 @@
       "target_sha256": "c6d2ea886481d5277094f84a79f2b4f9c28efea9c9eeb1af0187d23d3ca4b4d2",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-003",
@@ -47,7 +47,7 @@
       "target_sha256": "4483ff9680dbed42c715d66b6f964083023af7faea20dfa339e5abf81ae9a297",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-004",
@@ -59,7 +59,7 @@
       "target_sha256": "57925e33879e140c6b12ab60b5bf6075429ace138879350863313f407126f1b2",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-005",
@@ -71,7 +71,7 @@
       "target_sha256": "a0c1d4d228587e60fc932e065ef9a0455ed0f25dfa3a46a8f275aa3a5c8fa1ec",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-006",
@@ -83,7 +83,7 @@
       "target_sha256": "5d4d7248e71bd114f4df82c9ea54b65efa400136c937d22ac38900c5fb598b3d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-007",
@@ -95,7 +95,7 @@
       "target_sha256": "3f2865852cc4f8402cb8edc4e1909ae82b1e9a5d48261501eec619dd4c05ec42",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-008",
@@ -107,7 +107,7 @@
       "target_sha256": "5bea5f80545842ab70ce1198a87f39d4bfa8a567a71521528cc5d3cb95b5d51a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-009",
@@ -119,7 +119,7 @@
       "target_sha256": "33d23eceafc4cc24eec13daeb5efad440dfdefd6d8377c7050259ddf3c5a71f5",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-010",
@@ -131,7 +131,7 @@
       "target_sha256": "5c010de7e57fe21ef550365d4fe979775cba0894bb674d5cd35a8bfc9245d9b9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-011",
@@ -143,7 +143,7 @@
       "target_sha256": "0ebce9253444d81f5863b7c95e3a103ea9558f463d5980aefa3a305b1ebe5e8d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-012",
@@ -155,7 +155,7 @@
       "target_sha256": "06c4361c71a1a2826e75ffe2c1446a56298e184192992ee3dbb2e1878cf0277e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-013",
@@ -167,7 +167,7 @@
       "target_sha256": "922cf329d2640bb87e7ce1e18b013fbc4af35a3d97eee64119184a7427bfc67b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-014",
@@ -179,7 +179,7 @@
       "target_sha256": "be912f5c5d5c759d903a5d17959ff1c1038536d74a2e165dae08afa338557e61",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-015",
@@ -191,7 +191,7 @@
       "target_sha256": "623c806ccfc57b7e18a6bc093a346ae77d75d546d2e08fbc626eee53062791e0",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-016",
@@ -203,7 +203,7 @@
       "target_sha256": "917824aa882793a65a5bf3f3d1c12b3a01473cde05c48818dcba9e60aa5a38f9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-017",
@@ -215,7 +215,7 @@
       "target_sha256": "e7088b74781ee80e464b40c0372356a922f04a1df31192def3963480fef7f65b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-018",
@@ -227,7 +227,7 @@
       "target_sha256": "c625c6c01d5b3fa8c386d8bde6d9b4832a8d30d940c66061fb12eb305651bf1f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-019",
@@ -239,7 +239,7 @@
       "target_sha256": "d284b464e7ec2ad9e7ec14bb3e9a0c42cc3184d469e88b671f64649261f5b96c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-020",
@@ -251,7 +251,7 @@
       "target_sha256": "5a8a2ea61410bbcae5d328980b240b12547870d94dd5d086b2fe43ab7e0eb93d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-021",
@@ -263,7 +263,7 @@
       "target_sha256": "04403ac3204d7a00d488b032ad1c62f39fbf83c6dce13bdc95987b4da118f491",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-022",
@@ -275,7 +275,7 @@
       "target_sha256": "4d9d5292f0974da6cb6096ca1e67c2dcb7a3ceec8fcf3e99fa6e079aefda4094",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-023",
@@ -287,7 +287,7 @@
       "target_sha256": "922bdd7390d56ed9466450752c721b18937a63dd9dd40c3b7dacc36ee727a849",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-024",
@@ -299,7 +299,7 @@
       "target_sha256": "4bf3529e444597f1739c0975b8669bf62227607beb1a6465077657149ac51c09",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-025",
@@ -311,7 +311,7 @@
       "target_sha256": "0b2d603c6d0c066ef17eaed1139eab461f4200e86c6a110535b82510628c07da",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-026",
@@ -323,7 +323,7 @@
       "target_sha256": "cdbe3228b92e2ae4aec12f4d5f0737c696e3f7838813bb86e456fe652fefb3da",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-027",
@@ -335,7 +335,7 @@
       "target_sha256": "933451f6d17afc1ed873696cdfa6fc0b90867e105058aaaa35ac675a6559b1b3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-028",
@@ -347,7 +347,7 @@
       "target_sha256": "b6afb7e9d0e8418b3cbdfe6e57fa98d1b9e610ff14e061c9f48083c94ef65cf8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-029",
@@ -359,7 +359,7 @@
       "target_sha256": "58600257b57c509577163ac59db1962576a485b34d5c0ac2aadfe6c4c3039c3c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-030",
@@ -371,7 +371,7 @@
       "target_sha256": "b697100baeb85c5e2ce92e22005f6c427e5ca5445971667912b79569be7f7da4",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-031",
@@ -383,7 +383,7 @@
       "target_sha256": "8427d1d467f5a9e0fc749a4145fc499a37aeb16bf907c9409dd0254c9a6eb6b8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-032",
@@ -395,7 +395,7 @@
       "target_sha256": "e00c3dccc0d1df20007009a80661a91246984aa91248ea38992d166c94459788",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-033",
@@ -407,7 +407,7 @@
       "target_sha256": "fe182a2e652bb4893d046c7481fd6702c846eb07fd9c95629d602b1f36af52d8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-034",
@@ -419,7 +419,7 @@
       "target_sha256": "387edc732dd74227ff5ef93ee5eaa1e483bd1abac02173693e09c2e07f877f99",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-035",
@@ -431,7 +431,7 @@
       "target_sha256": "013df67fbf9b2ec1c8682c9ce6d121b11340dcbbcaf58e1a135d7bfde9461976",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-036",
@@ -443,7 +443,7 @@
       "target_sha256": "ce15d51cd13d3a6422ae26b69468dafb71c5defded4560fd921e12de8a597d38",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-037",
@@ -455,7 +455,7 @@
       "target_sha256": "a4b6731e54898cc580824bda1833d44fc511a1bdb9755b7de45431add8326de8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-038",
@@ -467,7 +467,7 @@
       "target_sha256": "ccb7c3d85ddecadb4717364579d8d751412720e7eefccc17224ef08c810ce4ac",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-039",
@@ -479,7 +479,7 @@
       "target_sha256": "53d2cd2ff70fe5452c7dd58959c4ff04112881638189154a7b288828af185e1e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-040",
@@ -491,7 +491,7 @@
       "target_sha256": "0f589c4c795ae5d7b9d315bc1b6ec12ccc071095da8980c9940d7f16bf0adda8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-041",
@@ -503,7 +503,7 @@
       "target_sha256": "c73ed7f3bc217d5820c990f18e3d242e954f7ce8fcbc464164952beb407e2203",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-042",
@@ -515,7 +515,7 @@
       "target_sha256": "81e563cef816f469dd751863daa049fce034b85c5eab974b77949a2b5c688056",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-043",
@@ -527,7 +527,7 @@
       "target_sha256": "288f18e622c21e7574ff854ae0703e9b12981445aafd3e26722eacbeb7f5652f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-044",
@@ -539,7 +539,7 @@
       "target_sha256": "b32b137a75f541475faeeb3384e59c2d8c9389f24a297d073ba0c657bdc5351f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-045",
@@ -551,7 +551,7 @@
       "target_sha256": "4dab81aeac432ab3b2598a8f351ca44c6bc8e00bd6a4eb96164cc63874396932",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-046",
@@ -563,7 +563,7 @@
       "target_sha256": "eb8a283b732bf7380866d6d99074ce6349661a8b842da6c2c3bd956cda51c17a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-047",
@@ -575,7 +575,7 @@
       "target_sha256": "aa0f85dd2e38beed654c1535e7a877d458505baa60f9ec56655483136290f4d1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-048",
@@ -587,7 +587,7 @@
       "target_sha256": "a105dbdaea9102069f0a81519f778aa92b20138284bcb8aab4f0b0100eab3392",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-049",
@@ -599,7 +599,7 @@
       "target_sha256": "1d4f8720494777fb3e4738688afd2c240ecf39df6fa53f649bc36c12a75cd0ce",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-050",
@@ -611,7 +611,7 @@
       "target_sha256": "c17d7d193af0bf3c61e89c1295d7bf362758929fae47e30e52c281ae5ed2b916",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-051",
@@ -623,7 +623,7 @@
       "target_sha256": "3a6886afc75800d71bf453971a080d23b103988635722558b2d5feb4869d5b60",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-052",
@@ -635,7 +635,7 @@
       "target_sha256": "56a4b80921210ac27a9a8c259fd7be4837ee87aeaf3d810afa27b7ed6b2fe56d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-053",
@@ -647,7 +647,7 @@
       "target_sha256": "35246716a393f08d073671d33c4918a3084a0585b0eec7458a0e20f6feeba042",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-054",
@@ -659,7 +659,7 @@
       "target_sha256": "6d73ad8da1fddbfc9729185eddfbcea6001f6c384c3ad08c1f167564cb329645",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-055",
@@ -671,7 +671,7 @@
       "target_sha256": "3ec86d72442f6228a70a4c159588c393702fcef2b14294c24d7ebd1f6685bd4c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-056",
@@ -683,7 +683,7 @@
       "target_sha256": "2e6686d64f0ca585f4403fa824b5e9b82b0c75c782b530cdcbbe63f37e96700c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-057",
@@ -695,7 +695,7 @@
       "target_sha256": "3c1f1fe766b4d5eac3e0a446a5490cdf44daee17617fe936ffd169748a77de03",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-058",
@@ -707,7 +707,7 @@
       "target_sha256": "b52b20df19c2a90b62898b7c0b818dccceb820e983d8350c916ea8890b0950cc",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-059",
@@ -719,7 +719,7 @@
       "target_sha256": "c0479e1b6864fd863f1a3fe4ab7044eab569725dcddac409b88d63e9eb3de1e5",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-060",
@@ -731,7 +731,7 @@
       "target_sha256": "af7c02e9efb1c6f6f200c128af2c1161e5700ee40db07cc7f761d27be7e6f65d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-061",
@@ -743,7 +743,7 @@
       "target_sha256": "146a262c31d7c0ff704a35845bfdd9fab2bf9d5ce73b6e11c00985c32b914927",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-062",
@@ -755,7 +755,7 @@
       "target_sha256": "216dce1ce507de91e3ba5fc2732819b9112c39dda9ce5df6a089f572e947cbe6",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-063",
@@ -767,7 +767,7 @@
       "target_sha256": "06ae88a6c9a3d4b67d0b939671638886b5610484b163822f825fc6c5123db79f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-064",
@@ -779,7 +779,7 @@
       "target_sha256": "261857abbbfcfd2cd678e99d228f162b2d8b72f6e00809692cfe729c218d5746",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-065",
@@ -791,7 +791,7 @@
       "target_sha256": "d34d889483b964326bad1b2df796d09de679a8f610fe0ab197ccaae622938868",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-066",
@@ -803,7 +803,7 @@
       "target_sha256": "2716e3e24b64a3af3be79dd6f9f973d9a1bf0e58cf5f2268f34b1564326139d1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-067",
@@ -815,7 +815,7 @@
       "target_sha256": "bd0e35ad53ac5cbf8363a816054ef3ededf070a283f2572c87bd8c591f3c1168",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-068",
@@ -827,7 +827,7 @@
       "target_sha256": "25f74a816f10ee4cfcbdc841768389ab9eb7a012f979661df991b0ca46bc5bce",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-069",
@@ -839,7 +839,7 @@
       "target_sha256": "cf36d7dc5fc42eb234cccd919875758e27b538fcb614946a6ee0d92058310cc3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-070",
@@ -851,7 +851,7 @@
       "target_sha256": "19dc365d34bf79d24bef048e8f8b9f46bc87498dc0e9c2970ebb869414955348",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-071",
@@ -863,7 +863,7 @@
       "target_sha256": "a2c218eb7d6bb44b27edc25141e7871f17c05ff4d7dd06a70073a952f24bab5f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-072",
@@ -875,7 +875,7 @@
       "target_sha256": "64ff2f45877afa5a54076482681b8a5dd723eb7d12bbd5730b5e022bddb506e1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-073",
@@ -887,7 +887,7 @@
       "target_sha256": "c963e2af186d331c64dc94d53f6f238652909a3c9f54e34e7ec6e8c58bee26e7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-074",
@@ -899,7 +899,7 @@
       "target_sha256": "512371d0f4555a0ce1bbb7cfdef72f898ca07b8d913b301669531645cb991c4c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-075",
@@ -911,7 +911,7 @@
       "target_sha256": "25f7026672ffe7b66f46d039e6a1bb9234b4b18df4db76af096d789f3f855583",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-076",
@@ -923,7 +923,7 @@
       "target_sha256": "1bb04f6e522ecdd6e269944036ad932df72009acf9545dad1c76f82b838d6463",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-077",
@@ -935,7 +935,7 @@
       "target_sha256": "6b24e5695d3ae7d4b609e0f1ebbeb1151a3213504446c3fe62dfd4a538188a7d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-078",
@@ -947,7 +947,7 @@
       "target_sha256": "562101cf84eef2762382f14dc53f7dbd014ad94f289a03cea1deb1508a1c4f30",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-079",
@@ -959,7 +959,7 @@
       "target_sha256": "7834c7742b56e3aa74cbcf6c31455392e2ecce431d2a652736f0247043751356",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-080",
@@ -971,7 +971,7 @@
       "target_sha256": "793be91373983ca4058f7fd2682d283d58d7e044c25c406d127cc80730f1d03c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-081",
@@ -983,7 +983,7 @@
       "target_sha256": "8a5f25b5f6f82d60015abd935577c4e468a08596ebac91531ffcb248a34b467f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-082",
@@ -995,7 +995,7 @@
       "target_sha256": "f5e81e04a52c409509d3db4e25c0da6ab6c49769db3f031098bc7a7de670daa9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-083",
@@ -1007,7 +1007,7 @@
       "target_sha256": "49c920a13599b0e06c1fedb701d7294cb54d9016e7f8674c1c638c160e55b78e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-084",
@@ -1019,7 +1019,7 @@
       "target_sha256": "2935de5016d2ca2930a4e2fd235c86ff05511042a99cb7e4abcfe3e70d06184c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-085",
@@ -1031,7 +1031,7 @@
       "target_sha256": "465ff7c44d3f40b8f628f6babefd73fd041df898cc06de78eb24a0996ff6e073",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-086",
@@ -1043,7 +1043,7 @@
       "target_sha256": "42313f819fe9ef20392bdd504a20eae927e59941bdb1dadf5def188a3e82c3e4",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-087",
@@ -1055,7 +1055,7 @@
       "target_sha256": "ae4ba35d8ab990d41fecd3a158d451decd54bf249ca90f3bfc500dd9fce50f79",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-088",
@@ -1067,7 +1067,7 @@
       "target_sha256": "1caf3d2879342204d8b1b82e6f085debaf1a093443fb33be5eddebe2c42c425b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-089",
@@ -1079,7 +1079,7 @@
       "target_sha256": "14830e24c67477bfad8b79aac3539c5d434e8ef6ad4c5e65b50187453be1f10d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-090",
@@ -1091,7 +1091,7 @@
       "target_sha256": "3152591aadf98f66e4593d8bf5c46e513b58f97a17b33e977f9711ea06dd83b1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-091",
@@ -1103,7 +1103,7 @@
       "target_sha256": "b8a6852a83c0c2b7e97d83cbdf36c695a2d499ccc82bb7137d7e7be6d5c3039f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-092",
@@ -1115,7 +1115,7 @@
       "target_sha256": "c87992b62fb5f7e3c840f0448f1a171ebcc9a463fd7af657c9592a57f7f2f9db",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-093",
@@ -1127,7 +1127,7 @@
       "target_sha256": "b2892a2a3da59dda042ce2f9c7043315ceb8d3c397b0eca149921f3ae5ef90ce",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-094",
@@ -1139,7 +1139,7 @@
       "target_sha256": "16f9d4264a1109504249135525b17740766c3c5cee5582035e681bde4e171465",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-095",
@@ -1151,7 +1151,7 @@
       "target_sha256": "c00da8529db378f099677d98aba8780b7566921b986dbe087a8b9bd470803bc8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-096",
@@ -1163,7 +1163,7 @@
       "target_sha256": "63e317731c2afab8f60547fa96d85176e09e0d4567620aa87f6a3d72403e4b6f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-097",
@@ -1175,7 +1175,7 @@
       "target_sha256": "81924c2b4e07cac670cc6f323401e5cbf2b1a66cd940f42fb064372e553708e2",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-098",
@@ -1187,7 +1187,7 @@
       "target_sha256": "6a5003a5742bf63af3ad25ab0197653041dcf7208b06ff9bde4b906603cf6ca7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-099",
@@ -1199,7 +1199,7 @@
       "target_sha256": "769adffc0aa9787ac1d40b6a600e50c44c05194011a61939a9de0f14921b027a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-100",
@@ -1211,7 +1211,7 @@
       "target_sha256": "f311bf39429ea91966b781cecb42a4fffe32e3f312cb11b3d48069cbf01e24f9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-101",
@@ -1223,7 +1223,7 @@
       "target_sha256": "f5a8fed3ea987941b6e69760454a36980084f1a22464909707c3d454ab63673d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-102",
@@ -1235,7 +1235,7 @@
       "target_sha256": "8b9c7a9bc46ad92ace51afa5bee70134b379d8fd8be63f601f8eaeb0813ce3a0",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-103",
@@ -1247,7 +1247,7 @@
       "target_sha256": "e8944023fa9cdb4b76058eb5dcf2b238731d6c3f4d6a2c274129933e5fbaf07d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-104",
@@ -1259,7 +1259,7 @@
       "target_sha256": "a93896fe8b35a01ca23698392ff32c77f7d23f023d03bf90043d1af18c7f0a7b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-105",
@@ -1271,7 +1271,7 @@
       "target_sha256": "0eb4ed2ce137c2cec18604231944fc56cb44bd9c4aa9d9ea1ecb98e1b04e51dd",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-106",
@@ -1283,7 +1283,7 @@
       "target_sha256": "452f472d67ccac4ef747a48060fe0046a7894b77d2c238428ff63a579ef81bba",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-107",
@@ -1295,7 +1295,7 @@
       "target_sha256": "4ae3c59c98b23a3f5ff62b4a5bf64f24e23fbcecc925714f2aa50da7d4246ded",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-108",
@@ -1307,7 +1307,7 @@
       "target_sha256": "04cb2b08c1c5632b3c11d67ab50f596a5dfd849582b995179bee382488aadf1e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-109",
@@ -1319,7 +1319,7 @@
       "target_sha256": "cb394506201b66b96c249780c2abe6e560e5e6b78098f93101ac184638aa8eba",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-110",
@@ -1331,7 +1331,7 @@
       "target_sha256": "029dfa6fc8e4ec503399687a84317fe5d3037f3b3a10fc3da89d9ee746f99649",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-111",
@@ -1343,7 +1343,7 @@
       "target_sha256": "6f429768e1f76223593366a802117ca4be66e1a047a95507e3f14f72f116cb97",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-112",
@@ -1355,7 +1355,7 @@
       "target_sha256": "d3d194302ba7820fb0fd90a304a32e453667f87750cd214db7afa137e9ae83be",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-113",
@@ -1367,7 +1367,7 @@
       "target_sha256": "99a1ff604261d1d61330181b53eb433cf18fe9f39ca3bf9191126c948dbf33bc",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-114",
@@ -1379,7 +1379,7 @@
       "target_sha256": "be0a67d6bcd383ad684caa4b4d5b927ecf58b3f2975042ca14b264ed447f4198",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-115",
@@ -1391,7 +1391,7 @@
       "target_sha256": "8e4984408955a010c50f107e927e2c8f737b3a14b67aa69b21c8cf1a134fc659",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-116",
@@ -1403,7 +1403,7 @@
       "target_sha256": "a40ff18de98228a332ecb1a2cb3937bce8eb4a0aedd205a2d7bcb04e9c9058c0",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-117",
@@ -1415,7 +1415,7 @@
       "target_sha256": "529d2a5fb47f5ceb30922f04bdaa765a554e47dcf82d35f685a479aea832c0b9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-118",
@@ -1427,7 +1427,7 @@
       "target_sha256": "e5ff804028348e2483563e2bcc4e55eaa88dde6bae8c8aa889755e4e2ddcf077",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-119",
@@ -1439,7 +1439,7 @@
       "target_sha256": "4acafa627590fe464a2f81558e92f47062bb781ff09f7f7ad7636a3ef858b27b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-120",
@@ -1451,7 +1451,7 @@
       "target_sha256": "3e529624b8a14b6ed39c530b68c8063c71261ee0c3afe14c836988b62985828c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-121",
@@ -1463,7 +1463,7 @@
       "target_sha256": "677dd2d19a5227ae8e60968e0a84f486e6609ff1d05b48a3b2bdb3a79733c42f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-122",
@@ -1475,7 +1475,7 @@
       "target_sha256": "753c3a62ebe02c351e78dbca106349f7d07e232be8d789ca0e807502001378b5",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-123",
@@ -1487,7 +1487,7 @@
       "target_sha256": "d2b3de0ddd43f4c4a91be8b467bc853994d81b0b618aad0d33d4c2cc0fe83e44",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-124",
@@ -1499,7 +1499,7 @@
       "target_sha256": "34f9985a3e97d003a41a9a722fbf9c26b334d32315ad8e18b6132e9f3a45daa1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-125",
@@ -1511,7 +1511,7 @@
       "target_sha256": "0b8a8b57ef0cc402651c123afd00ba50db4b3cfdcd4b85476f861271b90ffb00",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-126",
@@ -1523,7 +1523,7 @@
       "target_sha256": "3a80c8b213cc7909e767b5caaf9fbbec82ecc54ca0b909e3c2bd30e0ce6b06f7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-127",
@@ -1535,7 +1535,7 @@
       "target_sha256": "521e5ba986f8b81712f78071d18f0db2dd30bf470e3c693224465d7461d5e976",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-128",
@@ -1547,7 +1547,7 @@
       "target_sha256": "b96ed1722250cce734cd1c3edda4a8f7f09509c0eaa5f13a7d09f8a9d600c7be",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-129",
@@ -1559,7 +1559,7 @@
       "target_sha256": "43e8f133a1bc50319325a62150ce38baf1aeea18b5beb1b6d7ba00e4f8926ffa",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-130",
@@ -1571,7 +1571,7 @@
       "target_sha256": "f05aa2bb70938f801bf86e01a1b213effea7d3a48474fff35d3cc7101894b510",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-131",
@@ -1583,7 +1583,7 @@
       "target_sha256": "506adb912bdad278a9e81e0f7e73250640a2b05d7a409fb1c78cfecab49e9596",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-132",
@@ -1595,7 +1595,7 @@
       "target_sha256": "8959b68712b7303d4b03a611cf8cc3eb850b06eac5a2cc24970986dc83b976d0",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-133",
@@ -1607,7 +1607,7 @@
       "target_sha256": "c08a6cf57087fa2354684f0ccfce89359545207e97c1f0dd460a9d02d248a187",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-134",
@@ -1619,7 +1619,7 @@
       "target_sha256": "b330253423dfbe2559424ed6b36e282905847bd9e3628a51f1172e5014e1a858",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-135",
@@ -1631,7 +1631,7 @@
       "target_sha256": "7342469cbb752dcc0dec7ea812bf37d8e073baf7a6220a9824ae35633e5e257a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-136",
@@ -1643,7 +1643,7 @@
       "target_sha256": "fa1b8dcee6ee8fc9d0c939d54dbce3452058adeb8bf6e4de5bfe32f7c9d1bb8b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-137",
@@ -1655,7 +1655,7 @@
       "target_sha256": "6f1fabf812441ed43de6ac47e92e6d0af956a8b04a3e0a494a3d0f307964e279",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-138",
@@ -1667,7 +1667,7 @@
       "target_sha256": "9dbb6aca4e2343982086e1018d4a08aed524ce4057734bfda4e6f01b831975e5",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-139",
@@ -1679,7 +1679,7 @@
       "target_sha256": "12d4b8c9089694c8f68fd40a5fae3c3f537e45d8e82e95ddd0635c159a178a3e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-140",
@@ -1691,7 +1691,7 @@
       "target_sha256": "36e740d108e7ea0388b8339e0fdeca4732f813e07f0c162bc0d13e87167c00fe",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-141",
@@ -1703,7 +1703,7 @@
       "target_sha256": "2d9e18a183db50b5d1ac23d073332bcde17c7490e86672ba0869032731eedb1b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-142",
@@ -1715,7 +1715,7 @@
       "target_sha256": "ad258227927ebbbec7b69d8803d80f537732f90cf96481e1a6a8987968a7fdb8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-143",
@@ -1727,7 +1727,7 @@
       "target_sha256": "8df6a3ea391af0054df0958af56efcfe4d023f7a29e409ccddfd67e987d6aa53",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-144",
@@ -1739,7 +1739,7 @@
       "target_sha256": "5aa3c498b261f8186d45aa297316b78c85c95276763abfac7d34d948c7c0dc93",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-145",
@@ -1751,7 +1751,7 @@
       "target_sha256": "f9355d27807f14f8974bd0bd618b1b85b85b21ed69629cf3210f95e3871cb551",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-146",
@@ -1763,7 +1763,7 @@
       "target_sha256": "4f668f0cd914d43291713536f43defcf5d5ff968aa40a18ea252d146cc3cd32e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-147",
@@ -1775,7 +1775,7 @@
       "target_sha256": "75347e465f552f24cd9739e27da54dc03f16623a4cdbb207eeed2d986c60c650",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-148",
@@ -1787,7 +1787,7 @@
       "target_sha256": "9a4f870b2f5ac204129701de8ff9b4bf66bde7feb7d7234e2f45ac4b645d239a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-149",
@@ -1799,7 +1799,7 @@
       "target_sha256": "5162eb038bd3a5708009aa5a1e319af75f0b2494d2212c3c4487aa5184bff6e3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-150",
@@ -1811,7 +1811,7 @@
       "target_sha256": "1ffde11b745ad00583bbe7b450ba36ff85b09d28d24b8f5d31b0a630dd5999c4",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-151",
@@ -1823,7 +1823,7 @@
       "target_sha256": "ec37ba6006d5696b7a8538a0a7f85c43c804a02b482bd8825ba9b6d5216689c7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-152",
@@ -1835,7 +1835,7 @@
       "target_sha256": "74f9527fa1aae17f3f4c11272195d0c48263ed143b84fd8a8b432e21dbe31907",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-153",
@@ -1847,7 +1847,7 @@
       "target_sha256": "1830d4461f6295f294f7da8150b12466c4f1c4682b4603fc60f2503849b84fce",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-154",
@@ -1859,7 +1859,7 @@
       "target_sha256": "f07db0521c7d8bc1433b2f27466f3fbe006eb11600d6ecf1e271047f90c13bd7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-155",
@@ -1871,7 +1871,7 @@
       "target_sha256": "66ef1876f6f1eb05dfcb58f177bcaa9544246980a37ad09ec2ea106ea983dad5",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-156",
@@ -1883,7 +1883,7 @@
       "target_sha256": "f36b737a6837e9a27db4fc87a2ed6c5dad9df19b5f98db9619c8869da4a3b0e8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-157",
@@ -1895,7 +1895,7 @@
       "target_sha256": "b7a7affa3211f53a9abba8b2d1cd887ed2137f51bd42b4f9ed3a50b7561ae577",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-158",
@@ -1907,7 +1907,7 @@
       "target_sha256": "0178b3fa6e8e665eb7fe9e564b976e376c8fbe5f56f3c06d3099d39ff452c034",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-159",
@@ -1919,7 +1919,7 @@
       "target_sha256": "9075a72c9c6363ff14845a089ea7b3d95bad9e5df3ab072703de57aa3a3a5d66",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-160",
@@ -1931,7 +1931,7 @@
       "target_sha256": "270fb3d05da3117bf3e8cfe23472d582f3ea2550e127350446b127bbed9ab9a8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-161",
@@ -1943,7 +1943,7 @@
       "target_sha256": "c55af006154e76d47d5fe0caa4dc912eeb2028095d40f475299c76b4a996d571",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-162",
@@ -1955,7 +1955,7 @@
       "target_sha256": "47f8abde38957592e67f29bb9552fef3cd2948f653d7e6661f5cea8d0c46b4eb",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-163",
@@ -1967,7 +1967,7 @@
       "target_sha256": "e91fe2880cc7d10f30ba7794a7b80a364b4c50848cfee0c850d8a565f785452c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-164",
@@ -1979,7 +1979,7 @@
       "target_sha256": "8f65c4876e495e13f16348303b0d796d3bdd22227e231009ce95682fde35359f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-165",
@@ -1991,7 +1991,7 @@
       "target_sha256": "e3c1bf674986c04d6f51a79582d51c662c2d9f196b4249b20a3e6ca48dfd7701",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-166",
@@ -2003,7 +2003,7 @@
       "target_sha256": "f46b37edd51cbb035c73fa1a5666bc351a81f42001063ed57db988d9e1ab92c7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-167",
@@ -2015,7 +2015,7 @@
       "target_sha256": "7deaf08329a821a003e7570482ab77ccb185de64cee48eb67d4d0e73b48f906d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-168",
@@ -2027,7 +2027,7 @@
       "target_sha256": "777eee7512d4889eb99a026e3d9c96cdae5595a5d40c70904b203ca01b4b6626",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-169",
@@ -2039,7 +2039,7 @@
       "target_sha256": "06e24e924ef4cad3f69410a6de05d300667ee354d9bbaa6b378e1f33143c7dd2",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-170",
@@ -2051,7 +2051,7 @@
       "target_sha256": "ff1430f61b4448b60b0ca31dfdbfcf68417de2f36e938fc8f1db54b0d7018ab3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-171",
@@ -2063,7 +2063,7 @@
       "target_sha256": "42af87c964e1986c84c8f7fb8ea227167d8ad670cfdc0afafd7541d75c8f8ea1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-172",
@@ -2075,7 +2075,7 @@
       "target_sha256": "0f89ca96f7511b9b44faadbb46e3d578564610c9585620c799291322e06958f4",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-173",
@@ -2087,7 +2087,7 @@
       "target_sha256": "edf6e9db3e500a9db500c5e6f8bb72ce23db4c55c1c31e2a4df94a4b981b6a86",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-174",
@@ -2105,7 +2105,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-175",
@@ -2117,7 +2117,7 @@
       "target_sha256": "6156aeffcd4843d386c33eeeba4a6ec9c55a6898c6e5ed723c56fd3fd5de94d5",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-176",
@@ -2129,7 +2129,7 @@
       "target_sha256": "c500c51fce6fdcd652caf0710ee4c418d6caf0adf723728dba5d6d9c91f4ab4a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-177",
@@ -2141,7 +2141,7 @@
       "target_sha256": "1738286ac813cba9639f571125843ef8bfb69388a78fc89604b5f399878353a7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-178",
@@ -2153,7 +2153,7 @@
       "target_sha256": "2ed6d79b2e7c198c8f278d88896d672fd4022f4f3a8571d38837a567b3a8502b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-179",
@@ -2165,7 +2165,7 @@
       "target_sha256": "dedf7db0215374a60f2f4b43b6924a54e3b927e2579174243d186280899243e5",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-180",
@@ -2177,7 +2177,7 @@
       "target_sha256": "34a8f7adeb5a9c62dd244dd9b49976785ee2a0d9a63e85ca158c1fd01df0ab73",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-181",
@@ -2189,7 +2189,7 @@
       "target_sha256": "3925c1cb61a5cdbe10ff2bfa5a0f2460590d60ec32a62f5a6bd1d009bf9fe46d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-182",
@@ -2201,7 +2201,7 @@
       "target_sha256": "54922a2945a3a924a4ebefbb29947996d0d5d23051d7d286e858a56cb63ff089",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-183",
@@ -2213,7 +2213,7 @@
       "target_sha256": "d58c4a0a70ae6a95e68afb13f5d7823aad8fb9f47b1399a073d019d4c360582b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-184",
@@ -2225,7 +2225,7 @@
       "target_sha256": "7533f23d2df8e10d4766dd47a2fdfed982ccd697ccd173142d763e452aa11c6a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-185",
@@ -2237,7 +2237,7 @@
       "target_sha256": "4f5ee3b1226329723071b7401af5955bceeab0a9e4fd38810fd32124aec084db",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-186",
@@ -2249,7 +2249,7 @@
       "target_sha256": "8ab63b23b61f9344a39b39be58dacc25529a1f89b60aeecd031797ea27d42965",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-187",
@@ -2261,7 +2261,7 @@
       "target_sha256": "60d1f7873b6efa79db6c9f243e05ddae5859bfbc8ac83e90fe3278af73cc1447",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-188",
@@ -2273,7 +2273,7 @@
       "target_sha256": "0ec1d7593cb6578a3559028bfd430195c64a79af465219e69cbc455793ee7fc4",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-189",
@@ -2285,7 +2285,7 @@
       "target_sha256": "1ca726542869c3c51fc03776036f34f97785343abeea84c0dc7dd7545dd75866",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-190",
@@ -2297,7 +2297,7 @@
       "target_sha256": "4c354a453807e49f56e040884fd475aae3d3010f5688ce6963e3d2ee3d2308f1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-191",
@@ -2309,7 +2309,7 @@
       "target_sha256": "caea3dcdb4c839abe8e0dcfb01f00f0e090ef844df884684504ad35e5725dbb9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-192",
@@ -2321,7 +2321,7 @@
       "target_sha256": "6e1d6bfdb0cc00d4cd6648ea3ba962139b763db5f420d5d0e54d88503ca38bf1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-193",
@@ -2333,7 +2333,7 @@
       "target_sha256": "16bd0a4c1628c519809383325ab00e3d02602bdeb16a59c6cd43072fd3198d06",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-194",
@@ -2345,7 +2345,7 @@
       "target_sha256": "c31b80a70105519feee49337825580f48e298dfa1875c5eb4aea48ac5eb06795",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-195",
@@ -2357,7 +2357,7 @@
       "target_sha256": "b13c5a1994d98d16b77cdca95a71c6fc855475c92a966e48c78a55ee69813575",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-196",
@@ -2369,7 +2369,7 @@
       "target_sha256": "3fbc5ca175480d3f771e23cac36124fbf6583a66ebaa1e47c21e80907e40dec3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-197",
@@ -2381,7 +2381,7 @@
       "target_sha256": "ef1e95b02250d771bcf21f9bcc213cab34784858dfbbc107adb11a0443c86006",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-198",
@@ -2393,7 +2393,7 @@
       "target_sha256": "05e6cdfd76d40041168ac3cd609a35a76ae460573fa63daf953ad33af80ab065",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-199",
@@ -2405,7 +2405,7 @@
       "target_sha256": "e61489bcfb44afb0af64fb5f2c4552f713c192f799b770ade73cfbfe6bd1086a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-200",
@@ -2417,7 +2417,7 @@
       "target_sha256": "1099beb9e6dcab90b95017d0616d9e12e6529d51e97ba1ba67aa4785d400b957",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-201",
@@ -2429,7 +2429,7 @@
       "target_sha256": "fc79ac24c91223f4f72b36a253c936490c0586c81b003bc5251537ff9a0c4cd3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-202",
@@ -2441,7 +2441,7 @@
       "target_sha256": "23f8df50df2d1070f40543f8cb84684578d1a37e78f1566b821eaeb12aae7cc8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-203",
@@ -2459,7 +2459,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-204",
@@ -2471,7 +2471,7 @@
       "target_sha256": "01da376828c0e9900fd584181f5016c90df13a89f048d0a113dce2308d1d97cd",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-205",
@@ -2483,7 +2483,7 @@
       "target_sha256": "46146ea0bd8865c028ca9255156395cfdedc5778ae37cb7c2e3c43b8c1a2c807",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-206",
@@ -2495,7 +2495,7 @@
       "target_sha256": "b80b13067674a6b4dd32d1f3cb32e5cd4598a1a72c391d976955a2d77c69b040",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-207",
@@ -2507,7 +2507,7 @@
       "target_sha256": "1802251c769ca85e6b06ed94fb0bdfafb6102bb3eeb8d218ff7a5f5fc4745c2b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-208",
@@ -2519,7 +2519,7 @@
       "target_sha256": "98f1194ce7441070403483f58fa8e217185f21be3985c03974339f8f63092ab6",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-209",
@@ -2531,7 +2531,7 @@
       "target_sha256": "9582b7acafd0f72ced27cc6fb536422ea91d81ef9ffaed40ae5d820a28f52cec",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-210",
@@ -2543,7 +2543,7 @@
       "target_sha256": "6a63460f374b9c076e8c4e9e4867f07156f8d1220913345b1d70ea2e06b95ef6",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-211",
@@ -2555,7 +2555,7 @@
       "target_sha256": "c06f6dea5ca452bcc8b8eadad48a05cf39e037ca5df78d618ba9380b44ad3126",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-212",
@@ -2567,7 +2567,7 @@
       "target_sha256": "0b82cc72394269ed65ee57748b02cf787305481bf4919f057ce518e7bf75bf50",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-213",
@@ -2585,7 +2585,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-214",
@@ -2597,7 +2597,7 @@
       "target_sha256": "e5282786d6ae30bae9a95bc53b9df061d5a9c62fea688467ea2e0680ecfcc732",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-215",
@@ -2609,7 +2609,7 @@
       "target_sha256": "d7def46e7d528f9d725cd4901c7b21cfa4277366859f385d59ded863582a7389",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-216",
@@ -2621,7 +2621,7 @@
       "target_sha256": "101337cbf03f12628f2692b9d0599d8d54e25f25fb1f1132237a8270fa35a7ad",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-217",
@@ -2633,7 +2633,7 @@
       "target_sha256": "d1664fe07a0ec27c202b5478c991020527e0074361e60a5ddda530e4f3ae191f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-218",
@@ -2645,7 +2645,7 @@
       "target_sha256": "ff19af274e6485aadb7597614999cfa69aef920327c5fa10e90bf6c84f59200a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-219",
@@ -2657,7 +2657,7 @@
       "target_sha256": "96c5387de7c4b77d785d6f6e070e3ef50217d3d9b8569aea9ad993fa72915deb",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-220",
@@ -2669,7 +2669,7 @@
       "target_sha256": "f5b3e6cbf26dfefc5356f00e348d1662af917a57411802bb4d625a18f8188e33",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-221",
@@ -2681,7 +2681,7 @@
       "target_sha256": "742a0e0c9604ee095b554252d150ca6115c76f68f0f32c13ad271fe27d3a73eb",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-222",
@@ -2699,7 +2699,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-223",
@@ -2711,7 +2711,7 @@
       "target_sha256": "0e4863bbf0db218325598a7791cdd710637da4abe972151c3f9308eb4a782195",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-224",
@@ -2723,7 +2723,7 @@
       "target_sha256": "fd7d50fcc2457fd38e9a63c29c15336ee88fc9826083e04c0dd301e18a51c7f9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-225",
@@ -2735,7 +2735,7 @@
       "target_sha256": "0fdfd21ac577037925fbb036f23d88846c0a6a00494e1683de161a9ed4d8249e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-226",
@@ -2747,7 +2747,7 @@
       "target_sha256": "9407048ed93e881d01acb1996e8695d674e5a0420e49e9b7bc4326ed4c3c9e25",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-227",
@@ -2759,7 +2759,7 @@
       "target_sha256": "4662aa97667ed99e1936791ac59e1da4c09ca967768cda40399e576865f56b9a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-228",
@@ -2779,7 +2779,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-229",
@@ -2799,7 +2799,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-230",
@@ -2819,7 +2819,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-231",
@@ -2839,7 +2839,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-232",
@@ -2859,7 +2859,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-233",
@@ -2879,7 +2879,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-234",
@@ -2899,7 +2899,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-235",
@@ -2911,7 +2911,7 @@
       "target_sha256": "a13daa0fabe328902327f5c7d58d858541b054a42a2f76c29d6b64a4b85cc683",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     },
     {
       "id": "D02-236",
@@ -2923,7 +2923,8 @@
       "target_sha256": "f794d82d559a52fe1ea56d49093c6c84c30c2f992bd300360814de3f1e3d5f20",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查"
+      "status": "用户已检查"
     }
-  ]
+  ],
+  "approved_commit": "49ad4d517b2e930ea37dd26615eac118f6a6c3e6"
 }

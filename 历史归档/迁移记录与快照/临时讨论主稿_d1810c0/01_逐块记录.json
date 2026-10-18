@@ -1,0 +1,122 @@
+{
+  "batch": "临时讨论主稿第一节",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/临时讨论_第四章以后主线构想.md",
+  "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/原文/临时讨论_第四章以后主线构想.md",
+  "source_sha256": "26a09ae8c1858f5858705cb3fff1b6f6d8b91c2f700ad1ba5ed1c716f0754d29",
+  "start_commit": "d1810c005c7791179f6cbbb3e0ef4da964670959",
+  "status": "已获用户检查确认",
+  "coverage": [
+    11,
+    18
+  ],
+  "structural_blocks": [
+    {
+      "id": "T01-000",
+      "source_start_line": 11,
+      "source_end_line": 12,
+      "source_sha256": "e56f58cd5c4a01d13eb95dcb4200a81b133df4a45ec0f673250e8bd318335a45",
+      "source_text": "## 一、主线方向\n\n",
+      "target": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/01_主线方向迁移核对.md",
+      "target_heading": "一、主线方向",
+      "action": "节标题和空行原样保留于核对入口"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "T01-001",
+      "source_start_line": 13,
+      "source_end_line": 13,
+      "source_sha256": "fff758ce1083f5e5e18b376789c0ea448dde43aa77afd937ed5f40c1924b7084",
+      "source_text": "- 前期主要人物任务改为温乐瑶寻找故乡、追查童年被拐经历，并始终牵连姐姐温月欣。\n",
+      "target": "剧情/故事线/五条任务总账.md",
+      "target_heading": "临时讨论第一节 · 前后期主线方向",
+      "target_sha256": "fff758ce1083f5e5e18b376789c0ea448dde43aa77afd937ed5f40c1924b7084",
+      "action": "原文追加；近似内容不去重",
+      "status": "已迁入，已获用户检查确认",
+      "strict_duplicate_matches_before": [],
+      "comparison": {
+        "target": "剧情/故事线/五条任务总账.md",
+        "heading": "03 · 五条任务总账与制度结构线（82）",
+        "reason": "寻亲与邪修调查总账已承接寻乡、被拐及姐妹经历，但没有同文的前期任务总句；近似而非严格重复。"
+      },
+      "transforms": []
+    },
+    {
+      "id": "T01-002",
+      "source_start_line": 14,
+      "source_end_line": 14,
+      "source_sha256": "5800dd4fd91dd7ac4293a430cb99354d7df9f5b98c108fa89dd3620c64f26028",
+      "source_text": "- 后期主要人物任务转为调查并对抗逐渐扩大的空间灾变与天魔降临。\n",
+      "target": "剧情/故事线/五条任务总账.md",
+      "target_heading": "临时讨论第一节 · 前后期主线方向",
+      "target_sha256": "5800dd4fd91dd7ac4293a430cb99354d7df9f5b98c108fa89dd3620c64f26028",
+      "action": "原文追加；近似内容不去重",
+      "status": "已迁入，已获用户检查确认",
+      "strict_duplicate_matches_before": [],
+      "comparison": {
+        "target": "剧情/故事线/五条任务总账.md",
+        "heading": "07 · 任务并行与地方调查尺度（5）",
+        "reason": "已有从地方异动推向神州灾厄的方向；原句同时强调调查、对抗及逐渐扩大，措辞与用途不完全相同，保留原文。"
+      },
+      "transforms": []
+    },
+    {
+      "id": "T01-003",
+      "source_start_line": 15,
+      "source_end_line": 15,
+      "source_sha256": "c5e4b5e67ed7171c3425a910ec156b556df12081656b894f33650cfc20773ce7",
+      "source_text": "- 各地游历不再是单纯的公路见闻，而是寻找临水镇、查阅旧舆图、追查邪修运送路线和空间裂缝的自然结果。每次实地到访应当至少提供一条新线索、排除一种可能，或者推动人物成长。\n",
+      "target": "创作工作台/写作规范与模板/任务因果与人物认知.md",
+      "target_heading": "临时讨论第一节 · 游历的因果与到访作用",
+      "target_sha256": "c5e4b5e67ed7171c3425a910ec156b556df12081656b894f33650cfc20773ce7",
+      "action": "原文追加；近似内容不去重",
+      "status": "已迁入，已获用户检查确认",
+      "strict_duplicate_matches_before": [],
+      "comparison": {
+        "target": "创作工作台/写作规范与模板/任务因果与人物认知.md",
+        "heading": "03 · 六项使用原则（7）",
+        "reason": "已有按证据行动及成长原则，但未以相同原文保留每次实地到访的三种作用，以及旧舆图、运送路线、裂缝的并列因果；整条保留。"
+      },
+      "transforms": []
+    },
+    {
+      "id": "T01-004",
+      "source_start_line": 16,
+      "source_end_line": 16,
+      "source_sha256": "2e1f86e88d7cc9ca752ef7cc08c5e592220c9d7e372d166534470685d83eff35",
+      "source_text": "- 核心悬念暂定为：温乐瑶一直找不到故乡，不只是因为同名的临水镇太多，还因为真正的临水镇可能已经毁于洪灾、撤销建制，并从现行舆图中消失。\n",
+      "target": "剧情/故事线/后续接口与未定事项.md",
+      "target_heading": "临时讨论第一节 · 核心悬念原案（暂定状态保留）",
+      "target_sha256": "2e1f86e88d7cc9ca752ef7cc08c5e592220c9d7e372d166534470685d83eff35",
+      "action": "原文追加；近似内容不去重",
+      "status": "已迁入，已获用户检查确认",
+      "strict_duplicate_matches_before": [],
+      "comparison": {
+        "target": "剧情/故事线/后续接口与未定事项.md",
+        "heading": "03 · 未定接口与已锁边界（272）",
+        "reason": "原稿为暂定悬念和可能性，现行地理及洪灾档案已有确定后台事实；确定状态不同，不按重复跳过，不将现行事实改回待定。"
+      },
+      "transforms": []
+    },
+    {
+      "id": "T01-005",
+      "source_start_line": 17,
+      "source_end_line": 18,
+      "source_sha256": "9d91cc9b3bcb018488ab62d094fd2243572ef53ade106df734e152c564fc17ae",
+      "source_text": "- 读者可以逐渐怀疑童年洪灾与空间错位有关，但温乐瑶本人不应过早得到答案。\n\n",
+      "target": "创作工作台/写作规范与模板/信息披露与开章核对.md",
+      "target_heading": "临时讨论第一节 · 读者怀疑与人物得知的先后",
+      "target_sha256": "9d91cc9b3bcb018488ab62d094fd2243572ef53ade106df734e152c564fc17ae",
+      "action": "原文追加；近似内容不去重",
+      "status": "已迁入，已获用户检查确认",
+      "strict_duplicate_matches_before": [],
+      "comparison": {
+        "target": "创作工作台/写作规范与模板/信息披露与开章核对.md",
+        "heading": "04 · 七、第一卷信息披露与伏笔检查（715）",
+        "reason": "现有披露检查限制人物提前知情，但该句还明确允许读者逐渐怀疑；不以人物认知限制替代读者与人物的双重边界。"
+      },
+      "transforms": []
+    }
+  ],
+  "next_section_status": "二、第四章开端：抵达离州城，未处理"
+}

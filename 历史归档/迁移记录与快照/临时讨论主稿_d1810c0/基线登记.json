@@ -1,0 +1,46 @@
+{
+  "baseline_commit": "d1810c005c7791179f6cbbb3e0ef4da964670959",
+  "initial_git_status": "clean",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/临时讨论_第四章以后主线构想.md",
+  "source_sha256": "26a09ae8c1858f5858705cb3fff1b6f6d8b91c2f700ad1ba5ed1c716f0754d29",
+  "source_lines": 2081,
+  "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/原文/临时讨论_第四章以后主线构想.md",
+  "scope": {
+    "section": "一、主线方向",
+    "start_line": 11,
+    "end_line": 18
+  },
+  "other_sections": "仅随整稿冻结快照保存；未迁移、未核对",
+  "before_files": [
+    {
+      "path": "剧情/故事线/五条任务总账.md",
+      "sha256": "9f30a1cdb9c5b2bd0fcb1b43789eff06720c8e92b7da2aa13a0607ffafbedee3",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/01迁移前快照/剧情/故事线/五条任务总账.md"
+    },
+    {
+      "path": "创作工作台/写作规范与模板/任务因果与人物认知.md",
+      "sha256": "eda01932a6c203da89d3f828dfc428920cc6dfca34cb5f9015ea6a2d5a792e59",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/01迁移前快照/创作工作台/写作规范与模板/任务因果与人物认知.md"
+    },
+    {
+      "path": "剧情/故事线/后续接口与未定事项.md",
+      "sha256": "004ab1ade20286b11c6316e00c1ff4ed82e8fb49500c4ced653894fe3a3c9a1a",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/01迁移前快照/剧情/故事线/后续接口与未定事项.md"
+    },
+    {
+      "path": "创作工作台/写作规范与模板/信息披露与开章核对.md",
+      "sha256": "182e19d1d82705dc22a36abbb7b0b210510a747372fe31c990c6827d2d1a7e33",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/01迁移前快照/创作工作台/写作规范与模板/信息披露与开章核对.md"
+    },
+    {
+      "path": "首页.md",
+      "sha256": "1f216a6bd955d8f6e1fe5866345ed23d167c91b7398ad4d60f814b9ca881046c",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/01迁移前快照/首页.md"
+    },
+    {
+      "path": "note.md",
+      "sha256": "03860be2fb446386f1e5fe322f5df5b8a61f8f48e8b2e9db1b0a89e9b22485b4",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/01迁移前快照/note.md"
+    }
+  ]
+}

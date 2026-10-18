@@ -5,7 +5,7 @@
   "source_sha256": "fe44c069320b66941c2bf99f18d367bed7f96fcf47afcbf0cb7b1645b8bfc76e",
   "source_line_count": 431,
   "start_commit": "3870711714e112dbbfe701a083da809e94fadc00",
-  "status": "待用户检查",
+  "status": "用户已检查",
   "blocks": [
     {
       "id": "D08-001",
@@ -28,7 +28,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "记录范围、正式来源和候选边界放总入口。"
     },
     {
@@ -47,7 +47,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨势力的地位、名声与常见称谓规则整体保留。"
     },
     {
@@ -66,7 +66,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表08-1按势力分流，原表头与顺序入口保留。"
     },
     {
@@ -87,7 +87,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "势力身份与对外定位归太华门。"
     },
     {
@@ -108,7 +108,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "地理与组织定位归青玄剑宗。"
     },
     {
@@ -129,7 +129,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "城市学派定位归天衍城。"
     },
     {
@@ -150,7 +150,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宗门定位与往来归青云宗。"
     },
     {
@@ -171,7 +171,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "医药势力定位归草治谷。"
     },
     {
@@ -192,7 +192,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "组织传承与契约关系归镜水宫。"
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "分院与御兽定位归万兽山。"
     },
     {
@@ -234,7 +234,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "学术领域与对外态度归云泽书院。"
     },
     {
@@ -255,7 +255,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "边地职责及城内风气归寒霄城。"
     },
     {
@@ -276,7 +276,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "岛盟海运与松散组织归岛盟。"
     },
     {
@@ -297,7 +297,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "器修工坊和商业往来归千机门。"
     },
     {
@@ -318,7 +318,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "联盟功能与分会差异归散修盟。"
     },
     {
@@ -337,7 +337,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "共同制度分节通过链接连接司玄台与荐籍制度。"
     },
     {
@@ -356,7 +356,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "机构经费、招募、职责和运转归司玄台。"
     },
     {
@@ -369,7 +369,7 @@
       "target_sha256": "99e47fc551200c0fe3abba6935ae332ae33aeef1f19d8a6b0495d67875541fcb",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "元牝自己的态度、经历和行动边界归人物。"
     },
     {
@@ -382,7 +382,7 @@
       "target_sha256": "aee9e1a8dd4fc82c40dac1a8464c7cc9f0c15e3fee4031a0172671ca7b11cc1e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "两机构争议整体保留在司玄台，以链接关联道院。"
     },
     {
@@ -401,7 +401,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "荐籍制度与不同弟子的品性范围归宗门。"
     },
     {
@@ -414,7 +414,7 @@
       "target_sha256": "83d6765fbf5e2d35c72474a934121a3f644ca2c3e5197a541c828c44ecb28f7a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "李曰礼的处境、判断与选择归本人。"
     },
     {
@@ -433,7 +433,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "完整保存维护、查询、数据范围及年度全舆本机制。"
     },
     {
@@ -446,7 +446,7 @@
       "target_sha256": "cd88d70e9ee369109ede31108f4132fc423567161ec9b2f80d7d4450a99534f8",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶自己的查书与对照方法归她的认知。"
     },
     {
@@ -459,7 +459,7 @@
       "target_sha256": "4687bcda1bcc118c226609da7721e90542b8957cdae824aa2ff6d74e678d747f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "资料更新限制与候选数量的使用边界归查询机制。"
     },
     {
@@ -478,7 +478,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "两宗共同历史整段保存在一处并互链。"
     },
     {
@@ -497,7 +497,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表08-2五处地点、功能与分会制度整体保存。"
     },
     {
@@ -510,7 +510,7 @@
       "target_sha256": "39e4a73242e3714016e35d55d03e9800e1cd74aef9d7a203b2c58146c9d287c7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原转向轮值章节的说明归剑宗权责与轮值。"
     },
     {
@@ -539,7 +539,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "作者使用规范、候选边界和普遍原则集中查阅。"
     },
     {
@@ -558,7 +558,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨势力关系及不自动结盟的限定完整保留。"
     },
     {
@@ -577,7 +577,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "青玄的组织态度和竞争诉求归自身。"
     },
     {
@@ -596,7 +596,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "天衍城的理念和内部限制归自身。"
     },
     {
@@ -615,7 +615,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "青云宗历史、旧案及长期态度整体保留。"
     },
     {
@@ -634,7 +634,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "草治谷整组背景完整保留，人物被提及时不转移组织制度。"
     },
     {
@@ -653,7 +653,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "万兽山的修行与社会分歧归自身。"
     },
     {
@@ -672,7 +672,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "散修盟的组织特点和能力边界归自身。"
     },
     {
@@ -685,7 +685,7 @@
       "target_sha256": "66ad7af7dbe54ffb3f83a3f1f91e40e37f6102878e656c7532c37fe9d0b95367",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "俞珂的嫌弃、学习和关系判断归本人。"
     },
     {
@@ -704,7 +704,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "小宗、家族、药庐等共性内容合页，不虚构个体。"
     },
     {
@@ -723,7 +723,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "剑宗整体来源与地理口径放宗门入口。"
     },
     {
@@ -742,7 +742,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "建筑、设施、功能和丹庐制度争议完整保存。"
     },
     {
@@ -761,7 +761,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宗门职位定义归权责页。"
     },
     {
@@ -774,7 +774,7 @@
       "target_sha256": "ae88c1bd8f9d904143e8431ac2fdeb81984937e93427cf4164d927c10e5e5e4c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "陆断机本人的职责与介入理由归本人。"
     },
     {
@@ -787,7 +787,7 @@
       "target_sha256": "c174c7dd058278a50a55545d795875ad651dd3765881635cb37481caa929620f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "职司与尊号关系归制度，不能机械化为单线官阶。"
     },
     {
@@ -800,7 +800,7 @@
       "target_sha256": "6ef3f81efe7ec98aa267021c899fb0f792f5f07283a628b19ad24275469ebe6f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "背景人物与既有短档案合页，不另开独立剧情。"
     },
     {
@@ -813,7 +813,7 @@
       "target_sha256": "ec4c8b940c7f31ad2293236432b672db255ba0e975aab80e9756685fceb4c2d6",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表08-3逐人或职位分流，表头与阅读顺序留权责页。"
     },
     {
@@ -834,7 +834,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "既有短档案合页承接个人状态。"
     },
     {
@@ -855,7 +855,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "谢尘本人权责与求情限制归本人。"
     },
     {
@@ -876,7 +876,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "陆断机本人境界、职责与事发状态归本人。"
     },
     {
@@ -897,7 +897,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "暂名人物与既有短档案合页。"
     },
     {
@@ -918,7 +918,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "暂名人物与既有短档案合页。"
     },
     {
@@ -939,7 +939,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "暂名人物与既有短档案合页。"
     },
     {
@@ -960,7 +960,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "暂名人物与既有短档案合页，保留权限限制。"
     },
     {
@@ -981,7 +981,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "背景岗位与既有短档案合页。"
     },
     {
@@ -1002,7 +1002,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "只有职位已定，不为填表创建人物。"
     },
     {
@@ -1015,7 +1015,7 @@
       "target_sha256": "151da22ac4dd4a8f2e6e70fa87cd10dc7ff61410b5b3913d30fd9e942f74fb61",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "组织流程、制度限制与责任引用完整保存。"
     },
     {
@@ -1034,7 +1034,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "常规生活制度和灯修岗位在宗门内合页。"
     },
     {
@@ -1053,7 +1053,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表08-4九行完整保留，采用范围与候选限定不分离。"
     },
     {
@@ -1087,7 +1087,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "正常出山、外驻、退籍、逐出与叛逃的区别完整保存。"
     },
     {
@@ -1106,7 +1106,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "机构定位及写作接口的未定限制放道院入口。"
     },
     {
@@ -1125,7 +1125,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "建筑机制及两人所知对照整段保留，以人物链接关联。"
     },
     {
@@ -1144,7 +1144,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "功能区域、通行权及后门不等于绕过结界整体保存。"
     },
     {
@@ -1163,7 +1163,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "机构的神话诠释不改成作者层面的客观神位。"
     },
     {
@@ -1176,7 +1176,7 @@
       "target_sha256": "5db4c8b25f9b2694e5820090b2580ef57de5333ec94ab248033662b29281e227",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶自身的候选观察与认知时序归本人。"
     },
     {
@@ -1189,7 +1189,7 @@
       "target_sha256": "e05acbe86513a7a0501347854eb314a7e1b8c33a83e3b04bc0ea4f02b9063958",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宗教解释与工程用途的区别归祭祀设定。"
     },
     {
@@ -1208,7 +1208,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "公开陈列与模型不可查询的限制归具体场所。"
     },
     {
@@ -1227,7 +1227,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "阵器具体布置、预约、程算与三方增改权限归物品机制。"
     },
     {
@@ -1246,7 +1246,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表08-5十行机构表整体保存，职司不等于修行类别。"
     },
     {
@@ -1259,7 +1259,7 @@
       "target_sha256": "ec007f0e95d617efee8c0b4100916dbacee02cfb238f04963074df6151d809b1",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶可能的观察与未即时明白的限定归本人。"
     },
     {
@@ -1278,7 +1278,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "生活、服饰、身份凭证与外客门禁完整保留。"
     },
     {
@@ -1297,7 +1297,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "按原顺序链接张惟敬、白语方和温乐瑶各自经历。"
     },
     {
@@ -1310,7 +1310,7 @@
       "target_sha256": "e11df961983be5212d12bcdcb16445d9f0c32b170f623871722c151e04ffcaec",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "张惟敬的职能、处境和帮助行为归本人。"
     },
     {
@@ -1323,7 +1323,7 @@
       "target_sha256": "ac647744f1f32468f3e10c6c461d8d502342da5d20919bc1b73d19d0e36dabdb",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "白语方的工作、约定与接人行动归本人。"
     },
     {
@@ -1336,7 +1336,7 @@
       "target_sha256": "006a0003a59fe2d95ba54d2f02c17488630d74998addb7e378f3745dc8ddf4d3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶自身感受和认知边界归本人。"
     },
     {
@@ -1349,7 +1349,7 @@
       "target_sha256": "461ef3b8045d02040b34aaf09b30b41dbfbb9e2935dcc25eb8931c2007ef4601",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "白语方的回答、选择与查询安排归本人，候选对话仍候选。"
     },
     {
@@ -1368,7 +1368,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "组织日常与制度偏见归道院。"
     },
     {
@@ -1381,7 +1381,7 @@
       "target_sha256": "07ba6fe74c4286124fcca6b2d64cd3505b28ac0140673c5e2461a6786432ead6",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "李曰礼与高层的权限安排归本人，并关联制度。"
     },
     {
@@ -1394,7 +1394,7 @@
       "target_sha256": "f645b8e39fb29bbdca4eedcba248dbf6c9c7e9297099b1659fc6266d06aa56f7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "太华与朝廷共同制度及作者使用原则完整保存。"
     },
     {
@@ -1418,7 +1418,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宗门关系、联络点经营和权限边界归合欢宗。"
     },
     {
@@ -1431,7 +1431,7 @@
       "target_sha256": "c3f20e9358db766bcf40233f84217619582e357fbcf15c9dea0cb5d41be48367",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "楚家自己的家庭经历归家族档案，关联俞珂。"
     },
     {
@@ -1444,7 +1444,7 @@
       "target_sha256": "ca88bcc241c20511a1e9bfc918593838610f9930c9ef685d89d38d1bb84013f3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "保留三代身份引用及驻外宗户未定名限制。"
     },
     {
@@ -1463,7 +1463,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "机构位置、工作范围与招收权限归势力。"
     },
     {
@@ -1476,7 +1476,7 @@
       "target_sha256": "487d08d57b68c42cb926153ea6142d6cd4d9f632c77dd606e8661aa8bdaeeb15",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶自己的计划、知识与顾虑归本人。"
     },
     {
@@ -1489,7 +1489,7 @@
       "target_sha256": "5c222e8c1274dfd2e538f87ce6e7f345c814f952084cecf89e79246a1b662f42",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "共同求助经历以温乐瑶为主保存，链接联络点。"
     },
     {
@@ -1502,7 +1502,7 @@
       "target_sha256": "9d059a0a872487846f8787d3334e2ce6b0b09be6a9ce3ec366fd7c1cbc2cf46b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "地方机构实际服务归势力。"
     },
     {
@@ -1515,7 +1515,7 @@
       "target_sha256": "918dccf1771a4cf12a846341b63dde01191275073b39dc718b1479723b24c56d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶的拒绝与心态变化归本人，不增加新感情线。"
     },
     {
@@ -1534,8 +1534,9 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "共同知识边界及两处服务差异整体保留。"
     }
-  ]
+  ],
+  "approved_commit": "7db7a79cd77466f31980cbbf2ce81d7877c817a6"
 }

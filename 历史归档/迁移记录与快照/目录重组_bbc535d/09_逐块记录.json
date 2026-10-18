@@ -1,0 +1,857 @@
+{
+  "batch": "09",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/09_妖怪、妖邪与邪修.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/09_妖怪、妖邪与邪修.md",
+  "source_sha256": "2a625ad9090c1f53cbd886ddf71ac9c4c6691b370523f1e1c8df90111c2d00bb",
+  "source_line_count": 213,
+  "start_commit": "7db7a79cd77466f31980cbbf2ce81d7877c817a6",
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D09-001",
+      "source_start_line": 1,
+      "source_end_line": 6,
+      "source_sha256": "587e6ff738747f406241df1d676f89d559fcf6824f955c7cac0a3cb285fd924e",
+      "target": "设定/妖物与邪修索引.md",
+      "target_heading": "09 · 来源范围、地理及人物事件入口（1）",
+      "target_sha256": "62b388f380991aec6f67f09cd97098f4f7b32e8715be9196d03559fc14d6a85d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 九、妖怪、妖邪与邪修",
+          "after": "### 九、妖怪、妖邪与邪修"
+        },
+        {
+          "kind": "link_target",
+          "before": "](11_神州十三域地理.md)",
+          "after": "](../灼华_新版总设定与故事线大纲_v3.0/11_神州十三域地理.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源与范围说明留总入口，不提前迁移10—11。"
+    },
+    {
+      "id": "D09-002",
+      "source_start_line": 7,
+      "source_end_line": 23,
+      "source_sha256": "f58f4a0610796a31972c5bef51e645eb51a405c60baf2800cf7b38428ab96e5c",
+      "target": "设定/世界规则/妖精鬼魔与邪修称谓.md",
+      "target_heading": "09 · 妖精鬼邪魔的定义与天魔边界（7）",
+      "target_sha256": "16b49ca2053c19390bd47b649d32a04be0949478352a254888608ccdaf3d899d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 一、妖、精、怪、鬼与魔",
+          "after": "#### 一、妖、精、怪、鬼与魔"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "表09-1及天魔、邪修的完整区分同页保存。"
+    },
+    {
+      "id": "D09-003",
+      "source_start_line": 24,
+      "source_end_line": 29,
+      "source_sha256": "272ed40e65d14d7cff009375aad75adb0b3fc5209a822b5f7a7af4c331109867",
+      "target": "设定/世界规则/人妖生存边界与处置.md",
+      "target_heading": "09 · 生存空间与妖修的常见去向（24）",
+      "target_sha256": "f1c1068f1627dafc471dddd8020806d4015178fe0e953fb4b58bc8c514c9cb36",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二、人妖边界与妖修去向",
+          "after": "#### 二、人妖边界与妖修去向"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "人妖冲突成因和三类去向整体保留，不泛化所有妖物。"
+    },
+    {
+      "id": "D09-004",
+      "source_start_line": 30,
+      "source_end_line": 31,
+      "source_sha256": "559cdb0296f3a214a2b992dfdae319153a8377ca829df6515e5ae407c847af17",
+      "target": "设定/人物/元牝/元牝.md",
+      "target_heading": "09 · 朝廷名籍与司玄台身份（30）",
+      "target_sha256": "559cdb0296f3a214a2b992dfdae319153a8377ca829df6515e5ae407c847af17",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "元牝本人身份与师承归本人，旧档案引用另列待核对。"
+    },
+    {
+      "id": "D09-005",
+      "source_start_line": 32,
+      "source_end_line": 37,
+      "source_sha256": "13e2494cf088d6e8d2b5dfe28b40b2e46aa2283dfb591c1e5f363732938cb6e7",
+      "target": "设定/世界规则/人妖生存边界与处置.md",
+      "target_heading": "09 · 正统宗门的外勤与处置原则（32）",
+      "target_sha256": "5ade184b978a89f4bdc95b0106d3d5a957ba7d44b78ee30c22847ed8063f52e6",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 三、正统宗门如何处理妖邪",
+          "after": "#### 三、正统宗门如何处理妖邪"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "各宗分工和通行原则合页，偏见不等于世界事实。"
+    },
+    {
+      "id": "D09-006",
+      "source_start_line": 38,
+      "source_end_line": 41,
+      "source_sha256": "08bc9936d213837d228d694c2c9bd1be0719ed7e2e03a49b799df9695693e79e",
+      "target": "设定/人物/俞珂/俞珂.md",
+      "target_heading": "09 · 对妖物的处置态度与共存主张（38）",
+      "target_sha256": "30a444a5cb40390e1e753a59fc62589bcbf592c9f39ae40ca6af37f6d5890b6b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 合欢宗的处置原则与旧交",
+          "after": "##### 合欢宗的处置原则与旧交"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "俞珂明确表达的态度连同其政策语境完整归本人，宗门页链接。"
+    },
+    {
+      "id": "D09-007",
+      "source_start_line": 42,
+      "source_end_line": 43,
+      "source_sha256": "76c809ac5c72ed02194642007cf6ed9109e510b1d172817ddd32da2492b62d3e",
+      "target": "设定/势力/合欢宗/宗内精怪与妖物往来.md",
+      "target_heading": "09 · 草木友好与先祖妖修旧交（42）",
+      "target_sha256": "76c809ac5c72ed02194642007cf6ed9109e510b1d172817ddd32da2492b62d3e",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "宗门共同历史、禁洞与知情范围保留在势力页。"
+    },
+    {
+      "id": "D09-008",
+      "source_start_line": 44,
+      "source_end_line": 47,
+      "source_sha256": "6cc088a0cb4ba39e22411678b9d537a99665f88d8fe3e65ac2c642977722bff5",
+      "target": "设定/人物/俞珂/俞珂.md",
+      "target_heading": "09 · 宗内精怪数量与点化禁令（44）",
+      "target_sha256": "a9dccd997f78541faa9345b05f91378fdf1be8e16fdef870a0789e60c8fa1dc1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 宗内精怪、绛枝与青萝坳",
+          "after": "##### 宗内精怪、绛枝与青萝坳"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "俞珂的管理判断、禁令与原话归本人，保留精怪数量语境。"
+    },
+    {
+      "id": "D09-009",
+      "source_start_line": 48,
+      "source_end_line": 49,
+      "source_sha256": "8dd2f8f5d3077c8671031221a7931e3ce02d9c569fc5b6698c117ee45aad991d",
+      "target": "设定/势力/合欢宗/宗内精怪与妖物往来.md",
+      "target_heading": "09 · 绛枝、莲花精与茶树精（48）",
+      "target_sha256": "8dd2f8f5d3077c8671031221a7931e3ce02d9c569fc5b6698c117ee45aad991d",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "简短精怪设定合页，绛枝不混同最高最老桃树。"
+    },
+    {
+      "id": "D09-010",
+      "source_start_line": 50,
+      "source_end_line": 53,
+      "source_sha256": "2e05d751b928261861cff7118695c44bf2e7f534db3ce7a593aa4d34fbf352e6",
+      "target": "设定/地理/青萝坳.md",
+      "target_heading": "09 · 地理、界石、独立性与西门交涉（50）",
+      "target_sha256": "2e05d751b928261861cff7118695c44bf2e7f534db3ce7a593aa4d34fbf352e6",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "青萝坳的共同关系与交涉流程完整保留；温乐瑶未亲自参与用链接关联。"
+    },
+    {
+      "id": "D09-011",
+      "source_start_line": 54,
+      "source_end_line": 75,
+      "source_sha256": "ccb0c520bcde46a698b7bac0a701e838a2383b709de33e742deefcdde3ed2f07",
+      "target": "设定/地理/十三域妖物生境.md",
+      "target_heading": "09 · 十三域主要妖物生境表（54）",
+      "target_sha256": "cbe7055751c7496ed5ddc30b20f49a8079f51a4dcd5fbdafac0b338af330c1b4",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 四、十三域主要妖物聚居地",
+          "after": "#### 四、十三域主要妖物聚居地"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "表09-2十三行整体保留，边界流动不等于妖国。"
+    },
+    {
+      "id": "D09-012",
+      "source_start_line": 76,
+      "source_end_line": 83,
+      "source_sha256": "6ab8cc20ba09cd033afb2956c1ad79bc21147f4a65a6c9d8193968e9571f0fc4",
+      "target": "设定/妖物与邪修索引.md",
+      "target_heading": "09 · 流窜邪修团体的称呼与原表头（76）",
+      "target_sha256": "2967fc07fe880c59e610d8306b1dea74a2b7212c923befeed1f4b65b96a46644",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 五、流窜的邪修派系与团体",
+          "after": "#### 五、流窜的邪修派系与团体"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "团体通报称谓及表09-3表头保留，七行各归势力。"
+    },
+    {
+      "id": "D09-013",
+      "source_start_line": 84,
+      "source_end_line": 84,
+      "source_sha256": "e93ff42d93a82d44fdfcf66a5527a0610b2a7a68efc1d571b5cb21f00b3d7019",
+      "target": "设定/势力/折花会/折花会.md",
+      "target_heading": "09 · 折花会的来源、伪装与活动范围（84）",
+      "target_sha256": "b99d527317a1c3838bfcdcaaa4e0a74e4f5646f08c4d1e755b8fa44134000390",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **折花会** | 最初由数名叛逃、被逐的合欢宗弟子组成，后来也吸收外来邪修。核心成员不只有旧宗袍，也真的熟悉桃园镇、外门选拔、腰牌样式和常用修行话术，因此能较可信地冒充外勤弟子，以收徒、灾后救助或自愿双修为名诱骗受害者，再实施强迫采补。其中一支吸收过懂残阵的阵修，曾利用天然界隙转移被掳者。 | 南屏域西部丽州北侧、沙河中下游、江南域西北与中畿域西侧城镇；跨域流窜，不视为一片连续领地。 | 温氏姐妹被掳、经界隙转移和洛云带队剿灭废桑庄据点的经过，见 `02_人物设定.md` 的“温月欣”“洛云”档案。 |\n",
+          "after": "| 名称 | 来源或主要邪法 | 主要流窜范围 | 人物检索指引 |\n|---|---|---|---|\n| **折花会** | 最初由数名叛逃、被逐的合欢宗弟子组成，后来也吸收外来邪修。核心成员不只有旧宗袍，也真的熟悉桃园镇、外门选拔、腰牌样式和常用修行话术，因此能较可信地冒充外勤弟子，以收徒、灾后救助或自愿双修为名诱骗受害者，再实施强迫采补。其中一支吸收过懂残阵的阵修，曾利用天然界隙转移被掳者。 | 南屏域西部丽州北侧、沙河中下游、江南域西北与中畿域西侧城镇；跨域流窜，不视为一片连续领地。 | 温氏姐妹被掳、经界隙转移和洛云带队剿灭废桑庄据点的经过，见 `02_人物设定.md` 的“温月欣”“洛云”档案。 |\n",
+          "header_source_start_line": 82,
+          "header_source_end_line": 83
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "组织来源和温氏姐妹案件引用归折花会。"
+    },
+    {
+      "id": "D09-014",
+      "source_start_line": 85,
+      "source_end_line": 85,
+      "source_sha256": "76234fafc49039cef03e7f70055d2729c5b40eb14e403442467b2d9ebe030643",
+      "target": "设定/势力/逆欢道/逆欢道.md",
+      "target_heading": "09 · 逆欢道的邪法与活动范围（85）",
+      "target_sha256": "8cf63b4297b2c325001bfd7b8e593cbf901c1822b3d8c1eb1b326376830382ad",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **逆欢道** | 合欢宗出身邪修形成的松散派系，主张舍弃互济与中止规则，只保留夺取修为最快的采补偏术。通常两三人结伴，没有统一首领。 | 江南域繁华城镇外围、中畿域商路及各地临时坊市，行踪随人群迁移。 | —— |\n",
+          "after": "| 名称 | 来源或主要邪法 | 主要流窜范围 | 人物检索指引 |\n|---|---|---|---|\n| **逆欢道** | 合欢宗出身邪修形成的松散派系，主张舍弃互济与中止规则，只保留夺取修为最快的采补偏术。通常两三人结伴，没有统一首领。 | 江南域繁华城镇外围、中畿域商路及各地临时坊市，行踪随人群迁移。 | —— |\n",
+          "header_source_start_line": 82,
+          "header_source_end_line": 83
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "松散派系单独成页，不虚构统一首领。"
+    },
+    {
+      "id": "D09-015",
+      "source_start_line": 86,
+      "source_end_line": 86,
+      "source_sha256": "99cb6de2f24c23017ebeff4e7fadf639ccef082158bbea71da917df3fc118e44",
+      "target": "设定/势力/血灯网络/血灯网络.md",
+      "target_heading": "09 · 血灯教统称与流窜范围（86）",
+      "target_sha256": "fda67cf2d5700cbffaaa0559f94e373e003f4f3a728c1066ed5d3b5dca5da1d1",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **血灯教** | 传统灯修分流后的违法灯房与黑市网络；以安梦、祛邪、售灯掩护，未经同意抽取精血与浅层魂力炼灯油。也有人混入赈灾和治病队伍；不代表全部灯修。 | 中畿域东南凤笙村一带，以及南疆域北部、江南域西南水路与灾后临时聚落；各地小股成员分散活动。 | —— |\n",
+          "after": "| 名称 | 来源或主要邪法 | 主要流窜范围 | 人物检索指引 |\n|---|---|---|---|\n| **血灯教** | 传统灯修分流后的违法灯房与黑市网络；以安梦、祛邪、售灯掩护，未经同意抽取精血与浅层魂力炼灯油。也有人混入赈灾和治病队伍；不代表全部灯修。 | 中畿域东南凤笙村一带，以及南疆域北部、江南域西南水路与灾后临时聚落；各地小股成员分散活动。 | —— |\n",
+          "header_source_start_line": 82,
+          "header_source_end_line": 83
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "违法灯修网络行归血灯网络，不另造统一教派。"
+    },
+    {
+      "id": "D09-016",
+      "source_start_line": 87,
+      "source_end_line": 87,
+      "source_sha256": "8405c155c39e4889696f45ffc59df5e2b6d8f9ea0d2d595531d6110dec0a93ce",
+      "target": "设定/势力/白骨社/白骨社.md",
+      "target_heading": "09 · 白骨社的邪法与活动范围（87）",
+      "target_sha256": "96131f7abc3318a0b467e43056fd00cef6470e417700f4e57c62f89591b73800",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **白骨社** | 盗取尸骨炼制骨傀和藏魂法器，成员彼此只以暗号联络，很少同时聚集。 | 中州域旧战场、西陲域废矿与无人山道。 | —— |\n",
+          "after": "| 名称 | 来源或主要邪法 | 主要流窜范围 | 人物检索指引 |\n|---|---|---|---|\n| **白骨社** | 盗取尸骨炼制骨傀和藏魂法器，成员彼此只以暗号联络，很少同时聚集。 | 中州域旧战场、西陲域废矿与无人山道。 | —— |\n",
+          "header_source_start_line": 82,
+          "header_source_end_line": 83
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "团体资料单独保存。"
+    },
+    {
+      "id": "D09-017",
+      "source_start_line": 88,
+      "source_end_line": 88,
+      "source_sha256": "157a71e1286b43fb80e2f633dd7db2566d033096e905a41f935c559d96bcdcad",
+      "target": "设定/势力/梦蜃社/梦蜃社.md",
+      "target_heading": "09 · 梦蜃社的手段、范围与旧人物引用（88）",
+      "target_sha256": "d601d5b60e17963e84b575cae64cfd50f2553cf24cecacfdac4dfd139b0866f8",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **梦蜃社** | 使用迷香、梦术和伪造记忆控制目标，经营人口、非法劳工、身份与藏身交易。成员来源混杂，其中也有离开或被逐出合欢宗的前弟子，他们把魅术、神识诱导与梦术结合起来。 | 云梦域外围、江南域水镇和来往人口复杂的客船。 | 甄言、甄语的参与、脱离与补救，见 `02_人物设定.md` 的“甄氏姐妹与梦蜃社（共同经历）”。 |\n",
+          "after": "| 名称 | 来源或主要邪法 | 主要流窜范围 | 人物检索指引 |\n|---|---|---|---|\n| **梦蜃社** | 使用迷香、梦术和伪造记忆控制目标，经营人口、非法劳工、身份与藏身交易。成员来源混杂，其中也有离开或被逐出合欢宗的前弟子，他们把魅术、神识诱导与梦术结合起来。 | 云梦域外围、江南域水镇和来往人口复杂的客船。 | 甄言、甄语的参与、脱离与补救，见 `02_人物设定.md` 的“甄氏姐妹与梦蜃社（共同经历）”。 |\n",
+          "header_source_start_line": 82,
+          "header_source_end_line": 83
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "组织资料归梦蜃社，甄氏引用保持原文并核对现行状态。"
+    },
+    {
+      "id": "D09-018",
+      "source_start_line": 89,
+      "source_end_line": 89,
+      "source_sha256": "89c344582b1da7054cf8bb875a336b68827e056295f23b0340ab922fd146c694",
+      "target": "设定/势力/黑砂寨/黑砂寨.md",
+      "target_heading": "09 · 黑砂寨的来源与活动范围（89）",
+      "target_sha256": "643ca4167855cfcfc16645d1dabb6e8d374bafd1e1f80c4abcf7dcd7f4c85c60",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **黑砂寨** | 由逃犯、邪修和修士盗匪组成，功法来源混杂，主要依靠劫掠灵石车队、矿场和落单修士生存。 | 西陲域东缘、中州域南部及通往云梦域东缘百川城的偏僻商道。 | —— |\n",
+          "after": "| 名称 | 来源或主要邪法 | 主要流窜范围 | 人物检索指引 |\n|---|---|---|---|\n| **黑砂寨** | 由逃犯、邪修和修士盗匪组成，功法来源混杂，主要依靠劫掠灵石车队、矿场和落单修士生存。 | 西陲域东缘、中州域南部及通往云梦域东缘百川城的偏僻商道。 | —— |\n",
+          "header_source_start_line": 82,
+          "header_source_end_line": 83
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "盗匪组织资料单独保存。"
+    },
+    {
+      "id": "D09-019",
+      "source_start_line": 90,
+      "source_end_line": 91,
+      "source_sha256": "dbc2b30a23e9ec717dd829df2bea662eb521d61664244a3b4fe961274dc702e0",
+      "target": "设定/势力/沉舟盟/沉舟盟.md",
+      "target_heading": "09 · 沉舟盟的来源与活动范围（90）",
+      "target_sha256": "2ad5ac162aec03d51ddd2d1f555f1f739c33f63856224854cb85e5beba136a93",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **沉舟盟** | 海上邪修与修士海盗的松散联合，会劫掠灵舟、贩卖禁物，也会受雇袭击特定航线。 | 东海域西部群岛、潮生港以外的远海航道。 | —— |\n\n",
+          "after": "| 名称 | 来源或主要邪法 | 主要流窜范围 | 人物检索指引 |\n|---|---|---|---|\n| **沉舟盟** | 海上邪修与修士海盗的松散联合，会劫掠灵舟、贩卖禁物，也会受雇袭击特定航线。 | 东海域西部群岛、潮生港以外的远海航道。 | —— |\n\n",
+          "header_source_start_line": 82,
+          "header_source_end_line": 83
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "海上松散联合单独保存。"
+    },
+    {
+      "id": "D09-020",
+      "source_start_line": 92,
+      "source_end_line": 95,
+      "source_sha256": "006a5bfb7a1a1f3bda593574136ad76ae498a49f4590aaafab5dec97976a89df",
+      "target": "设定/势力/梦蜃社/梦蜃社.md",
+      "target_heading": "09 · 甄氏姐妹旧引用与独立传承（92）",
+      "target_sha256": "5ecaee40724e825747048f54e62f9933beb83ac8988dbb742cc24bb35c4331f7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 甄氏姐妹与梦蜃社",
+          "after": "##### 甄氏姐妹与梦蜃社"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "保留旧引用及组织不是合欢分支的限制，不恢复旧人物经历。"
+    },
+    {
+      "id": "D09-021",
+      "source_start_line": 96,
+      "source_end_line": 110,
+      "source_sha256": "076cc9b5d7c8ac04580bcf003a7bb1c9b3ff6a159b834de4ace2cabb859e215c",
+      "target": "设定/势力/合欢宗/离宗邪修与追缉边界.md",
+      "target_heading": "09 · 合欢出身邪修的成因与四条边界（96）",
+      "target_sha256": "edef4c74579d3c7f7238273366db63aad7b8d834f6717ee0a9fc0acb53461591",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 六、合欢宗出身邪修是否合理",
+          "after": "#### 六、合欢宗出身邪修是否合理"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "社会名声、追缉和四条传承限制完整保存。"
+    },
+    {
+      "id": "D09-022",
+      "source_start_line": 111,
+      "source_end_line": 114,
+      "source_sha256": "36f7e3a08c442eeb5c92d781b5fbb1a74211c0ab672ba162e44929e48894b830",
+      "target": "设定/势力/非法利益链与候选团体.md",
+      "target_heading": "09 · 非法利益链的来源与候选限定（111）",
+      "target_sha256": "a4fcfce36a276ab845d1ad3530cf0bde4ed2d6bd9bcee525610ac9ac1a9cfbd8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 七、非法利益链与各自的目的",
+          "after": "#### 七、非法利益链与各自的目的"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨组织采用范围集中保存，可用业务不等于已成立组织。"
+    },
+    {
+      "id": "D09-023",
+      "source_start_line": 115,
+      "source_end_line": 122,
+      "source_sha256": "b8216c75e65ef2e44fa9e3781bcc0047a238b2c939833bd766cde78a8226a3b6",
+      "target": "设定/势力/折花会/折花会.md",
+      "target_heading": "09 · 牟利、灾后诱骗与空间走私（115）",
+      "target_sha256": "76cb9ac987fe5f4b5ddcf19bdc71b781e5583fd4402f2b09c9fe4d485afb441b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.1 折花会",
+          "after": "##### 7.1 折花会"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "折花会目的与有限知识归组织。"
+    },
+    {
+      "id": "D09-024",
+      "source_start_line": 123,
+      "source_end_line": 132,
+      "source_sha256": "92cf8857aaf3cfbe4b7f559a687a5a0491afcedebd6f57ee92eaf570a7bf26fb",
+      "target": "设定/势力/梦蜃社/梦蜃社.md",
+      "target_heading": "09 · 记忆控制、合作与知情差异（123）",
+      "target_sha256": "446974bc7756335f48dd30eefd7990c63fc3ebf7d5205a2948385de9216441d2",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.2 梦蜃社",
+          "after": "##### 7.2 梦蜃社"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "梦蜃社目的、部分核心知情及个人责任限制归组织。"
+    },
+    {
+      "id": "D09-025",
+      "source_start_line": 133,
+      "source_end_line": 141,
+      "source_sha256": "78fa92181df3201f166a382de79a4391be7f0031254d6cdee547fd3f5485731a",
+      "target": "设定/势力/非法利益链与候选团体.md",
+      "target_heading": "09 · 未命名非法业务的可用方向（133）",
+      "target_sha256": "70a9f40b68dd8f374ee74855525e79a9d4d5ba8b0834071a86bee7f0796b803a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.3 其他非法势力的可用方向",
+          "after": "##### 7.3 其他非法势力的可用方向"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "六条候选方向整体保存，不创建未确认组织实体。"
+    },
+    {
+      "id": "D09-026",
+      "source_start_line": 142,
+      "source_end_line": 157,
+      "source_sha256": "2e70198de2db32205b7641225eb6d9e0364f12419cb0f4786858277b1cd37a43",
+      "target": "设定/势力/灯修与照夜术/灯修与照夜术.md",
+      "target_heading": "09 · 照夜术的技术、生计与原分流表头（142）",
+      "target_sha256": "a535f9b5a994b33a81563445dd76ba43dec4dee3497f8c9d40b4cca8ce4d32b0",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 八、传统灯修、技术分流与血灯网络",
+          "after": "#### 八、传统灯修、技术分流与血灯网络"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "灯修本源及衰落语境完整保留，表09-4各去向逐行分流。"
+    },
+    {
+      "id": "D09-027",
+      "source_start_line": 158,
+      "source_end_line": 158,
+      "source_sha256": "ace7bb1668f040bd6d26d8bb8d48cab383f4bfbfb6de773cf39c2966b852b555",
+      "target": "设定/势力/太华门/云京道院职司与修行分工.md",
+      "target_heading": "09 · 灯修技艺进入太华门（158）",
+      "target_sha256": "08441d5417942041b646baa60cd8c87ab5bdeb0e350a8eb32398ce8651b418cd",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **太华门** | 器修、阵器师、官用灯阵执事 | 将单盏魂灯扩展为稳定灵灯阵、官道烽灯、通讯与示警节点、大型阵器的负载指示和能源支点 |\n",
+          "after": "| 去向 | 后来的身份 | 技艺变化 |\n| --- | --- | --- |\n| **太华门** | 器修、阵器师、官用灯阵执事 | 将单盏魂灯扩展为稳定灵灯阵、官道烽灯、通讯与示警节点、大型阵器的负载指示和能源支点 |\n",
+          "header_source_start_line": 156,
+          "header_source_end_line": 157
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "技术与职司变化归吸收势力，并回链完整源流。"
+    },
+    {
+      "id": "D09-028",
+      "source_start_line": 159,
+      "source_end_line": 159,
+      "source_sha256": "a325cbe5c642d69276c8f2da51013e2a1e74b1cf794cd5a490c73b0ca92fdc11",
+      "target": "设定/势力/草治谷/草治谷.md",
+      "target_heading": "09 · 灯修技艺进入草治谷（159）",
+      "target_sha256": "d33dd73129cb1d253680237e7d3f44a5fc96f3a94f06bef9bc1f69e3c72cb0af",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **草治谷** | 医修、神魂诊治弟子、医用器修 | 保留安魂、定神和观察识海波动的用途，并与针法、药气和丹药结合 |\n",
+          "after": "| 去向 | 后来的身份 | 技艺变化 |\n| --- | --- | --- |\n| **草治谷** | 医修、神魂诊治弟子、医用器修 | 保留安魂、定神和观察识海波动的用途，并与针法、药气和丹药结合 |\n",
+          "header_source_start_line": 156,
+          "header_source_end_line": 157
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "医用吸收归草治谷，并回链完整源流。"
+    },
+    {
+      "id": "D09-029",
+      "source_start_line": 160,
+      "source_end_line": 160,
+      "source_sha256": "7140fc5eeb5d292054345066c7c52421213456448878b68eeeee1018cb2bcd54",
+      "target": "设定/势力/青玄剑宗/日常作息与门规.md",
+      "target_heading": "09 · 灯修技艺进入青玄剑宗（160）",
+      "target_sha256": "ff67ecd3c3d0b4c1240913d508ecacdee829557ea56ab9a72e3830e10685c701",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **青玄剑宗** | 命灯、剑灯与封禁示警法器的维护器修 | 管理弟子命灯、剑意感应灯、禁地示警和守夜阵器，原有灯修身份被职司吸收 |\n",
+          "after": "| 去向 | 后来的身份 | 技艺变化 |\n| --- | --- | --- |\n| **青玄剑宗** | 命灯、剑灯与封禁示警法器的维护器修 | 管理弟子命灯、剑意感应灯、禁地示警和守夜阵器，原有灯修身份被职司吸收 |\n",
+          "header_source_start_line": 156,
+          "header_source_end_line": 157
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "命灯、示警与维护职司归青玄，并回链源流。"
+    },
+    {
+      "id": "D09-030",
+      "source_start_line": 161,
+      "source_end_line": 161,
+      "source_sha256": "19e36712f04f2169b75618e03e4e408e038221583a293011a608dec23ce14b62",
+      "target": "设定/势力/灯修与照夜术/灯修与照夜术.md",
+      "target_heading": "09 · 乡祠商队与民间灯修去向（161）",
+      "target_sha256": "54cca5d4150604d2c6f7790f6cc9d9805866d32e6fadf4d2b756322b9fa38dfe",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **乡祠、商队与民间** | 灯匠、守灯人、游方安魂师 | 继续使用成本较低、规模有限的旧式照夜术，收入和社会地位日渐下降 |\n",
+          "after": "| 去向 | 后来的身份 | 技艺变化 |\n| --- | --- | --- |\n| **乡祠、商队与民间** | 灯匠、守灯人、游方安魂师 | 继续使用成本较低、规模有限的旧式照夜术，收入和社会地位日渐下降 |\n",
+          "header_source_start_line": 156,
+          "header_source_end_line": 157
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "民间旧法的生计变化归传统灯修。"
+    },
+    {
+      "id": "D09-031",
+      "source_start_line": 162,
+      "source_end_line": 163,
+      "source_sha256": "a9761fe988b475e0b4c2f9ea82f260f2fe954932572076d987a15acc1143f9c8",
+      "target": "设定/势力/血灯网络/血灯网络.md",
+      "target_heading": "09 · 黑市与血灯房的生计分流（162）",
+      "target_sha256": "b7a37c3bc1898e13fbcd7739add4886b0f2bc5cd6b2aaa00eda3192b7c06c4e8",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **黑市与血灯房** | 掌灯人、制灯人、走灯客与收油人 | 以他人精血和浅层魂力替代昂贵药材与自身灵力，把施术成本转嫁给不知情者 |\n\n",
+          "after": "| 去向 | 后来的身份 | 技艺变化 |\n| --- | --- | --- |\n| **黑市与血灯房** | 掌灯人、制灯人、走灯客与收油人 | 以他人精血和浅层魂力替代昂贵药材与自身灵力，把施术成本转嫁给不知情者 |\n\n",
+          "header_source_start_line": 156,
+          "header_source_end_line": 157
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "违法成本转嫁归血灯网络。"
+    },
+    {
+      "id": "D09-032",
+      "source_start_line": 164,
+      "source_end_line": 165,
+      "source_sha256": "f0b5ac7b95b5b5470547ffda97439a03918d0ca4a0dceab15bd188bb55c6b94c",
+      "target": "设定/势力/灯修与照夜术/灯修与照夜术.md",
+      "target_heading": "09 · 宗门吸收与同族不同记忆（164）",
+      "target_sha256": "f0b5ac7b95b5b5470547ffda97439a03918d0ca4a0dceab15bd188bb55c6b94c",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "技术保存、剥离与分支怨恨完整保存，不据此免责。"
+    },
+    {
+      "id": "D09-033",
+      "source_start_line": 166,
+      "source_end_line": 170,
+      "source_sha256": "4965241bf6ad87a2f543bc588303c1d1611a18888e29d30dace8d8bdb13e9f81",
+      "target": "设定/势力/血灯网络/血灯网络.md",
+      "target_heading": "09 · 血灯术起源、网络层次与知情同意（166）",
+      "target_sha256": "4965241bf6ad87a2f543bc588303c1d1611a18888e29d30dace8d8bdb13e9f81",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "方法、外界统称、组织五层与道德边界完整保存。"
+    },
+    {
+      "id": "D09-034",
+      "source_start_line": 171,
+      "source_end_line": 176,
+      "source_sha256": "6d950155ba4218530d63b8a0347997d8ba1451e6216353b4ac6aa9eb97b5221b",
+      "target": "设定/势力/血灯网络/凤笙村灯房.md",
+      "target_heading": "09 · 凤笙灯房的伪装、旧窑与有限知识（171）",
+      "target_sha256": "3ed67d44914886d6a7bc42e217890d3c62ba9082ea9c0792d4fcdc1a77ebfa6b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 凤笙村灯房的作用与两种异常",
+          "after": "##### 凤笙村灯房的作用与两种异常"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "地方灯房活动与未知反域原因归势力据点。"
+    },
+    {
+      "id": "D09-035",
+      "source_start_line": 177,
+      "source_end_line": 179,
+      "source_sha256": "b4e4e2db7a37f4392df4d02e0607e7a3efece2cbf6aceb4da3e1f44070508266",
+      "target": "设定/人物/温乐瑶/经历与往事/凤笙村血灯案.md",
+      "target_heading": "09 · 登记病例、区分异常与保留证据（177）",
+      "target_sha256": "b4e4e2db7a37f4392df4d02e0607e7a3efece2cbf6aceb4da3e1f44070508266",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶自身有限知识及两人调查经历归她，与林芷晴互链。"
+    },
+    {
+      "id": "D09-036",
+      "source_start_line": 180,
+      "source_end_line": 181,
+      "source_sha256": "f2e681932e791629363ea2d2be770315db7a5db0c7bf90a774a52bec58bc18e9",
+      "target": "剧情/事件大纲/凤笙村后续与血灯案.md",
+      "target_heading": "09 · 从村落转入旧窑的候选场景（180）",
+      "target_sha256": "f2e681932e791629363ea2d2be770315db7a5db0c7bf90a774a52bec58bc18e9",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "可用高潮与视觉转场保留为事件写作素材。"
+    },
+    {
+      "id": "D09-037",
+      "source_start_line": 182,
+      "source_end_line": 187,
+      "source_sha256": "dbb2a6b0543f7ff7638e4a355984f0563c44e770ddf069988d828fc7fa5c92a7",
+      "target": "设定/势力/血灯网络/凤笙村灯房.md",
+      "target_heading": "09 · 抽取利益、夺谱动机与误诊边界（182）",
+      "target_sha256": "dbb2a6b0543f7ff7638e4a355984f0563c44e770ddf069988d828fc7fa5c92a7",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "地方犯罪动机与患者病征完整保存，不替医者或作者提前确诊。"
+    },
+    {
+      "id": "D09-038",
+      "source_start_line": 188,
+      "source_end_line": 189,
+      "source_sha256": "e11d13b988f4d29e533612d0a77b07e515aacc504674d06224ac676029501682",
+      "target": "设定/人物/血灯房人物.md",
+      "target_heading": "09 · 三名灯房人物动机与收尾（188）",
+      "target_sha256": "e11d13b988f4d29e533612d0a77b07e515aacc504674d06224ac676029501682",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "人物背景要求及各自收尾归既有人物合页。"
+    },
+    {
+      "id": "D09-039",
+      "source_start_line": 190,
+      "source_end_line": 193,
+      "source_sha256": "a19495535d2d7c750c307de78cc022c3307266b1bcdfc57e4533f3bde543a724",
+      "target": "设定/世界规则/引灯印.md",
+      "target_heading": "09 · 引灯印暂名与已采用查验次序（190）",
+      "target_sha256": "6abaa9fea495fdb62b2fb7c1c5f27d33e790b1aac8c7309ca5d2e3b2bafd37c5",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 九、引灯印：作用、查验与治疗限制",
+          "after": "#### 九、引灯印：作用、查验与治疗限制"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "机制采用边界与暂名状态留引灯印页。"
+    },
+    {
+      "id": "D09-040",
+      "source_start_line": 194,
+      "source_end_line": 194,
+      "source_sha256": "930422b1bc32bd6262121551267c32b4411715efcef31fa20db5baba79ebcf61",
+      "target": "设定/人物/温乐瑶/经历与往事/凤笙村血灯案.md",
+      "target_heading": "09 · 受印时的保护行动与误判（194）",
+      "target_sha256": "930422b1bc32bd6262121551267c32b4411715efcef31fa20db5baba79ebcf61",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶自身受伤与自以为无事归本人。"
+    },
+    {
+      "id": "D09-041",
+      "source_start_line": 195,
+      "source_end_line": 195,
+      "source_sha256": "d61cde81b4042ce874010aa67c6ed14f0574dfe4548b97e2fba88524e6a6c62f",
+      "target": "设定/世界规则/引灯印.md",
+      "target_heading": "09 · 经脉附着与主灯关联（195）",
+      "target_sha256": "d61cde81b4042ce874010aa67c6ed14f0574dfe4548b97e2fba88524e6a6c62f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "作用机制归引灯印，不混入洗心诀。"
+    },
+    {
+      "id": "D09-042",
+      "source_start_line": 196,
+      "source_end_line": 196,
+      "source_sha256": "edc95c00bcb616a693874503f73be99654b2b8552a9458825d180a37d52b2714",
+      "target": "设定/人物/林芷晴/经历与往事/凤笙村同行与分离.md",
+      "target_heading": "09 · 搭脉发现周期迟滞（196）",
+      "target_sha256": "edc95c00bcb616a693874503f73be99654b2b8552a9458825d180a37d52b2714",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "林芷晴自身查验与判断归本人。"
+    },
+    {
+      "id": "D09-043",
+      "source_start_line": 197,
+      "source_end_line": 197,
+      "source_sha256": "0663ccbcf28dc6a0d61802d23ae41d9be6128a4fc88298a555d57c9c0e1985a4",
+      "target": "设定/人物/温乐瑶/经历与往事/凤笙村血灯案.md",
+      "target_heading": "09 · 忆起宋廷的行气查印方法（197）",
+      "target_sha256": "0663ccbcf28dc6a0d61802d23ae41d9be6128a4fc88298a555d57c9c0e1985a4",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶对前次检查的记忆归本人，关联宋廷。"
+    },
+    {
+      "id": "D09-044",
+      "source_start_line": 198,
+      "source_end_line": 199,
+      "source_sha256": "08b8a9491b732d838cfad05a60879b201009dd5eaf696e96c6bbbb4f3a1c1030",
+      "target": "设定/人物/林芷晴/经历与往事/凤笙村同行与分离.md",
+      "target_heading": "09 · 尊重准备的远观行气查验（198）",
+      "target_sha256": "08b8a9491b732d838cfad05a60879b201009dd5eaf696e96c6bbbb4f3a1c1030",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "两人共同医疗过程以林芷晴查验为主完整保存，关联温乐瑶。"
+    },
+    {
+      "id": "D09-045",
+      "source_start_line": 200,
+      "source_end_line": 200,
+      "source_sha256": "5ed9d3116ba9c1f9e096a284abde36e70863db5bb14c72f89743b9758b993269",
+      "target": "设定/世界规则/引灯印.md",
+      "target_heading": "09 · 暂压与不能强行拔除的限制（200）",
+      "target_sha256": "5ed9d3116ba9c1f9e096a284abde36e70863db5bb14c72f89743b9758b993269",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "能力限制归机制页，林的医治页回链。"
+    },
+    {
+      "id": "D09-046",
+      "source_start_line": 201,
+      "source_end_line": 201,
+      "source_sha256": "eb9bc6f6a9a04d49604fe76313bac5c3e24682882e7cc8484607d3241a9fab7a",
+      "target": "剧情/事件大纲/凤笙村后续与血灯案.md",
+      "target_heading": "09 · 借印追窑与合作的代价（201）",
+      "target_sha256": "eb9bc6f6a9a04d49604fe76313bac5c3e24682882e7cc8484607d3241a9fab7a",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "共同追踪、村民作用与对方反制归事件页。"
+    },
+    {
+      "id": "D09-047",
+      "source_start_line": 202,
+      "source_end_line": 203,
+      "source_sha256": "d00a3ba3dd8cb11510be1545a009fdf5e5713b955060ec6d00fef75f4b53949f",
+      "target": "设定/人物/林芷晴/经历与往事/凤笙村同行与分离.md",
+      "target_heading": "09 · 毁灯后的复查与持续疗伤（202）",
+      "target_sha256": "d00a3ba3dd8cb11510be1545a009fdf5e5713b955060ec6d00fef75f4b53949f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "林芷晴实际复查与疗伤要求归本人，伤势不会自动消失。"
+    },
+    {
+      "id": "D09-048",
+      "source_start_line": 204,
+      "source_end_line": 208,
+      "source_sha256": "27f6e9b7b850d4f51bf4397133cc6d4adaf6f54fe6947206d24eb24873783ad2",
+      "target": "设定/世界规则/引灯印.md",
+      "target_heading": "09 · 与子印、洗心诀及前次查验的区别（204）",
+      "target_sha256": "27f6e9b7b850d4f51bf4397133cc6d4adaf6f54fe6947206d24eb24873783ad2",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "四条机制与协作限制完整保存，保持三种机制独立。"
+    },
+    {
+      "id": "D09-049",
+      "source_start_line": 209,
+      "source_end_line": 213,
+      "source_sha256": "0417bcac9028024bcd66770f8bb4d908044134f50df4d139d7d4ba19708120fa",
+      "target": "设定/势力/非法利益链与候选团体.md",
+      "target_heading": "09 · 机构罪责、社会成因与知识边界（209）",
+      "target_sha256": "5dea4b47791f20c419f0b3c333cb942f9f9f7aa91a02eec8bd0f86d41f5cb8a8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十、机构罪责与社会成因的边界",
+          "after": "#### 十、机构罪责与社会成因的边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "共同技术不等于共谋、社会成因不等于免责的规则完整保存。"
+    }
+  ]
+}

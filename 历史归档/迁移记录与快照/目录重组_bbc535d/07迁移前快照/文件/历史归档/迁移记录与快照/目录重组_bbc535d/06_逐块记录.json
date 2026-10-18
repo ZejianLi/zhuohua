@@ -1,0 +1,549 @@
+{
+  "batch": "06",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/06_章节大纲_第六至七卷.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/06_章节大纲_第六至七卷.md",
+  "source_sha256": "d117e41d7ff1a668b01326224f05d85f0b4a0aafa1a7f90956185547b7128c8d",
+  "source_line_count": 119,
+  "start_commit": "79198ed2041104a22ddf4ef908b4cff530559568",
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D06-001",
+      "source_start_line": 1,
+      "source_end_line": 4,
+      "source_sha256": "68288b9ca43290dfda0d8e50e852aea339d9344a6a056c560694267af55af70e",
+      "target": "剧情/事件大纲/回宗调查与多域危机索引.md",
+      "target_heading": "06 · 来源范围与旧稿边界（1）",
+      "target_sha256": "e18100a37788bdfa22b23e7b8d054487c99335f20a4264a4dfd2b70ccf8dca98",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 第三、四卷功能大纲与开放接口（C 版）",
+          "after": "### 第三、四卷功能大纲与开放接口（C 版）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容、功能骨架与开放终局的适用说明。"
+    },
+    {
+      "id": "D06-002",
+      "source_start_line": 5,
+      "source_end_line": 6,
+      "source_sha256": "e2765362e9e4e42288794957f3d9a3c5addfa4b6285fa736a359b0bdf22afa6a",
+      "target": "剧情/事件大纲/回宗调查与多域危机索引.md",
+      "target_heading": "06 · 回宗调查阶段的原分节（5）",
+      "target_sha256": "44d49d1cb600122aa8404ad89645558d52e71939c60728fd86d18d7aa6d23680",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 一、第三卷：静潮（暂名）",
+          "after": "#### 一、第三卷：静潮（暂名）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原暂名仅在来源块保留，不创建分卷目录。"
+    },
+    {
+      "id": "D06-003",
+      "source_start_line": 7,
+      "source_end_line": 12,
+      "source_sha256": "ec5974918234b881138523cbd7e5118d9c307ed5d78b856896416ba9141235a9",
+      "target": "剧情/事件大纲/回宗调查与多域危机索引.md",
+      "target_heading": "06 · 私人寻亲之后的公共责任（7）",
+      "target_sha256": "67286eb18d76d0529f6acd05d08a26d956f4fd4c212abc33a9cd9555d9bf4d35",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 1. 卷功能",
+          "after": "##### 1. 卷功能"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨阶段功能、宗门与反域背景、核心问题作为整体导航。"
+    },
+    {
+      "id": "D06-004",
+      "source_start_line": 13,
+      "source_end_line": 14,
+      "source_sha256": "e6f0ec8c9ecef86384ae2adbb004eaa931202559ff5390e361bc9ff0f5a671bc",
+      "target": "剧情/事件大纲/回宗复核与再次离山.md",
+      "target_heading": "06 · 回宗与重新认识合欢宗分节（13）",
+      "target_sha256": "28d8374131b4d33685eaaafe90d809c1883169adb81aa04676c5a0986e36c938",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2. 回宗与重新认识合欢宗",
+          "after": "##### 2. 回宗与重新认识合欢宗"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "共同回宗事件入口，按原顺序关联人物感受与俞珂处置。"
+    },
+    {
+      "id": "D06-005",
+      "source_start_line": 15,
+      "source_end_line": 15,
+      "source_sha256": "f43e3a169b18b899f7c1502e33d73c9c859156baf1a6ba6f69b8b5a6c063f17d",
+      "target": "设定/人物/温乐瑶/成长与心态/回宗认识与公共责任.md",
+      "target_heading": "06 · 重返熟悉生活与看见停滞（15）",
+      "target_sha256": "f43e3a169b18b899f7c1502e33d73c9c859156baf1a6ba6f69b8b5a6c063f17d",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶自身对宗门和生活的重新理解归她的心态页。"
+    },
+    {
+      "id": "D06-006",
+      "source_start_line": 16,
+      "source_end_line": 18,
+      "source_sha256": "3d1e7afd4812185c7611966339cc3f542bfc049323dd3a3373b37a868bef83bb",
+      "target": "设定/人物/俞珂/经历与往事/回宗询问、子印复核与外查安排.md",
+      "target_heading": "06 · 青玄密函、守约与子印检查（16）",
+      "target_sha256": "3d1e7afd4812185c7611966339cc3f542bfc049323dd3a3373b37a868bef83bb",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "俞珂的询问、判断、保护选择和探查归俞珂；保留不自动形成新子印的限定。"
+    },
+    {
+      "id": "D06-007",
+      "source_start_line": 19,
+      "source_end_line": 19,
+      "source_sha256": "f8af22aa51de739a60712e4112ae367a5abed4db8fca22748ec913f3539d5930",
+      "target": "设定/人物/温乐瑶/成长与心态/回宗认识与公共责任.md",
+      "target_heading": "06 · 重新理解宗户与宗门制度（19）",
+      "target_sha256": "f8af22aa51de739a60712e4112ae367a5abed4db8fca22748ec913f3539d5930",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的制度认识和判断归她自身。"
+    },
+    {
+      "id": "D06-008",
+      "source_start_line": 20,
+      "source_end_line": 21,
+      "source_sha256": "43be59de2faaaeab44b4358bed58e6e62248a894368d2dc527171ff3b1608cc8",
+      "target": "剧情/事件大纲/回宗复核与再次离山.md",
+      "target_heading": "06 · 候选协作者的分工边界（20）",
+      "target_sha256": "43be59de2faaaeab44b4358bed58e6e62248a894368d2dc527171ff3b1608cc8",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "三位候选的共同分工和非全员入队限制整体保存，通过链接关联各人。"
+    },
+    {
+      "id": "D06-009",
+      "source_start_line": 22,
+      "source_end_line": 24,
+      "source_sha256": "de6ee044aa4980d64092e438727ee0b5226b12b39b30bef9c0eaee706b815943",
+      "target": "剧情/事件大纲/回宗复核与再次离山.md",
+      "target_heading": "06 · 宏观好转与资源回调（22）",
+      "target_sha256": "60a7f4f36ea5acbae5fb370fa70d9b8918d6507ab824fb4bc1af6c7ccfc3d560",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 3. 从记册发现“好转”不对",
+          "after": "##### 3. 从记册发现“好转”不对"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "联合统计和朝廷宗门安排作为事件背景，关联温乐瑶的复核。"
+    },
+    {
+      "id": "D06-010",
+      "source_start_line": 25,
+      "source_end_line": 28,
+      "source_sha256": "c756397d694f8925f27ba826c4b54a00245dd65b845328457790a2a8983aef71",
+      "target": "设定/人物/温乐瑶/记忆与认知/记册复核与记录伦理.md",
+      "target_heading": "06 · 一手记录的复核与伦理风险（25）",
+      "target_sha256": "c756397d694f8925f27ba826c4b54a00245dd65b845328457790a2a8983aef71",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的调查判断、受骗可能、共同复核和记录伦理归她的认知；其他参与者仍保留在同段。"
+    },
+    {
+      "id": "D06-011",
+      "source_start_line": 29,
+      "source_end_line": 30,
+      "source_sha256": "7bc364d8078d30d4c523f631d24ce6721f8d751f22d5a769d9762f4d147b217e",
+      "target": "剧情/事件大纲/回宗复核与再次离山.md",
+      "target_heading": "06 · 再次离山的合理性分节（29）",
+      "target_sha256": "c524a297e452b94e801ce34b32c5a552b767ee177de6c075202c92d7511b4daa",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4. 再次离山的合理性",
+          "after": "##### 4. 再次离山的合理性"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "离山事件的组织与分工入口，不替代各人的动机。"
+    },
+    {
+      "id": "D06-012",
+      "source_start_line": 31,
+      "source_end_line": 31,
+      "source_sha256": "26dd94a491347de683807b746d2cc27df7b6920ba144d4a1facabce2f26ea21e",
+      "target": "设定/人物/俞珂/经历与往事/回宗询问、子印复核与外查安排.md",
+      "target_heading": "06 · 安排小队调查的证据依据（31）",
+      "target_sha256": "26dd94a491347de683807b746d2cc27df7b6920ba144d4a1facabce2f26ea21e",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "俞珂派队的决策与条件归她本人。"
+    },
+    {
+      "id": "D06-013",
+      "source_start_line": 32,
+      "source_end_line": 32,
+      "source_sha256": "66e72f3d2d078f49119af51f56d8e7c23fd829d0f66f89418d351755d37a376f",
+      "target": "剧情/事件大纲/回宗复核与再次离山.md",
+      "target_heading": "06 · 小队承担的不同任务（32）",
+      "target_sha256": "66e72f3d2d078f49119af51f56d8e7c23fd829d0f66f89418d351755d37a376f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "共同团队分工整体保存，不把战斗、医疗等写成温乐瑶包办。"
+    },
+    {
+      "id": "D06-014",
+      "source_start_line": 33,
+      "source_end_line": 34,
+      "source_sha256": "e294af52a03a97d56d1d88c4a6251b114cb598b25ee2e9b4bfba51e9a526602c",
+      "target": "设定/人物/温乐瑶/成长与心态/回宗认识与公共责任.md",
+      "target_heading": "06 · 辞别姐姐与再次出发的动机（33）",
+      "target_sha256": "e294af52a03a97d56d1d88c4a6251b114cb598b25ee2e9b4bfba51e9a526602c",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的公共责任动机，保留不是父亲之死单独驱动的边界。"
+    },
+    {
+      "id": "D06-015",
+      "source_start_line": 35,
+      "source_end_line": 37,
+      "source_sha256": "11eda881d9db75cf7b0ce194c363d37928892c48ee08f4109f1607d33f1b6d8f",
+      "target": "设定/人物/陆断机/心态与选择/公开联合与截界选择.md",
+      "target_heading": "06 · 真诚主持联合与宏观感知（35）",
+      "target_sha256": "01f197f581331c540bd8ca057dbe4869468494222066b9138555d02b9afc25f0",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 5. 陆断机与公开联合",
+          "after": "##### 5. 陆断机与公开联合"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "陆断机自身的行动、能力和温乐瑶对他的信任在关系段中完整保存。"
+    },
+    {
+      "id": "D06-016",
+      "source_start_line": 38,
+      "source_end_line": 38,
+      "source_sha256": "f9be1b2b15aef650a51a72cf71a8bd6bf10fd7097c888e28f94a88d10d25710e",
+      "target": "设定/势力/反域扩张派/反域扩张派.md",
+      "target_heading": "06 · 沿听剑痕投送混杂回声（38）",
+      "target_sha256": "f9be1b2b15aef650a51a72cf71a8bd6bf10fd7097c888e28f94a88d10d25710e",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "扩张派主动干扰的策略归势力，保留陆断机不是被直接控制的限制。"
+    },
+    {
+      "id": "D06-017",
+      "source_start_line": 39,
+      "source_end_line": 39,
+      "source_sha256": "4253745e8770225a415baa30f61c826243e9783ab73a55578b31644f83911792",
+      "target": "设定/人物/陆断机/心态与选择/公开联合与截界选择.md",
+      "target_heading": "06 · 灾压下的信心与逐步越线（39）",
+      "target_sha256": "4253745e8770225a415baa30f61c826243e9783ab73a55578b31644f83911792",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "陆断机从工程信心走向强迫无辜者的选择归本人。"
+    },
+    {
+      "id": "D06-018",
+      "source_start_line": 40,
+      "source_end_line": 41,
+      "source_sha256": "e863fdf459f2520d75b24d9809a25a39f17e6316e3f2f36636726336fac24811",
+      "target": "剧情/事件大纲/两域方案与多域危机.md",
+      "target_heading": "06 · 识破两域导压与未定工程（40）",
+      "target_sha256": "e863fdf459f2520d75b24d9809a25a39f17e6316e3f2f36636726336fac24811",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨人物截界事件及牺牲地域、节点、批准状态的未定边界。"
+    },
+    {
+      "id": "D06-019",
+      "source_start_line": 42,
+      "source_end_line": 43,
+      "source_sha256": "0799d03026a2eb8683db82a9b777174bed74a4189cfc93e69f5a6c0590da87a3",
+      "target": "剧情/事件大纲/回宗调查与多域危机索引.md",
+      "target_heading": "06 · 多域危机阶段的原分节（42）",
+      "target_sha256": "8fe78bf84810f4f059ef8261985498fd712236fbfd5ddf4915224cadbe3387ef",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二、第四卷：补天（暂名）",
+          "after": "#### 二、第四卷：补天（暂名）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原暂名保留于来源块，不设分卷入口。"
+    },
+    {
+      "id": "D06-020",
+      "source_start_line": 44,
+      "source_end_line": 49,
+      "source_sha256": "b972b44cebe12481a28da42adbd4d2cf40de1cafedb5fccd0ca79945b58f6b3e",
+      "target": "剧情/事件大纲/回宗调查与多域危机索引.md",
+      "target_heading": "06 · 牺牲决定权与危机叙事范围（44）",
+      "target_sha256": "7fec17dbd4557104af39abeaeddf1f581119b97a169a67b7906cd00fd0ce8332",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 1. 核心问题",
+          "after": "##### 1. 核心问题"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "共同伦理问题及终局须包含的事件范围整体保留。"
+    },
+    {
+      "id": "D06-021",
+      "source_start_line": 50,
+      "source_end_line": 55,
+      "source_sha256": "ebb7c6b895a6c830defc0829b0524254a8b5a1238f0c1a4ea720642359a028a9",
+      "target": "剧情/事件大纲/两域方案与多域危机.md",
+      "target_heading": "06 · 危机公开、各方诉求与撤离盲点（50）",
+      "target_sha256": "54b6f902b7cd44d1a1c646d0b9f210e6252e867692cbc3367794d51faefde922",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2. 危机公开化",
+          "after": "##### 2. 危机公开化"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "多域灾变、不同群体诉求与一手记录用途共同保存，不简化为好坏阵营。"
+    },
+    {
+      "id": "D06-022",
+      "source_start_line": 56,
+      "source_end_line": 57,
+      "source_sha256": "857ae0fdf948fdce8f52753c493ca3b62b4e9420d56f4bacded2d185502ae093",
+      "target": "剧情/事件大纲/两域方案与多域危机.md",
+      "target_heading": "06 · 阵营与伦理冲突分节（56）",
+      "target_sha256": "ca5477368d7f207be001a64469b14a4873072a0ddaa7fca83950a59a2e6f720c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 3. 阵营与伦理冲突",
+          "after": "##### 3. 阵营与伦理冲突"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "共同冲突入口，按原顺序关联陆断机与谢尘各自立场。"
+    },
+    {
+      "id": "D06-023",
+      "source_start_line": 58,
+      "source_end_line": 58,
+      "source_sha256": "a972dac3842a938eb0bb880a81be858e32c566a0502d8ced7e2b7cf6452d3e83",
+      "target": "设定/人物/陆断机/心态与选择/公开联合与截界选择.md",
+      "target_heading": "06 · 主张截界的动机与主动责任（58）",
+      "target_sha256": "a972dac3842a938eb0bb880a81be858e32c566a0502d8ced7e2b7cf6452d3e83",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "陆断机的动机、所受欺骗及责任归本人。"
+    },
+    {
+      "id": "D06-024",
+      "source_start_line": 59,
+      "source_end_line": 59,
+      "source_sha256": "d11dfaf91420420ea79662765b5a4f5ee85bbd8319f3723a8f19d982a4c6ccbf",
+      "target": "设定/人物/谢尘/心态与选择/面对陆断机与两域牺牲.md",
+      "target_heading": "06 · 以同一道义反问两域牺牲（59）",
+      "target_sha256": "d11dfaf91420420ea79662765b5a4f5ee85bbd8319f3723a8f19d982a4c6ccbf",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "谢尘对陆断机和两域方案的选择归谢尘，不归温乐瑶。"
+    },
+    {
+      "id": "D06-025",
+      "source_start_line": 60,
+      "source_end_line": 60,
+      "source_sha256": "061abf777facb546fd43a3152b0e16454fb48679fdc39520b5b12a5d44dad751",
+      "target": "剧情/事件大纲/两域方案与多域危机.md",
+      "target_heading": "06 · 宗门公共立场与共同方案分工（60）",
+      "target_sha256": "061abf777facb546fd43a3152b0e16454fb48679fdc39520b5b12a5d44dad751",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "合欢宗、太华门、草治谷、青玄和反域协作者的共同分工整体保留。"
+    },
+    {
+      "id": "D06-026",
+      "source_start_line": 61,
+      "source_end_line": 62,
+      "source_sha256": "1fa2a4c55114ce67600a55ab2835b16d32e9143b73165d79308a1f57a00423a4",
+      "target": "设定/势力/反域各方立场.md",
+      "target_heading": "06 · 反域不同立场与帮助动机（61）",
+      "target_sha256": "1fa2a4c55114ce67600a55ab2835b16d32e9143b73165d79308a1f57a00423a4",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "扩张者与反扩张者的不同诉求合页，不把所有反域生灵归为扩张派。"
+    },
+    {
+      "id": "D06-027",
+      "source_start_line": 63,
+      "source_end_line": 65,
+      "source_sha256": "e5ca229ef2fc8a8a048d47790b37dcefc359ca593340f3606079e03d66b72132",
+      "target": "设定/人物/温乐瑶/成长与心态/回宗认识与公共责任.md",
+      "target_heading": "06 · 有限战力与不可替代的公共作用（63）",
+      "target_sha256": "8bf4ad926d18a0a0dc7dc5192c21ae5ffe1e9598e524d4ef2e5a1cd7689ed504",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4. 温乐瑶的不可替代作用",
+          "after": "##### 4. 温乐瑶的不可替代作用"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的能力定位、坚持与公共作用归她自身，不升级成最高战力。"
+    },
+    {
+      "id": "D06-028",
+      "source_start_line": 66,
+      "source_end_line": 66,
+      "source_sha256": "6089c748e194ac3277c878c843192eeb10e145d674c248732276e33b62910045",
+      "target": "设定/世界规则/灼华灵印.md",
+      "target_heading": "06 · 后期有限护持与主动种印条件（66）",
+      "target_sha256": "6089c748e194ac3277c878c843192eeb10e145d674c248732276e33b62910045",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "后期机制门槛、同意、上限、反噬和禁止控制归灵印规则。"
+    },
+    {
+      "id": "D06-029",
+      "source_start_line": 67,
+      "source_end_line": 67,
+      "source_sha256": "6e600a88d7f599dd3451a71937e6c41948234eec8770cf21104f1531dabcbe26",
+      "target": "设定/世界规则/正反空间与界隙.md",
+      "target_heading": "06 · 有限旧褶利用与失败代价（67）",
+      "target_sha256": "6e600a88d7f599dd3451a71937e6c41948234eec8770cf21104f1531dabcbe26",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "空间能力限制归世界规则，不改成自由传送。"
+    },
+    {
+      "id": "D06-030",
+      "source_start_line": 68,
+      "source_end_line": 69,
+      "source_sha256": "431427c5503c70edfd7c538bf5b006f62689e05f02874418df12d802d09b6407",
+      "target": "剧情/事件大纲/两域方案与多域危机.md",
+      "target_heading": "06 · 补天方向与未定工程（68）",
+      "target_sha256": "431427c5503c70edfd7c538bf5b006f62689e05f02874418df12d802d09b6407",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "调和分流与截界的方案分歧、五相封石非万能及工程待定一起保存。"
+    },
+    {
+      "id": "D06-031",
+      "source_start_line": 70,
+      "source_end_line": 81,
+      "source_sha256": "8770919107da8616ad384c0800d0f80868e3d600bdf5048d0d070e47707adb3d",
+      "target": "剧情/故事线/后续接口与未定事项.md",
+      "target_heading": "06 · 终局边界与五项未定事项（70）",
+      "target_sha256": "d9a20270eea8127ecbc541d028c708a926c2455d5c097b9c457f54d334f9350e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 5. 终局边界",
+          "after": "##### 5. 终局边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "终局、地域、人物生死、情感及母弟去向全部按未定状态保留。"
+    },
+    {
+      "id": "D06-032",
+      "source_start_line": 82,
+      "source_end_line": 94,
+      "source_sha256": "1f3c51781c2cb5c66e5005ba3f26ffc54f5d547737d31ed75bcf0c6d0d570732",
+      "target": "设定/人物/后续人物与旧版候选.md",
+      "target_heading": "06 · 后续人物的正式状态（82）",
+      "target_sha256": "321174c8cd5199beb331240db2fe9741ac06d967046e1b48cd37f5a61c50856b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 三、后续人物的正式状态",
+          "after": "#### 三、后续人物的正式状态"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "表06-1四行分类及解释整体保留，接口与弃用范围不能混为正式定稿。"
+    },
+    {
+      "id": "D06-033",
+      "source_start_line": 95,
+      "source_end_line": 109,
+      "source_sha256": "4cc42ecace2915ad28c324786b78bca339f6106c57792c267e0c8263488eb024",
+      "target": "创作工作台/写作规范与模板/旧版素材采用边界.md",
+      "target_heading": "06 · 旧七卷素材去留总表（95）",
+      "target_sha256": "500b5a675ac63f39bea910092a13ab6ebac04fc0d1a5350be8448a7325443ac1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 四、旧七卷素材去留总表",
+          "after": "#### 四、旧七卷素材去留总表"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "表06-2八行整体保留，作为旧素材采用边界，不恢复已作废的经历和机制。"
+    },
+    {
+      "id": "D06-034",
+      "source_start_line": 110,
+      "source_end_line": 119,
+      "source_sha256": "5490b18f110eb5dd1a34cc9c002d1a9fad94aca51b0d9416f41204678aceb561",
+      "target": "剧情/故事线/后续接口与未定事项.md",
+      "target_heading": "06 · P19至P26开放机制清单（110）",
+      "target_sha256": "1b620c6bb5b4426504c530f2850a42c86f7ca560d2f379d42734585d7d658a2e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 五、开放机制清单",
+          "after": "#### 五、开放机制清单"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "六项机制接口连同已经归档但明确待定的说明整体保存。"
+    }
+  ]
+}

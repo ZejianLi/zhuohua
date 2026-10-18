@@ -486,16 +486,38 @@
       "status": "用户已检查"
     },
     {
-      "id": "D01-039",
+      "id": "D01-039A",
       "source_start_line": 178,
+      "source_end_line": 181,
+      "source_sha256": "1f697687d473f35c0ed0c5a15901d852f473edde49c1aa925474f2835daf49ec",
+      "target": "设定/势力/合欢宗/宗内精怪与妖物往来.md",
+      "target_heading": "宗内精怪",
+      "target_sha256": "7cb7f2fca5a43b9d62a8f83807a9fe4c1d757565d5896fcf3fbbcdbece1fa129",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 宗内精怪与青萝坳",
+          "after": "#### 宗内精怪"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "split_from": "D01-039",
+      "note": "用户先拆分标题，再要求将宗内精怪段落移入专题页；只调整标题，正文逐字保留。"
+    },
+    {
+      "id": "D01-039B",
+      "source_start_line": 182,
       "source_end_line": 188,
-      "source_sha256": "9fd279b1a01f771bc79539c0318a6752087d944d72b8ce88672a38089af5a009",
+      "source_sha256": "4125ad95db6250e11bd749d56b2e255cf8e12b8b72ec5d653d53863f4a41e952",
       "target": "设定/势力/合欢宗/山门地理与住居.md",
-      "target_heading": "宗内精怪与青萝坳",
-      "target_sha256": "9fd279b1a01f771bc79539c0318a6752087d944d72b8ce88672a38089af5a009",
+      "target_heading": "青萝坳",
+      "target_sha256": "4125ad95db6250e11bd749d56b2e255cf8e12b8b72ec5d653d53863f4a41e952",
       "transforms": [],
       "action": "原文迁移",
-      "status": "用户已检查"
+      "status": "用户已检查",
+      "split_from": "D01-039",
+      "note": "保留青萝坳地理、山地写作边界与原09指引；青萝坳分组标题位于原文块之外。"
     },
     {
       "id": "D01-040",

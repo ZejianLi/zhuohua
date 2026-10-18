@@ -25,3 +25,10 @@
 - 只修改用户要求涉及的版本和文件，不顺手改写历史稿。
 - 完成后运行文本检索与 `git diff --check`，确认名称、章号和关键术语一致，再用 Git 提交修改。
 - 所有commit操作之前都要征得用户同意。
+
+## Wikilink 查阅工具
+
+- 从仓库根目录运行 `./wiki`，使用本地 Python 虚拟环境 `.venv`；安装与完整用法见 `创作工作台/工具资源/Wikilink工具说明.md`。
+- Wikilink 路径统一从查询根目录（默认 `.`）解析，不按源文件所在目录解析，不根据同名文件猜测。先用 `./wiki files '关键词'` 找到完整路径，再用 `resolve`、`outline` 或 `read` 定位文件、标题或段落块；加 `--json` 供代码读取。
+- 正向查询用 `./wiki links '路径或Wikilink'`；反向查询用 `./wiki backlinks '路径或Wikilink' --snippets`。查阅当前设定时可加 `--exclude 历史归档 --exclude history`，避免历史快照混入反向结果。
+- 标题或块 ID 重复、目标不存在时，先查看工具诊断，不自行挑选同名目标。工具只读；修改后重新运行查询。

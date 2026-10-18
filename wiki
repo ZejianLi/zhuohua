@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+tool_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+if [[ ! -x "$tool_root/.venv/bin/python" ]]; then
+    echo '请先运行 python3 -m venv .venv，并用 .venv/bin/python -m pip install -r requirements-wikilink.txt 安装依赖。' >&2
+    exit 2
+fi
+exec "$tool_root/.venv/bin/python" "$tool_root/创作工作台/工具资源/wikilink_cli.py" "$@"

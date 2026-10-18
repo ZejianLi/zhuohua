@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "head": "5bc3db1663a53f9bf244a6173b90413e58639cdd",
+  "source_lines": {
+    "灼华_新版总设定与故事线大纲_v3.0/临时讨论_人物取名参考池.md": 32,
+    "灼华_新版总设定与故事线大纲_v3.0/写作推进看板_TODO.md": 210
+  },
+  "source_lines_covered_once": 242,
+  "actions": {
+    "原文保留": 220,
+    "仅标题层级、定位标题或链接转换": 22
+  },
+  "original_checkboxes_preserved": 70,
+  "navigation_files_checked": 8,
+  "active_wikilinks": {
+    "files": 407,
+    "links": 6227,
+    "broken_count": 0
+  },
+  "report_links": 10,
+  "history_links": 9,
+  "board_original_lines_archived": 210,
+  "board_history_removed_from_active_page": true,
+  "git_diff_check": "passed",
+  "git_cached_diff_check": "passed",
+  "git_state": "仅两个 git mv 原文重命名已暂存；后续修改未暂存；未提交、未推送",
+  "status": "已获用户检查确认；提交前验证通过"
+}

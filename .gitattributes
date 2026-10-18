@@ -1,5 +1,6 @@
 # Frozen migration snapshots preserve source bytes, including Markdown hard breaks
 # and original EOF spacing. Active documents retain normal whitespace checks.
+/历史归档/迁移记录与快照/临时讨论分类稿_f69258d/迁移前快照/note.md -whitespace
 /历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/note.md -whitespace
 /历史归档/迁移记录与快照/临时讨论主稿_d1810c0/04-33迁移前快照/note.md -whitespace
 /历史归档/迁移记录与快照/临时讨论主稿_d1810c0/04-33迁移前快照/历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03_云京段迁移核对.md -whitespace

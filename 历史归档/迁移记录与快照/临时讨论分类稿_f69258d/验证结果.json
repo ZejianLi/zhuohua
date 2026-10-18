@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "head": "f69258da551133b03fc7e717fd03d5fac4e38b6c",
+  "source_sha256": "d5bf7f921e4e1a57cb0ae77a24e9ad92089b3f0bb1a0de158e576d270cde9f93",
+  "source_lines": 458,
+  "each_source_line_covered_once": true,
+  "source_unchanged": true,
+  "source_block_counts": {
+    "structure": 161,
+    "navigation": 56,
+    "verbatim": 158,
+    "obsolete_skip": 11,
+    "split": 2,
+    "covered_duplicate": 35,
+    "replacement_catalog": 29,
+    "historical_progress": 6
+  },
+  "verbatim_blocks_and_fragments": 161,
+  "verbatim_target_files": 86,
+  "duplicates_with_retained_evidence": 35,
+  "snapshots_checked": 90,
+  "preexisting_content_preserved": true,
+  "git_head_unchanged": true,
+  "git_index_unchanged": true,
+  "git_diff_check": "passed",
+  "active_wikilinks": {
+    "files": 404,
+    "links": 6178,
+    "broken_count": 0
+  },
+  "report_links": 426,
+  "report_broken_links": 0,
+  "status": "已获用户检查确认；提交前验证通过"
+}

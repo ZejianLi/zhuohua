@@ -5,7 +5,7 @@
   "source_sha256": "2a625ad9090c1f53cbd886ddf71ac9c4c6691b370523f1e1c8df90111c2d00bb",
   "source_line_count": 213,
   "start_commit": "7db7a79cd77466f31980cbbf2ce81d7877c817a6",
-  "status": "待用户检查",
+  "status": "用户已检查",
   "blocks": [
     {
       "id": "D09-001",
@@ -28,7 +28,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "来源与范围说明留总入口，不提前迁移10—11。"
     },
     {
@@ -47,7 +47,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表09-1及天魔、邪修的完整区分同页保存。"
     },
     {
@@ -66,7 +66,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "人妖冲突成因和三类去向整体保留，不泛化所有妖物。"
     },
     {
@@ -79,7 +79,7 @@
       "target_sha256": "559cdb0296f3a214a2b992dfdae319153a8377ca829df6515e5ae407c847af17",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "元牝本人身份与师承归本人，旧档案引用另列待核对。"
     },
     {
@@ -98,7 +98,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "各宗分工和通行原则合页，偏见不等于世界事实。"
     },
     {
@@ -117,7 +117,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "俞珂明确表达的态度连同其政策语境完整归本人，宗门页链接。"
     },
     {
@@ -130,7 +130,7 @@
       "target_sha256": "76c809ac5c72ed02194642007cf6ed9109e510b1d172817ddd32da2492b62d3e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宗门共同历史、禁洞与知情范围保留在势力页。"
     },
     {
@@ -149,7 +149,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "俞珂的管理判断、禁令与原话归本人，保留精怪数量语境。"
     },
     {
@@ -162,7 +162,7 @@
       "target_sha256": "8dd2f8f5d3077c8671031221a7931e3ce02d9c569fc5b6698c117ee45aad991d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "简短精怪设定合页，绛枝不混同最高最老桃树。"
     },
     {
@@ -175,7 +175,7 @@
       "target_sha256": "2e05d751b928261861cff7118695c44bf2e7f534db3ce7a593aa4d34fbf352e6",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "青萝坳的共同关系与交涉流程完整保留；温乐瑶未亲自参与用链接关联。"
     },
     {
@@ -194,7 +194,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表09-2十三行整体保留，边界流动不等于妖国。"
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "团体通报称谓及表09-3表头保留，七行各归势力。"
     },
     {
@@ -234,7 +234,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "组织来源和温氏姐妹案件引用归折花会。"
     },
     {
@@ -255,7 +255,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "松散派系单独成页，不虚构统一首领。"
     },
     {
@@ -276,7 +276,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "违法灯修网络行归血灯网络，不另造统一教派。"
     },
     {
@@ -297,7 +297,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "团体资料单独保存。"
     },
     {
@@ -318,7 +318,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "组织资料归梦蜃社，甄氏引用保持原文并核对现行状态。"
     },
     {
@@ -339,7 +339,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "盗匪组织资料单独保存。"
     },
     {
@@ -360,7 +360,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "海上松散联合单独保存。"
     },
     {
@@ -379,7 +379,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "保留旧引用及组织不是合欢分支的限制，不恢复旧人物经历。"
     },
     {
@@ -398,7 +398,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "社会名声、追缉和四条传承限制完整保存。"
     },
     {
@@ -417,7 +417,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨组织采用范围集中保存，可用业务不等于已成立组织。"
     },
     {
@@ -436,7 +436,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "折花会目的与有限知识归组织。"
     },
     {
@@ -455,7 +455,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "梦蜃社目的、部分核心知情及个人责任限制归组织。"
     },
     {
@@ -474,7 +474,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "六条候选方向整体保存，不创建未确认组织实体。"
     },
     {
@@ -493,7 +493,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "灯修本源及衰落语境完整保留，表09-4各去向逐行分流。"
     },
     {
@@ -514,7 +514,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "技术与职司变化归吸收势力，并回链完整源流。"
     },
     {
@@ -535,7 +535,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "医用吸收归草治谷，并回链完整源流。"
     },
     {
@@ -556,7 +556,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "命灯、示警与维护职司归青玄，并回链源流。"
     },
     {
@@ -577,7 +577,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "民间旧法的生计变化归传统灯修。"
     },
     {
@@ -598,7 +598,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "违法成本转嫁归血灯网络。"
     },
     {
@@ -611,7 +611,7 @@
       "target_sha256": "f0b5ac7b95b5b5470547ffda97439a03918d0ca4a0dceab15bd188bb55c6b94c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "技术保存、剥离与分支怨恨完整保存，不据此免责。"
     },
     {
@@ -624,7 +624,7 @@
       "target_sha256": "4965241bf6ad87a2f543bc588303c1d1611a18888e29d30dace8d8bdb13e9f81",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "方法、外界统称、组织五层与道德边界完整保存。"
     },
     {
@@ -643,7 +643,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "地方灯房活动与未知反域原因归势力据点。"
     },
     {
@@ -656,7 +656,7 @@
       "target_sha256": "b4e4e2db7a37f4392df4d02e0607e7a3efece2cbf6aceb4da3e1f44070508266",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶自身有限知识及两人调查经历归她，与林芷晴互链。"
     },
     {
@@ -669,7 +669,7 @@
       "target_sha256": "f2e681932e791629363ea2d2be770315db7a5db0c7bf90a774a52bec58bc18e9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "可用高潮与视觉转场保留为事件写作素材。"
     },
     {
@@ -682,7 +682,7 @@
       "target_sha256": "dbb2a6b0543f7ff7638e4a355984f0563c44e770ddf069988d828fc7fa5c92a7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "地方犯罪动机与患者病征完整保存，不替医者或作者提前确诊。"
     },
     {
@@ -695,7 +695,7 @@
       "target_sha256": "e11d13b988f4d29e533612d0a77b07e515aacc504674d06224ac676029501682",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "人物背景要求及各自收尾归既有人物合页。"
     },
     {
@@ -714,7 +714,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "机制采用边界与暂名状态留引灯印页。"
     },
     {
@@ -727,7 +727,7 @@
       "target_sha256": "930422b1bc32bd6262121551267c32b4411715efcef31fa20db5baba79ebcf61",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶自身受伤与自以为无事归本人。"
     },
     {
@@ -740,7 +740,7 @@
       "target_sha256": "d61cde81b4042ce874010aa67c6ed14f0574dfe4548b97e2fba88524e6a6c62f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "作用机制归引灯印，不混入洗心诀。"
     },
     {
@@ -753,7 +753,7 @@
       "target_sha256": "edc95c00bcb616a693874503f73be99654b2b8552a9458825d180a37d52b2714",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "林芷晴自身查验与判断归本人。"
     },
     {
@@ -766,7 +766,7 @@
       "target_sha256": "0663ccbcf28dc6a0d61802d23ae41d9be6128a4fc88298a555d57c9c0e1985a4",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶对前次检查的记忆归本人，关联宋廷。"
     },
     {
@@ -779,7 +779,7 @@
       "target_sha256": "08b8a9491b732d838cfad05a60879b201009dd5eaf696e96c6bbbb4f3a1c1030",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "两人共同医疗过程以林芷晴查验为主完整保存，关联温乐瑶。"
     },
     {
@@ -792,7 +792,7 @@
       "target_sha256": "5ed9d3116ba9c1f9e096a284abde36e70863db5bb14c72f89743b9758b993269",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "能力限制归机制页，林的医治页回链。"
     },
     {
@@ -805,7 +805,7 @@
       "target_sha256": "eb9bc6f6a9a04d49604fe76313bac5c3e24682882e7cc8484607d3241a9fab7a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "共同追踪、村民作用与对方反制归事件页。"
     },
     {
@@ -818,7 +818,7 @@
       "target_sha256": "d00a3ba3dd8cb11510be1545a009fdf5e5713b955060ec6d00fef75f4b53949f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "林芷晴实际复查与疗伤要求归本人，伤势不会自动消失。"
     },
     {
@@ -831,7 +831,7 @@
       "target_sha256": "27f6e9b7b850d4f51bf4397133cc6d4adaf6f54fe6947206d24eb24873783ad2",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "四条机制与协作限制完整保存，保持三种机制独立。"
     },
     {
@@ -850,8 +850,9 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "共同技术不等于共谋、社会成因不等于免责的规则完整保存。"
     }
-  ]
+  ],
+  "approved_commit": "6fd90b3ff64a639125f55b03bf16fb03955acee7"
 }

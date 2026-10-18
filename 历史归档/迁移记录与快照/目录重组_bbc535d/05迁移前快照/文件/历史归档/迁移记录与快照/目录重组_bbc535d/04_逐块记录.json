@@ -1,0 +1,1964 @@
+{
+  "batch": "04",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/04_章节大纲_第一至二卷.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/04_章节大纲_第一至二卷.md",
+  "source_sha256": "1006aed9a04fd526bf8b17eddfb7497aea8863b05a1fb1fc77e5674c76b930b0",
+  "source_line_count": 752,
+  "start_commit": "6b64afbc9421cfef560188e1b1d0e28dab00cd48",
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D04-001",
+      "source_start_line": 1,
+      "source_end_line": 4,
+      "source_sha256": "94a6427b885216e814703036223da11e5a4db00e430ead3aa56a952ffdb40351",
+      "target": "剧情/章节大纲/离山至鸣锋城大纲索引.md",
+      "target_heading": "04 · 第一卷事件大纲（C 版）（1）",
+      "target_sha256": "63a5bd5dd0e709ed3ab7da13729d48aef79ab0d5bb2d27236100b36353c7d260",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 第一卷事件大纲（C 版）",
+          "after": "### 第一卷事件大纲（C 版）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容说明、阶段功能与原分幕标题归查阅入口；不据此新设分卷目录。"
+    },
+    {
+      "id": "D04-002",
+      "source_start_line": 5,
+      "source_end_line": 18,
+      "source_sha256": "15bf2db49588127ff45512128baf8172892fb16af150edd44476493c182458f8",
+      "target": "剧情/章节大纲/离山至鸣锋城大纲索引.md",
+      "target_heading": "04 · 一、卷功能与收束位置（5）",
+      "target_sha256": "64e988e3cf5cb8bc976cf13b0759e30c62856110692f5b8af13b3d4c0ca7262f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 一、卷功能与收束位置",
+          "after": "#### 一、卷功能与收束位置"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容说明、阶段功能与原分幕标题归查阅入口；不据此新设分卷目录。"
+    },
+    {
+      "id": "D04-003",
+      "source_start_line": 19,
+      "source_end_line": 20,
+      "source_sha256": "ea1b08e98245b1836ebaabd56361b152baf502e1f18df1d1fffb1d2362f7d137",
+      "target": "剧情/章节大纲/离山至鸣锋城大纲索引.md",
+      "target_heading": "04 · 二、第一幕：离山、平芜与离州（19）",
+      "target_sha256": "8ce1d47cae265f94c4695591d5a1eb6fba9ff8fbd071f5bd2b0bd99709694bad",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二、第一幕：离山、平芜与离州",
+          "after": "#### 二、第一幕：离山、平芜与离州"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容说明、阶段功能与原分幕标题归查阅入口；不据此新设分卷目录。"
+    },
+    {
+      "id": "D04-004",
+      "source_start_line": 21,
+      "source_end_line": 27,
+      "source_sha256": "2f48c5d9dad6506a6705e0a2605e67095d6c85d64e900ddca318ca5d47d89d22",
+      "target": "剧情/章节大纲/第01章_桃花尽处，霜雪路长.md",
+      "target_heading": "04 · 单元 1　桃花尽处，霜雪路长（已成稿第一章）（21）",
+      "target_sha256": "4698a582ee6d13325e74eef4b657b732bcff83a98f61670f03577f4a1272d0ee",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 1　桃花尽处，霜雪路长（已成稿第一章）",
+          "after": "##### 单元 1　桃花尽处，霜雪路长（已成稿第一章）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-005",
+      "source_start_line": 28,
+      "source_end_line": 34,
+      "source_sha256": "65c2361a567c4b56fd27e4fbee60a05d8957a129ac579c7c519c894977e3a213",
+      "target": "剧情/章节大纲/第02章_平芜日暮，一笑藏锋.md",
+      "target_heading": "04 · 单元 2　平芜日暮，一笑藏锋（已成稿第二章）（28）",
+      "target_sha256": "43cc041a359d65d1cef6e5020b1683729ae7519254e9144a5cdf84eb3282d90e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 2　平芜日暮，一笑藏锋（已成稿第二章）",
+          "after": "##### 单元 2　平芜日暮，一笑藏锋（已成稿第二章）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-006",
+      "source_start_line": 35,
+      "source_end_line": 41,
+      "source_sha256": "d5929b5860b6a354d225a469f718788867d6355aad612080a3a760b8bbe35d6a",
+      "target": "剧情/章节大纲/第03章_雪夜故人.md",
+      "target_heading": "04 · 单元 3　雪夜故人（已成稿第三章）（35）",
+      "target_sha256": "f28d4056b2de4a8b4be5fbc56b68fc364f839a8b587408797bd2c8baca8992cc",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 3　雪夜故人（已成稿第三章）",
+          "after": "##### 单元 3　雪夜故人（已成稿第三章）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-007",
+      "source_start_line": 42,
+      "source_end_line": 49,
+      "source_sha256": "6df84a6b0506f1d91cb52e365abf9313c63f6d3d2f336000c3976c074164d2d5",
+      "target": "剧情/事件大纲/离州反查与废桑庄.md",
+      "target_heading": "04 · 单元 4　渡江与梦醒离州（42）",
+      "target_sha256": "ba1dcc4279600a0adba77d295318befa3f75e357d554dd3b8dc3e0cdf133c26a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 4　渡江与梦醒离州",
+          "after": "##### 单元 4　渡江与梦醒离州"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-008",
+      "source_start_line": 50,
+      "source_end_line": 58,
+      "source_sha256": "9700d83834ad4861da0ddc2b442c15298490f3f7b1724dab7cd9fb68b5007b30",
+      "target": "剧情/事件大纲/离州反查与废桑庄.md",
+      "target_heading": "04 · 单元 5　顾辞与废桑庄（50）",
+      "target_sha256": "aef30dd344b2d3401f0ede0da9cd06ae655f2a62ee6e15cd29e197732f6e669e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 5　顾辞与废桑庄",
+          "after": "##### 单元 5　顾辞与废桑庄"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-009",
+      "source_start_line": 59,
+      "source_end_line": 62,
+      "source_sha256": "b45472ae0de2cc207b618114f5902ce160e3c400b37573198a43b67cdc95dc95",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 第四章详细大纲（暂名《梦醒离州》）（59）",
+      "target_sha256": "f34646bed3b73c8fa74accd3f4160a6c459f122f09cc5b02f37138bcf5e6b313",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第四章详细大纲（暂名《梦醒离州》）",
+          "after": "##### 第四章详细大纲（暂名《梦醒离州》）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-010",
+      "source_start_line": 63,
+      "source_end_line": 71,
+      "source_sha256": "b055176afc6fe59b22d6cbae8aa2a34fdc25d8524da19801d98a2579ba55820d",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 一、车中噩梦：被掰开的手（63）",
+      "target_sha256": "fa939c260226ab5136dfc29d36da49896fa72048c6700aba751dd690af21e463",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 一、车中噩梦：被掰开的手",
+          "after": "###### 一、车中噩梦：被掰开的手"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-011",
+      "source_start_line": 72,
+      "source_end_line": 78,
+      "source_sha256": "a2c313dc1432924f8ad45ba3399dceebfaaf87e820a5e9ab69abe87900edfc27",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 二、梦醒：七年以后仍握着空手（72）",
+      "target_sha256": "41d38af09d669c519712932c6e5d7b907a758630c928bbc5e983e6c643e4a5cf",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、梦醒：七年以后仍握着空手",
+          "after": "###### 二、梦醒：七年以后仍握着空手"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-012",
+      "source_start_line": 79,
+      "source_end_line": 84,
+      "source_sha256": "63322c559ae7cec9d57640e7ae43157f3ba76acdebf627302248c476eae61c28",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 三、进入离州：繁华第一次真正压到眼前（79）",
+      "target_sha256": "61ea57ff0fa508ec932c977e8b5f956bd6a57157ccaa8f8b992650aef7d06777",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、进入离州：繁华第一次真正压到眼前",
+          "after": "###### 三、进入离州：繁华第一次真正压到眼前"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-013",
+      "source_start_line": 85,
+      "source_end_line": 92,
+      "source_sha256": "cb39242825004cfb43267c122c2d2008d7bdce63f4d1af51de0eebe828fc4d94",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 四、书图铺初见顾辞：先看见一块磨旧的牌（85）",
+      "target_sha256": "9469388dfb5a1014d976277a0c90ffacd9ff5ad4020bdb88c88c2004537a93c8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、书图铺初见顾辞：先看见一块磨旧的牌",
+          "after": "###### 四、书图铺初见顾辞：先看见一块磨旧的牌"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-014",
+      "source_start_line": 93,
+      "source_end_line": 100,
+      "source_sha256": "ee21160044689f52ca7d2a4bc431e53d3ee3525eae4e3cd306f7897779f2d3f9",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 五、旧西门反查：能力来自知道问谁（93）",
+      "target_sha256": "a0b20085239bef2f3c8412235547abc107efb2189f88e4031d38578fffefc4ca",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 五、旧西门反查：能力来自知道问谁",
+          "after": "###### 五、旧西门反查：能力来自知道问谁"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-015",
+      "source_start_line": 101,
+      "source_end_line": 108,
+      "source_sha256": "e494df3d13532309bc5008d3a97b271a7b6928b9f122208e8a33f34455ce7a3b",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 六、订车与夜谈：轻微仰慕开始有根据（101）",
+      "target_sha256": "8d04981aad9eba04d79f3d4af67d0f5bfe8e89ad4479587e4e2045d027fe5d2f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 六、订车与夜谈：轻微仰慕开始有根据",
+          "after": "###### 六、订车与夜谈：轻微仰慕开始有根据"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-016",
+      "source_start_line": 109,
+      "source_end_line": 115,
+      "source_sha256": "075daac5bf9ddb8780e1fe9e06479892cb992aa45ebeab85b6843fb210acfd6f",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 七、西行两日：亲近但不越界（109）",
+      "target_sha256": "f6f489b231fc98f132e2d15a70fa17702f86bc6fdac40eca6a3a0225853f8f5d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 七、西行两日：亲近但不越界",
+          "after": "###### 七、西行两日：亲近但不越界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-017",
+      "source_start_line": 116,
+      "source_end_line": 122,
+      "source_sha256": "b52e5d6f7e37456bbe48dbd5fec4fc5f467d2208fe93f1e25d8c53f6425d7971",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 八、废桑庄：梦里的井并不存在（116）",
+      "target_sha256": "84388acc9c89fbd0e96a4c195bafdb0daf8a759f998b56d61b04b9979bff6d4f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 八、废桑庄：梦里的井并不存在",
+          "after": "###### 八、废桑庄：梦里的井并不存在"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-018",
+      "source_start_line": 123,
+      "source_end_line": 129,
+      "source_sha256": "0878a3d614fb351ce33d7df67d54f4f2dc93c0ab6b26d94847d5d27c436ecdf4",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "04 · 九、本章结束状态与禁区（123）",
+      "target_sha256": "4a68e0a76a66ec562705138c5f915f21bbf44073034436b553a7b85ccf7c41c8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 九、本章结束状态与禁区",
+          "after": "###### 九、本章结束状态与禁区"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-019",
+      "source_start_line": 130,
+      "source_end_line": 131,
+      "source_sha256": "b87c433844d75b78831d56855a47a070bf9b90f825c3d962a8694406566ae35e",
+      "target": "剧情/章节大纲/离山至鸣锋城大纲索引.md",
+      "target_heading": "04 · 三、第二幕：云京、率土仪与白语方（130）",
+      "target_sha256": "0b639fafa049794e560bd82fa27429833618bb307a56e03db0ecf3cea13a2e24",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 三、第二幕：云京、率土仪与白语方",
+          "after": "#### 三、第二幕：云京、率土仪与白语方"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容说明、阶段功能与原分幕标题归查阅入口；不据此新设分卷目录。"
+    },
+    {
+      "id": "D04-020",
+      "source_start_line": 132,
+      "source_end_line": 137,
+      "source_sha256": "554d3b05949d9715f173ed2b62e6a4cc0002d04ebc9d22e2483c43ca8bbb61d6",
+      "target": "剧情/事件大纲/云京入城与率土仪查询.md",
+      "target_heading": "04 · 单元 6　徒步入京（132）",
+      "target_sha256": "4222ca71860b5e579b504cae759ac1e418e46931c6a9eeb50be0c2e57a2b69f1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 6　徒步入京",
+          "after": "##### 单元 6　徒步入京"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-021",
+      "source_start_line": 138,
+      "source_end_line": 143,
+      "source_sha256": "eb188225aca953e45b9ee11e765b8fe6a845bf4e8d0802815054ff5720ea75e7",
+      "target": "剧情/事件大纲/云京入城与率土仪查询.md",
+      "target_heading": "04 · 单元 7　百工展殿（138）",
+      "target_sha256": "5b022ae819dbc03d28b31b53343b70f8303404f34783d760aa48abff4c44ce78",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 7　百工展殿",
+          "after": "##### 单元 7　百工展殿"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-022",
+      "source_start_line": 144,
+      "source_end_line": 151,
+      "source_sha256": "cdfa918840bf1f06020e6c1a250a731d3fd99d3f3f73eb9658423d3eca5df218",
+      "target": "剧情/事件大纲/云京入城与率土仪查询.md",
+      "target_heading": "04 · 单元 8　张老执事与夜查（144）",
+      "target_sha256": "4faa11d1490016eabb3be5cc36ed0f73978056462c9b344d13f93e2cd87d585e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 8　张老执事与夜查",
+          "after": "##### 单元 8　张老执事与夜查"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-023",
+      "source_start_line": 152,
+      "source_end_line": 155,
+      "source_sha256": "30737c32344300e312ecaf1397c27057344ff3776d9565dafc51d135b1c1effe",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 第五章详细大纲（《旧道尽处，问路经纬》）（152）",
+      "target_sha256": "6887a32a3f80917afbff5d6e03655f07a936857c7d74f126401752b1c643efce",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第五章详细大纲（《旧道尽处，问路经纬》）",
+          "after": "##### 第五章详细大纲（《旧道尽处，问路经纬》）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-024",
+      "source_start_line": 156,
+      "source_end_line": 162,
+      "source_sha256": "80c044dd59608ada55b2ad6c8ddbd64181fe9f90258658a6b830ba285aac9acb",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 一、重返旧院：先把能查的地方查尽（156）",
+      "target_sha256": "42ff479e410a33cbe151235c15a8fed1a507a527edcde20ec08c8b94b6abb4d7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 一、重返旧院：先把能查的地方查尽",
+          "after": "###### 一、重返旧院：先把能查的地方查尽"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-025",
+      "source_start_line": 163,
+      "source_end_line": 171,
+      "source_sha256": "9d64ee91a944ce67dbdd2dababb8dbe117a187fe59986b72306bcfc1f633c801",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 二、沿旧车道入野：希望被一条条岔路耗尽（163）",
+      "target_sha256": "0959a8a9a19c0d06c5e2031845a99df65b9d7b89c76952bb53757e20d2cbb503",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、沿旧车道入野：希望被一条条岔路耗尽",
+          "after": "###### 二、沿旧车道入野：希望被一条条岔路耗尽"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-026",
+      "source_start_line": 172,
+      "source_end_line": 178,
+      "source_sha256": "6c7f43ae6f5867e1ba20341bb373db3fe3d3b93419a2c63bb71e1457f19b16a5",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 三、返城与辞别：顾辞给得起方法，给不起同行（172）",
+      "target_sha256": "94a4a1a51ea404368c4edb822b7caf22d63811ae89ab0be75599709d1e6a2262",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、返城与辞别：顾辞给得起方法，给不起同行",
+          "after": "###### 三、返城与辞别：顾辞给得起方法，给不起同行"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-027",
+      "source_start_line": 179,
+      "source_end_line": 186,
+      "source_sha256": "5267c554a4215ab91c79c249ff47cae718296b858b7092eea375c2a77223b08d",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 四、十八日官道：巨大秩序与层叠负担（179）",
+      "target_sha256": "5e263c1210847bbc82408631813a4b6a6b5bb3c285a74cf6a4a619cfd28da954",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、十八日官道：巨大秩序与层叠负担",
+          "after": "###### 四、十八日官道：巨大秩序与层叠负担"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-028",
+      "source_start_line": 187,
+      "source_end_line": 192,
+      "source_sha256": "71962f4f978e021e0db01321c5112c6e620fb5d3b9eb05d7c457aa3c9250cc79",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 五、云京初见：人人守礼，却没人等她（187）",
+      "target_sha256": "aeb635a11576eb5eb49681dee76dd1255433ca4870d58aa5a8696a4ea2286a5f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 五、云京初见：人人守礼，却没人等她",
+          "after": "###### 五、云京初见：人人守礼，却没人等她"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-029",
+      "source_start_line": 193,
+      "source_end_line": 200,
+      "source_sha256": "f8eeb209f476db7c97b41825e83350fd393df93dee236c75eade6f8a11a1a44d",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 六、百工展殿：看得见，却不能用（193）",
+      "target_sha256": "e6dad0f208721ef055d1da3e2ff99b52cae7f99b329f5829c5d85192633b4c52",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 六、百工展殿：看得见，却不能用",
+          "after": "###### 六、百工展殿：看得见，却不能用"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-030",
+      "source_start_line": 201,
+      "source_end_line": 209,
+      "source_sha256": "e246c6a9dc01517c2d3c959e872d193cc811ffa26107e75d1ac7b1a1e144f4bf",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "04 · 七、本章结束状态与禁区（201）",
+      "target_sha256": "036ef2cdf58d39acbcab098cd8f297358b96ca84a3b96bf0e4f82b4d65e2c5eb",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 七、本章结束状态与禁区",
+          "after": "###### 七、本章结束状态与禁区"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-031",
+      "source_start_line": 210,
+      "source_end_line": 213,
+      "source_sha256": "7329b91200aa3896a565abd96d21a3fb122da9b66b31b2b7c0cc286fa25d1c13",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 第六章详细大纲（《门里门外，一仪两途》）（210）",
+      "target_sha256": "d8fe71c1565bb59e22dde4671275c6aa26a77c50de8808e59b640b1c39bb36b7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第六章详细大纲（《门里门外，一仪两途》）",
+          "after": "##### 第六章详细大纲（《门里门外，一仪两途》）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-032",
+      "source_start_line": 214,
+      "source_end_line": 219,
+      "source_sha256": "95b86807fc1c3d63525a29eb68ec83e888343d4312bee591c285e79d84d18778",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 一、再问无果：卷册散落（214）",
+      "target_sha256": "cbb901c5304acf1ee9d2f0c09aecd5afd8ee04888468edc82628eed96bfd6320",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 一、再问无果：卷册散落",
+          "after": "###### 一、再问无果：卷册散落"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-033",
+      "source_start_line": 220,
+      "source_end_line": 225,
+      "source_sha256": "d1c7716b8578173154222e68d11a748fe9d7851b9c2ed681234f11b802180b08",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 二、门内秩序：张惟敬不能报恩越权（220）",
+      "target_sha256": "6b42cf3384b91beb83837dbc9f2ee10152ed860070077fc5257da84da9cfab6a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、门内秩序：张惟敬不能报恩越权",
+          "after": "###### 二、门内秩序：张惟敬不能报恩越权"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-034",
+      "source_start_line": 226,
+      "source_end_line": 232,
+      "source_sha256": "64d8597e8820f576dc26ae63031caf2900d0a111e6cb4b317ee963ce208281b4",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 三、白语方初见：得到后日晚间的承诺（226）",
+      "target_sha256": "ac3e35a95dc9c45df591052b2d795cac77174a5c799f63334ab1a165ec9d8294",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、白语方初见：得到后日晚间的承诺",
+          "after": "###### 三、白语方初见：得到后日晚间的承诺"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-035",
+      "source_start_line": 233,
+      "source_end_line": 238,
+      "source_sha256": "7f440c98b6612802c4f8443dce4a38fdcb0b415e0f20b66a7486d183bfef4344",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 四、隔日等待：希望不能立即兑现（233）",
+      "target_sha256": "2fc92e87dc7cfbb457e4b91cba07502ffb480fafb82def535f693ff5b3400a4a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、隔日等待：希望不能立即兑现",
+          "after": "###### 四、隔日等待：希望不能立即兑现"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-036",
+      "source_start_line": 239,
+      "source_end_line": 247,
+      "source_sha256": "2a983f2bb9234e3c563d429f6fb699205706ea05c9a98d8bd0aa3784746f6660",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 五、夜入道院：公务路线先于私人请求（239）",
+      "target_sha256": "6b8c5cf8606cd8cd6835b74d980f57de082a5becf1b9a70d0f5c7fb42dada924",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 五、夜入道院：公务路线先于私人请求",
+          "after": "###### 五、夜入道院：公务路线先于私人请求"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-037",
+      "source_start_line": 248,
+      "source_end_line": 255,
+      "source_sha256": "a0df51136619ccc5769152201f5a4950eff9cf1d073e818fc9cbfebf0e28def0",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 六、四十七座临水镇：答案忽然变得太多（248）",
+      "target_sha256": "a9143073992e6f21799537c5e451fd4550459ee19c6d8c4156d5a2d72a6b12ae",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 六、四十七座临水镇：答案忽然变得太多",
+          "after": "###### 六、四十七座临水镇：答案忽然变得太多"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-038",
+      "source_start_line": 256,
+      "source_end_line": 263,
+      "source_sha256": "24a1a53c4dd9287c279de60045aaa1739d241eefa05f5bb282a59b7f9f0dcf6d",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 七、走出门外：把四十七条路收束成一条（256）",
+      "target_sha256": "ef9abdbca073395a16cfdb90ef0de638f3e00e5778afc499d0cb44c667e24c6f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 七、走出门外：把四十七条路收束成一条",
+          "after": "###### 七、走出门外：把四十七条路收束成一条"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-039",
+      "source_start_line": 264,
+      "source_end_line": 270,
+      "source_sha256": "22a774d7f666ef7bc6b99fb41154bcaf6dd7cb238770eb827242820e0577bbfe",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "04 · 八、本章结束状态与禁区（264）",
+      "target_sha256": "2fdfb7bbc618d2908c81639a41478b43e4742a481fe9534f864d7dda2b65cdc1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 八、本章结束状态与禁区",
+          "after": "###### 八、本章结束状态与禁区"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-040",
+      "source_start_line": 271,
+      "source_end_line": 278,
+      "source_sha256": "832e28549d8d06520c8069b4c8e5073fb5639402a6cb0ea9c24cfb006f6ad3a2",
+      "target": "剧情/事件大纲/清原县同行与定情.md",
+      "target_heading": "04 · 单元 9　定风门与车谈（271）",
+      "target_sha256": "2ca148619976f3cfa9e37e2aeb1e71c4b7a82bade10b4e530ba71b01cb582df2",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 9　定风门与车谈",
+          "after": "##### 单元 9　定风门与车谈"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-041",
+      "source_start_line": 279,
+      "source_end_line": 285,
+      "source_sha256": "5af03ee936808c9abdb4e87087b3b962eecab504d5e908d1f28013708fac1692",
+      "target": "剧情/事件大纲/清原县同行与定情.md",
+      "target_heading": "04 · 单元 10　错误的临水镇（279）",
+      "target_sha256": "c99c49d23456cd5ee2b15e0a7cb5907a1a6782408af9de60da8cf59c7eb0e107",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 10　错误的临水镇",
+          "after": "##### 单元 10　错误的临水镇"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-042",
+      "source_start_line": 286,
+      "source_end_line": 289,
+      "source_sha256": "30d75efef7183e1654824c56223e8256f99cfa4e7b3ebc4842c3a2adc7e87ba5",
+      "target": "剧情/章节大纲/第07章_长路同车，旧事相闻.md",
+      "target_heading": "04 · 第七章详细大纲《长路同车，旧事相闻》（286）",
+      "target_sha256": "08a9900f73fcb956784e48ea57eec7d0a67c6c885918f972a6bdb7374657f804",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第七章详细大纲《长路同车，旧事相闻》",
+          "after": "##### 第七章详细大纲《长路同车，旧事相闻》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-043",
+      "source_start_line": 290,
+      "source_end_line": 298,
+      "source_sha256": "e4e466a5826ae58a1b93b9aa658c0dc40662ee4e473627c9d06f537ddaa2e4ea",
+      "target": "剧情/章节大纲/第07章_长路同车，旧事相闻.md",
+      "target_heading": "04 · 一、定风门上车：准备工作只作回声（290）",
+      "target_sha256": "f78bc6d5e42179201b11fdc587c8996827596b7fcb6e9bd44cf8e81736af876e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 一、定风门上车：准备工作只作回声",
+          "after": "###### 一、定风门上车：准备工作只作回声"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-044",
+      "source_start_line": 299,
+      "source_end_line": 313,
+      "source_sha256": "17458d1147f0b54aa062f1c4d4a238dd7eb97b420c69f93aaf581e21c98685b1",
+      "target": "剧情/章节大纲/第07章_长路同车，旧事相闻.md",
+      "target_heading": "04 · 二、车厢长谈上半：她怎样失去故乡（299）",
+      "target_sha256": "f0169144c466b3164e56e463319f1d5e6ef1b3e87c6cb4d1f375cf04161db1fa",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、车厢长谈上半：她怎样失去故乡",
+          "after": "###### 二、车厢长谈上半：她怎样失去故乡"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-045",
+      "source_start_line": 314,
+      "source_end_line": 326,
+      "source_sha256": "0c74457f58d5bcc526279c384eb06f12ae179418407c4b301aff5496bfe2861b",
+      "target": "剧情/章节大纲/第07章_长路同车，旧事相闻.md",
+      "target_heading": "04 · 三、车厢长谈下半：从手足谈到两种宗门生活（314）",
+      "target_sha256": "0d2518184032ff76486c394700e1b99126a0a311505d8804d5fa903ace43ce86",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、车厢长谈下半：从手足谈到两种宗门生活",
+          "after": "###### 三、车厢长谈下半：从手足谈到两种宗门生活"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-046",
+      "source_start_line": 327,
+      "source_end_line": 332,
+      "source_sha256": "a721034aae8d561287bd293c28231753f7bfa18727b5d64076f74bfced81e39e",
+      "target": "剧情/章节大纲/第07章_长路同车，旧事相闻.md",
+      "target_heading": "04 · 四、本章边界（327）",
+      "target_sha256": "fc4e4130acd233dc745b5d7aee3925ca82058ca0942b1089278c44d5ce80730e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、本章边界",
+          "after": "###### 四、本章边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-047",
+      "source_start_line": 333,
+      "source_end_line": 336,
+      "source_sha256": "2f0b84cb2d81afe0b9376a9736c90cd4fbdb8786ac4a5838f01dafe0087f06c3",
+      "target": "剧情/章节大纲/第08章_山川无答，归期有信.md",
+      "target_heading": "04 · 第八章详细大纲《山川无答，归期有信》（333）",
+      "target_sha256": "7b5d8a7669ffc1cc4fee04d4309d0cfe51c50097c8ec508f9697381d9b035c6f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第八章详细大纲《山川无答，归期有信》",
+          "after": "##### 第八章详细大纲《山川无答，归期有信》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-048",
+      "source_start_line": 337,
+      "source_end_line": 347,
+      "source_sha256": "93ce8fe0848e2e0f06a3c447285d8257daaf5f619e4a8e7601dcd31f6df7b6c5",
+      "target": "剧情/章节大纲/第08章_山川无答，归期有信.md",
+      "target_heading": "04 · 一、两日查访：共同做事，而非列行程（337）",
+      "target_sha256": "709fcdd2fd0a624a5ed964aa173b609c281bee983aa26cb85169abbf1c39ffd8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 一、两日查访：共同做事，而非列行程",
+          "after": "###### 一、两日查访：共同做事，而非列行程"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-049",
+      "source_start_line": 348,
+      "source_end_line": 359,
+      "source_sha256": "704d09d8fb0e06772ee77636fd5a0b53c6d11c0a722b49964bf802d40ceb5833",
+      "target": "剧情/章节大纲/第08章_山川无答，归期有信.md",
+      "target_heading": "04 · 二、冰坡清晨：山川没有回答，彼此给出归期（348）",
+      "target_sha256": "37405e1267426c50b012bd36819bd54a4b44f7a419980be41300bdac0f98bcb2",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、冰坡清晨：山川没有回答，彼此给出归期",
+          "after": "###### 二、冰坡清晨：山川没有回答，彼此给出归期"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-050",
+      "source_start_line": 360,
+      "source_end_line": 370,
+      "source_sha256": "4ebd90831a6966248e33d99acf4c1bc4908055aaeb531b2a7464bc13c1f02745",
+      "target": "剧情/章节大纲/第08章_山川无答，归期有信.md",
+      "target_heading": "04 · 三、甜味、伏笔、信息边界与禁区（360）",
+      "target_sha256": "40cf10748e7559aa8c9c4d4306e69298020b4ac190d51e1e0f975a6652e0c3a3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、甜味、伏笔、信息边界与禁区",
+          "after": "###### 三、甜味、伏笔、信息边界与禁区"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-051",
+      "source_start_line": 371,
+      "source_end_line": 378,
+      "source_sha256": "53227161f748754c1cb3f23ecc1332e7ca790fd6e6f750bab20f078e722dcfc1",
+      "target": "剧情/章节大纲/第09章_同檐异室，灯火初长.md",
+      "target_heading": "04 · 第九章详细大纲《同檐异室，灯火初长》（371）",
+      "target_sha256": "106d619d1e89fae1387cdf86ccd07e5888ca2e9ba7107e4b472fbdb0ebc9322d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第九章详细大纲《同檐异室，灯火初长》",
+          "after": "##### 第九章详细大纲《同檐异室，灯火初长》"
+        },
+        {
+          "kind": "heading",
+          "before": "#### 一、开章定位：搬入数日后的一天",
+          "after": "###### 一、开章定位：搬入数日后的一天"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-052",
+      "source_start_line": 379,
+      "source_end_line": 384,
+      "source_sha256": "1c227b6487fb2748a222e379adf1ccb64ff71448adebaff37dd56155fab2cbbe",
+      "target": "剧情/章节大纲/第09章_同檐异室，灯火初长.md",
+      "target_heading": "04 · 二、清晨：两扇房门已经有了各自的声音（379）",
+      "target_sha256": "789606fe493c8875a132243b99382a94bb7ec22affdc09d0329c5210d4506a95",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、清晨：两扇房门已经有了各自的声音",
+          "after": "###### 二、清晨：两扇房门已经有了各自的声音"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-053",
+      "source_start_line": 385,
+      "source_end_line": 390,
+      "source_sha256": "8277249c114b1900bf219c1e38d88b7b95b84f39c9d6008ff7c008c5a19e7a0f",
+      "target": "剧情/章节大纲/第09章_同檐异室，灯火初长.md",
+      "target_heading": "04 · 三、白日：同一张桌上的路线与针线（385）",
+      "target_sha256": "c92db0195cf86de0cd98827c8e05eff6a994e26283851e44d242d352e8ddabb7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、白日：同一张桌上的路线与针线",
+          "after": "###### 三、白日：同一张桌上的路线与针线"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-054",
+      "source_start_line": 391,
+      "source_end_line": 396,
+      "source_sha256": "01c7682b877307922dc6d7d50172819ba3c2b51bfb092ff4fa219422f34a3c0c",
+      "target": "剧情/章节大纲/第09章_同檐异室，灯火初长.md",
+      "target_heading": "04 · 四、傍晚：有人回到这间屋子（391）",
+      "target_sha256": "b63c7208c594dcb73ed72488af37683a91f1420b5b38ed490d781c891953c2e8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、傍晚：有人回到这间屋子",
+          "after": "###### 四、傍晚：有人回到这间屋子"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-055",
+      "source_start_line": 397,
+      "source_end_line": 403,
+      "source_sha256": "c25dd7a9f37420cb112da8a195e5201af1e614a8fdfacaaf45e85e3464e259c8",
+      "target": "剧情/章节大纲/第09章_同檐异室，灯火初长.md",
+      "target_heading": "04 · 五、灯下魅术：从玩闹到同房（397）",
+      "target_sha256": "5255bea57f9df73f0c7e4cdabd177eb9edc65915ee8b78554fd22d0037387d57",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 五、灯下魅术：从玩闹到同房",
+          "after": "###### 五、灯下魅术：从玩闹到同房"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-056",
+      "source_start_line": 404,
+      "source_end_line": 410,
+      "source_sha256": "8a510d5fd6a9f1535462b661eb0294751047c61782a59871223a6f6b04388077",
+      "target": "剧情/章节大纲/第09章_同檐异室，灯火初长.md",
+      "target_heading": "04 · 六、本章边界（404）",
+      "target_sha256": "c362178753a9d6df928c274709788b09320cd928cd7192d49a50050e6c3c166c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 六、本章边界",
+          "after": "###### 六、本章边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-057",
+      "source_start_line": 411,
+      "source_end_line": 419,
+      "source_sha256": "8d8a9716657df13c9639a51a144c5907e32e9b7d3314b84a3c591fc0793727b2",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 第十章详细大纲《灵台相照，灯影生隙》（暂名）（411）",
+      "target_sha256": "70a7eeee1c1d0e6e390b246155308746b11c0224936ba50c40458328f95fda88",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第十章详细大纲《灵台相照，灯影生隙》（暂名）",
+          "after": "##### 第十章详细大纲《灵台相照，灯影生隙》（暂名）"
+        },
+        {
+          "kind": "heading",
+          "before": "#### 一、开篇已经交换本源：元阴元阳俱在，共振却迟迟不成",
+          "after": "###### 一、开篇已经交换本源：元阴元阳俱在，共振却迟迟不成"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-058",
+      "source_start_line": 420,
+      "source_end_line": 426,
+      "source_sha256": "71e430c5db4eaad8d93e9502c0e001270e542c4707eba34ddf50ebe7b307d441",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 二、允许失败：白语方真正停下，她才不必继续抵抗（420）",
+      "target_sha256": "19e6cb7019a63dbe99a1e79ce3cef486f73a6de4be293fdbcca783df5c196014",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、允许失败：白语方真正停下，她才不必继续抵抗",
+          "after": "###### 二、允许失败：白语方真正停下，她才不必继续抵抗"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-059",
+      "source_start_line": 427,
+      "source_end_line": 433,
+      "source_sha256": "4809d0a04e566a45a8ffdfec2b42c84db9ea56995cadc853c6dbc5ce3af293e7",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 三、从等待到共振：不是寻找路径，而是让已经交换的气息流动（427）",
+      "target_sha256": "f4d150be89794229b79026df0ae8ed8ea853346ae509dbbb415f7fc9819fdf9d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、从等待到共振：不是寻找路径，而是让已经交换的气息流动",
+          "after": "###### 三、从等待到共振：不是寻找路径，而是让已经交换的气息流动"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-060",
+      "source_start_line": 434,
+      "source_end_line": 441,
+      "source_sha256": "c580363ee2c5615d03548770ef5377b8ce7d08b1f2b9a772737d25cb45c7b094",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 四、桃花痕与安雪琪：她先交出了自己的难堪（434）",
+      "target_sha256": "b8840422ed382f39f650bdb116dbb91fecd919d78e11ff79024b90e0244d7905",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、桃花痕与安雪琪：她先交出了自己的难堪",
+          "after": "###### 四、桃花痕与安雪琪：她先交出了自己的难堪"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-061",
+      "source_start_line": 442,
+      "source_end_line": 448,
+      "source_sha256": "7a539115d5aaf44203a27f7b8594e739aa8fa146743664612fff4d944a4ec77f",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 五、讨论以后完成调息：安全经验不等于创伤痊愈（442）",
+      "target_sha256": "f8c3ac8b643ea13758ba958d69a2767c31000fc9deb764f3e6a21f267ed0e132",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 五、讨论以后完成调息：安全经验不等于创伤痊愈",
+          "after": "###### 五、讨论以后完成调息：安全经验不等于创伤痊愈"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-062",
+      "source_start_line": 449,
+      "source_end_line": 456,
+      "source_sha256": "3bff212ca4a8dd9abf0142abcf2e2f5a9b2fd64a26dae214c6fbbcd467e19c0b",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 六、两日以后：私下被接纳的人，在外只是“温道友”（449）",
+      "target_sha256": "147f1a86620d8e233f3b9e8d9dec1b4cd26a660d90d3ea62b5794a7cc92040e7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 六、两日以后：私下被接纳的人，在外只是“温道友”",
+          "after": "###### 六、两日以后：私下被接纳的人，在外只是“温道友”"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-063",
+      "source_start_line": 457,
+      "source_end_line": 465,
+      "source_sha256": "58b30e714e7571fea735909220070a84269298c9435285ef2fc85b62b2e708a1",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 七、温柔是否只是一种熟练：她无法回答的第一道裂缝（457）",
+      "target_sha256": "55dadc932f4827e792f7c3cd106161792997db8d46dbd7355631a6a490d2a18e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 七、温柔是否只是一种熟练：她无法回答的第一道裂缝",
+          "after": "###### 七、温柔是否只是一种熟练：她无法回答的第一道裂缝"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-064",
+      "source_start_line": 466,
+      "source_end_line": 475,
+      "source_sha256": "debe78ee8c2863cf3a1b9405c28f9265cf31a97ee2c28b464cc3e72063bf1366",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "04 · 八、本章边界（466）",
+      "target_sha256": "74b2d177e9fc1451b6a973fcad948c349f0f25b948577614fd33f5d1b8e51764",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 八、本章边界",
+          "after": "###### 八、本章边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-065",
+      "source_start_line": 476,
+      "source_end_line": 485,
+      "source_sha256": "6f6a37e76f4870f16e7050bb3e81f6c1752c708060ca32bee83bdc7b4a7c7b0d",
+      "target": "剧情/章节大纲/第11章_梅香入户，纸上成家.md",
+      "target_heading": "04 · 第十一章详细大纲《梅香入户，纸上成家》（476）",
+      "target_sha256": "80536942fbb02d94440a0396160e82c7104426cc32a1bf3b1dbecf1d0702a589",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第十一章详细大纲《梅香入户，纸上成家》",
+          "after": "##### 第十一章详细大纲《梅香入户，纸上成家》"
+        },
+        {
+          "kind": "heading",
+          "before": "#### 一、一月二十八日清晨：他先把选择还给她",
+          "after": "###### 一、一月二十八日清晨：他先把选择还给她"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-066",
+      "source_start_line": 486,
+      "source_end_line": 492,
+      "source_sha256": "39fbf902bb2c81d7bc073c04fbd3989518d5e2de0c332baf0b6580645a15146d",
+      "target": "剧情/章节大纲/第11章_梅香入户，纸上成家.md",
+      "target_heading": "04 · 二、一次低风险的公开承认：足以打动她，却没有触及白家（486）",
+      "target_sha256": "5f2e37be1d262a7053083c10205b35ab89c2400d96ff1209f57b5f8413f6d313",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、一次低风险的公开承认：足以打动她，却没有触及白家",
+          "after": "###### 二、一次低风险的公开承认：足以打动她，却没有触及白家"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-067",
+      "source_start_line": 493,
+      "source_end_line": 499,
+      "source_sha256": "8233bdc4d636a4628b9c09fae3419a132360d1a36b67f4271f8afa520803cce2",
+      "target": "剧情/章节大纲/第11章_梅香入户，纸上成家.md",
+      "target_heading": "04 · 三、一月底至二月十二日：纸上成家（493）",
+      "target_sha256": "b371041528a01750ca2ab3abe9be749c1bc7cc125ec152aeb5200af73d47f3da",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、一月底至二月十二日：纸上成家",
+          "after": "###### 三、一月底至二月十二日：纸上成家"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-068",
+      "source_start_line": 500,
+      "source_end_line": 506,
+      "source_sha256": "fdc472cffbf0da4ca145b9ac5ea3412ea6e22e0cc0befa2799d373b4d4808cc8",
+      "target": "剧情/章节大纲/第11章_梅香入户，纸上成家.md",
+      "target_heading": "04 · 四、白家与卢家的影子：他不断把见父母推迟（500）",
+      "target_sha256": "892cb86e7f590b3ec92c50f62475fa742a5a08384d851e718976923b57f1fb1c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、白家与卢家的影子：他不断把见父母推迟",
+          "after": "###### 四、白家与卢家的影子：他不断把见父母推迟"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-069",
+      "source_start_line": 507,
+      "source_end_line": 513,
+      "source_sha256": "3f9f37bbd6138b0f45515e2ceb5a510d2d7aedab39dad1c9ea264dcc82fa43b1",
+      "target": "剧情/章节大纲/第11章_梅香入户，纸上成家.md",
+      "target_heading": "04 · 五、姐姐回信与被写下来的未来（507）",
+      "target_sha256": "ff9b8cb337e7400ad300cc6ea51f1f4011461be92e618c99226b294f2f8aea72",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 五、姐姐回信与被写下来的未来",
+          "after": "###### 五、姐姐回信与被写下来的未来"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-070",
+      "source_start_line": 514,
+      "source_end_line": 521,
+      "source_sha256": "e4cc7374d6b55d838e0952bdeccb3f239dc1c868e1122020fc0531c4f248f884",
+      "target": "剧情/章节大纲/第11章_梅香入户，纸上成家.md",
+      "target_heading": "04 · 六、本章边界（514）",
+      "target_sha256": "3b89b1fdc0fec9fcb92ba9e296acd6d6f8f01bf088210df7ccbd929935dc0012",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 六、本章边界",
+          "after": "###### 六、本章边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-071",
+      "source_start_line": 522,
+      "source_end_line": 529,
+      "source_sha256": "4d8616c1f46736432378853a639f1f3d69847bb5b048f39d4a4581a40bb00d4e",
+      "target": "剧情/章节大纲/第12章_桃灯正热，归路已寒.md",
+      "target_heading": "04 · 第十二章详细大纲《桃灯正热，归路已寒》（522）",
+      "target_sha256": "a4622440aac92207446d6dd8c798772bc44cd27202c32375d015b217faa10a14",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第十二章详细大纲《桃灯正热，归路已寒》",
+          "after": "##### 第十二章详细大纲《桃灯正热，归路已寒》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-072",
+      "source_start_line": 530,
+      "source_end_line": 531,
+      "source_sha256": "cc54b22fd0761a51e0f6f420b9c2fa42a186f5fa21162687f8692ca6deb77199",
+      "target": "剧情/章节大纲/离山至鸣锋城大纲索引.md",
+      "target_heading": "04 · 四、第三幕：雪路、凤笙村与林芷晴（530）",
+      "target_sha256": "fddf457ffd001b6613d4136da447aff799868f580ad2da86c69c40027b9753c6",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 四、第三幕：雪路、凤笙村与林芷晴",
+          "after": "#### 四、第三幕：雪路、凤笙村与林芷晴"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容说明、阶段功能与原分幕标题归查阅入口；不据此新设分卷目录。"
+    },
+    {
+      "id": "D04-073",
+      "source_start_line": 532,
+      "source_end_line": 537,
+      "source_sha256": "757943efcd52413eb7f2a95737e7d684a361695bd1ae724819250f22a0240980",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 第十三章详细大纲《旧岁有歌，雪路无声》（532）",
+      "target_sha256": "1137bca2425e9d0b891d444abb3c16f03e16e94df0a95456bca3dd27cb8d3775",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第十三章详细大纲《旧岁有歌，雪路无声》",
+          "after": "##### 第十三章详细大纲《旧岁有歌，雪路无声》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-074",
+      "source_start_line": 538,
+      "source_end_line": 544,
+      "source_sha256": "185d76d52b0e5e67689ee2e8020481447bb861561037c9ccad82157ca56c2c81",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 一、离开云京：身体已经上路，念头仍留在小院（538）",
+      "target_sha256": "868bef14c2b01eade99b6e660342c2b76d7c666fbc5639804db237fb4daff809",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 一、离开云京：身体已经上路，念头仍留在小院",
+          "after": "###### 一、离开云京：身体已经上路，念头仍留在小院"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-075",
+      "source_start_line": 545,
+      "source_end_line": 551,
+      "source_sha256": "226922b59893c62c40b76ec5bce0296172d236ba0c5fa85e9db8b5071383a399",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 二、《净魂洗心诀》不能替她忘记（545）",
+      "target_sha256": "4965bb925b8bbd998fc5ae509969adb515d11cdc0431f9e506e7a4ab9a9ab27c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 二、《净魂洗心诀》不能替她忘记",
+          "after": "###### 二、《净魂洗心诀》不能替她忘记"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-076",
+      "source_start_line": 552,
+      "source_end_line": 557,
+      "source_sha256": "6a1c23b6e1ae552e2dcdff037a25611cc3d8a6e3747664b5c70962f7140f5857",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 三、声音与颜色把她带回朱和谷（552）",
+      "target_sha256": "d90c951db345d9ee2b45120c8ac1bf142321152d0144b07a7d3410beb19088e4",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 三、声音与颜色把她带回朱和谷",
+          "after": "###### 三、声音与颜色把她带回朱和谷"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-077",
+      "source_start_line": 558,
+      "source_end_line": 564,
+      "source_sha256": "5b9d06545ba308f9e840221a593bf1489e91646d75a1b7b6ebef687be7b4750a",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 四、俞珂念稿：朱和谷的公开笑声（558）",
+      "target_sha256": "c63b38e5700ec93bab51febe0af69527b5c539f4e8dfe13a1c9de97255238bf7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 四、俞珂念稿：朱和谷的公开笑声",
+          "after": "###### 四、俞珂念稿：朱和谷的公开笑声"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-078",
+      "source_start_line": 565,
+      "source_end_line": 570,
+      "source_sha256": "3ada8bae3c3911ec60577da42f807b292fa74e9d5c8535ce4df3221f852bb319",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 五、林思缈的模仿：公开大会滑入私人旧夜（565）",
+      "target_sha256": "3b9eca34792fa30b14738ec693228244976d782fd74df80bfa3ab39ef07cb2e3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 五、林思缈的模仿：公开大会滑入私人旧夜",
+          "after": "###### 五、林思缈的模仿：公开大会滑入私人旧夜"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-079",
+      "source_start_line": 571,
+      "source_end_line": 577,
+      "source_sha256": "70d5f49399188d06a4a1c707e567cc7fa22328798ffa98457f410bea8cf74715",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 六、意识继续漫游：俞珂、洛云与白绮罗（571）",
+      "target_sha256": "45b64992da520efc7f8574c9eb0a386dc0ea6fe6ccc80d94738bbc6c25b55ef6",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 六、意识继续漫游：俞珂、洛云与白绮罗",
+          "after": "###### 六、意识继续漫游：俞珂、洛云与白绮罗"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-080",
+      "source_start_line": 578,
+      "source_end_line": 583,
+      "source_sha256": "26409c04e79ad2944b8611ea934dd36dfc057b61fa2982076d071faf6ec7828f",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 七、朱和谷篝火：让欢乐完整发生（578）",
+      "target_sha256": "03353991e5b314e2063905edbf7784b8fb6f6def09e8027239faa58334fb5a2c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 七、朱和谷篝火：让欢乐完整发生",
+          "after": "###### 七、朱和谷篝火：让欢乐完整发生"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-081",
+      "source_start_line": 584,
+      "source_end_line": 590,
+      "source_sha256": "dedb904ff8777b68c338ab961fce858648e607f0c8975ab590f8d47d73f3ff92",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 八、身体把她送回雪路（584）",
+      "target_sha256": "17d5745c9c1d8be186530e6e1a3ca32018fc9fa71df21038a2f105e84d86ac8d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 八、身体把她送回雪路",
+          "after": "###### 八、身体把她送回雪路"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-082",
+      "source_start_line": 591,
+      "source_end_line": 598,
+      "source_sha256": "23018c3e87991485b804b4faa6098ed0f8e8cf2627b7be04bcaa7c5291ef8b38",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "04 · 九、本章执行边界（591）",
+      "target_sha256": "95cc4cfbd3c61a34e715d0018d680ccfdd4e7a24a6b691e76b0918df8f8dc8a5",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "#### 九、本章执行边界",
+          "after": "###### 九、本章执行边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-083",
+      "source_start_line": 599,
+      "source_end_line": 608,
+      "source_sha256": "0dfdaa0c81621b22bfc20bcbf66c97ee37a0fdb694b44b76b4d1a205f53ffa11",
+      "target": "剧情/章节大纲/第14章_风雪入村，灯火照客.md",
+      "target_heading": "04 · 第十四章详细大纲《风雪入村，灯火照客》（599）",
+      "target_sha256": "bb97186c48345a61c8ba52528eae11c622e9d13881f84d454982c04081d8141e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第十四章详细大纲《风雪入村，灯火照客》",
+          "after": "##### 第十四章详细大纲《风雪入村，灯火照客》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "章节场景、动作顺序、章界与写作限制归本章；人物档案通过链接关联。"
+    },
+    {
+      "id": "D04-084",
+      "source_start_line": 609,
+      "source_end_line": 616,
+      "source_sha256": "bd0907b0c80728d7f6af7e7d20a2378f7d703a64a77af5cbd2f15cb9fabdbb44",
+      "target": "剧情/事件大纲/凤笙村后续与血灯案.md",
+      "target_heading": "04 · 凤笙村后续单元（章数待定）（609）",
+      "target_sha256": "8a92814a63f12fc624eb2313b73e9712492c36f4fba81047ee0b5c3ff4f3f769",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 凤笙村后续单元（章数待定）",
+          "after": "##### 凤笙村后续单元（章数待定）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-085",
+      "source_start_line": 617,
+      "source_end_line": 624,
+      "source_sha256": "4526d7693c1340aefd2b91e1327594b047a4d191ba7e7818eb36b199e2a7c4ab",
+      "target": "剧情/事件大纲/凤笙村后续与血灯案.md",
+      "target_heading": "04 · 单元 15　暗红灯影（617）",
+      "target_sha256": "d85647ad9605db019b197312dbc38d259c6bdd5b338e46fc5b043c6605499f18",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 15　暗红灯影",
+          "after": "##### 单元 15　暗红灯影"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-086",
+      "source_start_line": 625,
+      "source_end_line": 632,
+      "source_sha256": "fc2713ae359d4fcfcad656549afec07145b0118b3d5044a55ca2c3da71e7b305",
+      "target": "剧情/事件大纲/凤笙村后续与血灯案.md",
+      "target_heading": "04 · 单元 16　旧窑追灯（625）",
+      "target_sha256": "8a64f5e23d7088ef0fcd2f5829bbbbf006208e2391109d536ac974391b195e4c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 16　旧窑追灯",
+          "after": "##### 单元 16　旧窑追灯"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-087",
+      "source_start_line": 633,
+      "source_end_line": 639,
+      "source_sha256": "7c1fa03cdf07a749cbb36069761f4dc5ccc534b8515a9e4d09fd5e8c2dba81eb",
+      "target": "剧情/事件大纲/与林芷晴同行及旧路救人.md",
+      "target_heading": "04 · 单元 17　将吻与没有完成的告别（633）",
+      "target_sha256": "79c509d0780f0cb3b365ab6136403895d9eac066416bba7519aaa05c66359420",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 17　将吻与没有完成的告别",
+          "after": "##### 单元 17　将吻与没有完成的告别"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-088",
+      "source_start_line": 640,
+      "source_end_line": 641,
+      "source_sha256": "ed6bbba3f33bd14cae7df26012e25f9ff9881043367532a534b425ea27ab541f",
+      "target": "剧情/章节大纲/离山至鸣锋城大纲索引.md",
+      "target_heading": "04 · 五、第四幕：旧路、断剑崖与青玄剑宗（640）",
+      "target_sha256": "8664d92421cd41afc6dbd455840b01127b242a007e6d06cf72826ded6336cc65",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 五、第四幕：旧路、断剑崖与青玄剑宗",
+          "after": "#### 五、第四幕：旧路、断剑崖与青玄剑宗"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容说明、阶段功能与原分幕标题归查阅入口；不据此新设分卷目录。"
+    },
+    {
+      "id": "D04-089",
+      "source_start_line": 642,
+      "source_end_line": 649,
+      "source_sha256": "ad4cfd296773209a27320ac6ad6d103b8160154f42caf2a30c88361259c632af",
+      "target": "剧情/事件大纲/与林芷晴同行及旧路救人.md",
+      "target_heading": "04 · 单元 18　失踪女子与旧定界钉（642）",
+      "target_sha256": "583db186f6a2a68f4689d62efbba139ea1af7cd45bdda183b1e634aaf3bdfcbb",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 18　失踪女子与旧定界钉",
+          "after": "##### 单元 18　失踪女子与旧定界钉"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-090",
+      "source_start_line": 650,
+      "source_end_line": 656,
+      "source_sha256": "5b236b8f5c1504cfd463e3693af83ca9ac1e20cbe97bf03e1ff4d69716b0a7a7",
+      "target": "剧情/事件大纲/断剑崖救治.md",
+      "target_heading": "04 · 单元 19　断剑崖的一瞬（650）",
+      "target_sha256": "7bb23eb8cc66f77e437ee9182b3a48d44707cae54df48dd75131dfc561fa0ef3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 19　断剑崖的一瞬",
+          "after": "##### 单元 19　断剑崖的一瞬"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-091",
+      "source_start_line": 657,
+      "source_end_line": 663,
+      "source_sha256": "08f31b9b3f3a55021defcecb0a7dee9ba91880b5794519bb0dc025d103991270",
+      "target": "剧情/事件大纲/断剑崖救治.md",
+      "target_heading": "04 · 单元 20　剑尊子印（657）",
+      "target_sha256": "06a6aba46a19a3628f3ad259fd6c94e27d2813123bc8a2e580c7ca07a54cfee4",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 20　剑尊子印",
+          "after": "##### 单元 20　剑尊子印"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-092",
+      "source_start_line": 664,
+      "source_end_line": 669,
+      "source_sha256": "7539ea61353718d1d234a50745ef3c59d4c55a3a276833fd3bf554f22045ddfe",
+      "target": "剧情/事件大纲/剑宗羁押复核与放行.md",
+      "target_heading": "04 · 单元 21　从治疗到羁押（664）",
+      "target_sha256": "87b938a09bb63e3306205ada905806e7116c9bf7f1ea93a910b12b0ce4115b49",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 21　从治疗到羁押",
+          "after": "##### 单元 21　从治疗到羁押"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-093",
+      "source_start_line": 670,
+      "source_end_line": 676,
+      "source_sha256": "a010e762bd65400b6909fea608feb3806ae687a8612af745d234d1b884d44a74",
+      "target": "剧情/事件大纲/剑宗羁押复核与放行.md",
+      "target_heading": "04 · 单元 22　堤岸上的洞（670）",
+      "target_sha256": "4f6c773c9cdd511f27dab55386a74081a03a10fe4c5e1f8923b7ed0ce3d1d089",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 22　堤岸上的洞",
+          "after": "##### 单元 22　堤岸上的洞"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-094",
+      "source_start_line": 677,
+      "source_end_line": 684,
+      "source_sha256": "2b65efbfba129f0163d3c0c620a8d7fac83c5a73eabb4e51985e7b4316eb655b",
+      "target": "剧情/事件大纲/剑宗羁押复核与放行.md",
+      "target_heading": "04 · 单元 23　青玄求强，不是仗强（677）",
+      "target_sha256": "3a16d0bb32a9b678980995778446ac2a49ad3631d483d8c8a105279eb132f07c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 23　青玄求强，不是仗强",
+          "after": "##### 单元 23　青玄求强，不是仗强"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-095",
+      "source_start_line": 685,
+      "source_end_line": 691,
+      "source_sha256": "11acbc40d6ac383377f4209206acee3ee4d20a6914c98febed638dd5a3843294",
+      "target": "剧情/事件大纲/剑宗羁押复核与放行.md",
+      "target_heading": "04 · 单元 24　呈剑与下山（685）",
+      "target_sha256": "dfce5facfbc7e43cb8ea2f2646d5b205bb2ea6956723c205dcee0ae422d91c8d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 24　呈剑与下山",
+          "after": "##### 单元 24　呈剑与下山"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-096",
+      "source_start_line": 692,
+      "source_end_line": 693,
+      "source_sha256": "e152265c7016a704fb10e1bc5b7e17ae3b95f5fa93663982438107c6be6e6780",
+      "target": "剧情/章节大纲/离山至鸣锋城大纲索引.md",
+      "target_heading": "04 · 六、第五幕：鸣锋城恢复与第一卷收束（692）",
+      "target_sha256": "99894b86e69afd3578a8f116e0dcfdc92a10f55dcf951c3898d4ee93e03cfe32",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 六、第五幕：鸣锋城恢复与第一卷收束",
+          "after": "#### 六、第五幕：鸣锋城恢复与第一卷收束"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容说明、阶段功能与原分幕标题归查阅入口；不据此新设分卷目录。"
+    },
+    {
+      "id": "D04-097",
+      "source_start_line": 694,
+      "source_end_line": 699,
+      "source_sha256": "6400d2532110b4682b2fa00e75859e938d1df7de589017d54c877033e672f07c",
+      "target": "剧情/事件大纲/鸣锋城疗养与继续寻亲.md",
+      "target_heading": "04 · 单元 25　楚家桃铺（694）",
+      "target_sha256": "e34a5a97a68aadec495d6bfa16b042fd3d74a7bfbae607cb1a732194225fd362",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 25　楚家桃铺",
+          "after": "##### 单元 25　楚家桃铺"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-098",
+      "source_start_line": 700,
+      "source_end_line": 706,
+      "source_sha256": "529dd9e1597b8a71795bb8b7fca51cd40140b988f69d7282bc0d7e98a8664344",
+      "target": "剧情/事件大纲/鸣锋城疗养与继续寻亲.md",
+      "target_heading": "04 · 单元 26　把经历写成自己的证词（700）",
+      "target_sha256": "a01173a3a63abb464e20148626f72481aef9818e896e6d3b17514cbd68deec28",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 26　把经历写成自己的证词",
+          "after": "##### 单元 26　把经历写成自己的证词"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-099",
+      "source_start_line": 707,
+      "source_end_line": 714,
+      "source_sha256": "9c10b604547d21626c48c58ccdd9955dc6a8ad15dbc1904461327325f34a3fd9",
+      "target": "剧情/事件大纲/鸣锋城疗养与继续寻亲.md",
+      "target_heading": "04 · 单元 27　照水与筑基中期（707）",
+      "target_sha256": "997ad5c0bc6b3c2442b9b9cd3382fbb204f494ecd6fd05679474d9296eceef8b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 27　照水与筑基中期",
+          "after": "##### 单元 27　照水与筑基中期"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨章概括或章数未定的事件单元归事件大纲；保留原顺序，不擅自等同章号。"
+    },
+    {
+      "id": "D04-100",
+      "source_start_line": 715,
+      "source_end_line": 728,
+      "source_sha256": "d8c0989b99409880e342420c4766e923c86c7edf0a773848bf796f476cbac369",
+      "target": "创作工作台/写作规范与模板/信息披露与开章核对.md",
+      "target_heading": "04 · 七、第一卷信息披露与伏笔检查（715）",
+      "target_sha256": "d1f9f5cf384047c34be4a109954d2a2333325b71af3cf71735c319dfc1d50ea7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 七、第一卷信息披露与伏笔检查",
+          "after": "#### 七、第一卷信息披露与伏笔检查"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "作者检查口径归写作规范；表格、首次可见与禁止提前条件完整保留。"
+    },
+    {
+      "id": "D04-101",
+      "source_start_line": 729,
+      "source_end_line": 746,
+      "source_sha256": "8f5e4d3bc05da4ac7e059ba21e890062b2fbeb8a0c5316d56757d9e0f5cb67f1",
+      "target": "剧情/时间线/离山至鸣锋城服饰与物品连续性.md",
+      "target_heading": "04 · 八、服饰、物品与身体连续性（729）",
+      "target_sha256": "2bfdb076d867352fd0485fa79a7254ab490844244ccd71df42c7189bc1f4e58f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 八、服饰、物品与身体连续性",
+          "after": "#### 八、服饰、物品与身体连续性"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨阶段服饰、物品与身体状态归剧情连续性表；关联人物正式服饰与物品档案。"
+    },
+    {
+      "id": "D04-102",
+      "source_start_line": 747,
+      "source_end_line": 752,
+      "source_sha256": "88e28356328e7b259aa30d5a910724c6dedec8c589c6926abee756abcbe9e5c4",
+      "target": "剧情/故事线/后续接口与未定事项.md",
+      "target_heading": "04 · 九、仍留到正文阶段确认的细节（747）",
+      "target_sha256": "250f7fa8d33994191d268675429a3c7b9a2781fa2d2ed68a7a20865bf941b2ce",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 九、仍留到正文阶段确认的细节",
+          "after": "#### 九、仍留到正文阶段确认的细节"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "未定细节及不受其影响的已定责任、因果边界一起保留。"
+    }
+  ]
+}

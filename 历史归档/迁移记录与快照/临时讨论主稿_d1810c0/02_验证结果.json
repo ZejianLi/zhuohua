@@ -1,0 +1,40 @@
+{
+  "initial_migration_verification": {
+    "source_snapshot_and_git_baseline_match": true,
+    "source_body_unchanged": true,
+    "coverage": "第19—44行连续覆盖；3个结构块、15条正文，无重叠或遗漏",
+    "verbatim_body_blocks_verified": 15,
+    "deduplicated_body_blocks": 0,
+    "comparison_evidence_verified": 15,
+    "existing_target_content_unchanged": true,
+    "target_files": 6,
+    "review_difference_count": 2,
+    "checked_links_in_changed_files_and_report": 279,
+    "current_vault_before": {
+      "files": 401,
+      "links": 4298,
+      "broken_count": 0,
+      "broken": []
+    },
+    "current_vault_after": {
+      "files": 401,
+      "links": 4321,
+      "broken_count": 0,
+      "broken": []
+    },
+    "git_diff_check": "passed",
+    "git_index_empty": true,
+    "previous_batch_commit": "3281fc3b6a72a4bba37d05611fd3d4b069de7e92",
+    "next_section": "未处理"
+  },
+  "verification_after_user_deletion": {
+    "verbatim_body_blocks_verified": 14,
+    "user_decision_blocks_verified": 1,
+    "deduplicated_body_blocks": 0,
+    "updated_target_files": 5,
+    "retained_existing_target_files": 1,
+    "T02-009": "用户确认删除新增段落；现有D04-007文字及SHA-256一致，报告与入口链接通过",
+    "source_body_unchanged": true,
+    "git_diff_check": "passed"
+  }
+}

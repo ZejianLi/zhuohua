@@ -1,0 +1,1266 @@
+{
+  "batch": "03",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/03_情感成长线与时间线.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/03_情感成长线与时间线.md",
+  "source_sha256": "bb62476babc674bebc9ba125dd007d3809b05065b0c963333a338e12a7cf5035",
+  "source_line_count": 278,
+  "start_commit": "49ad4d517b2e930ea37dd26615eac118f6a6c3e6",
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D03-001",
+      "source_start_line": 1,
+      "source_end_line": 6,
+      "source_sha256": "08038f62f0ff940e3599bea8be5fd0ea0d7e534a252bff0e5f319d8883c2daca",
+      "target": "剧情/故事线/任务与成长索引.md",
+      "target_heading": "03 · 来源适用范围与引用规则（1）",
+      "target_sha256": "b6139b5e26a1f498fa3d93b4d9c0e4160dfe82cc714601cf25c0ea6906581ad8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 人物成长、任务线与叙事进度（C版）",
+          "after": "### 人物成长、任务线与叙事进度（C版）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "全篇导航和旧稿边界，归剧情入口。"
+    },
+    {
+      "id": "D03-002",
+      "source_start_line": 7,
+      "source_end_line": 15,
+      "source_sha256": "92ff7f291002721246ca13f5c10d45347a51e704c54d579d363f51ed5b014e04",
+      "target": "创作工作台/写作规范与模板/任务因果与人物认知.md",
+      "target_heading": "03 · 六项使用原则（7）",
+      "target_sha256": "adafb70040ea14944f2c4e73e12ccaaf74319eb0c49092a3736ac569f85324e8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 一、使用原则",
+          "after": "#### 一、使用原则"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "多线因果、证据、误判与阶段边界的写作规则。"
+    },
+    {
+      "id": "D03-003",
+      "source_start_line": 16,
+      "source_end_line": 27,
+      "source_sha256": "5a70b560f84180ebb0bf8a49375f1d5bd4adf46fe7ad8cc8d05b7034cb60eb44",
+      "target": "设定/人物/温乐瑶/成长与心态/性格与亲密关系边界.md",
+      "target_heading": "03 · 关系经验与边界感的起点（16）",
+      "target_sha256": "dfb00bfab2f46f62d9f7db432c6695814a5739b152803adb834cde2cd329e56e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二、温乐瑶的情感与心性成长暗线",
+          "after": "#### 二、温乐瑶的情感与心性成长暗线"
+        },
+        {
+          "kind": "heading",
+          "before": "### 2.1 起点：先学会了谈论欲望，尚未学会共同生活",
+          "after": "##### 2.1 起点：先学会了谈论欲望，尚未学会共同生活"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的亲密边界、经验不足、认知差和仰慕动机。"
+    },
+    {
+      "id": "D03-004",
+      "source_start_line": 28,
+      "source_end_line": 31,
+      "source_sha256": "bb4679dbe3d21adcf995354167d322e7c5d33c980afe2c4206071c023ff4cba9",
+      "target": "设定/人物/宋廷/经历与往事/平芜镇疗伤与温乐瑶.md",
+      "target_heading": "03 · 疗伤与尊重退缩（28）",
+      "target_sha256": "c2c904a5dc876265dc3c4c6dbe4b59084a3fd04663d610c3e5e351d4d73c92e7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2.2 宋廷：欲望第一次碰到尊重的边界",
+          "after": "##### 2.2 宋廷：欲望第一次碰到尊重的边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "宋廷的检查方式和面对暧昧时的行为边界。"
+    },
+    {
+      "id": "D03-005",
+      "source_start_line": 32,
+      "source_end_line": 33,
+      "source_sha256": "ff597f7965f92689780d20c2b7594fd1ccea354e31f50b41688d6c09d0aab19b",
+      "target": "设定/人物/温乐瑶/成长与心态/情感变化与寻亲方向.md",
+      "target_heading": "03 · 从未成的亲密认识尊重（32）",
+      "target_sha256": "ff597f7965f92689780d20c2b7594fd1ccea354e31f50b41688d6c09d0aab19b",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶从宋廷退让中得到的关系认识。"
+    },
+    {
+      "id": "D03-006",
+      "source_start_line": 34,
+      "source_end_line": 37,
+      "source_sha256": "b12be911ed4fd0d9dcd87ceec8759722e1df903a2585eddad80d27b9c9e50024",
+      "target": "设定/人物/温乐瑶/记忆与认知/对顾辞的认识.md",
+      "target_heading": "03 · 对有见识领路人的仰慕（34）",
+      "target_sha256": "8b0dfc874cab2fe360b86aa06e1eb5daf3a52f2b0a7044ba1305b7fd6823da16",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2.3 顾辞：把见识与可靠分开",
+          "after": "##### 2.3 顾辞：把见识与可靠分开"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的仰慕与心动归她自身。"
+    },
+    {
+      "id": "D03-007",
+      "source_start_line": 38,
+      "source_end_line": 39,
+      "source_sha256": "03ed0f7715ac40245f0f1d7d55849dfcf0f37479644ccafd7580e3bfc13420aa",
+      "target": "设定/人物/顾辞/经历与往事/离州带路与查访.md",
+      "target_heading": "03 · 短暂兴趣与带路帮助（38）",
+      "target_sha256": "03ed0f7715ac40245f0f1d7d55849dfcf0f37479644ccafd7580e3bfc13420aa",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "顾辞的兴趣和实际帮助；同段温乐瑶回应完整保留并关联。"
+    },
+    {
+      "id": "D03-008",
+      "source_start_line": 40,
+      "source_end_line": 43,
+      "source_sha256": "b85353c1dd936bf14750628ee26e1e62d4a4c9730ed908399a5865e204458830",
+      "target": "设定/人物/温乐瑶/经历与往事/云京恋情与离别感受.md",
+      "target_heading": "03 · 对白语方与共同出行的期待（40）",
+      "target_sha256": "3851f5e355fd1e1d62fa1f22142d032e47f811c46616502e8eec676a829923ed",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2.4 白语方：被大城接纳的愿望变成一座具体的家",
+          "after": "##### 2.4 白语方：被大城接纳的愿望变成一座具体的家"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶对白语方的期待与定情前的体验。"
+    },
+    {
+      "id": "D03-009",
+      "source_start_line": 44,
+      "source_end_line": 45,
+      "source_sha256": "19156c618755140751da713facebe2f1bc90edad2be2724769e84fa299e40ced",
+      "target": "设定/人物/白语方/心态与关系/亲密观念与双重标准.md",
+      "target_heading": "03 · 真心虚荣与被仰慕的需要（44）",
+      "target_sha256": "19156c618755140751da713facebe2f1bc90edad2be2724769e84fa299e40ced",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "白语方自身的需要、真心和居高临下。"
+    },
+    {
+      "id": "D03-010",
+      "source_start_line": 46,
+      "source_end_line": 47,
+      "source_sha256": "ab6deab657adb93c9126aaef55932bdf622678b2419d301daaa4c5a029e52320",
+      "target": "设定/人物/白语方/心态与关系/亲密观念与双重标准.md",
+      "target_heading": "03 · 修行观念与清原县误解（46）",
+      "target_sha256": "ab6deab657adb93c9126aaef55932bdf622678b2419d301daaa4c5a029e52320",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "白语方的保守观念与对双修经历的误读。"
+    },
+    {
+      "id": "D03-011",
+      "source_start_line": 48,
+      "source_end_line": 49,
+      "source_sha256": "8221b5bae98a9f40fc4571fdaa0bb3056501089a6725d68237bcf298abfe9989",
+      "target": "设定/人物/白语方/心态与关系/亲密观念与双重标准.md",
+      "target_heading": "03 · 云春楼旧事与双重标准（48）",
+      "target_sha256": "8221b5bae98a9f40fc4571fdaa0bb3056501089a6725d68237bcf298abfe9989",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "白语方的旧事、双重标准和作者层边界；保留温乐瑶不能当场看穿的限制。"
+    },
+    {
+      "id": "D03-012",
+      "source_start_line": 50,
+      "source_end_line": 51,
+      "source_sha256": "f479b363c46ed7b27b41dd8556688b9ad3e464d921fb5dc87815c32ce75c127a",
+      "target": "设定/人物/温乐瑶/经历与往事/云京共修经历.md",
+      "target_heading": "03 · 共修停顿与被接纳的理解（50）",
+      "target_sha256": "f479b363c46ed7b27b41dd8556688b9ad3e464d921fb5dc87815c32ce75c127a",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶首次完整共修的体验；白语方的回应和双方认知差保留。"
+    },
+    {
+      "id": "D03-013",
+      "source_start_line": 52,
+      "source_end_line": 53,
+      "source_sha256": "47b1d46962725cfc100795f7424c31ed6e7fd12adc89b704163db82811c70575",
+      "target": "设定/人物/温乐瑶/经历与往事/云京恋情与离别感受.md",
+      "target_heading": "03 · 共同生活与未来想象（52）",
+      "target_sha256": "47b1d46962725cfc100795f7424c31ed6e7fd12adc89b704163db82811c70575",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "以温乐瑶的期待、误解及未来想象为主；互动不拆句。"
+    },
+    {
+      "id": "D03-014",
+      "source_start_line": 54,
+      "source_end_line": 55,
+      "source_sha256": "cb0724f54ff5edd2df8df9ae464d86302e24a72ab711a0fc8fca1a1588303118",
+      "target": "设定/人物/温乐瑶/经历与往事/云京恋情与离别感受.md",
+      "target_heading": "03 · 分手魅术与离开后的回收（54）",
+      "target_sha256": "cb0724f54ff5edd2df8df9ae464d86302e24a72ab711a0fc8fca1a1588303118",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶分手时的行为、感受和认知限制；白语方的退让关联其档案。"
+    },
+    {
+      "id": "D03-015",
+      "source_start_line": 56,
+      "source_end_line": 59,
+      "source_sha256": "15c5754a5c5dc257ef732ed092a264bea25d898d6f1b57f7976d6f2f2e1e99da",
+      "target": "设定/人物/温乐瑶/成长与心态/情感变化与寻亲方向.md",
+      "target_heading": "03 · 对林芷晴的真实吸引（56）",
+      "target_sha256": "f752844c977aaf1dc439cb76bc594f6704087c505ddaef7475b9667e71fd0da5",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2.5 林芷晴：真诚吸引中夹着“不想再被留下”的恐惧",
+          "after": "##### 2.5 林芷晴：真诚吸引中夹着“不想再被留下”的恐惧"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的吸引及关系起点；双方处境完整保留。"
+    },
+    {
+      "id": "D03-016",
+      "source_start_line": 60,
+      "source_end_line": 61,
+      "source_sha256": "14dd49a4c0a88ded3acccd81c014728e09db4dd69c2b619f6404d4cd659dc83e",
+      "target": "设定/人物/温乐瑶/成长与心态/性格与亲密关系边界.md",
+      "target_heading": "03 · 把保护与不会离开混淆（60）",
+      "target_sha256": "14dd49a4c0a88ded3acccd81c014728e09db4dd69c2b619f6404d4cd659dc83e",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶自身重复的关系模式。"
+    },
+    {
+      "id": "D03-017",
+      "source_start_line": 62,
+      "source_end_line": 63,
+      "source_sha256": "e77d9f3a469fee2e4d02a0fd890eed5bb70a56a5c8f40d49a54bc2a3cf458c5c",
+      "target": "设定/人物/林芷晴/经历与往事/凤笙村同行与分离.md",
+      "target_heading": "03 · 拒绝恋爱与不同生活选择（62）",
+      "target_sha256": "e77d9f3a469fee2e4d02a0fd890eed5bb70a56a5c8f40d49a54bc2a3cf458c5c",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "林芷晴的退开和界限，归她的经历页。"
+    },
+    {
+      "id": "D03-018",
+      "source_start_line": 64,
+      "source_end_line": 65,
+      "source_sha256": "55eb66414f3f04d680b531791375fd49332c0dc727479bbcebf9adca0545a97f",
+      "target": "设定/人物/温乐瑶/成长与心态/情感变化与寻亲方向.md",
+      "target_heading": "03 · 裂缝分离与保护的含义（64）",
+      "target_sha256": "55eb66414f3f04d680b531791375fd49332c0dc727479bbcebf9adca0545a97f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶震开对方的手以及由此产生的认识。"
+    },
+    {
+      "id": "D03-019",
+      "source_start_line": 66,
+      "source_end_line": 69,
+      "source_sha256": "5995a8ff2db66de565ad7c00dc7554ffcf81d3306b61419e780ccc3bd0dd1f2f",
+      "target": "设定/人物/温乐瑶/成长与心态/性格与亲密关系边界.md",
+      "target_heading": "03 · 救治亲密与拒绝结侣（66）",
+      "target_sha256": "49eff51b0cc7e8c44b34f0c4ff5fce3e0e0d713262339cd7796fef243bb7b331",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2.6 谢尘：亲密、恩情和爱情不必互相冒充",
+          "after": "##### 2.6 谢尘：亲密、恩情和爱情不必互相冒充"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的救治选择、拒绝以及不淡化自身伤害的边界。"
+    },
+    {
+      "id": "D03-020",
+      "source_start_line": 70,
+      "source_end_line": 71,
+      "source_sha256": "f06f8cf628cd881439cd00c8a39cc71bfea2f65a4b7f8e5d24eca8c0a9adfb67",
+      "target": "设定/人物/谢尘/经历与往事/结侣提议与照水赠剑.md",
+      "target_heading": "03 · 尊重拒绝与赠剑答谢（70）",
+      "target_sha256": "f06f8cf628cd881439cd00c8a39cc71bfea2f65a4b7f8e5d24eca8c0a9adfb67",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "谢尘的尊重、赠剑与承诺；温乐瑶接剑的含义保留在同段。"
+    },
+    {
+      "id": "D03-021",
+      "source_start_line": 72,
+      "source_end_line": 75,
+      "source_sha256": "8cc4a6dcd97de583b9bbd31a9e98bb530c227be7753c8d7e2dec6081a998a6e7",
+      "target": "设定/人物/温乐瑶/经历与往事/鸣锋城疗养与记述.md",
+      "target_heading": "03 · 整理亲历通信与练剑（72）",
+      "target_sha256": "09db42445d25c238f9a47cec2f831dfd7301dff0f1dd30421390d9a57b680d96",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2.7 鸣锋城：不再由别人替她定义经历",
+          "after": "##### 2.7 鸣锋城：不再由别人替她定义经历"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶在鸣锋的记录、写信和修行经历。"
+    },
+    {
+      "id": "D03-022",
+      "source_start_line": 76,
+      "source_end_line": 81,
+      "source_sha256": "67a51c75a349cb13f04be915a0dbb126b02a647341fb1870f096f7d53ca3874e",
+      "target": "设定/人物/温乐瑶/成长与心态/情感变化与寻亲方向.md",
+      "target_heading": "03 · 继续寻亲与后续生活方向（76）",
+      "target_sha256": "77a8fa19639a6eefb6ff8d7d75af29b724f802478eabd2c47e54ea9bf9ac708a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2.8 后续方向",
+          "after": "##### 2.8 后续方向"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶的成长终点及尚未确定的后续选择。"
+    },
+    {
+      "id": "D03-023",
+      "source_start_line": 82,
+      "source_end_line": 95,
+      "source_sha256": "7074af30541556935af077aa60e39561df4f12f58552cc0283cbd7a60e39e9d4",
+      "target": "剧情/故事线/五条任务总账.md",
+      "target_heading": "03 · 五条任务总账与制度结构线（82）",
+      "target_sha256": "c7caf4d042e67bd764c1180e966afde1e1576919303fbf53a276ee7cbc06a4cf",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 三、五条主要任务线总账",
+          "after": "#### 三、五条主要任务线总账"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨线因果总表整体保留，不把剧情任务表当作单个人物档案。"
+    },
+    {
+      "id": "D03-024",
+      "source_start_line": 96,
+      "source_end_line": 97,
+      "source_sha256": "9e50e8cfbfaaf12c256b7eb6661c3875b06d3d0f2e3aa6ba47832c66c51c3854",
+      "target": "剧情/故事线/五条任务总账.md",
+      "target_heading": "03 · 证据推进规则的原稿分节（96）",
+      "target_sha256": "7d86b222dd216d5ec259c746c297cc66a5e732c506c2455636942e45eb98b726",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 四、各任务线的证据推进与止损规则",
+          "after": "#### 四、各任务线的证据推进与止损规则"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原始章节层次保留于任务总账，并链接分流后的规则。"
+    },
+    {
+      "id": "D03-025",
+      "source_start_line": 98,
+      "source_end_line": 107,
+      "source_sha256": "5fe8e5f81c50f9e85121091feaf027ef4aa5a2d412e2c368ff539f4ed7eed767",
+      "target": "剧情/故事线/寻亲路线与空间次序.md",
+      "target_heading": "03 · 寻亲路线的证据与止损（98）",
+      "target_sha256": "2dd4a835d3a4e7c5f83f2080dc926ec31aaa879755d9dea7de6a27510a7fd97a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4.1 寻亲线：每次改变路线都要有证据",
+          "after": "##### 4.1 寻亲线：每次改变路线都要有证据"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "从出发至抵达故乡的证据链和路线改变条件。"
+    },
+    {
+      "id": "D03-026",
+      "source_start_line": 108,
+      "source_end_line": 115,
+      "source_sha256": "e96450b8ccdb69715581d927be10882ae70f973a5e84a7675dc35e62bfcc71d4",
+      "target": "剧情/故事线/情感推进与关系边界.md",
+      "target_heading": "03 · 关系推进手的意象与子印边界（108）",
+      "target_sha256": "115b46f83061927ef212b1ba004d59c4d7d556151288663732b0e584e557e282",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4.2 感情线：不用恋爱替任务发奖",
+          "after": "##### 4.2 感情线：不用恋爱替任务发奖"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨人物关系线的写作方法和意义边界。"
+    },
+    {
+      "id": "D03-027",
+      "source_start_line": 116,
+      "source_end_line": 123,
+      "source_sha256": "bd0aca6151f91534cca308eab5adfed934566324c4653df1656478d7dd47070d",
+      "target": "剧情/故事线/救济与记录伦理.md",
+      "target_heading": "03 · 地方救济与记录伦理（116）",
+      "target_sha256": "f3309df05d4cf9de6484bb89384317639c235edf7d6034e5d466790ceb5050d8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4.3 救济线：具体的人先于宏大答案",
+          "after": "##### 4.3 救济线：具体的人先于宏大答案"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "地方任务入口、生活后果、证言隐私和后期用途。"
+    },
+    {
+      "id": "D03-028",
+      "source_start_line": 124,
+      "source_end_line": 125,
+      "source_sha256": "308d4dddea2a73f77144a095cd7efdded3b87bcd21d1148e99388c2dba60c304",
+      "target": "剧情/故事线/邪修调查与利益链.md",
+      "target_heading": "03 · 邪修调查的原稿分节（124）",
+      "target_sha256": "84dff96469e06c888b4a03548995b6756283eafa2672e16f0076f0bef1029af4",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4.4 邪修线：组织、技术与利益链分开",
+          "after": "##### 4.4 邪修线：组织、技术与利益链分开"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "组织、技术与利益链分开的导航边界。"
+    },
+    {
+      "id": "D03-029",
+      "source_start_line": 126,
+      "source_end_line": 126,
+      "source_sha256": "333a3a5d46d84f734ae57a7c34798d66656a0c5c39e389ae0818c6069aed3c1d",
+      "target": "设定/势力/折花会/折花会.md",
+      "target_heading": "03 · 利益链与知情限制（126）",
+      "target_sha256": "333a3a5d46d84f734ae57a7c34798d66656a0c5c39e389ae0818c6069aed3c1d",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "折花会自身的牟利动机和信息边界。"
+    },
+    {
+      "id": "D03-030",
+      "source_start_line": 127,
+      "source_end_line": 127,
+      "source_sha256": "7da99b37673a8eeef19d85fe685e7426faa4f8675cc144af1f039a3abaab9662",
+      "target": "设定/势力/血灯网络/血灯网络.md",
+      "target_heading": "03 · 灯网组成生计与所知（127）",
+      "target_sha256": "7da99b37673a8eeef19d85fe685e7426faa4f8675cc144af1f039a3abaab9662",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "血灯网络自身的结构、目的与信息边界。"
+    },
+    {
+      "id": "D03-031",
+      "source_start_line": 128,
+      "source_end_line": 128,
+      "source_sha256": "2ea8c609b1345e8f320d992ce7d1fab45837fc6279b439b76e1571830c5b09b7",
+      "target": "设定/势力/梦蜃社/梦蜃社.md",
+      "target_heading": "03 · 后续职能与介入边界（128）",
+      "target_sha256": "2ea8c609b1345e8f320d992ce7d1fab45837fc6279b439b76e1571830c5b09b7",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "梦蜃社的候选后续作用及本阶段不介入限制。"
+    },
+    {
+      "id": "D03-032",
+      "source_start_line": 129,
+      "source_end_line": 131,
+      "source_sha256": "7d851f5f3773171f6ccd3c6a151a1e32eb990d92ca93bd924eb7004e32ce76ef",
+      "target": "剧情/故事线/邪修调查与利益链.md",
+      "target_heading": "03 · 社会背景与相似技术的查证（129）",
+      "target_sha256": "7d851f5f3773171f6ccd3c6a151a1e32eb990d92ca93bd924eb7004e32ce76ef",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "邪修线的解释和调查规则，不以困境免责。"
+    },
+    {
+      "id": "D03-033",
+      "source_start_line": 132,
+      "source_end_line": 134,
+      "source_sha256": "5f0a887c5c37c2aa9834a003d94b03fa242d24044e8f842458afd10517e80d47",
+      "target": "剧情/故事线/反域证据与知情边界.md",
+      "target_heading": "03 · 作者层的空间异常机制（132）",
+      "target_sha256": "b49d8e4164f5e72d293721b0a04da80cb00b5f43aaf6de7df85f69b66d332a3d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4.5 反域线：事实、人物假说与作者真相分层",
+          "after": "##### 4.5 反域线：事实、人物假说与作者真相分层"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "作者层机制与反域叙事的分层规则。"
+    },
+    {
+      "id": "D03-034",
+      "source_start_line": 135,
+      "source_end_line": 135,
+      "source_sha256": "030f89f210f13a11f4df00545aef4721ac8c17b0ee29ea17599feb6ac46a209e",
+      "target": "设定/人物/温乐瑶/记忆与认知/空间异常的认知边界.md",
+      "target_heading": "03 · 离山至鸣锋的所知边界（135）",
+      "target_sha256": "030f89f210f13a11f4df00545aef4721ac8c17b0ee29ea17599feb6ac46a209e",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶对相似异常的判断范围，不升级为作者真相。"
+    },
+    {
+      "id": "D03-035",
+      "source_start_line": 136,
+      "source_end_line": 136,
+      "source_sha256": "02d4f10f346e7cb6020afe8114e3148518515fdcab865bfa0680f5d419505279",
+      "target": "设定/人物/宋廷/经历与往事/鹤背岭外勤.md",
+      "target_heading": "03 · 宋廷对鹤背岭异常的所知（136）",
+      "target_sha256": "02d4f10f346e7cb6020afe8114e3148518515fdcab865bfa0680f5d419505279",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "宋廷自己的调查结果与不知道的范围。"
+    },
+    {
+      "id": "D03-036",
+      "source_start_line": 137,
+      "source_end_line": 137,
+      "source_sha256": "711a7c8a3780bcb30617a54f7b266b5c1a655b15c564d00f7514b356559dbb01",
+      "target": "设定/人物/凤笙村村民.md",
+      "target_heading": "03 · 凤笙人物对共同梦的所知（137）",
+      "target_sha256": "711a7c8a3780bcb30617a54f7b266b5c1a655b15c564d00f7514b356559dbb01",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "凤笙相关人物的共同知情边界。"
+    },
+    {
+      "id": "D03-037",
+      "source_start_line": 138,
+      "source_end_line": 138,
+      "source_sha256": "a39579a3fb6db85fa7ac79448c24c8d66d7cccbe725d82721b5ea38a0cd4787f",
+      "target": "设定/人物/谢尘/经历与往事/断剑崖受困与获救.md",
+      "target_heading": "03 · 谢尘对牵引与肉身的所知（138）",
+      "target_sha256": "a39579a3fb6db85fa7ac79448c24c8d66d7cccbe725d82721b5ea38a0cd4787f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "谢尘自身亲历与知识边界。"
+    },
+    {
+      "id": "D03-038",
+      "source_start_line": 139,
+      "source_end_line": 139,
+      "source_sha256": "bf66ae6702fb0d2dfcc03b2fd96c72da4ecb424e2e9875d69310219f9d9633b0",
+      "target": "设定/人物/陆断机/陆断机.md",
+      "target_heading": "03 · 跨地调查与宏观信号限制（139）",
+      "target_sha256": "bf66ae6702fb0d2dfcc03b2fd96c72da4ecb424e2e9875d69310219f9d9633b0",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "陆断机及联合调查的能力与认知限制。"
+    },
+    {
+      "id": "D03-039",
+      "source_start_line": 140,
+      "source_end_line": 141,
+      "source_sha256": "05f157f4b4896f0060e7b08058572a091b3a4911df2d90f118224b4da1c95be2",
+      "target": "剧情/故事线/反域证据与知情边界.md",
+      "target_heading": "03 · 权威判断与证据缺口（140）",
+      "target_sha256": "05f157f4b4896f0060e7b08058572a091b3a4911df2d90f118224b4da1c95be2",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "判断不能自动成为作者真相的通用规则。"
+    },
+    {
+      "id": "D03-040",
+      "source_start_line": 142,
+      "source_end_line": 147,
+      "source_sha256": "cd210a758debe47465a229f1167955bee3673e0ec30a9dce99dfae53f0b31f1b",
+      "target": "剧情/故事线/人物与势力任务索引.md",
+      "target_heading": "03 · 任务矩阵表头与适用阶段（142）",
+      "target_sha256": "16860ea73987dd949b127ee80001b16be2172995233e62174e7ac72a65adc7c3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 五、第一卷人物与势力的任务矩阵",
+          "after": "#### 五、第一卷人物与势力的任务矩阵"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "任务矩阵分行归对应对象，本页保留原表头与行级导航。"
+    },
+    {
+      "id": "D03-041",
+      "source_start_line": 148,
+      "source_end_line": 148,
+      "source_sha256": "6db02c7008fffdf39613cbc013ff91a10fd10d6c36ae236f72bf8a0eeb4d9db9",
+      "target": "设定/人物/温乐瑶/温乐瑶.md",
+      "target_heading": "03 · 温乐瑶的诉求与知识边界（148）",
+      "target_sha256": "fd8d01c8bf6df65be0474f7f0880a9b3adc7aa4f8e1017cd7ac1195af49b1e4c",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **温乐瑶** | 找到故乡与家人，并证明自己能独自走下去 | 主动行动者；也会因好奇、同情、恋爱和要面子偏离原计划 | 自身记忆、亲历和逐步取得的一手资料 | 真实故乡位置、洪灾完整机制、反域全貌和他人的最终选择 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **温乐瑶** | 找到故乡与家人，并证明自己能独自走下去 | 主动行动者；也会因好奇、同情、恋爱和要面子偏离原计划 | 自身记忆、亲历和逐步取得的一手资料 | 真实故乡位置、洪灾完整机制、反域全貌和他人的最终选择 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-042",
+      "source_start_line": 149,
+      "source_end_line": 149,
+      "source_sha256": "639d8b74d2756eb61838c7751668b5fb97624606b60452b7d498d87d04ad30c3",
+      "target": "设定/人物/温月欣/温月欣.md",
+      "target_heading": "03 · 温月欣的诉求与知识边界（149）",
+      "target_sha256": "f670b2f05f2e28c43a6ee844359bccddb60023f1cbec6a84160b64db6ea08d1e",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **温月欣** | 妹妹安全，家人有消息，也希望妹妹不因危险失去自己的生活 | 寄信、给钱和提供旧资料；会劝她回宗休整 | 童年、被拐、废桑庄获救及部分折花会线索 | 远距转运全程、真正州县和妹妹每段遭遇的即时情况 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **温月欣** | 妹妹安全，家人有消息，也希望妹妹不因危险失去自己的生活 | 寄信、给钱和提供旧资料；会劝她回宗休整 | 童年、被拐、废桑庄获救及部分折花会线索 | 远距转运全程、真正州县和妹妹每段遭遇的即时情况 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-043",
+      "source_start_line": 150,
+      "source_end_line": 150,
+      "source_sha256": "f4b8689ecc72e3e2b98dc63168c4b01b9476c60bde90c03193c8f37c7a823fc6",
+      "target": "设定/人物/洛云/经历与往事/废桑庄救援与收徒.md",
+      "target_heading": "03 · 洛云／合欢宗的诉求与知识边界（150）",
+      "target_sha256": "b8ab6bb46fa040a507079fd94bad793ddd6846ed347981b7e707212be46ae305",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **洛云／合欢宗** | 保护弟子、维持宗门，不让私人寻亲变成无准备送命 | 洛云在废桑庄发现温乐瑶的媚骨，也看见她不肯丢下姐姐，才改变常规安置、把姐妹一同带到桃园镇；此后提供功法、物资、师门与联络线，必要时也会要求她先疗伤 | 洛云知道救人地点、发现体质和说服姐妹同行的经过，也了解弟子能力；宗门知道外勤和联络点资料 | 不天然知道太华核心资料、旧镇位置或反域计划 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **洛云／合欢宗** | 保护弟子、维持宗门，不让私人寻亲变成无准备送命 | 洛云在废桑庄发现温乐瑶的媚骨，也看见她不肯丢下姐姐，才改变常规安置、把姐妹一同带到桃园镇；此后提供功法、物资、师门与联络线，必要时也会要求她先疗伤 | 洛云知道救人地点、发现体质和说服姐妹同行的经过，也了解弟子能力；宗门知道外勤和联络点资料 | 不天然知道太华核心资料、旧镇位置或反域计划 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-044",
+      "source_start_line": 151,
+      "source_end_line": 151,
+      "source_sha256": "e62e021fd577cfad71e13d46342066382c3d13ea4c11d54ab4e728fb5acd064b",
+      "target": "设定/人物/宋廷/宋廷.md",
+      "target_heading": "03 · 宋廷的诉求与知识边界（151）",
+      "target_sha256": "426a401c042f3b0e3ea3c5403a7f8a90ea84fe3a2f8c49edce27ed7cab66e9ad",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **宋廷** | 完成宗门委托、救治眼前伤者并守住同门边界 | 熟识温家姐妹，愿意照料温乐瑶；不会因暧昧越过她的退缩 | 鹤背岭短接、她第三章的伤势与无咒印结果 | 子印天赋、故乡洪灾与后续引灯印 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **宋廷** | 完成宗门委托、救治眼前伤者并守住同门边界 | 熟识温家姐妹，愿意照料温乐瑶；不会因暧昧越过她的退缩 | 鹤背岭短接、她第三章的伤势与无咒印结果 | 子印天赋、故乡洪灾与后续引灯印 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-045",
+      "source_start_line": 152,
+      "source_end_line": 152,
+      "source_sha256": "090eb4d04f79f901d830ecaedfab17dac8ec9dc95035ca064fdd7ec0ad1fd262",
+      "target": "设定/人物/顾辞/顾辞.md",
+      "target_heading": "03 · 顾辞的诉求与知识边界（152）",
+      "target_sha256": "d79dff80ab00f1c8a322e6344ff5d15dddee0a37bcd52454dc1c771cfabe7e97",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **顾辞** | 以散修盟旧关系和商队杂务谋生，打发离州停留时间，结识漂亮有趣的人，也维持自己在商路上的便利 | 筑基后期而不善高阶斗法，对温乐瑶有兴趣；确实熟悉离州、车马与太华消息，但这种兴趣不足以承担长期寻亲 | 城市、商路、散修盟与商队消息、率土仪存在 | 临水镇真实位置、太华内部权限和温乐瑶是否会爱上他；不能凭修为替她解决邪修或界隙问题 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **顾辞** | 以散修盟旧关系和商队杂务谋生，打发离州停留时间，结识漂亮有趣的人，也维持自己在商路上的便利 | 筑基后期而不善高阶斗法，对温乐瑶有兴趣；确实熟悉离州、车马与太华消息，但这种兴趣不足以承担长期寻亲 | 城市、商路、散修盟与商队消息、率土仪存在 | 临水镇真实位置、太华内部权限和温乐瑶是否会爱上他；不能凭修为替她解决邪修或界隙问题 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-046",
+      "source_start_line": 153,
+      "source_end_line": 153,
+      "source_sha256": "9ceb22be3cc3d980308b027a97c2f6d00cef2289e36883fa8b5beee9ac1483f5",
+      "target": "设定/人物/白语方/白语方.md",
+      "target_heading": "03 · 白语方的诉求与知识边界（153）",
+      "target_sha256": "0457d6a1be1ddffb76dd17af6cfd4fcd95a7e8ad057301770f899a186f869383",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **白语方** | 在家族规划内获得体面前程，也享受一段轻松、受仰慕的爱情 | 真心喜欢她，帮助成本对他可承受；最终又因不敢失去家族安排而退让 | 道院日常、率土仪查询流程、朝务路线；首次双修后与她共同观察子印 | 双修前不知道子印；之后也不知道完整功能、反域用途和故乡答案 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **白语方** | 在家族规划内获得体面前程，也享受一段轻松、受仰慕的爱情 | 真心喜欢她，帮助成本对他可承受；最终又因不敢失去家族安排而退让 | 道院日常、率土仪查询流程、朝务路线；首次双修后与她共同观察子印 | 双修前不知道子印；之后也不知道完整功能、反域用途和故乡答案 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-047",
+      "source_start_line": 154,
+      "source_end_line": 154,
+      "source_sha256": "b1bf33c7f62bfa680a6c3b1e3b86fcef311f322891808b6dfeab0a582e33acc1",
+      "target": "设定/人物/白语方/家世与入仕.md",
+      "target_heading": "03 · 白廷叙、崔氏与白家的诉求与知识边界（154）",
+      "target_sha256": "8aa00169ff6faf34a2ec4b8437c93b4a228b2f06f381542f43d0b7b5b9ae14d8",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **白廷叙、崔氏与白家** | 保住由道入仕、地方履历与卢家议亲构成的仕途方案 | 视温乐瑶来历、宗门名声和同居流言为关键风险，要求她退居为妾并服从安排 | 白语方的培养规划、官场人脉和社会流言 | 温乐瑶真实品性、寻亲价值与子印机制；不能替白语方免除自己的选择 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **白廷叙、崔氏与白家** | 保住由道入仕、地方履历与卢家议亲构成的仕途方案 | 视温乐瑶来历、宗门名声和同居流言为关键风险，要求她退居为妾并服从安排 | 白语方的培养规划、官场人脉和社会流言 | 温乐瑶真实品性、寻亲价值与子印机制；不能替白语方免除自己的选择 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-048",
+      "source_start_line": 155,
+      "source_end_line": 155,
+      "source_sha256": "60006089473496d4bd54233ec6d1040b2c0cfb8842c8bc1ba6e76b31b604be56",
+      "target": "设定/势力/太华门/云京道院.md",
+      "target_heading": "03 · 太华云京道院的诉求与知识边界（155）",
+      "target_sha256": "54e283ccea6a6f97902712f530bbb27f41c46ae6bf7f909d3b2c89780be917df",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **太华云京道院** | 服务朝廷、维护率土仪安全与查询秩序，同时展示宗门技术 | 个别执事可在权限内顺手帮助；机构整体不会为陌生低阶弟子开放核心设备 | 现行舆籍、行政沿革和技术权限 | 民间每段真实经历；终端资料也可能受更新和核销口径限制 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **太华云京道院** | 服务朝廷、维护率土仪安全与查询秩序，同时展示宗门技术 | 个别执事可在权限内顺手帮助；机构整体不会为陌生低阶弟子开放核心设备 | 现行舆籍、行政沿革和技术权限 | 民间每段真实经历；终端资料也可能受更新和核销口径限制 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-049",
+      "source_start_line": 156,
+      "source_end_line": 156,
+      "source_sha256": "80628acf14f40644bbe23ecb7b105dd96acfb8ed65f2e10e3a23243eca9a78fe",
+      "target": "设定/人物/林芷晴/林芷晴.md",
+      "target_heading": "03 · 林芷晴的诉求与知识边界（156）",
+      "target_sha256": "3f302438e5db9d79b13af0ee1f25a9c637889af80210ab45dba6d67d566bddb5",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **林芷晴** | 治好病患、证明自己配得上更正规的医道，攒钱并鼓起勇气去草治谷 | 被温乐瑶吸引，也需要共同判断凤笙病症；拒绝恋爱源于自身界限与不安 | 病症、药物、引灯印伤害和温乐瑶身体状态 | 反域全貌；也不能立刻准确说清温乐瑶爱意中所有成分 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **林芷晴** | 治好病患、证明自己配得上更正规的医道，攒钱并鼓起勇气去草治谷 | 被温乐瑶吸引，也需要共同判断凤笙病症；拒绝恋爱源于自身界限与不安 | 病症、药物、引灯印伤害和温乐瑶身体状态 | 反域全貌；也不能立刻准确说清温乐瑶爱意中所有成分 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-050",
+      "source_start_line": 157,
+      "source_end_line": 157,
+      "source_sha256": "9c626b17e15b4aadd4f35dcfc7738b3d32442ea4285d8a16a0b1cedf9505e8d1",
+      "target": "设定/人物/凤笙村村民.md",
+      "target_heading": "03 · 凤笙村民的诉求与知识边界（157）",
+      "target_sha256": "d4e859da3c79311abde99b10beedcb42a7c5a00a8b667403347a9f2631dc5b9e",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **凤笙村民** | 安稳过冬、让失眠和虚弱者恢复，并保住村落习俗 | 起初因安梦灯有效而接纳严晦明，后因证据协助温、林制止抽取 | 自家病情、梦境、旧曲和灯具使用差异 | 灯网全貌、共同梦境源头和正反空间 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **凤笙村民** | 安稳过冬、让失眠和虚弱者恢复，并保住村落习俗 | 起初因安梦灯有效而接纳严晦明，后因证据协助温、林制止抽取 | 自家病情、梦境、旧曲和灯具使用差异 | 灯网全貌、共同梦境源头和正反空间 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-051",
+      "source_start_line": 158,
+      "source_end_line": 158,
+      "source_sha256": "0915e6db748ec86a4bcb203226cb8313fe54295a35532ea7b7f371a299c1089d",
+      "target": "设定/人物/血灯房人物.md",
+      "target_heading": "03 · 严晦明等血灯房的诉求与知识边界（158）",
+      "target_sha256": "6f3bd9ca68963bbc821af90a50b7334e3ff5cba8a8862aad55498c666af8cddd",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **严晦明等血灯房** | 取得魂油、精血、旧谱与上层术法，维持传承和生计 | 会欺瞒和阻止调查；其技术困境真实但不构成免责 | 引灯、制灯、交易路线及凤笙梦境易牵魂的表象 | 反域来源、灼华子印和扩张派计划 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **严晦明等血灯房** | 取得魂油、精血、旧谱与上层术法，维持传承和生计 | 会欺瞒和阻止调查；其技术困境真实但不构成免责 | 引灯、制灯、交易路线及凤笙梦境易牵魂的表象 | 反域来源、灼华子印和扩张派计划 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-052",
+      "source_start_line": 159,
+      "source_end_line": 159,
+      "source_sha256": "56c6ced3f006b236ed98738eab6e80ff592e9ab5ff3222f6d5045c971e0f252b",
+      "target": "设定/人物/谢尘/谢尘.md",
+      "target_heading": "03 · 谢尘的诉求与知识边界（159）",
+      "target_sha256": "bf1b07645e44006b3adccab118bd825e06da74e96ec2e44746d5bf2b1d50453f",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **谢尘** | 在断剑崖找回本体、履行镇守与剑道责任，后来偿还救命之恩 | 接受救治；羁押初期因恐惧和信任制度而退让，随后被苏婉点醒 | 崖上牵引感受、残剑阵和自己识海里的子印 | 子印完整后果、反域社会和温乐瑶是否愿与他结侣 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **谢尘** | 在断剑崖找回本体、履行镇守与剑道责任，后来偿还救命之恩 | 接受救治；羁押初期因恐惧和信任制度而退让，随后被苏婉点醒 | 崖上牵引感受、残剑阵和自己识海里的子印 | 子印完整后果、反域社会和温乐瑶是否愿与他结侣 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-053",
+      "source_start_line": 160,
+      "source_end_line": 160,
+      "source_sha256": "31e5b7421548587613b6b1cea7df181efcd2fa24613817ba5de6b01ee2e7cfeb",
+      "target": "设定/势力/青玄剑宗/议事与查验边界.md",
+      "target_heading": "03 · 青玄临时议事诸人的诉求与知识边界（160）",
+      "target_sha256": "c3666d22ea662cff640fbfe845a6269c9195ecb52d1e85b1d6499861227aa228",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **青玄临时议事诸人** | 保全剑尊、宗门战力与名声，控制未知神魂风险 | 有人主张治疗查验，有人因偏见和最坏假设推进羁押；分歧不能写成全宗一心杀人 | 谢尘伤情、取样结果和宗内封禁资料 | 无法证明印记永远无害，也不能从求情自动推出谢尘受控 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **青玄临时议事诸人** | 保全剑尊、宗门战力与名声，控制未知神魂风险 | 有人主张治疗查验，有人因偏见和最坏假设推进羁押；分歧不能写成全宗一心杀人 | 谢尘伤情、取样结果和宗内封禁资料 | 无法证明印记永远无害，也不能从求情自动推出谢尘受控 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-054",
+      "source_start_line": 161,
+      "source_end_line": 161,
+      "source_sha256": "a87c5f7bb89c250092282b3f5d843639041784005e350d3aa73a9d6140a8068a",
+      "target": "设定/人物/陆断机/陆断机.md",
+      "target_heading": "03 · 陆断机的诉求与知识边界（161）",
+      "target_sha256": "13a17e1fdc613e9ca34ef7d5a7a687065d8acacf2c3c26914f85d185d67b799b",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **陆断机** | 守青玄江湖道义、处理跨宗争议，并理解各地神魂空间异常 | 归山后纠正程序失控、放人赔偿；后期会因总体风险走向功利越线 | 听剑痕、跨地汇总、案卷与强大神识复核 | 具体民生的全部代价；宏观回声也可能被反域欺骗 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **陆断机** | 守青玄江湖道义、处理跨宗争议，并理解各地神魂空间异常 | 归山后纠正程序失控、放人赔偿；后期会因总体风险走向功利越线 | 听剑痕、跨地汇总、案卷与强大神识复核 | 具体民生的全部代价；宏观回声也可能被反域欺骗 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-055",
+      "source_start_line": 162,
+      "source_end_line": 162,
+      "source_sha256": "c04b08f3610d7f16e8c74a8d29d7b810474d583b49ecdd38fd13e621ab520670",
+      "target": "设定/人物/苏婉/苏婉.md",
+      "target_heading": "03 · 苏婉的诉求与知识边界（162）",
+      "target_sha256": "46930fc4bb13aee6fca79ce8dd1f99fd5a872feeab8dca14e85337d55edda17e",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **苏婉** | 救治病患、保存医案，不让制度以未知风险为由伤害眼前无罪者 | 亲见伤势后送药、留记录并推动谢尘越级陈情 | 丹庐伤情、过量取样与拟处置 | 子印原理、宗门全局和后期天魔计划 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **苏婉** | 救治病患、保存医案，不让制度以未知风险为由伤害眼前无罪者 | 亲见伤势后送药、留记录并推动谢尘越级陈情 | 丹庐伤情、过量取样与拟处置 | 子印原理、宗门全局和后期天魔计划 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-056",
+      "source_start_line": 163,
+      "source_end_line": 163,
+      "source_sha256": "6a723b956f3a944c23079f096e0f847a2cc47ecd87aa2c5f560489d9e4fa4d8f",
+      "target": "设定/人物/楚流风/家人与楚家桃铺.md",
+      "target_heading": "03 · 楚家与楚流风的诉求与知识边界（163）",
+      "target_sha256": "85f2303d3292d1f1b0b167dba381cf11b7c3deee7f967283b995451d5ce090d9",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **楚家与楚流风** | 经营联络点、照应同门、维系与宗门的亲情和责任 | 给温乐瑶住处、药物、通信与整理证言的方法，不以双修换帮助 | 合欢宗联络网、鸣锋商路和温乐瑶愿意讲出的经历 | 她未说出的亲密细节、反域真相；不能替她决定是否继续旅行 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **楚家与楚流风** | 经营联络点、照应同门、维系与宗门的亲情和责任 | 给温乐瑶住处、药物、通信与整理证言的方法，不以双修换帮助 | 合欢宗联络网、鸣锋商路和温乐瑶愿意讲出的经历 | 她未说出的亲密细节、反域真相；不能替她决定是否继续旅行 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-057",
+      "source_start_line": 164,
+      "source_end_line": 164,
+      "source_sha256": "6dda61892793b0f7e4bf5e45a590a0d25065a299e903338672dbae6f4d831b31",
+      "target": "设定/势力/折花会/折花会.md",
+      "target_heading": "03 · 折花会的诉求与知识边界（164）",
+      "target_sha256": "28ef0330f6045808efa3d3c224c67c21a87f31d9f80f8847a3e431baec419b74",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **折花会** | 通过人口贩卖、采补、走私和界隙转运牟利 | 七年前直接伤害温家姐妹；后续会掩盖链条和去向 | 各环节只掌握自身买卖、转运或看守信息 | 不必知道反域本体；单个成员也未必掌握温家所有人的去向 |\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **折花会** | 通过人口贩卖、采补、走私和界隙转运牟利 | 七年前直接伤害温家姐妹；后续会掩盖链条和去向 | 各环节只掌握自身买卖、转运或看守信息 | 不必知道反域本体；单个成员也未必掌握温家所有人的去向 |\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-058",
+      "source_start_line": 165,
+      "source_end_line": 166,
+      "source_sha256": "a610c36a9f521ed297473ee26d5d352717d151662c845961e8e24bb065fe0e5a",
+      "target": "设定/势力/反域扩张派/反域扩张派.md",
+      "target_heading": "03 · 反域扩张派的诉求与知识边界（165）",
+      "target_sha256": "f38b8ee26f13e5dee0ef1dc1daab31976e418ae122be4b39cbac2f15fe3e29cd",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **反域扩张派** | 探查并扩大可供生存、迁移或领地扩张的正域空间 | 将正域神魂当活坐标，先公开试探后隐蔽扎根 | 作者层知道其技术路线；少数越界者掌握正域调查反应 | 正域内部并非铁板一块；其立场也不代表全部反域生灵 |\n\n",
+          "after": "| 人物／势力 | 当下想得到什么 | 帮助或阻碍温乐瑶的原因 | 已知范围 | 明确不知道或不能代替决定的事 |\n| --- | --- | --- | --- | --- |\n| **反域扩张派** | 探查并扩大可供生存、迁移或领地扩张的正域空间 | 将正域神魂当活坐标，先公开试探后隐蔽扎根 | 作者层知道其技术路线；少数越界者掌握正域调查反应 | 正域内部并非铁板一块；其立场也不代表全部反域生灵 |\n\n",
+          "header_source_start_line": 146,
+          "header_source_end_line": 147
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
+    },
+    {
+      "id": "D03-059",
+      "source_start_line": 167,
+      "source_end_line": 168,
+      "source_sha256": "6f396331a1d70e2778f868d90ea981aa38216cc81f72bf7c98acab5429dcc9ea",
+      "target": "剧情/故事线/人物与势力任务索引.md",
+      "target_heading": "03 · 任务矩阵的使用边界（167）",
+      "target_sha256": "6f396331a1d70e2778f868d90ea981aa38216cc81f72bf7c98acab5429dcc9ea",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "共同表的阶段、出场和不共享知识限制。"
+    },
+    {
+      "id": "D03-060",
+      "source_start_line": 169,
+      "source_end_line": 191,
+      "source_sha256": "eba2480a32ad93f4010330e03c652e7e3d515baa740424e0898a530594132571",
+      "target": "剧情/时间线/事件顺序与日期口径.md",
+      "target_heading": "03 · 事件顺序与新历日期规则（169）",
+      "target_sha256": "2716aabcb9b805f4dee5cc11a9efa128078ff854a0d0999c3c22bec56e74cf01",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 六、事件顺序锚点与第一卷时间线",
+          "after": "#### 六、事件顺序锚点与第一卷时间线"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨事件顺序、日历口径和旧安排撤销声明整体保留。"
+    },
+    {
+      "id": "D03-061",
+      "source_start_line": 192,
+      "source_end_line": 227,
+      "source_sha256": "ee1cd65940eef4a8f0f996b682f1cc85033c04cc9eb361180cdb6e62581cdc43",
+      "target": "剧情/时间线/离山至鸣锋城日历.md",
+      "target_heading": "03 · 离山至鸣锋的日历与路程（192）",
+      "target_sha256": "69a84a524c39b7ddf6b0b1f6d91a80bbc8bde0b4325c0bc04afd0c58f1a49a0a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 6.1 第一卷日程与路程",
+          "after": "##### 6.1 第一卷日程与路程"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "时间表与相邻事件微调边界整体保留。"
+    },
+    {
+      "id": "D03-062",
+      "source_start_line": 228,
+      "source_end_line": 229,
+      "source_sha256": "b5acc3af121fd40469a9f2fad6e5e4c5133a67bdf3eef4896dbc1540a0464ed1",
+      "target": "剧情/时间线/通信与信息错位.md",
+      "target_heading": "03 · 通信错位的原稿分节（228）",
+      "target_sha256": "15a333ddb43bc59fd8df84597147b1be30e180f402694e077bf835a12b5d60eb",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 6.2 通信与信息错位",
+          "after": "##### 6.2 通信与信息错位"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨人物通信调度入口，分别链接实际书信主记录。"
+    },
+    {
+      "id": "D03-063",
+      "source_start_line": 230,
+      "source_end_line": 230,
+      "source_sha256": "35706ee48e90932c72efbc7b8771af2baba15177f9db459a7ee70959f097116c",
+      "target": "设定/人物/宋廷/经历与往事/平芜镇疗伤与温乐瑶.md",
+      "target_heading": "03 · 平芜短平安信的携带（230）",
+      "target_sha256": "35706ee48e90932c72efbc7b8771af2baba15177f9db459a7ee70959f097116c",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "宋廷带信回宗的行动和信息范围。"
+    },
+    {
+      "id": "D03-064",
+      "source_start_line": 231,
+      "source_end_line": 231,
+      "source_sha256": "4a7af2b7814e2af6e7ed6aad700c2669f55911bcfa54bc998a785c3abb21c3f6",
+      "target": "设定/人物/温月欣/经历与往事/姐妹通信与旅途回应.md",
+      "target_heading": "03 · 离州信的内容与姐姐所知（231）",
+      "target_sha256": "4a7af2b7814e2af6e7ed6aad700c2669f55911bcfa54bc998a785c3abb21c3f6",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "姐妹通信的阶段主记录，保留收信人的所知限制。"
+    },
+    {
+      "id": "D03-065",
+      "source_start_line": 232,
+      "source_end_line": 232,
+      "source_sha256": "8d374862b6f962403efdccd586ff0f5fef42e332c2547f00e630464b6975dfcd",
+      "target": "设定/人物/温月欣/经历与往事/姐妹通信与旅途回应.md",
+      "target_heading": "03 · 云京正式信与留信驿（232）",
+      "target_sha256": "8d374862b6f962403efdccd586ff0f5fef42e332c2547f00e630464b6975dfcd",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "姐妹通信的寄递、回信地址与领取方式主记录。"
+    },
+    {
+      "id": "D03-066",
+      "source_start_line": 233,
+      "source_end_line": 233,
+      "source_sha256": "41eb5455d58a0ffa202ed22495ab8dbf5a63748f7fb496a5692f684d381f09b0",
+      "target": "设定/人物/温月欣/经历与往事/姐妹通信与旅途回应.md",
+      "target_heading": "03 · 幸福回信与春节积压（233）",
+      "target_sha256": "41eb5455d58a0ffa202ed22495ab8dbf5a63748f7fb496a5692f684d381f09b0",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "姐妹通信的内容和到达时点。"
+    },
+    {
+      "id": "D03-067",
+      "source_start_line": 234,
+      "source_end_line": 234,
+      "source_sha256": "df4994cbf7b85e76219784a55b178384128697f026efe5e3a210e6ed0733b342",
+      "target": "设定/人物/卢惠宁/卢惠宁.md",
+      "target_heading": "03 · 保管并归还寄往旧居的家书（234）",
+      "target_sha256": "df4994cbf7b85e76219784a55b178384128697f026efe5e3a210e6ed0733b342",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "卢惠宁保管与归还信件的经历；温月欣寄信时的认知关联其通信页。"
+    },
+    {
+      "id": "D03-068",
+      "source_start_line": 235,
+      "source_end_line": 235,
+      "source_sha256": "c4ee5f4468af1dc89bf0fff3594bfa02c3fae0f1ccfb0eb626b47345192724a3",
+      "target": "设定/人物/温乐瑶/经历与往事/分手后的告知.md",
+      "target_heading": "03 · 分手说明信的补写时间（235）",
+      "target_sha256": "c4ee5f4468af1dc89bf0fff3594bfa02c3fae0f1ccfb0eb626b47345192724a3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶在分手后无法写信及之后补写的经历。"
+    },
+    {
+      "id": "D03-069",
+      "source_start_line": 236,
+      "source_end_line": 236,
+      "source_sha256": "349c40184ba4a013476a5d056a00056c59339565be224e7ab48588ecf85c522d",
+      "target": "设定/人物/楚流风/家人与楚家桃铺.md",
+      "target_heading": "03 · 鸣锋密信与联络线（236）",
+      "target_sha256": "349c40184ba4a013476a5d056a00056c59339565be224e7ab48588ecf85c522d",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "楚家负责的联络线及密信先后安排。"
+    },
+    {
+      "id": "D03-070",
+      "source_start_line": 237,
+      "source_end_line": 238,
+      "source_sha256": "eb57ee36813b500d77fbd09b7ade6f98d9fb2b5816fd89faa71bed75f8d5e5f0",
+      "target": "设定/人物/温乐瑶/经历与往事/鸣锋城疗养与记述.md",
+      "target_heading": "03 · 给林芷晴与苏婉的信物（237）",
+      "target_sha256": "eb57ee36813b500d77fbd09b7ade6f98d9fb2b5816fd89faa71bed75f8d5e5f0",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温乐瑶在鸣锋寄信与赠送信物的经历，关联两位收件人。"
+    },
+    {
+      "id": "D03-071",
+      "source_start_line": 239,
+      "source_end_line": 240,
+      "source_sha256": "9e92dfdd11229386e6b3beef228f7f47d575e76e4997741bbd16d761264c1973",
+      "target": "剧情/时间线/通信与信息错位.md",
+      "target_heading": "03 · 普通家书的寄递弹性（239）",
+      "target_sha256": "9e92dfdd11229386e6b3beef228f7f47d575e76e4997741bbd16d761264c1973",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨人物通信的共同约束，不假定固定速度。"
+    },
+    {
+      "id": "D03-072",
+      "source_start_line": 241,
+      "source_end_line": 260,
+      "source_sha256": "7d531243070ed527e69662cdc98608b143feef5f03e9af6d1c75c25a65c29809",
+      "target": "剧情/时间线/寻乡行期与季节.md",
+      "target_heading": "03 · 寻乡季节窗口与年龄（241）",
+      "target_sha256": "95d8e17888cd91b7c284a76eb4d44b7ea7f1604d55e23a738a74d3352db8855b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 6.3 第二卷弹性行期",
+          "after": "##### 6.3 第二卷弹性行期"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨域时间表、季节窗口、年龄与生日待定范围整体保留。"
+    },
+    {
+      "id": "D03-073",
+      "source_start_line": 261,
+      "source_end_line": 271,
+      "source_sha256": "bf38f1696050f2daf9fd6ce65224922a0055e2a50a98779ddc5857b4c937f6fc",
+      "target": "创作工作台/写作规范与模板/信息披露与开章核对.md",
+      "target_heading": "03 · 信息进入正文的八项纪律（261）",
+      "target_sha256": "1f57ac3703d4d175d46fe24f5003c30e6ed6f2d45cacb014cdc8e1f1a48d4dff",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 七、信息进入正文的纪律",
+          "after": "#### 七、信息进入正文的纪律"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "作为写作检查规则完整保留；不是人物当场拥有的全知。"
+    },
+    {
+      "id": "D03-074",
+      "source_start_line": 272,
+      "source_end_line": 278,
+      "source_sha256": "1de05dea5e6b262286a0667121a0e7b6a7fddb4b6f333c5d5234df9eae05d743",
+      "target": "剧情/故事线/后续接口与未定事项.md",
+      "target_heading": "03 · 未定接口与已锁边界（272）",
+      "target_sha256": "cd87bc916c917d6e4fd7d4a5b1e50d0f9a305ef8d4751b67daec714e9d39bcbf",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 八、仍待选择与下一步接口",
+          "after": "#### 八、仍待选择与下一步接口"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "后续情节与设定的确定状态，保留所有例外和悬念。"
+    }
+  ]
+}

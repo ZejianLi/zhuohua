@@ -5,7 +5,7 @@
   "source_sha256": "bb62476babc674bebc9ba125dd007d3809b05065b0c963333a338e12a7cf5035",
   "source_line_count": 278,
   "start_commit": "49ad4d517b2e930ea37dd26615eac118f6a6c3e6",
-  "status": "待用户检查",
+  "status": "用户已检查",
   "blocks": [
     {
       "id": "D03-001",
@@ -23,7 +23,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "全篇导航和旧稿边界，归剧情入口。"
     },
     {
@@ -42,7 +42,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "多线因果、证据、误判与阶段边界的写作规则。"
     },
     {
@@ -66,7 +66,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶的亲密边界、经验不足、认知差和仰慕动机。"
     },
     {
@@ -85,7 +85,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宋廷的检查方式和面对暧昧时的行为边界。"
     },
     {
@@ -98,7 +98,7 @@
       "target_sha256": "ff597f7965f92689780d20c2b7594fd1ccea354e31f50b41688d6c09d0aab19b",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶从宋廷退让中得到的关系认识。"
     },
     {
@@ -117,7 +117,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶的仰慕与心动归她自身。"
     },
     {
@@ -130,7 +130,7 @@
       "target_sha256": "03ed0f7715ac40245f0f1d7d55849dfcf0f37479644ccafd7580e3bfc13420aa",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "顾辞的兴趣和实际帮助；同段温乐瑶回应完整保留并关联。"
     },
     {
@@ -149,7 +149,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶对白语方的期待与定情前的体验。"
     },
     {
@@ -162,7 +162,7 @@
       "target_sha256": "19156c618755140751da713facebe2f1bc90edad2be2724769e84fa299e40ced",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "白语方自身的需要、真心和居高临下。"
     },
     {
@@ -175,7 +175,7 @@
       "target_sha256": "ab6deab657adb93c9126aaef55932bdf622678b2419d301daaa4c5a029e52320",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "白语方的保守观念与对双修经历的误读。"
     },
     {
@@ -188,7 +188,7 @@
       "target_sha256": "8221b5bae98a9f40fc4571fdaa0bb3056501089a6725d68237bcf298abfe9989",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "白语方的旧事、双重标准和作者层边界；保留温乐瑶不能当场看穿的限制。"
     },
     {
@@ -201,7 +201,7 @@
       "target_sha256": "f479b363c46ed7b27b41dd8556688b9ad3e464d921fb5dc87815c32ce75c127a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶首次完整共修的体验；白语方的回应和双方认知差保留。"
     },
     {
@@ -214,7 +214,7 @@
       "target_sha256": "47b1d46962725cfc100795f7424c31ed6e7fd12adc89b704163db82811c70575",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "以温乐瑶的期待、误解及未来想象为主；互动不拆句。"
     },
     {
@@ -227,7 +227,7 @@
       "target_sha256": "cb0724f54ff5edd2df8df9ae464d86302e24a72ab711a0fc8fca1a1588303118",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶分手时的行为、感受和认知限制；白语方的退让关联其档案。"
     },
     {
@@ -246,7 +246,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶的吸引及关系起点；双方处境完整保留。"
     },
     {
@@ -259,7 +259,7 @@
       "target_sha256": "14dd49a4c0a88ded3acccd81c014728e09db4dd69c2b619f6404d4cd659dc83e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶自身重复的关系模式。"
     },
     {
@@ -272,7 +272,7 @@
       "target_sha256": "e77d9f3a469fee2e4d02a0fd890eed5bb70a56a5c8f40d49a54bc2a3cf458c5c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "林芷晴的退开和界限，归她的经历页。"
     },
     {
@@ -285,7 +285,7 @@
       "target_sha256": "55eb66414f3f04d680b531791375fd49332c0dc727479bbcebf9adca0545a97f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶震开对方的手以及由此产生的认识。"
     },
     {
@@ -304,7 +304,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶的救治选择、拒绝以及不淡化自身伤害的边界。"
     },
     {
@@ -317,7 +317,7 @@
       "target_sha256": "f06f8cf628cd881439cd00c8a39cc71bfea2f65a4b7f8e5d24eca8c0a9adfb67",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "谢尘的尊重、赠剑与承诺；温乐瑶接剑的含义保留在同段。"
     },
     {
@@ -336,7 +336,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶在鸣锋的记录、写信和修行经历。"
     },
     {
@@ -355,7 +355,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶的成长终点及尚未确定的后续选择。"
     },
     {
@@ -374,7 +374,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨线因果总表整体保留，不把剧情任务表当作单个人物档案。"
     },
     {
@@ -393,7 +393,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原始章节层次保留于任务总账，并链接分流后的规则。"
     },
     {
@@ -412,7 +412,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "从出发至抵达故乡的证据链和路线改变条件。"
     },
     {
@@ -431,7 +431,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨人物关系线的写作方法和意义边界。"
     },
     {
@@ -450,7 +450,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "地方任务入口、生活后果、证言隐私和后期用途。"
     },
     {
@@ -469,7 +469,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "组织、技术与利益链分开的导航边界。"
     },
     {
@@ -482,7 +482,7 @@
       "target_sha256": "333a3a5d46d84f734ae57a7c34798d66656a0c5c39e389ae0818c6069aed3c1d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "折花会自身的牟利动机和信息边界。"
     },
     {
@@ -495,7 +495,7 @@
       "target_sha256": "7da99b37673a8eeef19d85fe685e7426faa4f8675cc144af1f039a3abaab9662",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "血灯网络自身的结构、目的与信息边界。"
     },
     {
@@ -508,7 +508,7 @@
       "target_sha256": "2ea8c609b1345e8f320d992ce7d1fab45837fc6279b439b76e1571830c5b09b7",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "梦蜃社的候选后续作用及本阶段不介入限制。"
     },
     {
@@ -521,7 +521,7 @@
       "target_sha256": "7d851f5f3773171f6ccd3c6a151a1e32eb990d92ca93bd924eb7004e32ce76ef",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "邪修线的解释和调查规则，不以困境免责。"
     },
     {
@@ -540,7 +540,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "作者层机制与反域叙事的分层规则。"
     },
     {
@@ -553,7 +553,7 @@
       "target_sha256": "030f89f210f13a11f4df00545aef4721ac8c17b0ee29ea17599feb6ac46a209e",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶对相似异常的判断范围，不升级为作者真相。"
     },
     {
@@ -566,7 +566,7 @@
       "target_sha256": "02d4f10f346e7cb6020afe8114e3148518515fdcab865bfa0680f5d419505279",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宋廷自己的调查结果与不知道的范围。"
     },
     {
@@ -579,7 +579,7 @@
       "target_sha256": "711a7c8a3780bcb30617a54f7b266b5c1a655b15c564d00f7514b356559dbb01",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "凤笙相关人物的共同知情边界。"
     },
     {
@@ -592,7 +592,7 @@
       "target_sha256": "a39579a3fb6db85fa7ac79448c24c8d66d7cccbe725d82721b5ea38a0cd4787f",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "谢尘自身亲历与知识边界。"
     },
     {
@@ -605,7 +605,7 @@
       "target_sha256": "bf66ae6702fb0d2dfcc03b2fd96c72da4ecb424e2e9875d69310219f9d9633b0",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "陆断机及联合调查的能力与认知限制。"
     },
     {
@@ -618,7 +618,7 @@
       "target_sha256": "05f157f4b4896f0060e7b08058572a091b3a4911df2d90f118224b4da1c95be2",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "判断不能自动成为作者真相的通用规则。"
     },
     {
@@ -637,7 +637,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "任务矩阵分行归对应对象，本页保留原表头与行级导航。"
     },
     {
@@ -658,7 +658,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -679,7 +679,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -700,7 +700,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -721,7 +721,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -742,7 +742,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -763,7 +763,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -784,7 +784,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -805,7 +805,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -826,7 +826,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -847,7 +847,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -868,7 +868,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -889,7 +889,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -910,7 +910,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -931,7 +931,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -952,7 +952,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -973,7 +973,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -994,7 +994,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -1015,7 +1015,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原表03-2的个人／势力行归对应对象；五列原文不拆分，复用原表头。"
     },
     {
@@ -1028,7 +1028,7 @@
       "target_sha256": "6f396331a1d70e2778f868d90ea981aa38216cc81f72bf7c98acab5429dcc9ea",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "共同表的阶段、出场和不共享知识限制。"
     },
     {
@@ -1047,7 +1047,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨事件顺序、日历口径和旧安排撤销声明整体保留。"
     },
     {
@@ -1066,7 +1066,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "时间表与相邻事件微调边界整体保留。"
     },
     {
@@ -1085,7 +1085,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨人物通信调度入口，分别链接实际书信主记录。"
     },
     {
@@ -1098,7 +1098,7 @@
       "target_sha256": "35706ee48e90932c72efbc7b8771af2baba15177f9db459a7ee70959f097116c",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "宋廷带信回宗的行动和信息范围。"
     },
     {
@@ -1111,7 +1111,7 @@
       "target_sha256": "4a7af2b7814e2af6e7ed6aad700c2669f55911bcfa54bc998a785c3abb21c3f6",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "姐妹通信的阶段主记录，保留收信人的所知限制。"
     },
     {
@@ -1124,7 +1124,7 @@
       "target_sha256": "8d374862b6f962403efdccd586ff0f5fef42e332c2547f00e630464b6975dfcd",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "姐妹通信的寄递、回信地址与领取方式主记录。"
     },
     {
@@ -1137,7 +1137,7 @@
       "target_sha256": "41eb5455d58a0ffa202ed22495ab8dbf5a63748f7fb496a5692f684d381f09b0",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "姐妹通信的内容和到达时点。"
     },
     {
@@ -1150,7 +1150,7 @@
       "target_sha256": "df4994cbf7b85e76219784a55b178384128697f026efe5e3a210e6ed0733b342",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "卢惠宁保管与归还信件的经历；温月欣寄信时的认知关联其通信页。"
     },
     {
@@ -1163,7 +1163,7 @@
       "target_sha256": "c4ee5f4468af1dc89bf0fff3594bfa02c3fae0f1ccfb0eb626b47345192724a3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶在分手后无法写信及之后补写的经历。"
     },
     {
@@ -1176,7 +1176,7 @@
       "target_sha256": "349c40184ba4a013476a5d056a00056c59339565be224e7ab48588ecf85c522d",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "楚家负责的联络线及密信先后安排。"
     },
     {
@@ -1189,7 +1189,7 @@
       "target_sha256": "eb57ee36813b500d77fbd09b7ade6f98d9fb2b5816fd89faa71bed75f8d5e5f0",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温乐瑶在鸣锋寄信与赠送信物的经历，关联两位收件人。"
     },
     {
@@ -1202,7 +1202,7 @@
       "target_sha256": "9e92dfdd11229386e6b3beef228f7f47d575e76e4997741bbd16d761264c1973",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨人物通信的共同约束，不假定固定速度。"
     },
     {
@@ -1221,7 +1221,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨域时间表、季节窗口、年龄与生日待定范围整体保留。"
     },
     {
@@ -1240,7 +1240,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "作为写作检查规则完整保留；不是人物当场拥有的全知。"
     },
     {
@@ -1259,8 +1259,9 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "后续情节与设定的确定状态，保留所有例外和悬念。"
     }
-  ]
+  ],
+  "approved_commit": "6b64afbc9421cfef560188e1b1d0e28dab00cd48"
 }

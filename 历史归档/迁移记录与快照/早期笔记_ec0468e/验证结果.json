@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "head": "ec0468e58d7c9f9be6a0002fc809bbf5252f16a9",
+  "source_lines": 1036,
+  "early_record_lines": 554,
+  "early_migrated_lines": 2,
+  "early_remaining_lines": 552,
+  "migrated_fragments": 3,
+  "recent_original_lines_preserved": 482,
+  "full_source_reconstructed": true,
+  "source_deletions_not_restored": true,
+  "previous_plot_and_setting_text_preserved": true,
+  "old_note_headings_preserved": 81,
+  "git_head_unchanged": true,
+  "git_index_unchanged": true,
+  "git_diff_check": "passed",
+  "wikilinks": {
+    "files": 409,
+    "links": 6264,
+    "broken_count": 0
+  },
+  "report_links": 3,
+  "status": "首批待检查；构想尚未作为已定情节采用；未暂存、未提交"
+}

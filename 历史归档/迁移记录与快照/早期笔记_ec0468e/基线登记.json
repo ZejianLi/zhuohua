@@ -1,0 +1,49 @@
+{
+  "head": "ec0468e58d7c9f9be6a0002fc809bbf5252f16a9",
+  "index_sha256": "dc93497107a7b10ebea6e9efeff54c36c7a5dab6e344a656db355c789d8db204",
+  "source": "note.md",
+  "source_sha256": "e8a07f3db22bc287a36bb9c67a137583345a95fb0681428038983456a570151c",
+  "source_lines": 1036,
+  "early_lines": 554,
+  "recent_lines": 482,
+  "early_sha256": "674cb80bb4731f0eda03cbcf919cab322df75ab195b7a89b5fcfbd4dc82d3dc4",
+  "recent_sha256": "f2a3acdece83abee859af523460f4c89cd645e61ef382fbec0ba213d99a0579b",
+  "date_evidence": {
+    "commit": "0eb19ea",
+    "date": "2026-10-13",
+    "sha256": "24926fc187f048d1d0f2d1e9d031248253e32c471c266e4bde0c269cf2f572f2",
+    "comparison": "当前前554行与该版本相比，仅保留了后来删除旧96—98行的结果及末尾分隔空行；不恢复用户删除"
+  },
+  "files": [
+    {
+      "file": "设定/人物/温乐瑶/经历与往事/云京恋情与离别感受.md",
+      "snapshot": "历史归档/迁移记录与快照/早期笔记_ec0468e/修改前/设定/人物/温乐瑶/经历与往事/云京恋情与离别感受.md",
+      "sha256": "d0f6c82405b6c21bed9da707ae3a656186d859bf383e471e7a27418cffe30e40"
+    },
+    {
+      "file": "设定/人物/白语方/经历与往事/道院相识与清原县定情.md",
+      "snapshot": "历史归档/迁移记录与快照/早期笔记_ec0468e/修改前/设定/人物/白语方/经历与往事/道院相识与清原县定情.md",
+      "sha256": "648fe89df0a504f7b962f122f78d99be91dc9ccaf5fab53f436c6d382738a12a"
+    },
+    {
+      "file": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "snapshot": "历史归档/迁移记录与快照/早期笔记_ec0468e/修改前/剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "sha256": "1d245c2ad950fc01cc04a1a76a3706b7a89815ac37c08f76449af4581fe70091"
+    },
+    {
+      "file": "剧情/章节大纲/第12章_桃灯正热，归路已寒.md",
+      "snapshot": "历史归档/迁移记录与快照/早期笔记_ec0468e/修改前/剧情/章节大纲/第12章_桃灯正热，归路已寒.md",
+      "sha256": "7400305553e0756781996f07b3e771d0b66e7b1b0d43c28e8017e910ab17288c"
+    },
+    {
+      "file": "首页.md",
+      "snapshot": "历史归档/迁移记录与快照/早期笔记_ec0468e/修改前/首页.md",
+      "sha256": "faed0c1f8ef2eff676cb46ae1b11db9be3c45abebd5f2b9e31b397bb4ffed42a"
+    },
+    {
+      "file": "创作工作台/待办与评审/写作推进看板.md",
+      "snapshot": "历史归档/迁移记录与快照/早期笔记_ec0468e/修改前/创作工作台/待办与评审/写作推进看板.md",
+      "sha256": "ca2264cb74789b346609d7f5dfa977fa4608871b2122c9070497d6321c05fbb3"
+    }
+  ]
+}

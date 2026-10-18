@@ -1,0 +1,75 @@
+{
+  "baseline_commit": "d266e1ae71b63ebce9ce582c1d3299ff60a54ff5",
+  "initial_git_status": "clean",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/临时讨论_第四章以后主线构想.md",
+  "source_sha256": "26a09ae8c1858f5858705cb3fff1b6f6d8b91c2f700ad1ba5ed1c716f0754d29",
+  "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/原文/临时讨论_第四章以后主线构想.md",
+  "scope": {
+    "section": "三、云京段：陌生大城与率土经纬仪",
+    "start_line": 45,
+    "end_line": 113
+  },
+  "previous_batch": "第二节已检查并提交 d266e1ae71b63ebce9ce582c1d3299ff60a54ff5",
+  "before_files": [
+    {
+      "path": "设定/人物/温乐瑶/经历与往事/云京初访与率土仪见闻.md",
+      "existed": false,
+      "sha256": null,
+      "snapshot": null
+    },
+    {
+      "path": "设定/势力/太华门/百工展殿.md",
+      "existed": true,
+      "sha256": "33e2ca461d14e7c45bc21d376ddbb02f15ab7423e6c37ce6667f6e63b18f73e0",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/设定/势力/太华门/百工展殿.md"
+    },
+    {
+      "path": "设定/人物/张惟敬/张惟敬.md",
+      "existed": true,
+      "sha256": "8767da131fae1a461ccf243bdafed9ba5977386e1e519727b3c94d2f88d9ef18",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/设定/人物/张惟敬/张惟敬.md"
+    },
+    {
+      "path": "设定/人物/白语方/经历与往事/道院相识与清原县定情.md",
+      "existed": true,
+      "sha256": "0a8eb192dfb5e10cd6c06aa357e7276d7b80f6c4d6a4264a8c7bc95f69e6afdc",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/设定/人物/白语方/经历与往事/道院相识与清原县定情.md"
+    },
+    {
+      "path": "设定/大型装置与遗址/率土经纬仪.md",
+      "existed": true,
+      "sha256": "155677f949eedbe5f14cdd83724703659930a9f6e7a291964ca541aed8ab69ee",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/设定/大型装置与遗址/率土经纬仪.md"
+    },
+    {
+      "path": "剧情/事件大纲/云京入城与率土仪查询.md",
+      "existed": true,
+      "sha256": "4f94c2fb20e374fc85112341464eb270dcb1774f4a2a333999945e46fd35b420",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/剧情/事件大纲/云京入城与率土仪查询.md"
+    },
+    {
+      "path": "设定/人物/温乐瑶/温乐瑶.md",
+      "existed": true,
+      "sha256": "108b222ecbe1845ffe170b9e0e93412ab702d60ac1ea5abbbbb72e71c920eb9c",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/设定/人物/温乐瑶/温乐瑶.md"
+    },
+    {
+      "path": "首页.md",
+      "existed": true,
+      "sha256": "55c95e61510e63dfbaaecc01f1cc8cfb3f999d113fee1e7d8ec47c6109e8380c",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/首页.md"
+    },
+    {
+      "path": "note.md",
+      "existed": true,
+      "sha256": "30dc2343de7264a5a55650d751d202a64ac71e721e69893d853110ffd94c439f",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/note.md"
+    },
+    {
+      "path": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/README.md",
+      "existed": true,
+      "sha256": "afcd228b7c68c4fe0b58d6e772d2dc95c5f3ac7b987be59e418e02aae5b8224e",
+      "snapshot": "历史归档/迁移记录与快照/临时讨论主稿_d1810c0/03迁移前快照/历史归档/迁移记录与快照/临时讨论主稿_d1810c0/README.md"
+    }
+  ]
+}

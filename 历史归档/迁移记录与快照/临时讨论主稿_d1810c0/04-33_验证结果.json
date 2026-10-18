@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "source_sha256": "26a09ae8c1858f5858705cb3fff1b6f6d8b91c2f700ad1ba5ed1c716f0754d29",
+  "source_line_count": 1968,
+  "source_line_coverage": "114—2081，每行恰好登记一次",
+  "counts": {
+    "structure": 661,
+    "verbatim": 485,
+    "obsolete_skip": 351,
+    "strict_duplicate": 403,
+    "user_resolved": 5,
+    "adopted_skip": 25
+  },
+  "body_blocks": 1269,
+  "verbatim_files": 94,
+  "prior_pending_content_preserved": true,
+  "snapshot_hashes_checked": 116,
+  "unchanged_git_head": "d266e1ae71b63ebce9ce582c1d3299ff60a54ff5",
+  "git_index_unchanged": true,
+  "git_diff_check": "passed",
+  "active_wikilinks": {
+    "files": 403,
+    "links": 5952,
+    "broken_count": 0
+  },
+  "report_wikilinks": {
+    "links": 3190,
+    "broken_count": 0
+  },
+  "obsolete_not_imported": 351,
+  "held_not_imported": 0,
+  "user_resolved": 5,
+  "review_status": "迁移已获检查确认；此验证于提交前执行"
+}

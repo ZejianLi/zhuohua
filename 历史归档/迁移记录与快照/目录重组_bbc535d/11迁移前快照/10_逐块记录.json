@@ -1,0 +1,296 @@
+{
+  "batch": "10",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/10_样章开章状态卡.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/10_样章开章状态卡.md",
+  "source_sha256": "7548387a19f7118e8dc623382c0b9fd45a10effb31beef14cf6c7ad5a531e5b8",
+  "source_line_count": 243,
+  "start_commit": "6fd90b3ff64a639125f55b03bf16fb03955acee7",
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D10-001",
+      "source_start_line": 1,
+      "source_end_line": 4,
+      "source_sha256": "3a6bdc5d0edf8963bf6952c0490652caadddff8feed0c9b194b2f5e02c97e82f",
+      "target": "剧情/章节大纲/章节准备索引.md",
+      "target_heading": "10 · 记录范围与使用规则（1）",
+      "target_sha256": "e4d9b0f4dbd7dae3e8f3cf96df422dd8a2a87c2dc270cbcf8a4e6674defdb88a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 样章开章状态卡",
+          "after": "### 样章开章状态卡"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原总标题、记录时点规则及各章导航归章节准备索引。"
+    },
+    {
+      "id": "D10-002",
+      "source_start_line": 5,
+      "source_end_line": 21,
+      "source_sha256": "b485bc111c7964ec8b50706ca37168dae772dfde1d87089ee660e0dc9cf6f9cb",
+      "target": "剧情/章节大纲/第01章_桃花尽处，霜雪路长.md",
+      "target_heading": "10 · 第一章《桃花尽处，霜雪路长》（5）",
+      "target_sha256": "a2c3b66b976514dbd1cd2f0657c3b6b098313e115fcfca55aad6153754cc98d9",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第一章《桃花尽处，霜雪路长》",
+          "after": "#### 第一章《桃花尽处，霜雪路长》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-003",
+      "source_start_line": 22,
+      "source_end_line": 38,
+      "source_sha256": "8b3bc531fa4e4698fbefce593f9f42bdc66c8f6170f971847846a0cfb4881397",
+      "target": "剧情/章节大纲/第02章_平芜日暮，一笑藏锋.md",
+      "target_heading": "10 · 第二章《平芜日暮，一笑藏锋》（22）",
+      "target_sha256": "b9560b7d6edf5834e871b56497ac4c2e7ef7594d09f2ad8e314fc83eff4bdc87",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第二章《平芜日暮，一笑藏锋》",
+          "after": "#### 第二章《平芜日暮，一笑藏锋》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-004",
+      "source_start_line": 39,
+      "source_end_line": 55,
+      "source_sha256": "0119d8412815fb9144de94ff33cc7ad70cdb5efd7e06c4d230aac73c5d1e4811",
+      "target": "剧情/章节大纲/第03章_雪夜故人.md",
+      "target_heading": "10 · 第三章《雪夜故人》（39）",
+      "target_sha256": "fb39f58f039e917c28f8b48f1674f552a6d3da29c5375e836bea691d23ab4e9b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第三章《雪夜故人》",
+          "after": "#### 第三章《雪夜故人》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-005",
+      "source_start_line": 56,
+      "source_end_line": 72,
+      "source_sha256": "38620b6d209dd3d55d4de15101c2c1920078d8b580bb4ea6e91807cfbc5ceea1",
+      "target": "剧情/章节大纲/第04章_梦醒离州.md",
+      "target_heading": "10 · 第四章（暂名《梦醒离州》）（56）",
+      "target_sha256": "efeb46936524b2ad7bf6d8cd3c80fcb366640a65ca6ce9cb7b6dc542336007f8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第四章（暂名《梦醒离州》）",
+          "after": "#### 第四章（暂名《梦醒离州》）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-006",
+      "source_start_line": 73,
+      "source_end_line": 89,
+      "source_sha256": "a6bdeef2121d4717b4fd36164c35c0b10acab1ed3e180b8bef9ea8a86f080917",
+      "target": "剧情/章节大纲/第05章_旧道尽处，问路经纬.md",
+      "target_heading": "10 · 第五章《旧道尽处，问路经纬》（73）",
+      "target_sha256": "982e3926c1262e50e386c9e92f9e8d0d443ca73cf54d66af2e9881eae4353a33",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第五章《旧道尽处，问路经纬》",
+          "after": "#### 第五章《旧道尽处，问路经纬》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-007",
+      "source_start_line": 90,
+      "source_end_line": 106,
+      "source_sha256": "89e961e517dd87a6e05000359de75183f3bc72069258fb423e39c85c56b05deb",
+      "target": "剧情/章节大纲/第06章_门里门外，一仪两途.md",
+      "target_heading": "10 · 第六章《门里门外，一仪两途》（90）",
+      "target_sha256": "88e6bf4ef8090865a6fc2fe6ceda5e0696f7dca88760a82daa31c7348000f045",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第六章《门里门外，一仪两途》",
+          "after": "#### 第六章《门里门外，一仪两途》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-008",
+      "source_start_line": 107,
+      "source_end_line": 123,
+      "source_sha256": "5d8d33658e07d0df7a349e4ca9c24c52ac3e3ba82cf10efa826fd7215e8ae6f3",
+      "target": "剧情/章节大纲/第07章_长路同车，旧事相闻.md",
+      "target_heading": "10 · 第七章《长路同车，旧事相闻》（107）",
+      "target_sha256": "03e18dc133d04a4726e411e4d1c31acfde1290bc5968bd1a9fc10789d348d704",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第七章《长路同车，旧事相闻》",
+          "after": "#### 第七章《长路同车，旧事相闻》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-009",
+      "source_start_line": 124,
+      "source_end_line": 140,
+      "source_sha256": "6546c69e189d34f0f721674d6c9969353d0ccf6ba94c635134ae4afd7a0d430d",
+      "target": "剧情/章节大纲/第08章_山川无答，归期有信.md",
+      "target_heading": "10 · 第八章《山川无答，归期有信》（124）",
+      "target_sha256": "4a4f1c8ef8b3ac71aefab1ef6cc499f96d7213c8c81d3677285b57a781b756bf",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第八章《山川无答，归期有信》",
+          "after": "#### 第八章《山川无答，归期有信》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-010",
+      "source_start_line": 141,
+      "source_end_line": 157,
+      "source_sha256": "e709e6c121afe8eba513f23801c22b259a6a4332bee9f828fe3c64b1682db297",
+      "target": "剧情/章节大纲/第09章_同檐异室，灯火初长.md",
+      "target_heading": "10 · 第九章《同檐异室，灯火初长》（141）",
+      "target_sha256": "cece68aa4c1d219911877d315931cd7b4cab626d9ac2182812c84d7e9d407543",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第九章《同檐异室，灯火初长》",
+          "after": "#### 第九章《同檐异室，灯火初长》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-011",
+      "source_start_line": 158,
+      "source_end_line": 175,
+      "source_sha256": "10b0ba2be1f2b569506510833129ff8f2622f7ff5a09f6658f94ea9e8e9f2b3b",
+      "target": "剧情/章节大纲/第10章_灵台相照，灯影生隙.md",
+      "target_heading": "10 · 第十章《灵台相照，灯影生隙》（暂名）（158）",
+      "target_sha256": "36320d606ddcda453e92d14260c53176049c5543ff32d1b5e5360c037605c3df",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第十章《灵台相照，灯影生隙》（暂名）",
+          "after": "#### 第十章《灵台相照，灯影生隙》（暂名）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-012",
+      "source_start_line": 176,
+      "source_end_line": 193,
+      "source_sha256": "0ecadf5dd7922917a32009dfb55dda860720cefca47d4bc0b955b2a2d98b37f6",
+      "target": "剧情/章节大纲/第11章_梅香入户，纸上成家.md",
+      "target_heading": "10 · 第十一章《梅香入户，纸上成家》（176）",
+      "target_sha256": "c40b7fac62b411030b2a987b01dd7ab9cedd00f20c3c886405a658954a8f1c90",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第十一章《梅香入户，纸上成家》",
+          "after": "#### 第十一章《梅香入户，纸上成家》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-013",
+      "source_start_line": 194,
+      "source_end_line": 210,
+      "source_sha256": "a1e53102664f8a2ec97dec0e98cbd40eb8b5ed85231fd410d3d366041dc49ff9",
+      "target": "剧情/章节大纲/第12章_桃灯正热，归路已寒.md",
+      "target_heading": "10 · 第十二章《桃灯正热，归路已寒》（194）",
+      "target_sha256": "c69071ab424b2d13b9020e0d75203ca297cd4bfa884614368e4c4a1668fcf2e3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第十二章《桃灯正热，归路已寒》",
+          "after": "#### 第十二章《桃灯正热，归路已寒》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-014",
+      "source_start_line": 211,
+      "source_end_line": 227,
+      "source_sha256": "65a42db7279ae8072c5e3748f25dcf3d8476fcdb2753481e113e4f192bd1005c",
+      "target": "剧情/章节大纲/第13章_旧岁有歌，雪路无声.md",
+      "target_heading": "10 · 第十三章《旧岁有歌，雪路无声》（211）",
+      "target_sha256": "68eeda592790c120ba9882a646b435dac33baeedbabc00ca0b63a19832000bf3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第十三章《旧岁有歌，雪路无声》",
+          "after": "#### 第十三章《旧岁有歌，雪路无声》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    },
+    {
+      "id": "D10-015",
+      "source_start_line": 228,
+      "source_end_line": 243,
+      "source_sha256": "e7e830e62c0850563793691a847f821c15046fb92821fa9e75a03472bb91f573",
+      "target": "剧情/章节大纲/第14章_风雪入村，灯火照客.md",
+      "target_heading": "10 · 第十四章《风雪入村，灯火照客》（228）",
+      "target_sha256": "fe49ed52bb4e9ff45c1919751158120ca411b495ddff4ac47ce34790e662e9c3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 第十四章《风雪入村，灯火照客》",
+          "after": "#### 第十四章《风雪入村，灯火照客》"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "整张状态卡并入对应章节大纲，全部字段与原时间限定保持同一块，不再独立成页。"
+    }
+  ]
+}

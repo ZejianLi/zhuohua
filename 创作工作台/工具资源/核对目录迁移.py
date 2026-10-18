@@ -347,11 +347,16 @@ class Audit:
             frozen = snapshot.read_bytes()
             self.require(sha256(original) == entry["sha256"] and len(original) == entry["bytes"], f"基线哈希／字节数不符：{entry['path']}")
             self.require(frozen == original, f"快照不等于 Git 基线：{entry['snapshot']}")
+            if entry.get("target"):
+                target = self.path(entry["target"])
+                self.require(target.is_file() and target.read_bytes() == frozen, f"迁入资源不等于冻结原件：{entry['target']}")
+                self.require(not source.exists(), f"迁入资源仍残留旧文件：{entry['path']}")
             if entry["status"] == "未迁移":
                 self.require(source.is_file() and source.read_bytes() == frozen, f"未迁移来源已改变：{entry['path']}")
 
         active = {self.path("首页.md"), self.path("AGENTS.md")}
-        active.update(self.path(name) for name in manifest["allowed_tracked_changes"] if name.endswith(".md"))
+        moved_sources = {move["source"] for move in manifest.get("allowed_staged_moves", [])}
+        active.update(self.path(name) for name in manifest["allowed_tracked_changes"] if name.endswith(".md") and name not in moved_sources)
         revision_allowed = self.check_support_revisions(manifest, active, snapshots)
         registered_ids = set()
         for batch in manifest["batches"]:
@@ -417,7 +422,23 @@ class Audit:
             allowed.update(self.check_assets(self.path(manifest["asset_ledger"]), baseline, active, snapshots))
         changed = {name.decode("utf-8") for name in self.git("diff", "--name-only", "-z", manifest.get("worktree_baseline_commit", "HEAD")).split(b"\0") if name}
         self.require(changed <= allowed, "存在未允许的已跟踪改动：" + "、".join(sorted(changed - allowed)))
-        self.require(not self.git("diff", "--cached", "--name-only", "-z"), "暂存区必须为空")
+        staged = {name.decode("utf-8") for name in self.git("diff", "--cached", "--no-renames", "--name-only", "-z").split(b"\0") if name}
+        authorized_moves = manifest.get("allowed_staged_moves", [])
+        authorized_paths = {move[key] for move in authorized_moves for key in ("source", "target")}
+        self.require(staged == authorized_paths, "暂存区与用户明确授权的移动不一致")
+        for move in authorized_moves:
+            staged_bytes = self.git("show", ":" + move["target"])
+            if move.get("baseline_commit"):
+                self.require(move["baseline_commit"] == manifest["worktree_baseline_commit"], "移动登记基线不一致：" + move["source"])
+                original_bytes = self.git("show", move["baseline_commit"] + ":" + move["source"])
+                self.require(staged_bytes == original_bytes and sha256(staged_bytes) == move["sha256"], "暂存重命名不等于原索引基线：" + move["target"])
+                self.require(move["target"] in revision_allowed, "移动后正文未登记修订链：" + move["target"])
+            else:
+                entries = [entry for entry in manifest["scope"] if entry["path"] == move["source"] and entry.get("target") == move["target"]]
+                self.require(len(entries) == 1 and entries[0]["sha256"] == move["sha256"], "暂存移动未对应冻结来源：" + move["source"])
+                self.require(sha256(staged_bytes) == move["sha256"] and staged_bytes == self.path(move["target"]).read_bytes(), "暂存移动内容不等于原件：" + move["target"])
+            self.require(not self.git("ls-files", "--", move["source"]), "移动旧路径仍在索引中：" + move["source"])
+            self.require(not self.path(move["source"]).exists(), "移动旧路径仍在工作区中：" + move["source"])
         for path in sorted(active - snapshots):
             self.links(path)
 
@@ -440,7 +461,7 @@ def main():
             print(f"- 另有 {len(audit.errors) - 20} 项未显示。")
         return 1
     resources = f"、{audit.asset_count} 份资源、{audit.update_count} 份补充修订" if audit.asset_count or audit.update_count else ""
-    print(f"核对通过：{audit.scope_count} 份来源、{audit.block_count} 个迁移块{resources}、{audit.link_count} 个活动链接；快照、逐字覆盖、改动范围及空暂存区均符合记录。")
+    print(f"核对通过：{audit.scope_count} 份来源、{audit.block_count} 个迁移块{resources}、{audit.link_count} 个活动链接；快照、逐字覆盖、改动范围及暂存区均符合授权记录。")
     return 0
 
 

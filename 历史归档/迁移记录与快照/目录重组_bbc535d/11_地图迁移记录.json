@@ -1,0 +1,24 @@
+{
+  "batch": "11",
+  "start_commit": "ebc7ad901f4f62d344bfbff465b33f520e14f6a0",
+  "files": [
+    {
+      "source": "灼华_新版总设定与故事线大纲_v3.0/assets/神州十三域地理示意图_v2.svg",
+      "target": "设定/地理/地图/神州十三域地理示意图_v2.svg",
+      "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/assets/神州十三域地理示意图_v2.svg",
+      "sha256": "89ecec92d0ee92f001e233a10b48d123fb23201b126444d45987c744c3f3441c",
+      "bytes": 25029,
+      "action": "git mv原样移动；按用户要求保留重命名暂存，待用户检查",
+      "status": "待用户检查"
+    },
+    {
+      "source": "灼华_新版总设定与故事线大纲_v3.0/assets/神州十三域地理示意图_v2.png",
+      "target": "设定/地理/地图/神州十三域地理示意图_v2.png",
+      "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/assets/神州十三域地理示意图_v2.png",
+      "sha256": "268da25759363b5a7a6c636045f26a5fefb9ea3eb8af8761648870957ce84490",
+      "bytes": 1111336,
+      "action": "git mv原样移动；按用户要求保留重命名暂存，待用户检查",
+      "status": "待用户检查"
+    }
+  ]
+}

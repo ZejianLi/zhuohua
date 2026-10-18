@@ -1265,7 +1265,7 @@
       "source_sha256": "01cd514bb652601a89cc053be79c5acbc7750444737a866bcb0f38d12fc8baa2",
       "target": "设定/地理/地理与地图索引.md",
       "target_heading": "当前十三域地图与行期边界",
-      "target_sha256": "958e9627936a5178704fbe630cf295c926366c221a6e2daedda24e02c144ff58",
+      "target_sha256": "f1dc5e78a63ea9f9a7e7da087f75455f61a4c1e28ca96180778ce9a37372dcd3",
       "transforms": [
         {
           "kind": "link_target",
@@ -1276,6 +1276,16 @@
           "kind": "link_target",
           "before": "](assets/神州十三域地理示意图_v2.png)",
           "after": "](../../灼华_新版总设定与故事线大纲_v3.0/assets/神州十三域地理示意图_v2.png)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../灼华_新版总设定与故事线大纲_v3.0/assets/神州十三域地理示意图_v2.svg)",
+          "after": "](地图/神州十三域地理示意图_v2.svg)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](../../灼华_新版总设定与故事线大纲_v3.0/assets/神州十三域地理示意图_v2.png)",
+          "after": "](地图/神州十三域地理示意图_v2.png)"
         }
       ],
       "action": "原文迁移",

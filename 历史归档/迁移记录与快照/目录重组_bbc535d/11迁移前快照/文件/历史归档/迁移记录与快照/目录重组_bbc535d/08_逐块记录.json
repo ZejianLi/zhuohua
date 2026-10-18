@@ -1,0 +1,1542 @@
+{
+  "batch": "08",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/08_其他宗门与修行势力.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/08_其他宗门与修行势力.md",
+  "source_sha256": "fe44c069320b66941c2bf99f18d367bed7f96fcf47afcbf0cb7b1645b8bfc76e",
+  "source_line_count": 431,
+  "start_commit": "3870711714e112dbbfe701a083da809e94fadc00",
+  "status": "用户已检查",
+  "blocks": [
+    {
+      "id": "D08-001",
+      "source_start_line": 1,
+      "source_end_line": 6,
+      "source_sha256": "b6c72335c8d21bba3a743faa1c5312f66939b0193ab35602a2a2b6a4700f5543",
+      "target": "设定/势力/宗门与修行势力索引.md",
+      "target_heading": "08 · 来源、地理基准与采用边界（1）",
+      "target_sha256": "89954355e466e31b13a0923919450aac52a32549c233653d1d37792e8fe4624b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 八、其他宗门与修行势力",
+          "after": "### 八、其他宗门与修行势力"
+        },
+        {
+          "kind": "link_target",
+          "before": "](11_神州十三域地理.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/11_神州十三域地理.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "记录范围、正式来源和候选边界放总入口。"
+    },
+    {
+      "id": "D08-002",
+      "source_start_line": 7,
+      "source_end_line": 13,
+      "source_sha256": "c5d508b9918eb57d680bf52a817d4a60fffb03bec8f463f2b7bc4227c1ab27bf",
+      "target": "设定/势力/宗门地位与往来规则.md",
+      "target_heading": "08 · 宗门名望、称谓与名录范围（7）",
+      "target_sha256": "32ad1be7ed39f6a2c81005c550a7979515268655666e594ebeedffe3c41fc11c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 一、通用口径",
+          "after": "#### 一、通用口径"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "跨势力的地位、名声与常见称谓规则整体保留。"
+    },
+    {
+      "id": "D08-003",
+      "source_start_line": 14,
+      "source_end_line": 19,
+      "source_sha256": "613482c976c5636edbee7a742b4ae331a6370449747f457c4ce7191663085e14",
+      "target": "设定/势力/宗门与修行势力索引.md",
+      "target_heading": "08 · 主要势力表的原表头（14）",
+      "target_sha256": "1d599e6197066f5de6b5b27fea8795766fa6088c89d298e183823e27e3c77b70",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二、主要势力",
+          "after": "#### 二、主要势力"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "表08-1按势力分流，原表头与顺序入口保留。"
+    },
+    {
+      "id": "D08-004",
+      "source_start_line": 20,
+      "source_end_line": 20,
+      "source_sha256": "9c965a7d9a4d84cb30ea7af35c9829f5a31d306a86ddcf8560b3b5e70692b1fb",
+      "target": "设定/势力/太华门/太华门.md",
+      "target_heading": "08 · 太华门的地域、传承与朝廷关系（20）",
+      "target_sha256": "f71d23b3644f8281d5fc8b5d2651da4553bd09a91d9c4f099c74fd9e12910f3a",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **太华门** | 中畿域；本宗在云京西北约二百六十里的承象山，城内另设云京道院 | 公认的正统道门，擅长符箓、礼法、大型护城阵与官用阵器；现任宗主李曰礼为化神境。门人会入朝担任供奉、阵师，主持大祭，参与镇妖守城、舆地整理和官道勘验，但不直接替代朝廷治理百姓。 | 天下声望最高的宗门之一，行事讲名分与程序。朝廷为其提供钱粮、工匠和各州舆籍，太华门则为朝廷维持凡人难以独力运转的大型阵器，双方关系远比普通宗门紧密。太华门承认合欢宗的合法地位，也常在公开场合与其保持距离。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **太华门** | 中畿域；本宗在云京西北约二百六十里的承象山，城内另设云京道院 | 公认的正统道门，擅长符箓、礼法、大型护城阵与官用阵器；现任宗主李曰礼为化神境。门人会入朝担任供奉、阵师，主持大祭，参与镇妖守城、舆地整理和官道勘验，但不直接替代朝廷治理百姓。 | 天下声望最高的宗门之一，行事讲名分与程序。朝廷为其提供钱粮、工匠和各州舆籍，太华门则为朝廷维持凡人难以独力运转的大型阵器，双方关系远比普通宗门紧密。太华门承认合欢宗的合法地位，也常在公开场合与其保持距离。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "势力身份与对外定位归太华门。"
+    },
+    {
+      "id": "D08-005",
+      "source_start_line": 21,
+      "source_end_line": 21,
+      "source_sha256": "92c866a81b0b8ac8d8a1b283a4d3cccac8523c6d86d7b77534bebd0e81657077",
+      "target": "设定/势力/青玄剑宗/青玄剑宗.md",
+      "target_heading": "08 · 青玄剑宗的地域、传承与对外关系（21）",
+      "target_sha256": "1d7c4cae33eb08594720f10ea465e73f70c43f4adfeb7c660aee794b4a910faf",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **青玄剑宗** | 中州域玄岳群山东南部青玄山；断剑崖在宗门西北约二百四十里，鸣锋城在东南约一百八十里 | 天下剑修最强的宗门，重剑心、剑意与实战，门风冷峻。谢尘是宗内当世剑尊，宗门还长期承担断剑崖镇守。 | 与青云宗同出旧祖庭，两宗大事上会彼此支援。青玄剑宗对神魂术和合欢宗功法十分戒备；正文简称“剑宗”时，默认指青玄剑宗。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **青玄剑宗** | 中州域玄岳群山东南部青玄山；断剑崖在宗门西北约二百四十里，鸣锋城在东南约一百八十里 | 天下剑修最强的宗门，重剑心、剑意与实战，门风冷峻。谢尘是宗内当世剑尊，宗门还长期承担断剑崖镇守。 | 与青云宗同出旧祖庭，两宗大事上会彼此支援。青玄剑宗对神魂术和合欢宗功法十分戒备；正文简称“剑宗”时，默认指青玄剑宗。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "地理与组织定位归青玄剑宗。"
+    },
+    {
+      "id": "D08-006",
+      "source_start_line": 22,
+      "source_end_line": 22,
+      "source_sha256": "c6bbcedac9f00f5fd8d9492d7a4496c5cf9aaa2229ac6ed5595d73b9adcb5d53",
+      "target": "设定/势力/天衍城/天衍城.md",
+      "target_heading": "08 · 天衍城的地域、传承与对外关系（22）",
+      "target_sha256": "0e65f54274628e5990436158cccc8303708386bd965bf790c2eb3a760fc20211",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **天衍城** | 海门域西北部，云澜江下游北岸 | 以天衍学宫和众多法修院馆为核心的修士城池，公认法修最强。五行、雷法、阵法、幻术等流派可以公开讲学辩论，没有统一师承和门服。云澜江水运、海门港路与东部官道在附近交会，各地学者、材料和术法典籍较易流入。 | 比传统大宗更看重法术是否自洽、有效，愿意接纳散修与小宗弟子求学，对合欢宗的态度相对中立。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **天衍城** | 海门域西北部，云澜江下游北岸 | 以天衍学宫和众多法修院馆为核心的修士城池，公认法修最强。五行、雷法、阵法、幻术等流派可以公开讲学辩论，没有统一师承和门服。云澜江水运、海门港路与东部官道在附近交会，各地学者、材料和术法典籍较易流入。 | 比传统大宗更看重法术是否自洽、有效，愿意接纳散修与小宗弟子求学，对合欢宗的态度相对中立。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "城市学派定位归天衍城。"
+    },
+    {
+      "id": "D08-007",
+      "source_start_line": 23,
+      "source_end_line": 23,
+      "source_sha256": "b0e90c5fa9260ae8e2a73d4b843dfe9c1b51f848d3077c13d10798bd2826048b",
+      "target": "设定/势力/青云宗/青云宗.md",
+      "target_heading": "08 · 青云宗的地域、传承与对外关系（23）",
+      "target_sha256": "4bb0c3853bfd66449fe8a9c75011a4dd8d18d73f8f1588ee1bed502035f61c8a",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **青云宗** | 海门域西部，云澜江下游北侧丘陵 | 强调“剑、术双修”，弟子在一门剑道之外兼修一系法术。它的纯剑道不及青玄剑宗，单论法术也不及天衍城，优势在于两者衔接整合。袁齐出身于此。宗门离下游河港不远，又以丘陵山地同繁密港城保持距离。 | 与青玄剑宗同气连枝，却因修行理念不同而自立门户。门规保守，十分看重正邪名分，是对合欢宗敌意最明显的大宗之一。两宗虽然分处中州、海门，仍可借云澜江水路和跨域官道互通。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **青云宗** | 海门域西部，云澜江下游北侧丘陵 | 强调“剑、术双修”，弟子在一门剑道之外兼修一系法术。它的纯剑道不及青玄剑宗，单论法术也不及天衍城，优势在于两者衔接整合。袁齐出身于此。宗门离下游河港不远，又以丘陵山地同繁密港城保持距离。 | 与青玄剑宗同气连枝，却因修行理念不同而自立门户。门规保守，十分看重正邪名分，是对合欢宗敌意最明显的大宗之一。两宗虽然分处中州、海门，仍可借云澜江水路和跨域官道互通。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "宗门定位与往来归青云宗。"
+    },
+    {
+      "id": "D08-008",
+      "source_start_line": 24,
+      "source_end_line": 24,
+      "source_sha256": "7cbd7fcfd13955a9810a6cefe611e5d6bb9a4be6deda5bad11bf0feb6c890245",
+      "target": "设定/势力/草治谷/草治谷.md",
+      "target_heading": "08 · 草治谷的地域、医药与对外关系（24）",
+      "target_sha256": "ba36c7c6052037b361438ee1be89787799610e9e069f90a585f4367857b2a595",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **草治谷** | 云梦域南缘、南屏山系北麓的药岭河谷群，距云梦泽南岸约二百里 | 擅长丹修、医术、毒理和灵植培育。谷中既有治病救人的医修，也有人专研瘴毒与以毒攻毒，评价药物首先看药性和用法。 | 与各宗都做药材和丹药生意，通常保持中立；合欢宗炼丹房会从这里购买药种、丹方和部分成药。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **草治谷** | 云梦域南缘、南屏山系北麓的药岭河谷群，距云梦泽南岸约二百里 | 擅长丹修、医术、毒理和灵植培育。谷中既有治病救人的医修，也有人专研瘴毒与以毒攻毒，评价药物首先看药性和用法。 | 与各宗都做药材和丹药生意，通常保持中立；合欢宗炼丹房会从这里购买药种、丹方和部分成药。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "医药势力定位归草治谷。"
+    },
+    {
+      "id": "D08-009",
+      "source_start_line": 25,
+      "source_end_line": 25,
+      "source_sha256": "bdc12cfec17db84004a2388bbd7c8f2fab6ba74d27c24caf4710b4e1421bbe1a",
+      "target": "设定/势力/镜水宫/镜水宫.md",
+      "target_heading": "08 · 镜水宫的地域、传承与对外关系（25）",
+      "target_sha256": "2c730f676e4b77b9cb14eb5bb70713cf85c0d6771806ebae1d1ccf16a021a5f8",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **镜水宫** | 江南域 | 擅长水法、音律与幻术，门人熟悉河网、湖泽和水上阵法，也经营渡口载信、少数高阶定点传讯法器与护航生意。 | 表面温和有礼，实际很重契约与利益。与合欢宗没有旧仇，两宗弟子在审美和幻术上偶有往来，镜水宫和合欢宗创始人曾有深厚交情。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **镜水宫** | 江南域 | 擅长水法、音律与幻术，门人熟悉河网、湖泽和水上阵法，也经营渡口载信、少数高阶定点传讯法器与护航生意。 | 表面温和有礼，实际很重契约与利益。与合欢宗没有旧仇，两宗弟子在审美和幻术上偶有往来，镜水宫和合欢宗创始人曾有深厚交情。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "组织传承与契约关系归镜水宫。"
+    },
+    {
+      "id": "D08-010",
+      "source_start_line": 26,
+      "source_end_line": 26,
+      "source_sha256": "0b46b8883aad8ee4f1cb086b9c9326425d83b8d521ce63b9ba47e86384cfb9f7",
+      "target": "设定/势力/万兽山/万兽山.md",
+      "target_heading": "08 · 万兽山的地域、传承与对外关系（26）",
+      "target_sha256": "1510a03fca10b529a755d63aae3aecf40785fa84955995e902f6fa5c57a6016f",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **万兽山** | 西陲域 | 擅长御兽、体修和追踪，在十万大山中设有多个相距很远的山寨式分院。门人常与一两只灵兽长期结伴，而非把所有异兽都当作坐骑。但对于水兽不太擅长。 | 组织松散、少谈中州礼法，判断外人主要看是否守约、是否伤害山中生灵，因此对合欢宗没有统一态度。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **万兽山** | 西陲域 | 擅长御兽、体修和追踪，在十万大山中设有多个相距很远的山寨式分院。门人常与一两只灵兽长期结伴，而非把所有异兽都当作坐骑。但对于水兽不太擅长。 | 组织松散、少谈中州礼法，判断外人主要看是否守约、是否伤害山中生灵，因此对合欢宗没有统一态度。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "分院与御兽定位归万兽山。"
+    },
+    {
+      "id": "D08-011",
+      "source_start_line": 27,
+      "source_end_line": 27,
+      "source_sha256": "e26f98a09aabdbe59cdb69c1bc85621f3bcd9b1335925ecff74079234d111c0a",
+      "target": "设定/势力/云泽书院/云泽书院.md",
+      "target_heading": "08 · 云泽书院的地域、传承与对外关系（27）",
+      "target_sha256": "7369a9fd4c43e37a6aab9f572411af4f8db43991f2e7e8ffd6db9f659eaebed9",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **云泽书院** | 云梦域 | 研究神魂、梦术、记忆和古代残卷，弟子既修行也整理地方水文与旧史。长于辨认神识异象，却不以斗法闻名。 | 与各宗保持学术往来，对罕见体格和灵印一类现象很感兴趣，习惯先辨明其实际作用，再判断吉凶。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **云泽书院** | 云梦域 | 研究神魂、梦术、记忆和古代残卷，弟子既修行也整理地方水文与旧史。长于辨认神识异象，却不以斗法闻名。 | 与各宗保持学术往来，对罕见体格和灵印一类现象很感兴趣，习惯先辨明其实际作用，再判断吉凶。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "学术领域与对外态度归云泽书院。"
+    },
+    {
+      "id": "D08-012",
+      "source_start_line": 28,
+      "source_end_line": 28,
+      "source_sha256": "8494a2891b5a82eabec487dc4cda9dd7b74d824bfd352e4a578dae45f438e1a6",
+      "target": "设定/势力/寒霄城/寒霄城.md",
+      "target_heading": "08 · 寒霄城的地域、职责与对外关系（28）",
+      "target_sha256": "d4bda95f51dc709f45ef3c132f684bf51b71e7ca5c8c1ddb376c5992d0abae46",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **寒霄城** | 北境域南部盆地；经南侧望朔关连接南方驿路 | 北境最大的修士城之一，擅长冰雪术法、防御阵与严寒环境中的长途行进，常年维护周边雪村、驿道和边地结界。 | 很少参与中州宗门排名，城中风气务实；只要愿意承担守路、救援或御敌职责，对来历和修行流派不太挑剔。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **寒霄城** | 北境域南部盆地；经南侧望朔关连接南方驿路 | 北境最大的修士城之一，擅长冰雪术法、防御阵与严寒环境中的长途行进，常年维护周边雪村、驿道和边地结界。 | 很少参与中州宗门排名，城中风气务实；只要愿意承担守路、救援或御敌职责，对来历和修行流派不太挑剔。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "边地职责及城内风气归寒霄城。"
+    },
+    {
+      "id": "D08-013",
+      "source_start_line": 29,
+      "source_end_line": 29,
+      "source_sha256": "92dbd75b7f105f16924212a41e18a3ae70fe935ead40c9215fc586c68d806479",
+      "target": "设定/势力/沧溟岛盟/沧溟岛盟.md",
+      "target_heading": "08 · 沧溟岛盟的地域、传承与对外关系（29）",
+      "target_sha256": "ccd328a7af04377dc1016e22ded3b4e1a4a7760438a0a4089e98ba70d404b0c7",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **沧溟岛盟** | 东海域 | 由数座修士岛屿结成，擅长水法、御舟、观潮和海兽应对，控制部分远洋航线，却没有能号令所有岛屿的单一掌门。 | 与内陆宗门主要通过贸易和护航发生联系，对合欢宗所知多来自传闻。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **沧溟岛盟** | 东海域 | 由数座修士岛屿结成，擅长水法、御舟、观潮和海兽应对，控制部分远洋航线，却没有能号令所有岛屿的单一掌门。 | 与内陆宗门主要通过贸易和护航发生联系，对合欢宗所知多来自传闻。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "岛盟海运与松散组织归岛盟。"
+    },
+    {
+      "id": "D08-014",
+      "source_start_line": 30,
+      "source_end_line": 30,
+      "source_sha256": "d7db73389ba4b1e148cb6dd998cfb69d16e3d7b9ea969dc134bede01210d0a0f",
+      "target": "设定/势力/千机门/千机门.md",
+      "target_heading": "08 · 千机门的地域、传承与对外关系（30）",
+      "target_sha256": "fedc166a3f7705d1c6a8eb54c20778c4d6337d75d113256edb386d82f634ce59",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **千机门** | 总门位于中州南缘，各域商路设有工坊 | 专精器修、傀儡、机关和便携阵器，许多不擅炼器的宗门都会向其定制法器。 | 商业往来优先，不轻易卷入门派争论。合欢宗器修一脉既会购买其零件，也把它视作追赶对象。 |\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **千机门** | 总门位于中州南缘，各域商路设有工坊 | 专精器修、傀儡、机关和便携阵器，许多不擅炼器的宗门都会向其定制法器。 | 商业往来优先，不轻易卷入门派争论。合欢宗器修一脉既会购买其零件，也把它视作追赶对象。 |\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "器修工坊和商业往来归千机门。"
+    },
+    {
+      "id": "D08-015",
+      "source_start_line": 31,
+      "source_end_line": 32,
+      "source_sha256": "1656949e589ad3f6c1327c1b44a44686b8be28e07edef1b893464920054e8d7b",
+      "target": "设定/势力/散修盟/散修盟.md",
+      "target_heading": "08 · 散修盟的地域、功能与对外关系（31）",
+      "target_sha256": "ea1989cc431b5f6d5dbb552eaa856791f5108aebd438cb78aa98cc96a814fdc0",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **散修盟** | 十三域主要城镇均有分会；最大的常驻聚集地在云梦域东缘百川城 | 为散修登记身份、撮合委托、交换消息并调解争端。它不是统一宗门，各地分会能力和信誉差异很大。 | 与所有宗门保持往来，是温乐瑶离开合欢宗势力范围后最容易接触到的修行组织。 |\n\n",
+          "after": "| 势力 | 主要地域 | 核心特色 | 对外位置及与合欢宗的关系 |\n|---|---|---|---|\n| **散修盟** | 十三域主要城镇均有分会；最大的常驻聚集地在云梦域东缘百川城 | 为散修登记身份、撮合委托、交换消息并调解争端。它不是统一宗门，各地分会能力和信誉差异很大。 | 与所有宗门保持往来，是温乐瑶离开合欢宗势力范围后最容易接触到的修行组织。 |\n\n",
+          "header_source_start_line": 18,
+          "header_source_end_line": 19
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "联盟功能与分会差异归散修盟。"
+    },
+    {
+      "id": "D08-016",
+      "source_start_line": 33,
+      "source_end_line": 34,
+      "source_sha256": "1d918cc2e317908a82a0c132c022565518f977f2a5973243fce012866975ef47",
+      "target": "设定/势力/太华门/太华门.md",
+      "target_heading": "08 · 太华门与朝廷分节（33）",
+      "target_sha256": "e60866c999c6251e07bc444b2fbb5e2e33816e24f40ea464d609a95f60a2b446",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 三、太华门与朝廷",
+          "after": "#### 三、太华门与朝廷"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "共同制度分节通过链接连接司玄台与荐籍制度。"
+    },
+    {
+      "id": "D08-017",
+      "source_start_line": 35,
+      "source_end_line": 38,
+      "source_sha256": "d45687e1b64ad59cd939504038efb59eae853baa14cfac13e5d03073849e8e0a",
+      "target": "设定/势力/司玄台/司玄台.md",
+      "target_heading": "08 · 司玄台职掌与皇室制衡（35）",
+      "target_sha256": "8dbe0a569ceacd60f39ab74bd8dffc670b5e034600903ba910e96129f736c3e6",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 司玄台与皇室制衡",
+          "after": "##### 司玄台与皇室制衡"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "机构经费、招募、职责和运转归司玄台。"
+    },
+    {
+      "id": "D08-018",
+      "source_start_line": 39,
+      "source_end_line": 42,
+      "source_sha256": "99e47fc551200c0fe3abba6935ae332ae33aeef1f19d8a6b0495d67875541fcb",
+      "target": "设定/人物/元牝/元牝.md",
+      "target_heading": "08 · 师承、皇室礼遇与政争边界（39）",
+      "target_sha256": "99e47fc551200c0fe3abba6935ae332ae33aeef1f19d8a6b0495d67875541fcb",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "元牝自己的态度、经历和行动边界归人物。"
+    },
+    {
+      "id": "D08-019",
+      "source_start_line": 43,
+      "source_end_line": 44,
+      "source_sha256": "aee9e1a8dd4fc82c40dac1a8464c7cc9f0c15e3fee4031a0172671ca7b11cc1e",
+      "target": "设定/势力/司玄台/司玄台.md",
+      "target_heading": "08 · 与云京道院的争议及合作（43）",
+      "target_sha256": "aee9e1a8dd4fc82c40dac1a8464c7cc9f0c15e3fee4031a0172671ca7b11cc1e",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "两机构争议整体保留在司玄台，以链接关联道院。"
+    },
+    {
+      "id": "D08-020",
+      "source_start_line": 45,
+      "source_end_line": 50,
+      "source_sha256": "b224f5924c207c79c21f95642dd88d55115a0b436742d2a5faf09e37187eedf1",
+      "target": "设定/势力/太华门/太华门.md",
+      "target_heading": "08 · 荐籍弟子制度与内部分化（45）",
+      "target_sha256": "0bd4b3afda2642d5ab95a76923b30aac1b661349da4c2bed2fed8c9e8b593f90",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 官员荐籍与门内纨绔",
+          "after": "##### 官员荐籍与门内纨绔"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "荐籍制度与不同弟子的品性范围归宗门。"
+    },
+    {
+      "id": "D08-021",
+      "source_start_line": 51,
+      "source_end_line": 52,
+      "source_sha256": "83d6765fbf5e2d35c72474a934121a3f644ca2c3e5197a541c828c44ecb28f7a",
+      "target": "设定/人物/李曰礼/李曰礼.md",
+      "target_heading": "08 · 面对荐书的人情与要害权限（51）",
+      "target_sha256": "83d6765fbf5e2d35c72474a934121a3f644ca2c3e5197a541c828c44ecb28f7a",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "李曰礼的处境、判断与选择归本人。"
+    },
+    {
+      "id": "D08-022",
+      "source_start_line": 53,
+      "source_end_line": 67,
+      "source_sha256": "f4742a4d39756dc1f43744e5c338a7e1b5b75a586df7b1efe3e032aac903d42c",
+      "target": "设定/服饰与物品/率土经纬仪与官道图.md",
+      "target_heading": "08 · 舆籍来源、查询与导出机制（53）",
+      "target_sha256": "91a1fbc52a9dd95e0a4f535e54b495144cb187e852ecd838bbba99ce02ad25af",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 舆地合作与率土经纬仪",
+          "after": "##### 舆地合作与率土经纬仪"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "完整保存维护、查询、数据范围及年度全舆本机制。"
+    },
+    {
+      "id": "D08-023",
+      "source_start_line": 68,
+      "source_end_line": 69,
+      "source_sha256": "cd88d70e9ee369109ede31108f4132fc423567161ec9b2f80d7d4450a99534f8",
+      "target": "设定/人物/温乐瑶/记忆与认知/行前见闻与查访认知.md",
+      "target_heading": "08 · 重返云京的旧图查访方法（68）",
+      "target_sha256": "cd88d70e9ee369109ede31108f4132fc423567161ec9b2f80d7d4450a99534f8",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "温乐瑶自己的查书与对照方法归她的认知。"
+    },
+    {
+      "id": "D08-024",
+      "source_start_line": 70,
+      "source_end_line": 71,
+      "source_sha256": "4687bcda1bcc118c226609da7721e90542b8957cdae824aa2ff6d74e678d747f",
+      "target": "设定/服饰与物品/率土经纬仪与官道图.md",
+      "target_heading": "08 · 核销年份与五处候选口径（70）",
+      "target_sha256": "4687bcda1bcc118c226609da7721e90542b8957cdae824aa2ff6d74e678d747f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "资料更新限制与候选数量的使用边界归查询机制。"
+    },
+    {
+      "id": "D08-025",
+      "source_start_line": 72,
+      "source_end_line": 77,
+      "source_sha256": "3614b497173ca3080dc212980db4976759336b4b2cdb2773747ed81d003a8116",
+      "target": "设定/势力/青玄剑宗/与青云宗的渊源.md",
+      "target_heading": "08 · 同出祖庭、分宗与互通（72）",
+      "target_sha256": "ae6f5a386d11011521f799fb3d454ae3368a41e7eeb73870f480b8ad391cf152",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 四、青玄剑宗与青云宗的渊源",
+          "after": "#### 四、青玄剑宗与青云宗的渊源"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "两宗共同历史整段保存在一处并互链。"
+    },
+    {
+      "id": "D08-026",
+      "source_start_line": 78,
+      "source_end_line": 93,
+      "source_sha256": "9c82f1f7ca646e4260ba7b207a9f58b81aef5ae5436c8495b9e73b429b0bbd54",
+      "target": "设定/势力/散修盟/聚集地与分会.md",
+      "target_heading": "08 · 散修盟常用聚集地与分会差异（78）",
+      "target_sha256": "6a4816a30fd95a96555815285594b4d814155bec4a1269bac5e894a4a190e69d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 五、散修盟的主要聚集地",
+          "after": "#### 五、散修盟的主要聚集地"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "表08-2五处地点、功能与分会制度整体保存。"
+    },
+    {
+      "id": "D08-027",
+      "source_start_line": 94,
+      "source_end_line": 95,
+      "source_sha256": "39e4a73242e3714016e35d55d03e9800e1cd74aef9d7a203b2c58146c9d287c7",
+      "target": "设定/势力/青玄剑宗/议事与查验边界.md",
+      "target_heading": "08 · 旧召令与固定镇封节点不沿用（94）",
+      "target_sha256": "39e4a73242e3714016e35d55d03e9800e1cd74aef9d7a203b2c58146c9d287c7",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "原转向轮值章节的说明归剑宗权责与轮值。"
+    },
+    {
+      "id": "D08-028",
+      "source_start_line": 96,
+      "source_end_line": 112,
+      "source_sha256": "639ef2ae3a04a5a030c665c0d82c93692b5424ef4eb94f70de3225b5e0fd50fa",
+      "target": "创作工作台/写作规范与模板/宗门与势力写作规则.md",
+      "target_heading": "08 · 势力使用规则与经济分歧原则（96）",
+      "target_sha256": "f3229d86d5a788834b24c1430d69016bc0983182b0f1fd748bb45b41ef7a2113",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 六、使用规则",
+          "after": "#### 六、使用规则"
+        },
+        {
+          "kind": "heading",
+          "before": "## 七、主要势力的诉求、经济与分歧",
+          "after": "#### 七、主要势力的诉求、经济与分歧"
+        },
+        {
+          "kind": "heading",
+          "before": "### 7.1 总体原则",
+          "after": "##### 7.1 总体原则"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "作者使用规范、候选边界和普遍原则集中查阅。"
+    },
+    {
+      "id": "D08-029",
+      "source_start_line": 113,
+      "source_end_line": 116,
+      "source_sha256": "38cd562f390e54461337c11bda392dc5938edfbded40377668faaa071f3d4b58",
+      "target": "设定/势力/宗门地位与往来规则.md",
+      "target_heading": "08 · 太华门与合欢宗关系指引（113）",
+      "target_sha256": "425c524823092396dcd69b4f8e472fb7ee2a40592eb2a67ea10051fe28cb9946",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.2 太华门与合欢宗关系指引",
+          "after": "##### 7.2 太华门与合欢宗关系指引"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "跨势力关系及不自动结盟的限定完整保留。"
+    },
+    {
+      "id": "D08-030",
+      "source_start_line": 117,
+      "source_end_line": 123,
+      "source_sha256": "528af499ee11dd78143c2d3291f65a52e5889731f7e6faab8e3ac7104c8516f7",
+      "target": "设定/势力/青玄剑宗/青玄剑宗.md",
+      "target_heading": "08 · 战力自认、竞争与危险授权（117）",
+      "target_sha256": "185ffbeb565b7970d70f86985123f55b693c402c89e74450e05e830b6661db4f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.3 青玄剑宗",
+          "after": "##### 7.3 青玄剑宗"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "青玄的组织态度和竞争诉求归自身。"
+    },
+    {
+      "id": "D08-031",
+      "source_start_line": 124,
+      "source_end_line": 130,
+      "source_sha256": "d46e3f22be2c5495d0aa6ca24be54f63483ada5704f197c97483cc43f0a76b9f",
+      "target": "设定/势力/天衍城/天衍城.md",
+      "target_heading": "08 · 学派自由、工程能力与人员流动（124）",
+      "target_sha256": "4ae673e4f3de0e41cfc70ef285b71552a577db5181420cc488f4957a2cc279c1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.4 天衍城",
+          "after": "##### 7.4 天衍城"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "天衍城的理念和内部限制归自身。"
+    },
+    {
+      "id": "D08-032",
+      "source_start_line": 131,
+      "source_end_line": 140,
+      "source_sha256": "1425142e35c0d3ff618b50e5072837cdc5a2d7802c331ba0a986a745ffdc60b7",
+      "target": "设定/势力/青云宗/青云宗.md",
+      "target_heading": "08 · 宗门发展、采补旧案与合欢芥蒂（131）",
+      "target_sha256": "01efc552fb7c073fc5f570b42a9a9bb10f299c489b4281fdbe469bdc8f61e824",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.5 青云宗",
+          "after": "##### 7.5 青云宗"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "青云宗历史、旧案及长期态度整体保留。"
+    },
+    {
+      "id": "D08-033",
+      "source_start_line": 141,
+      "source_end_line": 165,
+      "source_sha256": "93171a49861a564bd9ce81da7a3767c1a88c37c134e2a52776fab0c1a0e12a14",
+      "target": "设定/势力/草治谷/草治谷.md",
+      "target_heading": "08 · 医药地理、生计、腐败与内部理想（141）",
+      "target_sha256": "f52425c4600852e303dd460b8a64c6ac77a11ae73a8897daefd2b57b7a893047",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.6 草治谷",
+          "after": "##### 7.6 草治谷"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "草治谷整组背景完整保留，人物被提及时不转移组织制度。"
+    },
+    {
+      "id": "D08-034",
+      "source_start_line": 166,
+      "source_end_line": 172,
+      "source_sha256": "783ef1692d8d7ce1e8481e58559393abdb1f2dcc773147d04a99d431691a9002",
+      "target": "设定/势力/万兽山/万兽山.md",
+      "target_heading": "08 · 御兽生计、成长上限与候选分歧（166）",
+      "target_sha256": "3f371febecb721817e085b75eb7746ae9f48c7f339d08cc24174df93dd5a9d9d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.7 万兽山",
+          "after": "##### 7.7 万兽山"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "万兽山的修行与社会分歧归自身。"
+    },
+    {
+      "id": "D08-035",
+      "source_start_line": 173,
+      "source_end_line": 178,
+      "source_sha256": "944885996a362de24f90b86d884f63076da2232939736fbbf6f8298de290299d",
+      "target": "设定/势力/散修盟/散修盟.md",
+      "target_heading": "08 · 组织形态、资源与能力限制（173）",
+      "target_sha256": "57cabe952c5881d6fde2f9647c90b94038c6dca014cf56978da4944c3277a05e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.8 散修盟",
+          "after": "##### 7.8 散修盟"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "散修盟的组织特点和能力边界归自身。"
+    },
+    {
+      "id": "D08-036",
+      "source_start_line": 179,
+      "source_end_line": 180,
+      "source_sha256": "66ad7af7dbe54ffb3f83a3f1f91e40e37f6102878e656c7532c37fe9d0b95367",
+      "target": "设定/人物/俞珂/俞珂.md",
+      "target_heading": "08 · 对散修盟的态度与学习（179）",
+      "target_sha256": "66ad7af7dbe54ffb3f83a3f1f91e40e37f6102878e656c7532c37fe9d0b95367",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "俞珂的嫌弃、学习和关系判断归本人。"
+    },
+    {
+      "id": "D08-037",
+      "source_start_line": 181,
+      "source_end_line": 186,
+      "source_sha256": "50254911d19aa27a57bf43292d136b5d446753126fe9d5d755f30c0a3ed782f4",
+      "target": "设定/势力/地方小宗与离宗者.md",
+      "target_heading": "08 · 离宗者与地方修行生态（181）",
+      "target_sha256": "6027f803702f13854173e8840a0ac7914778984268ad31c1ba1eb96321905f7a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 7.9 脱离宗门者与小宗门",
+          "after": "##### 7.9 脱离宗门者与小宗门"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "小宗、家族、药庐等共性内容合页，不虚构个体。"
+    },
+    {
+      "id": "D08-038",
+      "source_start_line": 187,
+      "source_end_line": 190,
+      "source_sha256": "6e64bae8457140c7cc0382ec5d6c0d0431e3593bcfab41489e5de59e20444adf",
+      "target": "设定/势力/青玄剑宗/青玄剑宗.md",
+      "target_heading": "08 · 山门与制度章节的地理基准（187）",
+      "target_sha256": "76593c4dcb5d235bfa8275dad484073096cd4828bac7d1943bb0ae632de03310",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 八、青玄剑宗：山门、权责、剑术与生计",
+          "after": "#### 八、青玄剑宗：山门、权责、剑术与生计"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "剑宗整体来源与地理口径放宗门入口。"
+    },
+    {
+      "id": "D08-039",
+      "source_start_line": 191,
+      "source_end_line": 207,
+      "source_sha256": "95a15c80cc5a78bcab79be3b1fcea9c24141c18f44675d0267b989059bf94d66",
+      "target": "设定/势力/青玄剑宗/山门建筑与场所.md",
+      "target_heading": "08 · 山门布局、场所与丹庐争议（191）",
+      "target_sha256": "60e372bad8e3c36a1a13460ed92173051e0add17cf1fcfcb0ec5c8843efb2d7e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 8.1 建筑与主要场所",
+          "after": "##### 8.1 建筑与主要场所"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "建筑、设施、功能和丹庐制度争议完整保存。"
+    },
+    {
+      "id": "D08-040",
+      "source_start_line": 208,
+      "source_end_line": 212,
+      "source_sha256": "eb03b0a3149417d965dd99ad25bc0a9f6ba22d7ccdba108ead157f6a4f4a3c85",
+      "target": "设定/势力/青玄剑宗/议事与查验边界.md",
+      "target_heading": "08 · 宗主与掌剑、铸剑职掌（208）",
+      "target_sha256": "2479c2669abc200ca1270851dc803642cb1d94d056386dfbfc1e06497820c2e3",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 8.2 职位、师承与轮值",
+          "after": "##### 8.2 职位、师承与轮值"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "宗门职位定义归权责页。"
+    },
+    {
+      "id": "D08-041",
+      "source_start_line": 213,
+      "source_end_line": 213,
+      "source_sha256": "ae88c1bd8f9d904143e8431ac2fdeb81984937e93427cf4164d927c10e5e5e4c",
+      "target": "设定/人物/陆断机/陆断机.md",
+      "target_heading": "08 · 礼剑职掌与归山介入依据（213）",
+      "target_sha256": "ae88c1bd8f9d904143e8431ac2fdeb81984937e93427cf4164d927c10e5e5e4c",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "陆断机本人的职责与介入理由归本人。"
+    },
+    {
+      "id": "D08-042",
+      "source_start_line": 214,
+      "source_end_line": 219,
+      "source_sha256": "c174c7dd058278a50a55545d795875ad651dd3765881635cb37481caa929620f",
+      "target": "设定/势力/青玄剑宗/议事与查验边界.md",
+      "target_heading": "08 · 长老、尊号与师承的区分（214）",
+      "target_sha256": "c174c7dd058278a50a55545d795875ad651dd3765881635cb37481caa929620f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "职司与尊号关系归制度，不能机械化为单线官阶。"
+    },
+    {
+      "id": "D08-043",
+      "source_start_line": 220,
+      "source_end_line": 221,
+      "source_sha256": "6ef3f81efe7ec98aa267021c899fb0f792f5f07283a628b19ad24275469ebe6f",
+      "target": "设定/人物/青玄剑宗人物索引.md",
+      "target_heading": "08 · 高怀钧的轮值接任与背景边界（220）",
+      "target_sha256": "6ef3f81efe7ec98aa267021c899fb0f792f5f07283a628b19ad24275469ebe6f",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "背景人物与既有短档案合页，不另开独立剧情。"
+    },
+    {
+      "id": "D08-044",
+      "source_start_line": 222,
+      "source_end_line": 225,
+      "source_sha256": "ec4c8b940c7f31ad2293236432b672db255ba0e975aab80e9756685fceb4c2d6",
+      "target": "设定/势力/青玄剑宗/议事与查验边界.md",
+      "target_heading": "08 · 当前权责表的原表头（222）",
+      "target_sha256": "ec4c8b940c7f31ad2293236432b672db255ba0e975aab80e9756685fceb4c2d6",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "表08-3逐人或职位分流，表头与阅读顺序留权责页。"
+    },
+    {
+      "id": "D08-045",
+      "source_start_line": 226,
+      "source_end_line": 226,
+      "source_sha256": "02a770b54262c47ec6ce4578b78288a3b424b8e6c9cb5c5d4afaab2995d769bd",
+      "target": "设定/人物/青玄剑宗人物索引.md",
+      "target_heading": "08 · 祁慎行的权责与事发状态（226）",
+      "target_sha256": "db5b3a21e3274f14678c498a796d9d944dc751800c07a6e579ccbc8788f5caaf",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 宗主 | 祁慎行，化神初期、接近中期，姓名已确认 | 统筹全宗，重大事务由长老议事；事发时外出查验封禁 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 宗主 | 祁慎行，化神初期、接近中期，姓名已确认 | 统筹全宗，重大事务由长老议事；事发时外出查验封禁 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "既有短档案合页承接个人状态。"
+    },
+    {
+      "id": "D08-046",
+      "source_start_line": 227,
+      "source_end_line": 227,
+      "source_sha256": "7951c060017cae9f247bbfa9e5f93ca7720a881310fd58ddf0bf796b1d05b0c3",
+      "target": "设定/人物/谢尘/谢尘.md",
+      "target_heading": "08 · 谢尘的境界、师承与行政边界（227）",
+      "target_sha256": "bbe855f7e440637ef84eaac1aeaa4e9fe9e777c6fcabf88754a4a2f5bb1ffa13",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 剑尊 | 谢尘，化神中期，师从掌剑长老晏守真 | 最高战力，但不是宗主；受损时不得把其求情自动视为行政命令 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 剑尊 | 谢尘，化神中期，师从掌剑长老晏守真 | 最高战力，但不是宗主；受损时不得把其求情自动视为行政命令 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "谢尘本人权责与求情限制归本人。"
+    },
+    {
+      "id": "D08-047",
+      "source_start_line": 228,
+      "source_end_line": 228,
+      "source_sha256": "6db49f743b9b5af152f83afedb4bfd459fcf7efdb14a033528896e1b511bac73",
+      "target": "设定/人物/陆断机/陆断机.md",
+      "target_heading": "08 · 陆断机的权责与事发状态（228）",
+      "target_sha256": "9e2474836206b4eaff6fce8ec16741c54d7bfedec48fc5520c47850c140d6979",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 礼剑长老 | 陆断机，化神初期 | 外宗争议、交涉及神魂专长；事发初期外出与青云宗勘异，不是谢尘师父 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 礼剑长老 | 陆断机，化神初期 | 外宗争议、交涉及神魂专长；事发初期外出与青云宗勘异，不是谢尘师父 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "陆断机本人境界、职责与事发状态归本人。"
+    },
+    {
+      "id": "D08-048",
+      "source_start_line": 229,
+      "source_end_line": 229,
+      "source_sha256": "2138d581160203a301f6498b6b53b69526da1ab6d4fc2c0c2ae7f82699f90803",
+      "target": "设定/人物/青玄剑宗人物索引.md",
+      "target_heading": "08 · 晏守真的权责锚点（229）",
+      "target_sha256": "dfd058a1c6b6236727b895c2851a6dc78858efcd66894129d0a66eb6b978a1e2",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 掌剑长老 | 晏守真，元婴圆满 | 师承、传功与战力评定，修为低于弟子不否定师承 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 掌剑长老 | 晏守真，元婴圆满 | 师承、传功与战力评定，修为低于弟子不否定师承 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "暂名人物与既有短档案合页。"
+    },
+    {
+      "id": "D08-049",
+      "source_start_line": 230,
+      "source_end_line": 230,
+      "source_sha256": "ab4f0df07eb77c2fc2c2c9634fe421de06ac719c766b120a59be70d09c2e2997",
+      "target": "设定/人物/青玄剑宗人物索引.md",
+      "target_heading": "08 · 容怀岳的权责锚点（230）",
+      "target_sha256": "676c4fe123879fb88eecfc86ef8d3ed80100c260b0a871f9fe486a3a7017bf44",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 镇剑长老 | 容怀岳，元婴后期 | 接收镇剑使封禁、异动与交班报告 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 镇剑长老 | 容怀岳，元婴后期 | 接收镇剑使封禁、异动与交班报告 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "暂名人物与既有短档案合页。"
+    },
+    {
+      "id": "D08-050",
+      "source_start_line": 231,
+      "source_end_line": 231,
+      "source_sha256": "ef4bf3645e010ee3535e978c7224ef23775b790f46a3068a92752f2536c0fb63",
+      "target": "设定/人物/青玄剑宗人物索引.md",
+      "target_heading": "08 · 齐惟正的权责锚点（231）",
+      "target_sha256": "8568d93019582aa80bca222fd9eaa65b04b04141a9b8cff2d33e302cd59d4dd3",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 戒剑长老 | 齐惟正，元婴后期 | 戒律调查与内部安全，外宗争议须知会礼剑院 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 戒剑长老 | 齐惟正，元婴后期 | 戒律调查与内部安全，外宗争议须知会礼剑院 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "暂名人物与既有短档案合页。"
+    },
+    {
+      "id": "D08-051",
+      "source_start_line": 232,
+      "source_end_line": 232,
+      "source_sha256": "7e67f42597da7fe21916d22e478463282ee629bcc5b5d1e7c09b85ea7b97fbda",
+      "target": "设定/人物/青玄剑宗人物索引.md",
+      "target_heading": "08 · 叶长宁的权责锚点（232）",
+      "target_sha256": "c444c6211afbe7862a007cc3a811704427649083bd8de9040f39b50288aafad9",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 丹庐首座 | 叶长宁，元婴中期 | 医治、取样与医案，没有独自决定羁押或剥魂的权限 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 丹庐首座 | 叶长宁，元婴中期 | 医治、取样与医案，没有独自决定羁押或剥魂的权限 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "暂名人物与既有短档案合页，保留权限限制。"
+    },
+    {
+      "id": "D08-052",
+      "source_start_line": 233,
+      "source_end_line": 233,
+      "source_sha256": "ca93457cf2255338f6048434280cbe1806ff3f3fc8acb6e2055ccbccb5d6443c",
+      "target": "设定/人物/青玄剑宗人物索引.md",
+      "target_heading": "08 · 高怀钧的权责锚点（233）",
+      "target_sha256": "6508b49249339844703c7941e88732a00494fb33dc50b7d830c3595f117577b1",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 轮值镇剑使 | 高怀钧，号负岳剑君，男，元婴后期 | 真剑根基兼百炼藏锋，偏守御配阵；只作接班报告与背景岗位，不出场另开线 |\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 轮值镇剑使 | 高怀钧，号负岳剑君，男，元婴后期 | 真剑根基兼百炼藏锋，偏守御配阵；只作接班报告与背景岗位，不出场另开线 |\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "背景岗位与既有短档案合页。"
+    },
+    {
+      "id": "D08-053",
+      "source_start_line": 234,
+      "source_end_line": 235,
+      "source_sha256": "bb9b71ec6cf9dcd2425bd89553cdc64e6346cd6d34c924c08046d73029d1ccc2",
+      "target": "设定/势力/青玄剑宗/议事与查验边界.md",
+      "target_heading": "08 · 铸剑长老的未定姓名与境界（234）",
+      "target_sha256": "2fd6c70e9b3731ed2467fb7ae19d729f03033ecb391ff90fdde74f7b47e61ed0",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 铸剑长老 | 职位已定，姓名境界未定 | 管铸锋谷及产业，不为填表另造人物 |\n\n",
+          "after": "| 职位／身份 | 人员与境界 | 边界 |\n|---|---|---|\n| 铸剑长老 | 职位已定，姓名境界未定 | 管铸锋谷及产业，不为填表另造人物 |\n\n",
+          "header_source_start_line": 224,
+          "header_source_end_line": 225
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "只有职位已定，不为填表创建人物。"
+    },
+    {
+      "id": "D08-054",
+      "source_start_line": 236,
+      "source_end_line": 240,
+      "source_sha256": "151da22ac4dd4a8f2e6e70fa87cd10dc7ff61410b5b3913d30fd9e942f74fb61",
+      "target": "设定/势力/青玄剑宗/议事与查验边界.md",
+      "target_heading": "08 · 报告链、取样边界与赔礼责任（236）",
+      "target_sha256": "151da22ac4dd4a8f2e6e70fa87cd10dc7ff61410b5b3913d30fd9e942f74fb61",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "组织流程、制度限制与责任引用完整保存。"
+    },
+    {
+      "id": "D08-055",
+      "source_start_line": 241,
+      "source_end_line": 252,
+      "source_sha256": "6bad2c402d0c33f4e36fae2a0fe3037702fe8b31a2e1d93517153680eb4aaacc",
+      "target": "设定/势力/青玄剑宗/日常作息与门规.md",
+      "target_heading": "08 · 作息、门规、服饰与家眷（241）",
+      "target_sha256": "9c575391e510d55e76859151045509fea3e394af06eb3292df26f35513ef17da",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 8.3 日常作息、门规与服饰",
+          "after": "##### 8.3 日常作息、门规与服饰"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "常规生活制度和灯修岗位在宗门内合页。"
+    },
+    {
+      "id": "D08-056",
+      "source_start_line": 253,
+      "source_end_line": 278,
+      "source_sha256": "1a56f3c19f0c88736427b7253910f9762cf4f3e0cb0112333ec0228cf50347b8",
+      "target": "设定/势力/青玄剑宗/剑术根基与旁支.md",
+      "target_heading": "08 · 真剑根基与旁支素材库（253）",
+      "target_sha256": "8b74c470d6bd9eee2e3fc121bed7cb3bd6d2f2ea72bd3a55b3c4016aa83226dd",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 8.4 剑术的历史分流",
+          "after": "##### 8.4 剑术的历史分流"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "表08-4九行完整保留，采用范围与候选限定不分离。"
+    },
+    {
+      "id": "D08-057",
+      "source_start_line": 279,
+      "source_end_line": 303,
+      "source_sha256": "e451f956d7492cf257535335b1fbfb974496256054fbbf70b4c3b4e73a183d3c",
+      "target": "设定/势力/青玄剑宗/生计与离宗出路.md",
+      "target_heading": "08 · 入朝、收入与离宗出路（279）",
+      "target_sha256": "304b1b54c50e6ad532d03bb61bc8e35d8289e129f77b595a9f3cd5f4564e9786",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 8.5 入朝、收入与离宗出路",
+          "after": "##### 8.5 入朝、收入与离宗出路"
+        },
+        {
+          "kind": "heading",
+          "before": "#### 8.5.1 入朝与宗门竞争",
+          "after": "###### 8.5.1 入朝与宗门竞争"
+        },
+        {
+          "kind": "heading",
+          "before": "#### 8.5.2 主要收入与朝廷岁役",
+          "after": "###### 8.5.2 主要收入与朝廷岁役"
+        },
+        {
+          "kind": "heading",
+          "before": "#### 8.5.3 正常出山、退籍与叛逃",
+          "after": "###### 8.5.3 正常出山、退籍与叛逃"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "正常出山、外驻、退籍、逐出与叛逃的区别完整保存。"
+    },
+    {
+      "id": "D08-058",
+      "source_start_line": 304,
+      "source_end_line": 309,
+      "source_sha256": "54a352d2b2af2953e1ad67e706a607f9eaab198250000939037cd64fc528dd3c",
+      "target": "设定/势力/太华门/云京道院.md",
+      "target_heading": "08 · 道院定位与暂名使用范围（304）",
+      "target_sha256": "6a75aebdeea07560e89e39627b3ba5350e1e2c7c788b2a78beea93e5ebe3775b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 九、太华门云京道院",
+          "after": "#### 九、太华门云京道院"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "机构定位及写作接口的未定限制放道院入口。"
+    },
+    {
+      "id": "D08-059",
+      "source_start_line": 310,
+      "source_end_line": 317,
+      "source_sha256": "884aad9611d0c014faae4979cfed99ab576f16d30f2f6d42c826e989d5426917",
+      "target": "设定/势力/太华门/云京道院建筑与门禁.md",
+      "target_heading": "08 · 街区、建筑风格与阵枢照明（310）",
+      "target_sha256": "7b8bdc1b9612146c8abaf8b7d3459fbefc1731ba3cdc190cae9c124ec92b606a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.1 所在街区与整体风格",
+          "after": "##### 9.1 所在街区与整体风格"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "建筑机制及两人所知对照整段保留，以人物链接关联。"
+    },
+    {
+      "id": "D08-060",
+      "source_start_line": 318,
+      "source_end_line": 324,
+      "source_sha256": "79181a39642a59e43dcd3a646566720d048c529d78a7f0f9f1e545e5e66e14c9",
+      "target": "设定/势力/太华门/云京道院建筑与门禁.md",
+      "target_heading": "08 · 三层功能分区与门路（318）",
+      "target_sha256": "d84efa36bde6704888e20407906da13922839d556aebc073fbac194378d7ad81",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.2 三层功能分区",
+          "after": "##### 9.2 三层功能分区"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "功能区域、通行权及后门不等于绕过结界整体保存。"
+    },
+    {
+      "id": "D08-061",
+      "source_start_line": 325,
+      "source_end_line": 330,
+      "source_sha256": "d042adab2f97043fc85ce9f90cc92ea4555f036274dcf69671a3a0340b2e24a4",
+      "target": "设定/势力/太华门/伏羲祭祀与羲皇殿.md",
+      "target_heading": "08 · 伏羲祭祀与王朝秩序叙事（325）",
+      "target_sha256": "730d84e2f3c7fe832ed72f244fd2e1233369bc45cceddb002496b1a63eaba72b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.3 伏羲祭祀、羲皇殿与神话重释",
+          "after": "##### 9.3 伏羲祭祀、羲皇殿与神话重释"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "机构的神话诠释不改成作者层面的客观神位。"
+    },
+    {
+      "id": "D08-062",
+      "source_start_line": 331,
+      "source_end_line": 331,
+      "source_sha256": "5db4c8b25f9b2694e5820090b2580ef57de5333ec94ab248033662b29281e227",
+      "target": "设定/人物/温乐瑶/记忆与认知/上古图像与灯术源流.md",
+      "target_heading": "08 · 女娲旧纹样的可能见闻（331）",
+      "target_sha256": "5db4c8b25f9b2694e5820090b2580ef57de5333ec94ab248033662b29281e227",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "温乐瑶自身的候选观察与认知时序归本人。"
+    },
+    {
+      "id": "D08-063",
+      "source_start_line": 332,
+      "source_end_line": 333,
+      "source_sha256": "e05acbe86513a7a0501347854eb314a7e1b8c33a83e3b04bc0ea4f02b9063958",
+      "target": "设定/势力/太华门/伏羲祭祀与羲皇殿.md",
+      "target_heading": "08 · 经纬塔象征与工程的并存（332）",
+      "target_sha256": "e05acbe86513a7a0501347854eb314a7e1b8c33a83e3b04bc0ea4f02b9063958",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "宗教解释与工程用途的区别归祭祀设定。"
+    },
+    {
+      "id": "D08-064",
+      "source_start_line": 334,
+      "source_end_line": 340,
+      "source_sha256": "e1dc1b73b5b52fd22d2c4fa98fe156c25cd74bd9a0abd85855d02fadc8b90d6d",
+      "target": "设定/势力/太华门/百工展殿.md",
+      "target_heading": "08 · 百工展殿、票证与静态模型（334）",
+      "target_sha256": "566c57609af374b950953ff3aba8a924563862854aa01fca0fc78545eeb77014",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.4 百工展殿与公开观览",
+          "after": "##### 9.4 百工展殿与公开观览"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "公开陈列与模型不可查询的限制归具体场所。"
+    },
+    {
+      "id": "D08-065",
+      "source_start_line": 341,
+      "source_end_line": 349,
+      "source_sha256": "05fa98afc2f1d3ce41922d31aec9ec9fe3cb0c424ea47d741be8c4b50109ad1c",
+      "target": "设定/服饰与物品/率土经纬仪与官道图.md",
+      "target_heading": "08 · 主仪、九处分仪与权限流程（341）",
+      "target_sha256": "8022d5e24d114472e05b380a93911066f822bb46a03f6d21845b7f2b61021c90",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.5 率土经纬仪在道院中的具体布置",
+          "after": "##### 9.5 率土经纬仪在道院中的具体布置"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "阵器具体布置、预约、程算与三方增改权限归物品机制。"
+    },
+    {
+      "id": "D08-066",
+      "source_start_line": 350,
+      "source_end_line": 371,
+      "source_sha256": "6f40e6158222728c68dc515200bc2f4f49fdbb724669264a90ec366b15706bff",
+      "target": "设定/势力/太华门/云京道院职司与修行分工.md",
+      "target_heading": "08 · 道院人员机构与修行分工（350）",
+      "target_sha256": "bb11e243d6f878ce65f58a191508189afa02c469c3d486bf20488afafb6c6d7f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.6 道院的人员与办事结构",
+          "after": "##### 9.6 道院的人员与办事结构"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "表08-5十行机构表整体保存，职司不等于修行类别。"
+    },
+    {
+      "id": "D08-067",
+      "source_start_line": 372,
+      "source_end_line": 373,
+      "source_sha256": "ec007f0e95d617efee8c0b4100916dbacee02cfb238f04963074df6151d809b1",
+      "target": "设定/人物/温乐瑶/记忆与认知/上古图像与灯术源流.md",
+      "target_heading": "08 · 展殿旧灯与后续源流认识（372）",
+      "target_sha256": "ec007f0e95d617efee8c0b4100916dbacee02cfb238f04963074df6151d809b1",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "温乐瑶可能的观察与未即时明白的限定归本人。"
+    },
+    {
+      "id": "D08-068",
+      "source_start_line": 374,
+      "source_end_line": 387,
+      "source_sha256": "8d5fa51b6135cbbcd617ac482a7867653f8a40317a82d8f3869640e6da465b7e",
+      "target": "设定/势力/太华门/云京道院生活与衣冠.md",
+      "target_heading": "08 · 院内外居住、衣冠与定方牌（374）",
+      "target_sha256": "df6bda601abca1b7327a11243c12181ba277f46d159de1a3e3cef4b77b900594",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.7 弟子居住、日常流动与服饰",
+          "after": "##### 9.7 弟子居住、日常流动与服饰"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "生活、服饰、身份凭证与外客门禁完整保留。"
+    },
+    {
+      "id": "D08-069",
+      "source_start_line": 388,
+      "source_end_line": 389,
+      "source_sha256": "ec9391f09c32512c437088f90eace6944410b227621502118d7c4a2ffc12af3b",
+      "target": "剧情/事件大纲/云京入城与率土仪查询.md",
+      "target_heading": "08 · 入院路线的原分节（388）",
+      "target_sha256": "258c5e75aed924463e0a6a3fd2e51de2ff057bb1ec87e854e9ee2ae8ac1d917e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.8 张惟敬、白语方与温乐瑶的入院路线",
+          "after": "##### 9.8 张惟敬、白语方与温乐瑶的入院路线"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "按原顺序链接张惟敬、白语方和温乐瑶各自经历。"
+    },
+    {
+      "id": "D08-070",
+      "source_start_line": 390,
+      "source_end_line": 391,
+      "source_sha256": "e11df961983be5212d12bcdcb16445d9f0c32b170f623871722c151e04ffcaec",
+      "target": "设定/人物/张惟敬/张惟敬.md",
+      "target_heading": "08 · 校籍执事身份与签发临时通行（390）",
+      "target_sha256": "e11df961983be5212d12bcdcb16445d9f0c32b170f623871722c151e04ffcaec",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "张惟敬的职能、处境和帮助行为归本人。"
+    },
+    {
+      "id": "D08-071",
+      "source_start_line": 392,
+      "source_end_line": 393,
+      "source_sha256": "ac647744f1f32468f3e10c6c461d8d502342da5d20919bc1b73d19d0e36dabdb",
+      "target": "设定/人物/白语方/经历与往事/道院相识与清原县定情.md",
+      "target_heading": "08 · 鲜荔公务与合规夜间接人（392）",
+      "target_sha256": "ac647744f1f32468f3e10c6c461d8d502342da5d20919bc1b73d19d0e36dabdb",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "白语方的工作、约定与接人行动归本人。"
+    },
+    {
+      "id": "D08-072",
+      "source_start_line": 394,
+      "source_end_line": 394,
+      "source_sha256": "006a0003a59fe2d95ba54d2f02c17488630d74998addb7e378f3745dc8ddf4d3",
+      "target": "设定/人物/温乐瑶/记忆与认知/行前见闻与查访认知.md",
+      "target_heading": "08 · 分仪殿见闻与尚未理解的代价（394）",
+      "target_sha256": "006a0003a59fe2d95ba54d2f02c17488630d74998addb7e378f3745dc8ddf4d3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "温乐瑶自身感受和认知边界归本人。"
+    },
+    {
+      "id": "D08-073",
+      "source_start_line": 395,
+      "source_end_line": 397,
+      "source_sha256": "461ef3b8045d02040b34aaf09b30b41dbfbb9e2935dcc25eb8931c2007ef4601",
+      "target": "设定/人物/白语方/经历与往事/道院相识与清原县定情.md",
+      "target_heading": "08 · 技术职分对话与剩余仪次查访（395）",
+      "target_sha256": "461ef3b8045d02040b34aaf09b30b41dbfbb9e2935dcc25eb8931c2007ef4601",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "白语方的回答、选择与查询安排归本人，候选对话仍候选。"
+    },
+    {
+      "id": "D08-074",
+      "source_start_line": 398,
+      "source_end_line": 402,
+      "source_sha256": "361793e0547bcfda74233cb35d4584b0de2da247010b3a65d0f140da2a3caf1e",
+      "target": "设定/势力/太华门/云京道院.md",
+      "target_heading": "08 · 道院日常氛围与程序性疏离（398）",
+      "target_sha256": "940f7361998e24db014f029a42e9f52a5392192c097c7951e93d7b701dc0f353",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 9.9 道院的日常氛围与内部矛盾",
+          "after": "##### 9.9 道院的日常氛围与内部矛盾"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "组织日常与制度偏见归道院。"
+    },
+    {
+      "id": "D08-075",
+      "source_start_line": 403,
+      "source_end_line": 403,
+      "source_sha256": "07ba6fe74c4286124fcca6b2d64cd3505b28ac0140673c5e2461a6786432ead6",
+      "target": "设定/人物/李曰礼/李曰礼.md",
+      "target_heading": "08 · 高层限制核心权限的做法（403）",
+      "target_sha256": "07ba6fe74c4286124fcca6b2d64cd3505b28ac0140673c5e2461a6786432ead6",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "李曰礼与高层的权限安排归本人，并关联制度。"
+    },
+    {
+      "id": "D08-076",
+      "source_start_line": 404,
+      "source_end_line": 406,
+      "source_sha256": "f645b8e39fb29bbdca4eedcba248dbf6c9c7e9297099b1659fc6266d06aa56f7",
+      "target": "设定/势力/太华门/云京道院.md",
+      "target_heading": "08 · 制度相依与技术双重用途（404）",
+      "target_sha256": "f645b8e39fb29bbdca4eedcba248dbf6c9c7e9297099b1659fc6266d06aa56f7",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "太华与朝廷共同制度及作者使用原则完整保存。"
+    },
+    {
+      "id": "D08-077",
+      "source_start_line": 407,
+      "source_end_line": 413,
+      "source_sha256": "88753eef1324a221eba8ae7d754582932a76000d005f43c4701410fb6bae57ef",
+      "target": "设定/势力/合欢宗/驻外联络点.md",
+      "target_heading": "08 · 鸣锋城桃铺与驻外宗户制度（407）",
+      "target_sha256": "e80bdc65c61b158b7be6867ff6f7ee4b88286900c9284daad8e0cc8c88316412",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十、合欢宗驻外联络点与知识边界",
+          "after": "#### 十、合欢宗驻外联络点与知识边界"
+        },
+        {
+          "kind": "heading",
+          "before": "### 10.1 鸣锋城楚家桃铺",
+          "after": "##### 10.1 鸣锋城楚家桃铺"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "宗门关系、联络点经营和权限边界归合欢宗。"
+    },
+    {
+      "id": "D08-078",
+      "source_start_line": 414,
+      "source_end_line": 415,
+      "source_sha256": "c3f20e9358db766bcf40233f84217619582e357fbcf15c9dea0cb5d41be48367",
+      "target": "设定/人物/楚流风/家人与楚家桃铺.md",
+      "target_heading": "08 · 三代迁居与继续经营桃铺（414）",
+      "target_sha256": "c3f20e9358db766bcf40233f84217619582e357fbcf15c9dea0cb5d41be48367",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "楚家自己的家庭经历归家族档案，关联俞珂。"
+    },
+    {
+      "id": "D08-079",
+      "source_start_line": 416,
+      "source_end_line": 417,
+      "source_sha256": "ca88bcc241c20511a1e9bfc918593838610f9930c9ef685d89d38d1bb84013f3",
+      "target": "设定/势力/合欢宗/驻外联络点.md",
+      "target_heading": "08 · 楚家分工引用与制度暂称（416）",
+      "target_sha256": "ca88bcc241c20511a1e9bfc918593838610f9930c9ef685d89d38d1bb84013f3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "保留三代身份引用及驻外宗户未定名限制。"
+    },
+    {
+      "id": "D08-080",
+      "source_start_line": 418,
+      "source_end_line": 421,
+      "source_sha256": "3ca98c29851dd796d7ae476696dc27ecaf8c7765ea78588b900f320505d792b4",
+      "target": "设定/势力/合欢宗/驻外联络点.md",
+      "target_heading": "08 · 云京联络点的位置与职责（418）",
+      "target_sha256": "4cf8c514812acc1bb155e5daf3d7dd811fcb114a11d242f8759ff0f60b0ce05e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 10.2 云京小型联络点",
+          "after": "##### 10.2 云京小型联络点"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "机构位置、工作范围与招收权限归势力。"
+    },
+    {
+      "id": "D08-081",
+      "source_start_line": 422,
+      "source_end_line": 422,
+      "source_sha256": "487d08d57b68c42cb926153ea6142d6cd4d9f632c77dd606e8661aa8bdaeeb15",
+      "target": "设定/人物/温乐瑶/记忆与认知/行前见闻与查访认知.md",
+      "target_heading": "08 · 初到云京未找到联络点的原因（422）",
+      "target_sha256": "487d08d57b68c42cb926153ea6142d6cd4d9f632c77dd606e8661aa8bdaeeb15",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "温乐瑶自己的计划、知识与顾虑归本人。"
+    },
+    {
+      "id": "D08-082",
+      "source_start_line": 423,
+      "source_end_line": 423,
+      "source_sha256": "5c222e8c1274dfd2e538f87ce6e7f345c814f952084cecf89e79246a1b662f42",
+      "target": "设定/人物/温乐瑶/记忆与认知/行前见闻与查访认知.md",
+      "target_heading": "08 · 重返云京的求助与知情边界（423）",
+      "target_sha256": "5c222e8c1274dfd2e538f87ce6e7f345c814f952084cecf89e79246a1b662f42",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "共同求助经历以温乐瑶为主保存，链接联络点。"
+    },
+    {
+      "id": "D08-083",
+      "source_start_line": 424,
+      "source_end_line": 424,
+      "source_sha256": "9d059a0a872487846f8787d3334e2ce6b0b09be6a9ce3ec366fd7c1cbc2cf46b",
+      "target": "设定/势力/合欢宗/驻外联络点.md",
+      "target_heading": "08 · 驻京点可提供的城市经验（424）",
+      "target_sha256": "9d059a0a872487846f8787d3334e2ce6b0b09be6a9ce3ec366fd7c1cbc2cf46b",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "地方机构实际服务归势力。"
+    },
+    {
+      "id": "D08-084",
+      "source_start_line": 425,
+      "source_end_line": 426,
+      "source_sha256": "918dccf1771a4cf12a846341b63dde01191275073b39dc718b1479723b24c56d",
+      "target": "设定/人物/温乐瑶/成长与心态/性格与亲密关系边界.md",
+      "target_heading": "08 · 对驻京同门邀约的平常拒绝（425）",
+      "target_sha256": "918dccf1771a4cf12a846341b63dde01191275073b39dc718b1479723b24c56d",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "温乐瑶的拒绝与心态变化归本人，不增加新感情线。"
+    },
+    {
+      "id": "D08-085",
+      "source_start_line": 427,
+      "source_end_line": 431,
+      "source_sha256": "d01d5e7eb13e5e10a3923f99f2800ad334e58ca1ae49d53151270562475fa0df",
+      "target": "设定/势力/合欢宗/驻外联络点.md",
+      "target_heading": "08 · 记册与联络点不能无所不知（427）",
+      "target_sha256": "c622ef9af9fc32955cd9042301a7e6539725bf6b2fec3d87e398e5649e0b6606",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 10.3 为什么记册不等于知道一切",
+          "after": "##### 10.3 为什么记册不等于知道一切"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "用户已检查",
+      "ownership_reason": "共同知识边界及两处服务差异整体保留。"
+    }
+  ],
+  "approved_commit": "7db7a79cd77466f31980cbbf2ce81d7877c817a6"
+}

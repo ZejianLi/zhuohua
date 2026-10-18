@@ -1,0 +1,2090 @@
+{
+  "batch": "11",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/11_神州十三域地理.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/11_神州十三域地理.md",
+  "source_sha256": "71af79d0e48e509874efd287b9aaeb3ef273046062ce3bfcb9a86ae55784fd1f",
+  "source_line_count": 630,
+  "start_commit": "ebc7ad901f4f62d344bfbff465b33f520e14f6a0",
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D11-001",
+      "source_start_line": 1,
+      "source_end_line": 4,
+      "source_sha256": "b65f2bb788614558bfdc577aacf866bc4617e30e0a9f3cd413d48919e5ddf4f6",
+      "target": "设定/地理/地理与地图索引.md",
+      "target_heading": "11 · 正式地理依据与地图使用边界（1）",
+      "target_sha256": "985387c42c45cfd7de981997fe806a2ff8f74526810955d9a0a2d777da4f2fa7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 十一、神州十三域地理基准",
+          "after": "### 十一、神州十三域地理基准"
+        },
+        {
+          "kind": "link_target",
+          "before": "](assets/神州十三域地理示意图_v2.svg)",
+          "after": "](地图/神州十三域地理示意图_v2.svg)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](assets/神州十三域地理示意图_v2.png)",
+          "after": "](地图/神州十三域地理示意图_v2.png)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-002",
+      "source_start_line": 5,
+      "source_end_line": 29,
+      "source_sha256": "cd0f1e7a997f7c4d8df9abc1e9ca6d71e6c696194c335e716684e77b2ca3eb25",
+      "target": "设定/地理/神州十三域概览.md",
+      "target_heading": "11 · 十三域沿革与旧九域调整（5）",
+      "target_sha256": "eebc1e1cc62dc0b7488c0e8a5da7f4c403b709de12757f682347b9d9acea76d0",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 一、十三域划分与沿革说明",
+          "after": "#### 一、十三域划分与沿革说明"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-003",
+      "source_start_line": 30,
+      "source_end_line": 35,
+      "source_sha256": "8a61742a4284e6c4909db3f7d0477f7407a129812d4aba06b84967972f8809ff",
+      "target": "设定/地理/神州十三域概览.md",
+      "target_heading": "11 · 十三域方位表原表头（30）",
+      "target_sha256": "31e505c722ef4b3c3f7c3f9e794a3173de16b6217d4ef11dfebeb0216db3e180",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二、十三域总表",
+          "after": "#### 二、十三域总表"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-004",
+      "source_start_line": 36,
+      "source_end_line": 36,
+      "source_sha256": "50946e5ff0ca30b91eaeb02e888bd6288e7e71340b59c691f0838604c3284673",
+      "target": "设定/地理/十三域/北境域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（36）",
+      "target_sha256": "baf12164b7d13dc88d18b79783b7e578edcffc625df567d16dba008128abec8b",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **北境域** | 神州北部内陆；西接西陲，南接川原、中畿与中州，东接朔海 | 寒脊山脉、雪原、针叶林、边军牧地和南北关口 | 寒霄城、望朔关、雪阙山、寒听后续线 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **北境域** | 神州北部内陆；西接西陲，南接川原、中畿与中州，东接朔海 | 寒脊山脉、雪原、针叶林、边军牧地和南北关口 | 寒霄城、望朔关、雪阙山、寒听后续线 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-005",
+      "source_start_line": 37,
+      "source_end_line": 37,
+      "source_sha256": "f66552d7369bb0adc68c2ed2f76313ea605f6a2bb271314d08c8a6e1c4d443bb",
+      "target": "设定/地理/十三域/朔海域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（37）",
+      "target_sha256": "bc597fd9afc7cb51a05362f83be16b375d29f65afbadf016428246cf3c377b10",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **朔海域** | 东北部；西接北境，南接中州与海门，东临寒海 | 朔川下游、冻土河网、寒海岸、渔猎聚落与季节冻港 | 朔宁城、凝潮港、寒汀县旧临水镇、北方沿海异动记录 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **朔海域** | 东北部；西接北境，南接中州与海门，东临寒海 | 朔川下游、冻土河网、寒海岸、渔猎聚落与季节冻港 | 朔宁城、凝潮港、寒汀县旧临水镇、北方沿海异动记录 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-006",
+      "source_start_line": 38,
+      "source_end_line": 38,
+      "source_sha256": "ce7689388afafdf6a02827f2244db685560886cdd021b6881efed0c1a7882651",
+      "target": "设定/地理/十三域/西陲域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（38）",
+      "target_sha256": "f9d506975e59fdcb972091aa9d6045dc0e15f121d851676c2fee007fec40c085",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **西陲域** | 最西部；北接北境，东接川原，南接绯山 | 高原、荒漠、盐湖、十万大山西段与边贸绿洲 | 凉川城、万兽山西部分院、瀚西商路、赤泉国往来 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **西陲域** | 最西部；北接北境，东接川原，南接绯山 | 高原、荒漠、盐湖、十万大山西段与边贸绿洲 | 凉川城、万兽山西部分院、瀚西商路、赤泉国往来 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-007",
+      "source_start_line": 39,
+      "source_end_line": 39,
+      "source_sha256": "1837c6fe4805e4d007282555ee44f6a6988d8bcc9171e005b8e48f7dbf583f25",
+      "target": "设定/地理/十三域/川原域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（39）",
+      "target_sha256": "d2fc74b1e94ec22666d83dd91213978ea04d0430f14305b277cb414a2d58db42",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **川原域** | 西部内陆过渡带；西接西陲，北接北境，东接中畿，南接绯山 | 高原河谷、盆地、草场与多条大江源流；比西陲湿润，比中畿地广人稀 | 广原城、云澜江与沙河上游、矿料与木材转运、未来可新增小宗门 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **川原域** | 西部内陆过渡带；西接西陲，北接北境，东接中畿，南接绯山 | 高原河谷、盆地、草场与多条大江源流；比西陲湿润，比中畿地广人稀 | 广原城、云澜江与沙河上游、矿料与木材转运、未来可新增小宗门 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-008",
+      "source_start_line": 40,
+      "source_end_line": 40,
+      "source_sha256": "7a99a0d96950b75cad8389c20d0b5f5131f0838a759189dc77e43aadd5824880",
+      "target": "设定/地理/十三域/中畿域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（40）",
+      "target_sha256": "569e9a197a8e100dba3a3ecc36600fdbae266eccf1e1c2e6b9a95a32579a5f64",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **中畿域** | 神州中央偏北；西接川原，北接北境，东接中州，南隔云澜江与江南相望，东南接云梦 | 京畿平原、官道、皇家田苑与朝廷核心 | 云京、离州城、武阳镇、太华门本宗与云京道院、凤笙村 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **中畿域** | 神州中央偏北；西接川原，北接北境，东接中州，南隔云澜江与江南相望，东南接云梦 | 京畿平原、官道、皇家田苑与朝廷核心 | 云京、离州城、武阳镇、太华门本宗与云京道院、凤笙村 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-009",
+      "source_start_line": 41,
+      "source_end_line": 41,
+      "source_sha256": "39ef7e11d516784521e3099b7d4182265b4671c2ac856b90b2d64939c133c842",
+      "target": "设定/地理/十三域/绯山域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（41）",
+      "target_sha256": "0d9f1b4578dcb79c77598325ccc4cae285342e81f03a7484533ff5cba8252c47",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **绯山域** | 西南内陆；北接西陲与川原，东接江南，南接南屏与南疆 | 西部高山高原、中部湿润盆地、东部平行低山、赤岩峡谷与矿山 | 锦陵城、赤门关、丹崖县旧临水镇、西南商路与矿场 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **绯山域** | 西南内陆；北接西陲与川原，东接江南，南接南屏与南疆 | 西部高山高原、中部湿润盆地、东部平行低山、赤岩峡谷与矿山 | 锦陵城、赤门关、丹崖县旧临水镇、西南商路与矿场 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-010",
+      "source_start_line": 42,
+      "source_end_line": 42,
+      "source_sha256": "3343e3925cb0b10bddc5cd46ad77b50c3ff6a4281ff0c913edb226485896bf5f",
+      "target": "设定/地理/十三域/中州域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（42）",
+      "target_sha256": "ea9ef00260e9a73cf45b8ed7cc10e5dd7b4f15bd0e67f06b4e762259d43a5b9a",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **中州域** | 中东部内陆；西接中畿，北接北境与朔海，南接云梦，东接海门 | 玄岳群山、烬岳荒山、矿谷、河谷平原和剑宗山地 | 玄川城、青玄剑宗、断剑崖、鸣锋城、千机门 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **中州域** | 中东部内陆；西接中畿，北接北境与朔海，南接云梦，东接海门 | 玄岳群山、烬岳荒山、矿谷、河谷平原和剑宗山地 | 玄川城、青玄剑宗、断剑崖、鸣锋城、千机门 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-011",
+      "source_start_line": 43,
+      "source_end_line": 43,
+      "source_sha256": "3be8ee5c43de71c932ab8690c9d9692174565621cc542c69effc9ec7536cb57c",
+      "target": "设定/地理/十三域/江南域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（43）",
+      "target_sha256": "ad1c10657c0dcaafee845c6d3c58bc45dd2c4f6c1d5b6348c5f9f68bdbaaa8c0",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **江南域** | 云澜江中游以南；西接绯山，北隔江与川原、中畿相望，东接云梦，南接南屏 | 湿润山地、丘陵、稻田、茶园与中游河港；“江南”明确指云澜江之南 | 清浦城、合欢宗、平芜镇、汉广镇、芜山 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **江南域** | 云澜江中游以南；西接绯山，北隔江与川原、中畿相望，东接云梦，南接南屏 | 湿润山地、丘陵、稻田、茶园与中游河港；“江南”明确指云澜江之南 | 清浦城、合欢宗、平芜镇、汉广镇、芜山 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-012",
+      "source_start_line": 44,
+      "source_end_line": 44,
+      "source_sha256": "5c72aab3492020df538ba34da204281f3fb3cbf26844ade83cb30a86da56f3a2",
+      "target": "设定/地理/十三域/云梦域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（44）",
+      "target_sha256": "4f188e51541128828955440f3d6a1931a6d39c4a5aa73627bb462eeb247607c9",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **云梦域** | 中部偏东的大湖盆地；北接中畿与中州，西接江南，东接海门，南接南屏 | 云梦泽、季节性洪泛地、芦荡、堤城、湖岛与旧河道 | 泽安城、云泽书院、南缘草治谷、东缘百川城 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **云梦域** | 中部偏东的大湖盆地；北接中畿与中州，西接江南，东接海门，南接南屏 | 云梦泽、季节性洪泛地、芦荡、堤城、湖岛与旧河道 | 泽安城、云泽书院、南缘草治谷、东缘百川城 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-013",
+      "source_start_line": 45,
+      "source_end_line": 45,
+      "source_sha256": "2c11e70f980ab3adbb40bee59ee08939abb23de0ae17a61125cabfa07aec8fe5",
+      "target": "设定/地理/十三域/海门域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（45）",
+      "target_sha256": "c878f6a3f6d4b94582a1cc0a48ebe3c6f03b62daa808559a4fcd5dbfb466c310",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **海门域** | 大陆东部海岸；北接朔海与中州，西接云梦，南接南屏，东临东海 | 云澜江下游与河口、海门诸山、港湾、盐场、海堤和沿海商路；河运、海运和东部官道共同形成繁荣的修行与贸易带 | 临潮城、青云宗、天衍城、澄河空镇、潮生港、沧口县旧临水镇 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **海门域** | 大陆东部海岸；北接朔海与中州，西接云梦，南接南屏，东临东海 | 云澜江下游与河口、海门诸山、港湾、盐场、海堤和沿海商路；河运、海运和东部官道共同形成繁荣的修行与贸易带 | 临潮城、青云宗、天衍城、澄河空镇、潮生港、沧口县旧临水镇 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-014",
+      "source_start_line": 46,
+      "source_end_line": 46,
+      "source_sha256": "5faf3c2811902c64166e336b3be3a92b7de81829f6af6f75466b684839ab673f",
+      "target": "设定/地理/十三域/南屏域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（46）",
+      "target_sha256": "4b5526ed3ad7b8a3e9ce5aa4f8d38e18659c3af151b6e7030412cecf4721c8e8",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **南屏域** | 江南、云梦和海门以南，南疆以北；西接绯山 | 南屏山系、山间盆地、南北关隘、药材谷地和内陆州府 | 安屏城、丽州、真正临水镇旧址；可承接北上南货与山地旧建制 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **南屏域** | 江南、云梦和海门以南，南疆以北；西接绯山 | 南屏山系、山间盆地、南北关隘、药材谷地和内陆州府 | 安屏城、丽州、真正临水镇旧址；可承接北上南货与山地旧建制 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-015",
+      "source_start_line": 47,
+      "source_end_line": 47,
+      "source_sha256": "d62a80547462c8a756082abcef7d64a644fc035bdfe6b8fb91eeec2319d6dc61",
+      "target": "设定/地理/十三域/南疆域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（47）",
+      "target_sha256": "7ce3663e3000ea7c07b8431bd9c050812b62aba0b4c124175d08e736f890387d",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **南疆域** | 神州最南部与西南边境；北接绯山、南屏，东北方向通向暖海湾 | 湿热密林、长河、边境山路、香料和大兽产地；北部仍有较开阔的河谷盆地和旧湖沼 | 岚江城、镜原县旧临水镇、栖岚商路、边境州县和南方物产来源 |\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **南疆域** | 神州最南部与西南边境；北接绯山、南屏，东北方向通向暖海湾 | 湿热密林、长河、边境山路、香料和大兽产地；北部仍有较开阔的河谷盆地和旧湖沼 | 岚江城、镜原县旧临水镇、栖岚商路、边境州县和南方物产来源 |\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-016",
+      "source_start_line": 48,
+      "source_end_line": 49,
+      "source_sha256": "0a59cbc0449943d3ff96791991db129f4aa2bf5d3546df2294e7ac59d70e07f2",
+      "target": "设定/地理/十三域/东海域.md",
+      "target_heading": "11 · 方位、地貌与可承接地点（48）",
+      "target_sha256": "81c719caef65b77a2130b37feb01e69667e7d143982cdcdc639d40148b3eb99c",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| **东海域** | 海门与朔海以东的近海岛链及王朝实际控制海域 | 岛屿、海峡、暖寒流交汇、远洋航线与海兽活动 | 靖海城、沧溟岛盟；临水镇洪灾界隙另一端的深水区 |\n\n",
+          "after": "| 域名 | 大致位置与相邻关系 | 核心地貌与功能 | 当前可承接地点 |\n| --- | --- | --- | --- |\n| **东海域** | 海门与朔海以东的近海岛链及王朝实际控制海域 | 岛屿、海峡、暖寒流交汇、远洋航线与海兽活动 | 靖海城、沧溟岛盟；临水镇洪灾界隙另一端的深水区 |\n\n",
+          "header_source_start_line": 34,
+          "header_source_end_line": 35
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-017",
+      "source_start_line": 50,
+      "source_end_line": 68,
+      "source_sha256": "926077ba8c0d2af5b3e9531ad4292b9972377325a9e5426cf98781d97acbda75",
+      "target": "设定/地理/主要山河与地方水系.md",
+      "target_heading": "11 · 云澜江、江南与沙河（50）",
+      "target_sha256": "b9a950cc5a17c2f326f203e66e7f49d639164db6193fd5b16ccd7a76cd5fb9ff",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 三、云澜江与“江南”的明确含义",
+          "after": "#### 三、云澜江与“江南”的明确含义"
+        },
+        {
+          "kind": "heading",
+          "before": "### 1. 云澜江应当成为神州中南部第一大江",
+          "after": "##### 1. 云澜江应当成为神州中南部第一大江"
+        },
+        {
+          "kind": "heading",
+          "before": "### 2. 沙河是云澜江的重要支流",
+          "after": "##### 2. 沙河是云澜江的重要支流"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-018",
+      "source_start_line": 69,
+      "source_end_line": 79,
+      "source_sha256": "098f85505600c958a1e923a9fea585e06fdf72215f8d14f6b8da28b9b8d87754",
+      "target": "设定/地理/十三域/云梦域.md",
+      "target_heading": "11 · 云梦泽的水系、尺度与宗门（69）",
+      "target_sha256": "35b3162f3484a2779e1612b8cc9e204b2036d8d23045b29832dce3849dad2d0f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 四、云梦泽与云梦域",
+          "after": "#### 四、云梦泽与云梦域"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-019",
+      "source_start_line": 80,
+      "source_end_line": 89,
+      "source_sha256": "98b8532e2f15fdb72977189941711d2daee490ac854f00990203649644bd6f7b",
+      "target": "设定/地理/十三域/绯山域.md",
+      "target_heading": "11 · 绯山山脉、盆地与芜山支脉（80）",
+      "target_sha256": "5c31525cbce90e743d5a56c545bfb50cafb474b642bc3883b8f2955b8af16305",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 五、绯山山脉与绯山域",
+          "after": "#### 五、绯山山脉与绯山域"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-020",
+      "source_start_line": 90,
+      "source_end_line": 97,
+      "source_sha256": "b1abeb543309fa74180e3088f63ce571ac12c954bf438beb74afdbfb0cf73752",
+      "target": "设定/势力/合欢宗/山门地理与住居.md",
+      "target_heading": "11 · 山门位置、气候与山货运输（90）",
+      "target_sha256": "74d9c7ee13fd61ead9d19aef6bb10afa20e3ec254a85200f3817a4c30a6c01a9",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 六、合欢宗与平芜镇",
+          "after": "#### 六、合欢宗与平芜镇"
+        },
+        {
+          "kind": "heading",
+          "before": "### 1. 山门与气候",
+          "after": "##### 1. 山门与气候"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-021",
+      "source_start_line": 98,
+      "source_end_line": 99,
+      "source_sha256": "03aee4e9c579c8dc8914fd717e4a03eebf1d0a3272f8e7a317ac361c857d6c00",
+      "target": "设定/地理/青萝坳.md",
+      "target_heading": "11 · 青萝坳距离与不公开的往来（98）",
+      "target_sha256": "03aee4e9c579c8dc8914fd717e4a03eebf1d0a3272f8e7a317ac361c857d6c00",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-022",
+      "source_start_line": 100,
+      "source_end_line": 108,
+      "source_sha256": "b2da6e50fe428f7a2d48e34efdabf920f4dd69efde1d804f2cc7cc2cefb713d6",
+      "target": "设定/地理/平芜镇与北上官道.md",
+      "target_heading": "11 · 东门、平芜镇、汉广镇与武阳渡运（100）",
+      "target_sha256": "a02fd6d6c55e43c7ae3d0fdd9ccf02ae83416a82cc230511bdc5f552a0868c53",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2. 东门、平芜镇与汉广渡",
+          "after": "##### 2. 东门、平芜镇与汉广渡"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-023",
+      "source_start_line": 109,
+      "source_end_line": 130,
+      "source_sha256": "59fbd29a7beeb5befadb630289ee57e315df6ea3865df44283c23cdc8251c131",
+      "target": "设定/地理/地点与势力归属.md",
+      "target_heading": "11 · 主要地点与势力归属表（109）",
+      "target_sha256": "9a662081c65593e8f803339d4a9a46a2f9657a59892570edbac00761dc3eea45",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 七、主要地点与势力归属",
+          "after": "#### 七、主要地点与势力归属"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-024",
+      "source_start_line": 131,
+      "source_end_line": 146,
+      "source_sha256": "6432a01e7e2dfadff833b5bdef477ae66b393b9e448f4778c0e3ac4d4a33868f",
+      "target": "设定/地理/域外邻接与边境往来.md",
+      "target_heading": "11 · 域外邻接与王朝实际控制边界（131）",
+      "target_sha256": "1a39a25ac6543c70d7ed2e9375244fd0ab76fca3330889de1cf6decf5d86fe83",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 八、十三域与域外地区的邻接",
+          "after": "#### 八、十三域与域外地区的邻接"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-025",
+      "source_start_line": 147,
+      "source_end_line": 163,
+      "source_sha256": "6ad648ee15ed9909b5d4a61fafe8f224ec4ff64b38ef223bf9ff9f9a03780c84",
+      "target": "设定/地理/尺度与交通折算.md",
+      "target_heading": "11 · 神州尺度与各域跨度原表头（147）",
+      "target_sha256": "89f4bf07f750de1380435ba9763d55477a0f153c4e6268f83b40ea0c3f640eda",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 九、十三域的大致尺度",
+          "after": "#### 九、十三域的大致尺度"
+        },
+        {
+          "kind": "heading",
+          "before": "### 1. 总体尺度",
+          "after": "##### 1. 总体尺度"
+        },
+        {
+          "kind": "heading",
+          "before": "### 2. 各域暂定跨度",
+          "after": "##### 2. 各域暂定跨度"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-026",
+      "source_start_line": 164,
+      "source_end_line": 164,
+      "source_sha256": "2c0610abe9f1d294b5e0501b061a411e01dfd9b5783be698ab5f5e2d510bdde8",
+      "target": "设定/地理/十三域/北境域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（164）",
+      "target_sha256": "8e1d7975686332f9ec881f3dab67fe8e0e6158c8e185e30c9fc5ddbd5c902fca",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 北境域 | 约三千六百里 | 约二千二百里 | 横跨寒原和多条南下山口，东西差异明显 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 北境域 | 约三千六百里 | 约二千二百里 | 横跨寒原和多条南下山口，东西差异明显 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-027",
+      "source_start_line": 165,
+      "source_end_line": 165,
+      "source_sha256": "d8cf0634b55527fb9b5a4ecbb8873ad1906a45c963ddc8f104af6789da45d75f",
+      "target": "设定/地理/十三域/朔海域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（165）",
+      "target_sha256": "2b171f16a37577422896c08505704dfe6f98abfb8f7a8e91d5ef58b2e6db4cc5",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 朔海域 | 约二千里 | 约二千六百里 | 沿寒海呈南北狭长形，内陆腹地较窄 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 朔海域 | 约二千里 | 约二千六百里 | 沿寒海呈南北狭长形，内陆腹地较窄 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-028",
+      "source_start_line": 166,
+      "source_end_line": 166,
+      "source_sha256": "ccaab3bb712243ae4de0273be6e3a7a61c1c91413ebe3d84839d824d6a28dd95",
+      "target": "设定/地理/十三域/西陲域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（166）",
+      "target_sha256": "fd9b7be9ae0e7d03e441082abd37d9396254bd95d27da3afeb52205c248d45d6",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 西陲域 | 约二千六百里 | 约三千二百里 | 高原、荒漠和实际边界使有效控制区较松散 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 西陲域 | 约二千六百里 | 约三千二百里 | 高原、荒漠和实际边界使有效控制区较松散 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-029",
+      "source_start_line": 167,
+      "source_end_line": 167,
+      "source_sha256": "8481dfebef6076d929d229e2c55b6e30c673c84e00845da3fdf6a38d49888019",
+      "target": "设定/地理/十三域/川原域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（167）",
+      "target_sha256": "68890834d89803ed0c643f04bf438e7d9b33eafef20650a85c63dcc315b6e546",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 川原域 | 约二千四百里 | 约二千四百里 | 多盆地、多源流，不是一片平坦草原 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 川原域 | 约二千四百里 | 约二千四百里 | 多盆地、多源流，不是一片平坦草原 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-030",
+      "source_start_line": 168,
+      "source_end_line": 168,
+      "source_sha256": "bb3d78c71f393cc2876a9accaf5e9c4e262afa40247973c88d32c84bb3b940fd",
+      "target": "设定/地理/十三域/中畿域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（168）",
+      "target_sha256": "0575d5d8041a2a9eeed5b71ba54ca2cf7c7516d0186597e3aa3bf934512e5b8e",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 中畿域 | 约二千里 | 约一千八百里 | 面积不算最大，但人口、官道和城镇最密集 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 中畿域 | 约二千里 | 约一千八百里 | 面积不算最大，但人口、官道和城镇最密集 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-031",
+      "source_start_line": 169,
+      "source_end_line": 169,
+      "source_sha256": "04f7306e0268ab1a65a42a7d0575f08abf535e62deacacb456e28df69cd4d843",
+      "target": "设定/地理/十三域/绯山域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（169）",
+      "target_sha256": "b9b549a6be62d05a69d121fde0cb8b6218b394c56a0275f7c4a76c018a4c2c34",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 绯山域 | 约三千二百里 | 约二千二百里 | 随绯山山脉呈东西向展开，内部通行距离很长 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 绯山域 | 约三千二百里 | 约二千二百里 | 随绯山山脉呈东西向展开，内部通行距离很长 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-032",
+      "source_start_line": 170,
+      "source_end_line": 170,
+      "source_sha256": "b2e22938bedd63ca4c043cd571c5d76d2c403953065dd81e2edc94e8db19b50b",
+      "target": "设定/地理/十三域/中州域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（170）",
+      "target_sha256": "9ba03e4057e05aa13050fc0f102f6aec1e463ebee221f42c44c7ed2454bbffcf",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 中州域 | 约二千八百里 | 约二千六百里 | 山群、河谷和宗门势力交错，内部差异很大 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 中州域 | 约二千八百里 | 约二千六百里 | 山群、河谷和宗门势力交错，内部差异很大 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-033",
+      "source_start_line": 171,
+      "source_end_line": 171,
+      "source_sha256": "35c1524f473b9a387727ef946c56e9b2ba715f32f5bc3329513dcdc853f4a2da",
+      "target": "设定/地理/十三域/江南域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（171）",
+      "target_sha256": "bfd9a32f8ae4ac98a844df078538c8c6bb0d25cd0dc598cd42185dab92981f20",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 江南域 | 约三千二百里 | 约二千里 | 沿云澜江中游南岸展开，东西长、南北相对较窄 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 江南域 | 约三千二百里 | 约二千里 | 沿云澜江中游南岸展开，东西长、南北相对较窄 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-034",
+      "source_start_line": 172,
+      "source_end_line": 172,
+      "source_sha256": "323a78af530591c3f47ed7114402e1a88e4f7eb7a2a3eb8967c84ce44aecaa45",
+      "target": "设定/地理/十三域/云梦域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（172）",
+      "target_sha256": "c075d94c886561e6f3613271864192cfeaa5b4f302ae83156311487dbdcb2375",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 云梦域 | 约二千二百里 | 约一千八百里 | 云梦泽只是核心湖泽，不等于整座云梦域 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 云梦域 | 约二千二百里 | 约一千八百里 | 云梦泽只是核心湖泽，不等于整座云梦域 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-035",
+      "source_start_line": 173,
+      "source_end_line": 173,
+      "source_sha256": "bfad781fb50b68a8c3c677542ec5ae8b71c5fa6ad5ddb4a149803ac7e91e6b8f",
+      "target": "设定/地理/十三域/海门域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（173）",
+      "target_sha256": "d923197833d48af472a5a1dea9c110cc83691e62ac347884d33ca5b664f135eb",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 海门域 | 约一千六百里 | 约三千二百里 | 沿大陆东岸展开，典型南北狭长海岸域 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 海门域 | 约一千六百里 | 约三千二百里 | 沿大陆东岸展开，典型南北狭长海岸域 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-036",
+      "source_start_line": 174,
+      "source_end_line": 174,
+      "source_sha256": "7a68a6991447c64152fc667de092e7c3148643c2f0d978c8787c1b146fc5fafd",
+      "target": "设定/地理/十三域/南屏域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（174）",
+      "target_sha256": "f101b1e1403ac559202c0422e2fd3eeab53059a18b84c9c4d919014be8f6d19b",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 南屏域 | 约三千二百里 | 约一千六百里 | 沿南屏山系和山间盆地横向延伸，丽州在其西部 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 南屏域 | 约三千二百里 | 约一千六百里 | 沿南屏山系和山间盆地横向延伸，丽州在其西部 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-037",
+      "source_start_line": 175,
+      "source_end_line": 175,
+      "source_sha256": "86e202dca902e7c3c6b930d618b9bceea7c1f52c98871a45ca1021b36de33644",
+      "target": "设定/地理/十三域/南疆域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（175）",
+      "target_sha256": "88064f8c341673cc66ba16dfa61b3b6b94761e3aa44245eb9739a7435e0039a8",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 南疆域 | 约三千六百里 | 约二千八百里 | 边境密林与山地辽阔，朝廷实际控制深浅不一 |\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 南疆域 | 约三千六百里 | 约二千八百里 | 边境密林与山地辽阔，朝廷实际控制深浅不一 |\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-038",
+      "source_start_line": 176,
+      "source_end_line": 177,
+      "source_sha256": "6ef269862b03f2c24d2ac6479210b57717b2285bdabf783366beb6b5f27be803",
+      "target": "设定/地理/十三域/东海域.md",
+      "target_heading": "11 · 暂定跨度与尺度说明（176）",
+      "target_sha256": "e60502dac4b277ba5853d87503fd6c0570021bac7e304fefcfa988e9ef4ceb4d",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 东海域 | 所辖岛链约二千五百里 | 所辖海面约四千里 | 以航线、岛链和驻守范围计，不与陆地域直接比较面积 |\n\n",
+          "after": "| 域名 | 东西最大跨度 | 南北最大跨度 | 尺度说明 |\n| --- | --- | --- | --- |\n| 东海域 | 所辖岛链约二千五百里 | 所辖海面约四千里 | 以航线、岛链和驻守范围计，不与陆地域直接比较面积 |\n\n",
+          "header_source_start_line": 162,
+          "header_source_end_line": 163
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-039",
+      "source_start_line": 178,
+      "source_end_line": 199,
+      "source_sha256": "13bad49cd5e78ad3b2de3661bed1c345a131cbc75bb5e8a5bc7bd13563a80160",
+      "target": "设定/地理/尺度与交通折算.md",
+      "target_heading": "11 · 尺度的叙事用途与交通折算（178）",
+      "target_sha256": "5c21e731f7cb772739f3b1807947980ff8f878153c7d7cf3d574c1eef171bd10",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 3. 统一行程折算口径",
+          "after": "##### 3. 统一行程折算口径"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-040",
+      "source_start_line": 200,
+      "source_end_line": 227,
+      "source_sha256": "6f539b886be5a32d88c1065dac2a8de845ce3bded1d6e4c1d2a0d4e00b7e2efa",
+      "target": "设定/地理/地图/当前地图与校准事项.md",
+      "target_heading": "11 · 已确认地理与待地图阶段处理事项（200）",
+      "target_sha256": "f38c2d3dbde11325da5228fb77af31f0ddbaa31b342d4970e267394707004d19",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十、已经确认与仍待地图阶段处理的事项",
+          "after": "#### 十、已经确认与仍待地图阶段处理的事项"
+        },
+        {
+          "kind": "heading",
+          "before": "### 已经确认",
+          "after": "##### 已经确认"
+        },
+        {
+          "kind": "heading",
+          "before": "### 地图阶段再处理",
+          "after": "##### 地图阶段再处理"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-041",
+      "source_start_line": 228,
+      "source_end_line": 260,
+      "source_sha256": "6855d8a0987861cbfa63381bba65095b89e26102644aaf02566e597cf97f3dee",
+      "target": "设定/地理/地图/当前地图与校准事项.md",
+      "target_heading": "11 · 地图空间读法与后续校准原则（228）",
+      "target_sha256": "38ce71e5294c8d0e5ff928a1350a3640a01a57d45ed93f0ede860e49b4968a57",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十一、十三域初版地图的空间读法",
+          "after": "#### 十一、十三域初版地图的空间读法"
+        },
+        {
+          "kind": "heading",
+          "before": "### 1. 整体骨架",
+          "after": "##### 1. 整体骨架"
+        },
+        {
+          "kind": "heading",
+          "before": "### 2. 山河如何组织各域",
+          "after": "##### 2. 山河如何组织各域"
+        },
+        {
+          "kind": "heading",
+          "before": "### 3. C版剧情路线在地图上的意义",
+          "after": "##### 3. C版剧情路线在地图上的意义"
+        },
+        {
+          "kind": "heading",
+          "before": "### 4. 域外关系的地图表达",
+          "after": "##### 4. 域外关系的地图表达"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-042",
+      "source_start_line": 261,
+      "source_end_line": 287,
+      "source_sha256": "f03a2837a900c660e1445e2fe334d3180fc54383d706dc1bdd97b4cec2fb31a0",
+      "target": "设定/地理/道路里程与交通.md",
+      "target_heading": "11 · 离山至鸣锋的道路、渡运与里程总账（261）",
+      "target_sha256": "cd9963ef71ca0572ebc182fe8d66dec2be462386cde331b0903da1813f05f6e6",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十二、第一卷基础交通",
+          "after": "#### 十二、第一卷基础交通"
+        },
+        {
+          "kind": "heading",
+          "before": "### 1. 距离与行程",
+          "after": "##### 1. 距离与行程"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-043",
+      "source_start_line": 288,
+      "source_end_line": 293,
+      "source_sha256": "3567a599809d465b0c42c45866c5c1f49a393741da0f9cf37934ba73d32e269d",
+      "target": "设定/地理/离州城与废桑庄.md",
+      "target_heading": "11 · 离州、废桑庄与云京官道（288）",
+      "target_sha256": "0ecad4d4511fe612354356750db4a240975b4ef4398f46e8e9390b65ee3c0973",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2. 离州、废桑庄与云京官道",
+          "after": "##### 2. 离州、废桑庄与云京官道"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-044",
+      "source_start_line": 294,
+      "source_end_line": 299,
+      "source_sha256": "bd2a3f087fbfdc3a2a4356614a7bf2319843aee291ace4734ebbe2361d45b341",
+      "target": "设定/势力/太华门/太华门.md",
+      "target_heading": "11 · 本宗、道院及入仕弟子的职能边界（294）",
+      "target_sha256": "ead69520c76923eb2360cd56531d202450956ebbdcd52e2eb491aba59f12f5e1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 3. 云京、太华门本宗与云京道院",
+          "after": "##### 3. 云京、太华门本宗与云京道院"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-045",
+      "source_start_line": 300,
+      "source_end_line": 305,
+      "source_sha256": "17bbcb087de38e4d293915cc8d69d62199baf5720397855553924dee7232f74d",
+      "target": "设定/地理/凤笙村.md",
+      "target_heading": "11 · 凤水、小盆地与雪季（300）",
+      "target_sha256": "b27145a50d90a6b33186a4dbe1b00628f1631d2c585c844bdee2b5878a70f7c1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 4. 凤笙村",
+          "after": "##### 4. 凤笙村"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-046",
+      "source_start_line": 306,
+      "source_end_line": 314,
+      "source_sha256": "ba744331a36a0db870f149782507fb85c0ea30e9cfc5f4b00a92042006b92cb0",
+      "target": "设定/地理/断剑崖与玄岳山地.md",
+      "target_heading": "11 · 烬岳荒山、断剑崖、剑宗与鸣锋城（306）",
+      "target_sha256": "13fa5916d6ee0a2cebf51bf2e5f12858f290f0ae2d61f16131b3470ba48fc078",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十三、断剑崖、青玄剑宗与鸣锋城",
+          "after": "#### 十三、断剑崖、青玄剑宗与鸣锋城"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-047",
+      "source_start_line": 315,
+      "source_end_line": 323,
+      "source_sha256": "ef776213431bcfb9aea4dfb90abb39d0286d5038b6660ef6f4e95b53ecd7ffd8",
+      "target": "设定/地理/十三域/北境域.md",
+      "target_heading": "11 · 北境、山口与朔川（315）",
+      "target_sha256": "50d03ed3d838d580f7a84b738b6945d7414eb8987309c1d0b981d82362dd51d8",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十四、北境域与朔海域",
+          "after": "#### 十四、北境域与朔海域"
+        },
+        {
+          "kind": "heading",
+          "before": "### 1. 北境域",
+          "after": "##### 1. 北境域"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-048",
+      "source_start_line": 324,
+      "source_end_line": 329,
+      "source_sha256": "93141097abb6cf6cbd5dec30ee05e4d6a8be66a57aac08a8fe8c80e548e3daba",
+      "target": "设定/地理/十三域/朔海域.md",
+      "target_heading": "11 · 朔宁、凝潮与寒汀县（324）",
+      "target_sha256": "87c4bdedff6daff42dd41df5af631e9545767d493eb6ece07619043d50a8fb65",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2. 朔海域",
+          "after": "##### 2. 朔海域"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-049",
+      "source_start_line": 330,
+      "source_end_line": 337,
+      "source_sha256": "286726d0b97a85c745323d926f2ee70655f06e0accd1465ca66e0aad6a9dfed3",
+      "target": "设定/地理/海门沿海城镇.md",
+      "target_heading": "11 · 百川、澄河、潮生、沧口与临潮（330）",
+      "target_sha256": "9a621659e8f47b7f295ed48f3e74e2a2d825b33f73dd4bac7b349e28a70b2192",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十五、海门域沿海地点",
+          "after": "#### 十五、海门域沿海地点"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-050",
+      "source_start_line": 338,
+      "source_end_line": 352,
+      "source_sha256": "f724ad66bbdc3015f8baafed3bd7adb55ed95460f5684cf2fe28818768a68dc6",
+      "target": "设定/地理/五座撤销临水镇.md",
+      "target_heading": "11 · 历史反查、五镇位置与独立撤销原因（338）",
+      "target_sha256": "3f943acfbea5b88919097e2b0a9f25cdfb852f255f9a0963fc6c1adc9f6f7754",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十六、五座同期撤销的临水镇",
+          "after": "#### 十六、五座同期撤销的临水镇"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-051",
+      "source_start_line": 353,
+      "source_end_line": 354,
+      "source_sha256": "2e49067330286f520f141832ab8d0d501d127071122012a3a7cfe12f57e0ac70",
+      "target": "设定/人物/温乐瑶/成长与心态/情感变化与寻亲方向.md",
+      "target_heading": "11 · 追逐海灾解释与五镇查访心态（353）",
+      "target_sha256": "2e49067330286f520f141832ab8d0d501d127071122012a3a7cfe12f57e0ac70",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-052",
+      "source_start_line": 355,
+      "source_end_line": 355,
+      "source_sha256": "42e2bd74126a9d9c93d8c531353a576d1a5001070a4fea6d2052ddd1bc67c3c9",
+      "target": "设定/地理/五座撤销临水镇.md",
+      "target_heading": "11 · 故乡官文记录与确认异常所需证据（355）",
+      "target_sha256": "42e2bd74126a9d9c93d8c531353a576d1a5001070a4fea6d2052ddd1bc67c3c9",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-053",
+      "source_start_line": 356,
+      "source_end_line": 357,
+      "source_sha256": "c1a484e1cb4a8397c1f7c6c5185cb52fb7bfa12263a3fc54c3b2b70acba7a5a3",
+      "target": "设定/人物/温乐瑶/记忆与认知/故乡与家人.md",
+      "target_heading": "11 · 双岫河谷、家称与通行官话（356）",
+      "target_sha256": "c1a484e1cb4a8397c1f7c6c5185cb52fb7bfa12263a3fc54c3b2b70acba7a5a3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-054",
+      "source_start_line": 358,
+      "source_end_line": 378,
+      "source_sha256": "d88ebfb229fac79c36ec088b035fbcfe5f8e05c8ee95a5daa12ac7876b984d50",
+      "target": "设定/地理/道路里程与交通.md",
+      "target_heading": "11 · 五镇跨域路段、耗时及总行期（358）",
+      "target_sha256": "5e4d2841dc02e14dcfe3fdb2d12991f79c0deed66a6e222d4b6b47707be3b53e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 五镇主线及第二卷跨域行程基准",
+          "after": "##### 五镇主线及第二卷跨域行程基准"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-055",
+      "source_start_line": 379,
+      "source_end_line": 380,
+      "source_sha256": "9cc715659b3e773ad15c4bc9d830a2cc05db7a59ad8ae7287aa940ff58596341",
+      "target": "设定/人物/温乐瑶/成长与心态/情感变化与寻亲方向.md",
+      "target_heading": "11 · 错误假说造成南北折返的代价（379）",
+      "target_sha256": "9cc715659b3e773ad15c4bc9d830a2cc05db7a59ad8ae7287aa940ff58596341",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-056",
+      "source_start_line": 381,
+      "source_end_line": 382,
+      "source_sha256": "e409a6d25789b9ab75046dc100ccc423e22053001d2f3507947b59f928e8fd1a",
+      "target": "设定/地理/道路里程与交通.md",
+      "target_heading": "11 · 灵鹤急信与姐妹团聚的时间窗口（381）",
+      "target_sha256": "e409a6d25789b9ab75046dc100ccc423e22053001d2f3507947b59f928e8fd1a",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-057",
+      "source_start_line": 383,
+      "source_end_line": 390,
+      "source_sha256": "48c21914180925570d64160ab57342e1e47d8dca8dbf6b2b3865e5fce63f0af3",
+      "target": "设定/地理/神州十三域概览.md",
+      "target_heading": "11 · 首府职能与十三域首府表头（383）",
+      "target_sha256": "efc6b961ffc33a2ed1cfc3c30ab271b913ec7a17370803784a524d61e0963f55",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十七、十三域首府",
+          "after": "#### 十七、十三域首府"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-058",
+      "source_start_line": 391,
+      "source_end_line": 391,
+      "source_sha256": "a5fc7ca771053c7a5e2698a1bbd30c972c26622260ca52470b7e6a6d08e242ad",
+      "target": "设定/地理/十三域/北境域.md",
+      "target_heading": "11 · 首府与主要职能（391）",
+      "target_sha256": "d3e9e9280b70a26de74548a0897e65a689c518cda5bd18b4601ff3bdd8952283",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 北境域 | **寒霄城** | 北境南部盆地；边军、粮仓与雪原门户 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 北境域 | **寒霄城** | 北境南部盆地；边军、粮仓与雪原门户 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-059",
+      "source_start_line": 392,
+      "source_end_line": 392,
+      "source_sha256": "7e068fedea4f18487e80760fc04e094344078b713ff77b54ecc0838f0765a382",
+      "target": "设定/地理/十三域/朔海域.md",
+      "target_heading": "11 · 首府与主要职能（392）",
+      "target_sha256": "d0d1e74dfd58b66fa524b9262b152ce829ce70ac646efde0ab69754b12120955",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 朔海域 | **朔宁城** | 朔川入海口西岸；北方港口、军镇和寒海贸易中心 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 朔海域 | **朔宁城** | 朔川入海口西岸；北方港口、军镇和寒海贸易中心 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-060",
+      "source_start_line": 393,
+      "source_end_line": 393,
+      "source_sha256": "1c6b9f43ec98b9e6fedfcc340bb09dfad55f825e72542292f550601ea7c1f9c1",
+      "target": "设定/地理/十三域/西陲域.md",
+      "target_heading": "11 · 首府与主要职能（393）",
+      "target_sha256": "53bb11e2374d03bce0362bf400b17199180d744b2b4276dd1c68c5e54e0e9908",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 西陲域 | **凉川城** | 东部绿洲与河谷交界；边贸和西方商路起点 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 西陲域 | **凉川城** | 东部绿洲与河谷交界；边贸和西方商路起点 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-061",
+      "source_start_line": 394,
+      "source_end_line": 394,
+      "source_sha256": "5f5c1f17fdedaaba7b28c13be1c042dee22f96a208d680648b799064f1e4ab05",
+      "target": "设定/地理/十三域/川原域.md",
+      "target_heading": "11 · 首府与主要职能（394）",
+      "target_sha256": "3531ecc6b1a888903881d2a19d426a45cf5baac72483d4c118d0f222005bb892",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 川原域 | **广原城** | 云澜江上游河谷；牧农交易、木材与矿料转运中心 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 川原域 | **广原城** | 云澜江上游河谷；牧农交易、木材与矿料转运中心 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-062",
+      "source_start_line": 395,
+      "source_end_line": 395,
+      "source_sha256": "6f8cd5ebc722fa67c9618d190757d413225886e1a7c22da0c00f2074712c5079",
+      "target": "设定/地理/十三域/中畿域.md",
+      "target_heading": "11 · 首府与主要职能（395）",
+      "target_sha256": "bfe45934833d98f2571e93cfc2cbf603ccf28451c42ba1f943963f16f3d1a047",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 中畿域 | **云京** | 王朝都城和全国政治中心；兼任中畿域府所在 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 中畿域 | **云京** | 王朝都城和全国政治中心；兼任中畿域府所在 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-063",
+      "source_start_line": 396,
+      "source_end_line": 396,
+      "source_sha256": "a042d6da22f46b9eae2f7112bf51e5a973ab64a908a8723a3d103a5509f7b98a",
+      "target": "设定/地理/十三域/绯山域.md",
+      "target_heading": "11 · 首府与主要职能（396）",
+      "target_sha256": "6b5117aa1077e00fc48eb1ca493f294fcd753d16cf667da273d0e3c077761af2",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 绯山域 | **锦陵城** | 绯山盆地中东部；粮食、矿业和东出峡口控制中心 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 绯山域 | **锦陵城** | 绯山盆地中东部；粮食、矿业和东出峡口控制中心 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-064",
+      "source_start_line": 397,
+      "source_end_line": 397,
+      "source_sha256": "70b776dc7e521211612e4e83666963119ed8979d8dbd96a82b81ba38b7426aa5",
+      "target": "设定/地理/十三域/中州域.md",
+      "target_heading": "11 · 首府与主要职能（397）",
+      "target_sha256": "6fcd9a61f9de4509b820901fd8348b834d3127bfc1d5368846e68534b7cbf049",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 中州域 | **玄川城** | 中州河谷与官道枢纽；保持独立，不由某一宗门垄断 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 中州域 | **玄川城** | 中州河谷与官道枢纽；保持独立，不由某一宗门垄断 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-065",
+      "source_start_line": 398,
+      "source_end_line": 398,
+      "source_sha256": "5a9b6613ce1e6d75d487854dc05a18154b46624831ad67f9e4074ece97156977",
+      "target": "设定/地理/十三域/江南域.md",
+      "target_heading": "11 · 首府与主要职能（398）",
+      "target_sha256": "701bc809277995d6a2f9f0714558e4246088204db0baeddad0cf1951cade086d",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 江南域 | **清浦城** | 云澜江南岸平原；粮食、丝织和中游河运中心 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 江南域 | **清浦城** | 云澜江南岸平原；粮食、丝织和中游河运中心 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-066",
+      "source_start_line": 399,
+      "source_end_line": 399,
+      "source_sha256": "9247ae3917ed8c9208034b6e814667ade93fe86c74e357b2d9c3e68a4ba8a0b0",
+      "target": "设定/地理/十三域/云梦域.md",
+      "target_heading": "11 · 首府与主要职能（399）",
+      "target_sha256": "d7464b455e1dca0298f337d3eefa263139b99d598e804124c3e4917a7d8b0deb",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 云梦域 | **泽安城** | 云梦泽稳定高地；堤防、湖运和水患治理中心 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 云梦域 | **泽安城** | 云梦泽稳定高地；堤防、湖运和水患治理中心 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-067",
+      "source_start_line": 400,
+      "source_end_line": 400,
+      "source_sha256": "8f62529cd1e5bd07dbf5ad11492ad8c64d6616465ef1257e36f289d422e16d14",
+      "target": "设定/地理/十三域/海门域.md",
+      "target_heading": "11 · 首府与主要职能（400）",
+      "target_sha256": "0a811eefb27c738ce4992dc45e20bb883f17282df7cca480bedce9e0d5648884",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 海门域 | **临潮城** | 云澜江入海口附近；盐运、海运与河口治理中心 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 海门域 | **临潮城** | 云澜江入海口附近；盐运、海运与河口治理中心 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-068",
+      "source_start_line": 401,
+      "source_end_line": 401,
+      "source_sha256": "24fe6ce434b15e97a3cb0f51be11317b429507d307ec0b02affd36a5fa7b3a8e",
+      "target": "设定/地理/十三域/南屏域.md",
+      "target_heading": "11 · 首府与主要职能（401）",
+      "target_sha256": "b73fe7a401f4e7010bbbd00710bad1fc3e93592d66e516d2ff979720d5820f0c",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 南屏域 | **安屏城** | 南屏山系中央盆地；跨山官道和南北货物集散地 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 南屏域 | **安屏城** | 南屏山系中央盆地；跨山官道和南北货物集散地 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-069",
+      "source_start_line": 402,
+      "source_end_line": 402,
+      "source_sha256": "328f7b8beb547bed53c3952f37561fa4ed061e5b3bc288d9d7571ae797a73bda",
+      "target": "设定/地理/十三域/南疆域.md",
+      "target_heading": "11 · 首府与主要职能（402）",
+      "target_sha256": "2880ae8fa39e7a3b76d26bf4e707ee7351f770fd4c3f41fc63773a17815c3d16",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 南疆域 | **岚江城** | 南溟江沿岸；边贸、香料、木材与南方物产中心 |\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 南疆域 | **岚江城** | 南溟江沿岸；边贸、香料、木材与南方物产中心 |\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-070",
+      "source_start_line": 403,
+      "source_end_line": 404,
+      "source_sha256": "6aefad50b63b7c0db14251ce709087cbaf1dcaf211c1f050036f15e3f878336c",
+      "target": "设定/地理/十三域/东海域.md",
+      "target_heading": "11 · 首府与主要职能（403）",
+      "target_sha256": "5593f216e17faa4c50e3ca13be8ab83940cc43f2a340606d615b63750bfb3304",
+      "transforms": [
+        {
+          "kind": "table_context",
+          "before": "| 东海域 | **靖海城** | 王朝实际控制的最大岛屿；海防、船队和岛屿行政中心 |\n\n",
+          "after": "| 域名 | 首府 | 位置与主要职能 |\n| --- | --- | --- |\n| 东海域 | **靖海城** | 王朝实际控制的最大岛屿；海防、船队和岛屿行政中心 |\n\n",
+          "header_source_start_line": 389,
+          "header_source_end_line": 390
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "本域的方位、跨度或首府行归本域页；补入原表两行表头，时间和暂定状态完整保留。"
+    },
+    {
+      "id": "D11-071",
+      "source_start_line": 405,
+      "source_end_line": 408,
+      "source_sha256": "23487eb28c16cfcadc463cdae6d35a40b05ef4744027428c927a46d5bf474e30",
+      "target": "设定/地理/神州十三域概览.md",
+      "target_heading": "11 · 重要城市与域府、岛盟的职能区分（405）",
+      "target_sha256": "23487eb28c16cfcadc463cdae6d35a40b05ef4744027428c927a46d5bf474e30",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-072",
+      "source_start_line": 409,
+      "source_end_line": 426,
+      "source_sha256": "7c7d8301d14c0b883042623713585429eee4d44cb485c3ca3308651aa3732635",
+      "target": "设定/地理/域外邻接与边境往来.md",
+      "target_heading": "11 · 域外摩擦、公共责任与旧事件名称（409）",
+      "target_sha256": "b07eebffd1f52ff9f658a4c275498d39890a4de0afbcab5736148a16cc2f6997",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十八、域外摩擦与宗门武力的现实用途",
+          "after": "#### 十八、域外摩擦与宗门武力的现实用途"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-073",
+      "source_start_line": 427,
+      "source_end_line": 450,
+      "source_sha256": "34dcec63753e65719446382f5d5aa904fed2222dd0407b77e145dc58169401f9",
+      "target": "设定/地理/十三域妖物生境.md",
+      "target_heading": "11 · 妖物生境山河关系与流动边界（427）",
+      "target_sha256": "b721942818801489e752c31f27498976827e47ef8704eb4f128a8dd871d1a5dd",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 十九、十三域妖物生境的地理口径",
+          "after": "#### 十九、十三域妖物生境的地理口径"
+        },
+        {
+          "kind": "link_target",
+          "before": "](09_妖怪、妖邪与邪修.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/09_妖怪、妖邪与邪修.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-074",
+      "source_start_line": 451,
+      "source_end_line": 458,
+      "source_sha256": "9634db4497bb0210efdfe670f2e35a60dbf9d3f4677175c36c1906cb2bd0d3db",
+      "target": "设定/地理/主要山河与地方水系.md",
+      "target_heading": "11 · 南溟江、炉溪与京渠（451）",
+      "target_sha256": "30219a8120126a22074c2eaed7ce6e8a1d7a860cae2e1bfe9968d1ce09b17834",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二十、地方水系与地名补充",
+          "after": "#### 二十、地方水系与地名补充"
+        },
+        {
+          "kind": "heading",
+          "before": "### 1. 南溟江、炉溪与京渠",
+          "after": "##### 1. 南溟江、炉溪与京渠"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-075",
+      "source_start_line": 459,
+      "source_end_line": 460,
+      "source_sha256": "d695899a58911fd263d3df6e8141e5eb4a3be0b69893c774ab0aa47e77853bf2",
+      "target": "设定/地理/旧地名采用边界.md",
+      "target_heading": "11 · 小地名保留边界原标题（459）",
+      "target_sha256": "4dcd9039c1668b8b8f8be58b8ce0ea3006864f3fb1fa68afba244f941166872f",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 2. 已有小地名的保留边界",
+          "after": "##### 2. 已有小地名的保留边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-076",
+      "source_start_line": 461,
+      "source_end_line": 461,
+      "source_sha256": "a2cd754e17a22995c6b26ef362d1f6e10e927fe4af40f65072d0141f4c085ab3",
+      "target": "设定/地理/平芜镇与北上官道.md",
+      "target_heading": "11 · 桃园镇、鹤背岭与竹溪村的区别（461）",
+      "target_sha256": "a2cd754e17a22995c6b26ef362d1f6e10e927fe4af40f65072d0141f4c085ab3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-077",
+      "source_start_line": 462,
+      "source_end_line": 464,
+      "source_sha256": "965c94c7eb0814220c6441fc1844df9ed5739f781c2c4c6b5e4c1b7500bbce6d",
+      "target": "设定/地理/中畿现行临水镇.md",
+      "target_heading": "11 · 清原、芦汀与中畿五镇环线（462）",
+      "target_sha256": "965c94c7eb0814220c6441fc1844df9ed5739f781c2c4c6b5e4c1b7500bbce6d",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-078",
+      "source_start_line": 465,
+      "source_end_line": 465,
+      "source_sha256": "9fb646aad680e042f87989ad82196927ee143faf7beee2e777cdf3d7e686f59c",
+      "target": "设定/地理/海门沿海城镇.md",
+      "target_heading": "11 · 澄河现行空镇与正式撤镇的区别（465）",
+      "target_sha256": "9fb646aad680e042f87989ad82196927ee143faf7beee2e777cdf3d7e686f59c",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-079",
+      "source_start_line": 466,
+      "source_end_line": 466,
+      "source_sha256": "efc26198c80706ccdea1930bda46986fb5b1d3ae325b65fb8ea39419fca5b2e1",
+      "target": "设定/地理/十三域/南屏域.md",
+      "target_heading": "11 · 归雁集的域属与交通用途（466）",
+      "target_sha256": "efc26198c80706ccdea1930bda46986fb5b1d3ae325b65fb8ea39419fca5b2e1",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-080",
+      "source_start_line": 467,
+      "source_end_line": 467,
+      "source_sha256": "cd2671ca7b3baccb143e4204482101042df13458aff870e31201ee51c7f19699",
+      "target": "设定/地理/平芜镇与北上官道.md",
+      "target_heading": "11 · 石梁驿、怀谷县与三泉关（467）",
+      "target_sha256": "cd2671ca7b3baccb143e4204482101042df13458aff870e31201ee51c7f19699",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-081",
+      "source_start_line": 468,
+      "source_end_line": 468,
+      "source_sha256": "99c08cc25d4341a07fab90286853c2ebf4f4e5a19e4a43c62295e70831750d11",
+      "target": "设定/人物/俞珂/俞珂.md",
+      "target_heading": "11 · 旧水色与不向北扩建描写的暂存边界（468）",
+      "target_sha256": "99c08cc25d4341a07fab90286853c2ebf4f4e5a19e4a43c62295e70831750d11",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-082",
+      "source_start_line": 469,
+      "source_end_line": 470,
+      "source_sha256": "bd6d534f72a720d25605950210578a7e54d9917198903b7d7099366ecb1a0834",
+      "target": "设定/地理/旧地名采用边界.md",
+      "target_heading": "11 · 旧版地名未采用清单（469）",
+      "target_sha256": "bd6d534f72a720d25605950210578a7e54d9917198903b7d7099366ecb1a0834",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-083",
+      "source_start_line": 471,
+      "source_end_line": 472,
+      "source_sha256": "420df0d2caa4d99386be4e8679ca7ac369d7df3b1c5b9e1109221b81b6b92401",
+      "target": "设定/地理/域外邻接与边境往来.md",
+      "target_heading": "11 · 域外来客与舆图边界原标题（471）",
+      "target_sha256": "836c1547307e7ac82745a3f928a6e0aade6d440388cd01dd62729c89e7a78d64",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 3. 域外来客与舆图边界",
+          "after": "##### 3. 域外来客与舆图边界"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-084",
+      "source_start_line": 473,
+      "source_end_line": 473,
+      "source_sha256": "5253c3387a36010f76afd08fb8d761ad2c0c8e78b91e0f75148baddb8cd2eabc",
+      "target": "设定/地理/域外邻接与边境往来.md",
+      "target_heading": "11 · 域外本土生灵不等于反域（473）",
+      "target_sha256": "5253c3387a36010f76afd08fb8d761ad2c0c8e78b91e0f75148baddb8cd2eabc",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-085",
+      "source_start_line": 474,
+      "source_end_line": 474,
+      "source_sha256": "07873e954d3c444fdbd09d3c45a6a09dbbb3f400768427228b7643a4c9521b2d",
+      "target": "设定/大型装置与遗址/率土经纬仪.md",
+      "target_heading": "11 · 域外舆籍的覆盖边界（474）",
+      "target_sha256": "07873e954d3c444fdbd09d3c45a6a09dbbb3f400768427228b7643a4c9521b2d",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-086",
+      "source_start_line": 475,
+      "source_end_line": 476,
+      "source_sha256": "d5f84afa841e925565c3ec73c33fa0d6caa1b62caf3ae7aeb26893551c771098",
+      "target": "设定/地理/云京.md",
+      "target_heading": "11 · 京城专名与城市风貌参考边界（475）",
+      "target_sha256": "d5f84afa841e925565c3ec73c33fa0d6caa1b62caf3ae7aeb26893551c771098",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-087",
+      "source_start_line": 477,
+      "source_end_line": 487,
+      "source_sha256": "3f4368b1b1db13ce323bca4b5f109e508f4f0647ff1d9ba0dc561b19d304247f",
+      "target": "创作工作台/待办与评审/地理联动与旧记录.md",
+      "target_heading": "11 · 地理归档范围、已完成联动与地图细校（477）",
+      "target_sha256": "a21a2b310654d7c79a32d1aae3b88d9437ccd5226fabf3e24efa4dfd9c7a3029",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二十一、地理基准归档范围与后续联动清单",
+          "after": "#### 二十一、地理基准归档范围与后续联动清单"
+        },
+        {
+          "kind": "link_target",
+          "before": "](写作推进看板_TODO.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/写作推进看板_TODO.md)"
+        },
+        {
+          "kind": "link_target",
+          "before": "](世界设定迁移核对表.md)",
+          "after": "](../../灼华_新版总设定与故事线大纲_v3.0/世界设定迁移核对表.md)"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-088",
+      "source_start_line": 488,
+      "source_end_line": 497,
+      "source_sha256": "f037c60e75d0b10aa72dac8df900e9c43e7710ac88fc46f6ba9ae37733fb0814",
+      "target": "设定/地理/凤笙村.md",
+      "target_heading": "11 · 凤笙风俗来源、普通村庄与添土入社（488）",
+      "target_sha256": "304653cc8546e069d705b0fa6a1b02647599b67eedbba21ed5637d8f0279de28",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二十二、凤笙村的风俗、物产与日常生活",
+          "after": "#### 二十二、凤笙村的风俗、物产与日常生活"
+        },
+        {
+          "kind": "heading",
+          "before": "### 22.1 由女娲遗民演变而来的普通村庄",
+          "after": "##### 22.1 由女娲遗民演变而来的普通村庄"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-089",
+      "source_start_line": 498,
+      "source_end_line": 498,
+      "source_sha256": "49c230eda9697a3ff3029775e6afc41f4a24a2ad1e4a08b300674eb7d0e71afe",
+      "target": "设定/人物/温乐瑶/经历与往事/凤笙村血灯案.md",
+      "target_heading": "11 · 添土习俗对温乐瑶的可能触动（498）",
+      "target_sha256": "49c230eda9697a3ff3029775e6afc41f4a24a2ad1e4a08b300674eb7d0e71afe",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-090",
+      "source_start_line": 499,
+      "source_end_line": 506,
+      "source_sha256": "15b6e1693957100085061fa877500338cda9c6cabbee52040e1a81a765458d20",
+      "target": "设定/地理/凤笙村.md",
+      "target_heading": "11 · 泥像、补缺礼、服饰、制笙与民间记忆（499）",
+      "target_sha256": "15b6e1693957100085061fa877500338cda9c6cabbee52040e1a81a765458d20",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-091",
+      "source_start_line": 507,
+      "source_end_line": 513,
+      "source_sha256": "f2656ae2934c28bc810ceb9c732fdf7b93e281b0eab4648100e63293011f1eed",
+      "target": "设定/地理/凤笙村.md",
+      "target_heading": "11 · 笙曲作用、共同梦境与知识边界（507）",
+      "target_sha256": "6c436d00a763f3fa787a07f81aaac4638c8586f5347c8d12abb9dd8afbc7ebc1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 22.2 凤笙村的笙乐与梦境",
+          "after": "##### 22.2 凤笙村的笙乐与梦境"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-092",
+      "source_start_line": 514,
+      "source_end_line": 523,
+      "source_sha256": "60ca8798bb8720402dcdacf972c7d775c00fcdc6aed078fd4cdd05e6e57e2ad4",
+      "target": "设定/地理/凤笙村.md",
+      "target_heading": "11 · 山泉、投宿、旧窑与人物档案联动（514）",
+      "target_sha256": "68180f5864e6d84222db699d8027eb40dd8c615112e88478508688c325965f42",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 22.3 山泉、投宿与公共生活",
+          "after": "##### 22.3 山泉、投宿与公共生活"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-093",
+      "source_start_line": 524,
+      "source_end_line": 533,
+      "source_sha256": "8430e22ca8dfc3647aedabd1152ed6fc397708171b93db274877ac865f8279ba",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 鸣锋城定位、物产与现实参考边界（524）",
+      "target_sha256": "a709659f69e76cf560f3ef6b13218c7f7585d876d30b7f9bb7d6c73a0763dba1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二十三、鸣锋城的地方风貌与产业生活",
+          "after": "#### 二十三、鸣锋城的地方风貌与产业生活"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-094",
+      "source_start_line": 534,
+      "source_end_line": 541,
+      "source_sha256": "178ba0c350aeba9876c59e21d94262757538245f291c5f97d1da40a91789f071",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 山水分渠、城市骨架与山林资源（534）",
+      "target_sha256": "af7b5048bad20218207253c21211cddacd162fdb0de096e95cf394f1c3800dde",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.1 山水、分渠与城市骨架",
+          "after": "##### 23.1 山水、分渠与城市骨架"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-095",
+      "source_start_line": 542,
+      "source_end_line": 549,
+      "source_sha256": "cfc12750174b6c152f3e4047ab3dc233ee92b5561f09335960d050ac9f247352",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 从日用铁器到名剑的产业链（542）",
+      "target_sha256": "2655af5aed2f9878b103ba98960abbe28fa743cc4b1c562b4059799afacaf77b",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.2 从农具到名剑的完整产业",
+          "after": "##### 23.2 从农具到名剑的完整产业"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-096",
+      "source_start_line": 550,
+      "source_end_line": 562,
+      "source_sha256": "3623ceced90fafd1e5366e0bc0abdc1b8293f8b6f641bad2c0ba625c0a796e38",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 街区与行业分布（550）",
+      "target_sha256": "2de133621f88543c609f109daccfb3e1c2c12fb5efa2091585f72b768de79357",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.3 主要街区",
+          "after": "##### 23.3 主要街区"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-097",
+      "source_start_line": 563,
+      "source_end_line": 568,
+      "source_sha256": "bfda3835a0bf08a4d07fc82f6a4dea7a220897f585ba1e54a781dae2233d6b05",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 炉青器与城市颜色（563）",
+      "target_sha256": "7b0b18c95bd456a87c498d668a90bb6942f5b01c22a9710e65e207c4e998a8f7",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.4 炉青器与城市颜色",
+          "after": "##### 23.4 炉青器与城市颜色"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-098",
+      "source_start_line": 569,
+      "source_end_line": 572,
+      "source_sha256": "eb7087482b18e8a8b608c226ef312114488711e5a60b3ddc378e0105d8d30189",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 声音、气味与开炉作息（569）",
+      "target_sha256": "0e3811ab7e7388c191c752e4537b960d2f435d7bab0ca9fb388cb07912f76a15",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.5 声音、气味与作息",
+          "after": "##### 23.5 声音、气味与作息"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-099",
+      "source_start_line": 573,
+      "source_end_line": 575,
+      "source_sha256": "dadd260a54ac2fe0efc63f1001bcd29472aa2fc5745777dbfcb9e2e7b9cc82b0",
+      "target": "设定/人物/温乐瑶/经历与往事/鸣锋城疗养与记述.md",
+      "target_heading": "11 · 从嫌吵到辨认锤声及突破镜头候选（573）",
+      "target_sha256": "dadd260a54ac2fe0efc63f1001bcd29472aa2fc5745777dbfcb9e2e7b9cc82b0",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-100",
+      "source_start_line": 576,
+      "source_end_line": 583,
+      "source_sha256": "c3ab33f97d7a951b7d03b35d046a296c1246f6ab7019f79094cc5469c585e064",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 官府、行会与剑宗的分工冲突（576）",
+      "target_sha256": "bc9e661c262983a7629972a8338157d2d80e08a598574a93bf1d3a7a0a875eb9",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.6 官府、行会与剑宗",
+          "after": "##### 23.6 官府、行会与剑宗"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-101",
+      "source_start_line": 584,
+      "source_end_line": 591,
+      "source_sha256": "91c564486cdd1c90713ecdd56faf1c7a6fe257e88a0af6a0a5570d05956ea034",
+      "target": "设定/地理/鸣锋城.md",
+      "target_heading": "11 · 匠人习俗、食物与楚家桃铺生计（584）",
+      "target_sha256": "8b9fa187fc31747588e567234dd26d82e443955ffbfc50c4e8aaf563c7eac894",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.7 匠人习俗与日常生活",
+          "after": "##### 23.7 匠人习俗与日常生活"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-102",
+      "source_start_line": 592,
+      "source_end_line": 599,
+      "source_sha256": "de71c07e61789c9deb97d09c56ec85b33e8d8e01d0e33ab1f611006e1703a35d",
+      "target": "创作工作台/写作规范与模板/场景差异与地理呈现.md",
+      "target_heading": "11 · 鸣锋城正文呈现与取材边界（592）",
+      "target_sha256": "7bec871de950bd9402d5462258b4ff792c82ed02e4213dd9158701604df9047d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 23.8 正文呈现原则",
+          "after": "##### 23.8 正文呈现原则"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-103",
+      "source_start_line": 600,
+      "source_end_line": 601,
+      "source_sha256": "82eedf494021bd6d72cde89a6a29874eff5a747264c11fdcdfe087c226fc0e9a",
+      "target": "创作工作台/写作规范与模板/场景差异与地理呈现.md",
+      "target_heading": "11 · 前期城市差异化参考原标题（600）",
+      "target_sha256": "ffa5f242360cec4157508cf64428e2d889c5e1618783f776cce3e393b0e166b9",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二十四、前期城市与地点差异化参考",
+          "after": "#### 二十四、前期城市与地点差异化参考"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-104",
+      "source_start_line": 602,
+      "source_end_line": 604,
+      "source_sha256": "8c335a5f845c506bebcfcd8029cfb9e7c8202227d08fa3ee67bec0b74ade76b4",
+      "target": "设定/地理/离州城与废桑庄.md",
+      "target_heading": "11 · 离州的商贸、舆图与待补细节（602）",
+      "target_sha256": "0e4cc203c74e970ae0400c8c1eac2ea953c7e31f2f974d5deb175f10f456958c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 24.1 离州、云京与舆图的层次",
+          "after": "##### 24.1 离州、云京与舆图的层次"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-105",
+      "source_start_line": 605,
+      "source_end_line": 605,
+      "source_sha256": "c1fd481de5b41d7aaaa95271d62b0d15de77b72172a130d645917312933973c8",
+      "target": "设定/地理/云京.md",
+      "target_heading": "11 · 云京城南联络点与道院的区分（605）",
+      "target_sha256": "c1fd481de5b41d7aaaa95271d62b0d15de77b72172a130d645917312933973c8",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-106",
+      "source_start_line": 606,
+      "source_end_line": 607,
+      "source_sha256": "8a39e0eaba529d43ac9b2341a375e9e0cdb416605d71061d94405363597800da",
+      "target": "设定/大型装置与遗址/率土经纬仪.md",
+      "target_heading": "11 · 民间图、官道图、率土仪与历史名录（606）",
+      "target_sha256": "8a39e0eaba529d43ac9b2341a375e9e0cdb416605d71061d94405363597800da",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    },
+    {
+      "id": "D11-107",
+      "source_start_line": 608,
+      "source_end_line": 630,
+      "source_sha256": "c4286339f7cebdb1adf84ca5bc7f30879699d0fa4fe8b1590db0811f5406cd51",
+      "target": "创作工作台/写作规范与模板/场景差异与地理呈现.md",
+      "target_heading": "11 · 前期场景功能、感官参考与呈现原则（608）",
+      "target_sha256": "0d7cc76c1d9f85b9bf952ba7bb760ce1f5b26e9269aaa6aacb58d722c235fe86",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 24.2 场景功能与感官参考表",
+          "after": "##### 24.2 场景功能与感官参考表"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "按地理主题保存完整原文及采用边界，关联页面通过索引查阅。"
+    }
+  ]
+}

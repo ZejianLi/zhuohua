@@ -1,0 +1,540 @@
+{
+  "batch": "05",
+  "source": "灼华_新版总设定与故事线大纲_v3.0/05_章节大纲_第三至五卷.md",
+  "snapshot": "历史归档/迁移记录与快照/目录重组_bbc535d/原文/05_章节大纲_第三至五卷.md",
+  "source_sha256": "935dcbe4f69a2f8e3da54bfd2bd13d0c1bd8bcc43c456f2e87b6200242be70a6",
+  "source_line_count": 142,
+  "start_commit": "64e2a791911e1a0e497d2f8f38c8571834c869ae",
+  "status": "待用户检查",
+  "blocks": [
+    {
+      "id": "D05-001",
+      "source_start_line": 1,
+      "source_end_line": 4,
+      "source_sha256": "d115da9753f586d17c073804fee4697c344853ae94faef25381ec7399435533e",
+      "target": "剧情/事件大纲/寻乡事件索引.md",
+      "target_heading": "05 · 来源范围与旧稿边界（1）",
+      "target_sha256": "d1a586dc100bd6bff28dc65003cfd708fcd48a0400a2c21a5c36df2a47880b94",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "# 第二卷事件大纲（C 版）",
+          "after": "### 第二卷事件大纲（C 版）"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "来源兼容和二十至二十二个月行期的适用说明。"
+    },
+    {
+      "id": "D05-002",
+      "source_start_line": 5,
+      "source_end_line": 12,
+      "source_sha256": "1b7080993eab8703bd48921246f4f7f7439afb06ee8b23651e2273c1cb9a0c5b",
+      "target": "剧情/事件大纲/寻乡事件索引.md",
+      "target_heading": "05 · 寻乡功能与调查推进要求（5）",
+      "target_sha256": "4d64584cba38d80d13ea06220fbea543249639d46987ab740ff4b0ead3bcdf72",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 一、卷功能",
+          "after": "#### 一、卷功能"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "跨事件目标、压缩叙事及普通地方的保留原则。"
+    },
+    {
+      "id": "D05-003",
+      "source_start_line": 13,
+      "source_end_line": 14,
+      "source_sha256": "3c360ba7b9b070d9094c39f449dc467a33370c726fc35c3de72603097d5f95d9",
+      "target": "剧情/事件大纲/寻乡事件索引.md",
+      "target_heading": "05 · 鸣锋后的调查方法升级分节（13）",
+      "target_sha256": "648b9be5ae617d946b673deead2c27d838f2bd223041e7d69fa94f96d5e7fa1a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 二、鸣锋城后的调查方法升级",
+          "after": "#### 二、鸣锋城后的调查方法升级"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原阶段标题保留于索引，链接行期和实际事件。"
+    },
+    {
+      "id": "D05-004",
+      "source_start_line": 15,
+      "source_end_line": 33,
+      "source_sha256": "f869ccf8b8495b4415a96a9b1fae7f3928565b372cf0dced68b2a8c9892a7a7e",
+      "target": "剧情/时间线/寻乡行期与季节.md",
+      "target_heading": "05 · 季节与路线锚点（15）",
+      "target_sha256": "bcbd6c0ae5684b3dffa4c80a52041c5c08d7cd290ac1d5a7ea3a36a04272479a",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 第二卷后台行期",
+          "after": "##### 第二卷后台行期"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "完整保留表05-A十行、调整幅度和必须重算季节的条件。"
+    },
+    {
+      "id": "D05-005",
+      "source_start_line": 34,
+      "source_end_line": 39,
+      "source_sha256": "01867a31e7fc8ac7f0775cef3be0f38ea3e4de1ac0e88d69571b5ba7ad9eedd9",
+      "target": "剧情/事件大纲/带着照水重新上路.md",
+      "target_heading": "05 · 带着照水重新上路（34）",
+      "target_sha256": "e52da6e8feb8c720ef2f1535124875251204bcb034f75f78b74b850e10d1ac5e",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 A　带着照水重新上路",
+          "after": "##### 单元 A　带着照水重新上路"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "离城状态、开销、调查及通信方法作为事件开场安排。"
+    },
+    {
+      "id": "D05-006",
+      "source_start_line": 40,
+      "source_end_line": 46,
+      "source_sha256": "a27ed92c512a42f380d01b775a1c4836f3039177e3d667397a8a92cbda3d289e",
+      "target": "剧情/事件大纲/草治谷绕行与寻访林芷晴.md",
+      "target_heading": "05 · 草治谷绕行（40）",
+      "target_sha256": "6e9a372f7ff04491f0cd208dd1baa93ebfe84199c0c4b176c65a970f4e705cfa",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 B　草治谷绕行",
+          "after": "##### 单元 B　草治谷绕行"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "寻访场景、地方制度、温乐瑶的思念和没有新恋情的边界完整保留。"
+    },
+    {
+      "id": "D05-007",
+      "source_start_line": 47,
+      "source_end_line": 48,
+      "source_sha256": "b5589bc332ad20165c152f40c42b2d77bf22c476909ca2d9baf4f3f52221f323",
+      "target": "剧情/事件大纲/寻乡事件索引.md",
+      "target_heading": "05 · 现行名录失效与空镇夜战分节（47）",
+      "target_sha256": "3b9d049bb1b6f600a1b54f858c5b47923e258f3c097bcb14880a918c5b4cd542",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 三、现行名录失效与空镇夜战",
+          "after": "#### 三、现行名录失效与空镇夜战"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原阶段标题保留于索引，关联调查与作战事件。"
+    },
+    {
+      "id": "D05-008",
+      "source_start_line": 49,
+      "source_end_line": 54,
+      "source_sha256": "c23047d50201bf9b3b76f7ee87b7ae7abd8ade6a56c09c876388bab990ba69aa",
+      "target": "剧情/事件大纲/现行名录失效与澄河空镇.md",
+      "target_heading": "05 · 现行名录并不都在现实里（49）",
+      "target_sha256": "63fb488c3ade8b21eafc4a4722bc7e7cbbc1496b6d021bac39af6b1d116b65db",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 C　现行名录并不都在现实里",
+          "after": "##### 单元 C　现行名录并不都在现实里"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "调查方法转变和认知形成的事件因果。"
+    },
+    {
+      "id": "D05-009",
+      "source_start_line": 55,
+      "source_end_line": 57,
+      "source_sha256": "f3f0fd24f4e25cf08ae696e85e8de201c53b4e9437a00a9bbd00c454cd5a919e",
+      "target": "剧情/事件大纲/空镇夜战与联合调查.md",
+      "target_heading": "05 · 空镇夜战与道路回环（55）",
+      "target_sha256": "fb4a1c357bb47f8adfb7c0458bbf62bd1ef2190c52c6d87e87f9e2336fb9cf22",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 D　空镇夜战",
+          "after": "##### 单元 D　空镇夜战"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "空镇单元标题及战前道路回环的发现。"
+    },
+    {
+      "id": "D05-010",
+      "source_start_line": 58,
+      "source_end_line": 58,
+      "source_sha256": "b3b431b18a4d4c1c39eabbe822bcf594862b3e06d42d2e66d4ab947fdc120a60",
+      "target": "设定/人物/袁齐/袁齐.md",
+      "target_heading": "05 · 空镇调查的偏见与合作边界（58）",
+      "target_sha256": "b3b431b18a4d4c1c39eabbe822bcf594862b3e06d42d2e66d4ab947fdc120a60",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "袁齐自身的境界、能力、偏见和按证据合作归他本人；同段小队任务完整保留。"
+    },
+    {
+      "id": "D05-011",
+      "source_start_line": 59,
+      "source_end_line": 63,
+      "source_sha256": "a026f082672544ce784b9bf393e70f780c768fecb79729e5a9c82154c243ebd3",
+      "target": "剧情/事件大纲/空镇夜战与联合调查.md",
+      "target_heading": "05 · 记忆外壳、作战分工与真实后果（59）",
+      "target_sha256": "a026f082672544ce784b9bf393e70f780c768fecb79729e5a9c82154c243ebd3",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "多人共同作战、作者层与人物层知识、暂定破局方式及污染代价作为场景整体保存。"
+    },
+    {
+      "id": "D05-012",
+      "source_start_line": 64,
+      "source_end_line": 66,
+      "source_sha256": "f12a0c77350fca0eea68a07e57bd83235f6f68ce5f673b1ef76d2f0ae9a33e10",
+      "target": "设定/势力/反域扩张派/反域扩张派.md",
+      "target_heading": "05 · 反域战略收敛（64）",
+      "target_sha256": "c6a931f4adac2bc333a233f86936c53e0b28284da2327dc02762cc543f0b0885",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 E　反域战略收敛",
+          "after": "##### 单元 E　反域战略收敛"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "扩张派自身的侦察和隐蔽策略变化，归势力档案。"
+    },
+    {
+      "id": "D05-013",
+      "source_start_line": 67,
+      "source_end_line": 68,
+      "source_sha256": "f29dc2983dfb650454a7906e055e9097085cd7f4a13dd52733d5fb7b3fc69eb9",
+      "target": "剧情/故事线/反域证据与知情边界.md",
+      "target_heading": "05 · 宏观好转与生活异常的证据差（67）",
+      "target_sha256": "f29dc2983dfb650454a7906e055e9097085cd7f4a13dd52733d5fb7b3fc69eb9",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "高层汇总与温乐瑶所见的并置是跨视角写作边界，不把两类信息强归一个人物。"
+    },
+    {
+      "id": "D05-014",
+      "source_start_line": 69,
+      "source_end_line": 70,
+      "source_sha256": "accea31e841df60fbaddf2c74f1356ea26d86ee43d38860363a18f5c1fbdec00",
+      "target": "剧情/事件大纲/寻乡事件索引.md",
+      "target_heading": "05 · 看海、误判与重返云京分节（69）",
+      "target_sha256": "1c592d7cd3af636bdeedb7deea660b9b92dac9d5e125091b8c1f7d3b7a821cdc",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 四、看海、误判与重返云京",
+          "after": "#### 四、看海、误判与重返云京"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原阶段标题与事件顺序保留于索引。"
+    },
+    {
+      "id": "D05-015",
+      "source_start_line": 71,
+      "source_end_line": 77,
+      "source_sha256": "8ab8fed197870defd8b21d81ae793d8239de2c10a2b541ac22eb2d229171f796",
+      "target": "剧情/事件大纲/潮生港看海与海灾误判.md",
+      "target_heading": "05 · 潮生港第一次看海（71）",
+      "target_sha256": "efc1c1dcdb677a6ba826a145aabe7a43d3d1c062f3e83c76cc6640cc801562d4",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 F　潮生港第一次看海",
+          "after": "##### 单元 F　潮生港第一次看海"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "气味证据、温乐瑶误判及证据不足的限制作为调查事件整体保存。"
+    },
+    {
+      "id": "D05-016",
+      "source_start_line": 78,
+      "source_end_line": 79,
+      "source_sha256": "26cf16799367d8c6d884f03dc8aa896dcc0166e08d1a19293817b1220d37c100",
+      "target": "剧情/事件大纲/重返云京与旧居家书.md",
+      "target_heading": "05 · 再次走进云京的单元标题（78）",
+      "target_sha256": "cb75c3c98c19ae8da0290249e3c044639ef302bc0b693fb3f4f0a86ffb1e00bb",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 G　再次走进云京",
+          "after": "##### 单元 G　再次走进云京"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原单元标题保留；旧居交信转向卢惠宁档案，后续办事留在事件页。"
+    },
+    {
+      "id": "D05-017",
+      "source_start_line": 80,
+      "source_end_line": 81,
+      "source_sha256": "3f21a23769ebe9ae6cf8c85fcf52add79eee6b8ad7ed85b447a05b4d156804db",
+      "target": "设定/人物/卢惠宁/卢惠宁.md",
+      "target_heading": "05 · 归还旧居家书与再见边界（80）",
+      "target_sha256": "3f21a23769ebe9ae6cf8c85fcf52add79eee6b8ad7ed85b447a05b4d156804db",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "归还家书和拒绝代言的相遇归卢惠宁本人；同场温乐瑶所见与回应不拆句，事件页按原顺序关联。"
+    },
+    {
+      "id": "D05-018",
+      "source_start_line": 82,
+      "source_end_line": 85,
+      "source_sha256": "5d9a7808a9b51b43681da5e8025c10709bd55adc75ef001ca7d4994d213a5594",
+      "target": "剧情/事件大纲/重返云京与旧居家书.md",
+      "target_heading": "05 · 道院权限、联络点与尊重拒绝（82）",
+      "target_sha256": "5d9a7808a9b51b43681da5e8025c10709bd55adc75ef001ca7d4994d213a5594",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "重访道院和联络点的剧情安排，完整保留离任三选一与普通拒绝场景。"
+    },
+    {
+      "id": "D05-019",
+      "source_start_line": 86,
+      "source_end_line": 92,
+      "source_sha256": "e1aec520a23733b2e527271e109e9258f76746f38979d1690e2c125071f5fbf1",
+      "target": "剧情/事件大纲/旧书比对与五座旧镇.md",
+      "target_heading": "05 · 从旧书找出五座旧镇（86）",
+      "target_sha256": "c0c8bf01eb41fb42fe6ea934ecabd56acd9a8439a5edcfaa4b624c2bb2dbbad0",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 H　从旧书找出五座旧镇",
+          "after": "##### 单元 H　从旧书找出五座旧镇"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "旧籍比对、候选顺序、寄表与认知上限归调查事件。"
+    },
+    {
+      "id": "D05-020",
+      "source_start_line": 93,
+      "source_end_line": 94,
+      "source_sha256": "df87a912181b58890b4663e4f9f1f2d023da6d39c2b7a3b4ef418cff65feb899",
+      "target": "剧情/事件大纲/寻乡事件索引.md",
+      "target_heading": "05 · 五镇长途寻访与父亲分节（93）",
+      "target_sha256": "18d768eb4b24e421b8c4e7a6fa132d06776faf3be817c04594ab3fbfa3ef2c2c",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 五、五镇长途寻访与父亲",
+          "after": "#### 五、五镇长途寻访与父亲"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原阶段标题保留于索引，链接沿海、内陆、故乡和团聚。"
+    },
+    {
+      "id": "D05-021",
+      "source_start_line": 95,
+      "source_end_line": 98,
+      "source_sha256": "b210929968c8971dacee41792fe5c0ed9dc93fd72bed2f0b614a51b81c551c0d",
+      "target": "剧情/事件大纲/沧口与寒汀寻访.md",
+      "target_heading": "05 · 东南暖海与北方寒海（95）",
+      "target_sha256": "4d1719c924dad274c2634f92f46ce8c0b3e015e812841191d5705990d29231b2",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 I　东南暖海与北方寒海",
+          "after": "##### 单元 I　东南暖海与北方寒海"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "沧口、寒汀两个候选及各自真实撤镇原因整体保留。"
+    },
+    {
+      "id": "D05-022",
+      "source_start_line": 99,
+      "source_end_line": 100,
+      "source_sha256": "cfe5be841a640c256dda1fdcd23a6a8998aef81d0acec0e44e7640ca966d1166",
+      "target": "设定/人物/后续人物与旧版候选.md",
+      "target_heading": "05 · 寒听的北方接口与启用条件（99）",
+      "target_sha256": "cfe5be841a640c256dda1fdcd23a6a8998aef81d0acec0e44e7640ca966d1166",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "未定人物接口归现有候选页，身份、年龄、能力、关系均不补写，不恢复旧版恋情。"
+    },
+    {
+      "id": "D05-023",
+      "source_start_line": 101,
+      "source_end_line": 107,
+      "source_sha256": "15ed056077a5d2979d30aa41099149692823608b2d0a4caf0ced5d0d382a4b53",
+      "target": "剧情/事件大纲/镜原与丹崖寻访.md",
+      "target_heading": "05 · 接受临水未必临海（101）",
+      "target_sha256": "0f406275551ec935fcb436ad4f22309c2327a40d832b8a984d986278a24fc1e0",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 J　接受“临水”未必临海",
+          "after": "##### 单元 J　接受“临水”未必临海"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "两地调查、正常灾害、隐秘异常与跨季节行期完整保留。"
+    },
+    {
+      "id": "D05-024",
+      "source_start_line": 108,
+      "source_end_line": 111,
+      "source_sha256": "b85d47a14b178a7736726c62d163ad6886b3cb73ecbd69c88c18353766fa4cbf",
+      "target": "剧情/事件大纲/青麓故乡与父亲重逢.md",
+      "target_heading": "05 · 南屏丽州与双岫河谷（108）",
+      "target_sha256": "c6a13129db5ae2598624b79f440fde3799692d856c0a19db7b218601eb4bfc7d",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 K　南屏丽州与双岫河谷",
+          "after": "##### 单元 K　南屏丽州与双岫河谷"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "认出故乡的感官线索与海水证据，保留不能认定主动入侵的边界。"
+    },
+    {
+      "id": "D05-025",
+      "source_start_line": 112,
+      "source_end_line": 112,
+      "source_sha256": "4766f6eeef2bbdb176c377c6e1544f7eab99c2f16a8003774e7d63a7a5880b28",
+      "target": "设定/人物/温堂/温堂.md",
+      "target_heading": "05 · 洪灾幸存、等待与晚年处境（112）",
+      "target_sha256": "4766f6eeef2bbdb176c377c6e1544f7eab99c2f16a8003774e7d63a7a5880b28",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温堂自身的经历和身体状态归温堂本人，不因温乐瑶找到他而归入她的个人经历。"
+    },
+    {
+      "id": "D05-026",
+      "source_start_line": 113,
+      "source_end_line": 114,
+      "source_sha256": "83873f2e81b5a3a9af014a77accf31e9b75d629f363c1b1bfbf3fdfbfa5bde4a",
+      "target": "剧情/事件大纲/青麓故乡与父亲重逢.md",
+      "target_heading": "05 · 母亲与弟弟仍未找到（113）",
+      "target_sha256": "83873f2e81b5a3a9af014a77accf31e9b75d629f363c1b1bfbf3fdfbfa5bde4a",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "故乡重逢时的信息边界，不能由父亲临终对白擅定家人生死。"
+    },
+    {
+      "id": "D05-027",
+      "source_start_line": 115,
+      "source_end_line": 116,
+      "source_sha256": "1e4f6fe190d80c5348b74438c3d869f3a4dcac6da459a6f55e462ef43f79c525",
+      "target": "剧情/事件大纲/姐妹团聚与父亲归葬.md",
+      "target_heading": "05 · 最快的灵鹤与借来的几周（115）",
+      "target_sha256": "029f43f7430931d38d360c8dad82c95f962562ee8f3968ef845f65a6c468de04",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "### 单元 L　最快的灵鹤与借来的几周",
+          "after": "##### 单元 L　最快的灵鹤与借来的几周"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "原团聚单元标题；急信与姐姐赶路链接其经历，团聚归葬场景留在本页。"
+    },
+    {
+      "id": "D05-028",
+      "source_start_line": 117,
+      "source_end_line": 117,
+      "source_sha256": "dac9811e12821987e6cb1f78533e0a82d4178491ea012126c6d16aed53532dd9",
+      "target": "设定/人物/温月欣/经历与往事/急信返乡与父亲团聚.md",
+      "target_heading": "05 · 急信与赶回青麓的行程（117）",
+      "target_sha256": "dac9811e12821987e6cb1f78533e0a82d4178491ea012126c6d16aed53532dd9",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "温月欣接信赶路的时长和姐妹联络安排归她的经历；温乐瑶寄信的同段因果完整保留。"
+    },
+    {
+      "id": "D05-029",
+      "source_start_line": 118,
+      "source_end_line": 121,
+      "source_sha256": "3bd78e7a85edb78b9c8e2c94e07556b36f298c0f3a5218dd10475c7415c4f996",
+      "target": "剧情/事件大纲/姐妹团聚与父亲归葬.md",
+      "target_heading": "05 · 团聚、归葬与姐妹返宗（118）",
+      "target_sha256": "3bd78e7a85edb78b9c8e2c94e07556b36f298c0f3a5218dd10475c7415c4f996",
+      "transforms": [],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "多人共同家庭场景及寻亲收束，不抹去仍未解的母弟去向与洪灾机制。"
+    },
+    {
+      "id": "D05-030",
+      "source_start_line": 122,
+      "source_end_line": 135,
+      "source_sha256": "9bef58fd3cf28d7e6191f765e6714ff29d4262db545770b1df791b25a6deea04",
+      "target": "创作工作台/写作规范与模板/寻乡地方单元与认知边界.md",
+      "target_heading": "05 · 地方单元持续规则与裂缝能力限制（122）",
+      "target_sha256": "4086d40b0082c3345248dfd0f48198b03ebe8b1ceaffd80b848c018f787068d1",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 六、第二卷持续规则",
+          "after": "#### 六、第二卷持续规则"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "表05-1五项变化及P19未定能力边界归写作规范，整表保留。"
+    },
+    {
+      "id": "D05-031",
+      "source_start_line": 136,
+      "source_end_line": 142,
+      "source_sha256": "a011086303de5db776da43d664ebbe7ea638172f4b5b2093a9672e2f738a4a4e",
+      "target": "剧情/故事线/后续接口与未定事项.md",
+      "target_heading": "05 · 已归档但尚未锁定的接口（136）",
+      "target_sha256": "70c41fe187dfe2ca209c23b484aa8a0b5362fa6f72ab0a6c52774ff9bdbf1ed9",
+      "transforms": [
+        {
+          "kind": "heading",
+          "before": "## 七、尚未锁定、但已完成归档的接口",
+          "after": "#### 七、尚未锁定、但已完成归档的接口"
+        }
+      ],
+      "action": "原文迁移",
+      "status": "已迁入，待用户检查",
+      "ownership_reason": "五项开放接口和已确定范围共同保留，不将已归档误作已定稿。"
+    }
+  ]
+}

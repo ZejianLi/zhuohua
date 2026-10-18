@@ -5,7 +5,7 @@
   "source_sha256": "935dcbe4f69a2f8e3da54bfd2bd13d0c1bd8bcc43c456f2e87b6200242be70a6",
   "source_line_count": 142,
   "start_commit": "64e2a791911e1a0e497d2f8f38c8571834c869ae",
-  "status": "待用户检查",
+  "status": "用户已检查",
   "blocks": [
     {
       "id": "D05-001",
@@ -23,7 +23,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "来源兼容和二十至二十二个月行期的适用说明。"
     },
     {
@@ -42,7 +42,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "跨事件目标、压缩叙事及普通地方的保留原则。"
     },
     {
@@ -61,7 +61,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原阶段标题保留于索引，链接行期和实际事件。"
     },
     {
@@ -80,7 +80,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "完整保留表05-A十行、调整幅度和必须重算季节的条件。"
     },
     {
@@ -99,7 +99,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "离城状态、开销、调查及通信方法作为事件开场安排。"
     },
     {
@@ -118,7 +118,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "寻访场景、地方制度、温乐瑶的思念和没有新恋情的边界完整保留。"
     },
     {
@@ -137,7 +137,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原阶段标题保留于索引，关联调查与作战事件。"
     },
     {
@@ -156,7 +156,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "调查方法转变和认知形成的事件因果。"
     },
     {
@@ -175,7 +175,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "空镇单元标题及战前道路回环的发现。"
     },
     {
@@ -188,7 +188,7 @@
       "target_sha256": "b3b431b18a4d4c1c39eabbe822bcf594862b3e06d42d2e66d4ab947fdc120a60",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "袁齐自身的境界、能力、偏见和按证据合作归他本人；同段小队任务完整保留。"
     },
     {
@@ -201,7 +201,7 @@
       "target_sha256": "a026f082672544ce784b9bf393e70f780c768fecb79729e5a9c82154c243ebd3",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "多人共同作战、作者层与人物层知识、暂定破局方式及污染代价作为场景整体保存。"
     },
     {
@@ -220,7 +220,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "扩张派自身的侦察和隐蔽策略变化，归势力档案。"
     },
     {
@@ -233,7 +233,7 @@
       "target_sha256": "f29dc2983dfb650454a7906e055e9097085cd7f4a13dd52733d5fb7b3fc69eb9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "高层汇总与温乐瑶所见的并置是跨视角写作边界，不把两类信息强归一个人物。"
     },
     {
@@ -252,7 +252,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原阶段标题与事件顺序保留于索引。"
     },
     {
@@ -271,7 +271,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "气味证据、温乐瑶误判及证据不足的限制作为调查事件整体保存。"
     },
     {
@@ -290,7 +290,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原单元标题保留；旧居交信转向卢惠宁档案，后续办事留在事件页。"
     },
     {
@@ -303,7 +303,7 @@
       "target_sha256": "3f21a23769ebe9ae6cf8c85fcf52add79eee6b8ad7ed85b447a05b4d156804db",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "归还家书和拒绝代言的相遇归卢惠宁本人；同场温乐瑶所见与回应不拆句，事件页按原顺序关联。"
     },
     {
@@ -316,7 +316,7 @@
       "target_sha256": "5d9a7808a9b51b43681da5e8025c10709bd55adc75ef001ca7d4994d213a5594",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "重访道院和联络点的剧情安排，完整保留离任三选一与普通拒绝场景。"
     },
     {
@@ -335,7 +335,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "旧籍比对、候选顺序、寄表与认知上限归调查事件。"
     },
     {
@@ -354,7 +354,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原阶段标题保留于索引，链接沿海、内陆、故乡和团聚。"
     },
     {
@@ -373,7 +373,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "沧口、寒汀两个候选及各自真实撤镇原因整体保留。"
     },
     {
@@ -386,7 +386,7 @@
       "target_sha256": "cfe5be841a640c256dda1fdcd23a6a8998aef81d0acec0e44e7640ca966d1166",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "未定人物接口归现有候选页，身份、年龄、能力、关系均不补写，不恢复旧版恋情。"
     },
     {
@@ -405,7 +405,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "两地调查、正常灾害、隐秘异常与跨季节行期完整保留。"
     },
     {
@@ -424,7 +424,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "认出故乡的感官线索与海水证据，保留不能认定主动入侵的边界。"
     },
     {
@@ -437,7 +437,7 @@
       "target_sha256": "4766f6eeef2bbdb176c377c6e1544f7eab99c2f16a8003774e7d63a7a5880b28",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温堂自身的经历和身体状态归温堂本人，不因温乐瑶找到他而归入她的个人经历。"
     },
     {
@@ -450,7 +450,7 @@
       "target_sha256": "83873f2e81b5a3a9af014a77accf31e9b75d629f363c1b1bfbf3fdfbfa5bde4a",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "故乡重逢时的信息边界，不能由父亲临终对白擅定家人生死。"
     },
     {
@@ -469,7 +469,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "原团聚单元标题；急信与姐姐赶路链接其经历，团聚归葬场景留在本页。"
     },
     {
@@ -482,7 +482,7 @@
       "target_sha256": "dac9811e12821987e6cb1f78533e0a82d4178491ea012126c6d16aed53532dd9",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "温月欣接信赶路的时长和姐妹联络安排归她的经历；温乐瑶寄信的同段因果完整保留。"
     },
     {
@@ -495,7 +495,7 @@
       "target_sha256": "3bd78e7a85edb78b9c8e2c94e07556b36f298c0f3a5218dd10475c7415c4f996",
       "transforms": [],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "多人共同家庭场景及寻亲收束，不抹去仍未解的母弟去向与洪灾机制。"
     },
     {
@@ -514,7 +514,7 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "表05-1五项变化及P19未定能力边界归写作规范，整表保留。"
     },
     {
@@ -533,8 +533,9 @@
         }
       ],
       "action": "原文迁移",
-      "status": "已迁入，待用户检查",
+      "status": "用户已检查",
       "ownership_reason": "五项开放接口和已确定范围共同保留，不将已归档误作已定稿。"
     }
-  ]
+  ],
+  "approved_commit": "79198ed2041104a22ddf4ef908b4cff530559568"
 }

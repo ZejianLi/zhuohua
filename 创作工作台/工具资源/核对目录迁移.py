@@ -154,6 +154,28 @@ class Audit:
             self.errors.append(message)
         return condition
 
+    def replay_user_revisions(self, block, migrated):
+        """迁移后的用户设定修改独立登记，不伪装成迁移时的原文。"""
+        revisions = block.get("post_migration_revisions", [])
+        if not revisions:
+            return migrated
+        block_id = block["id"]
+        self.require(sha256(migrated.encode("utf-8")) == block.get("migration_target_sha256"),
+                     f"迁移时目标校验值不符：{block_id}")
+        current = migrated
+        for revision in revisions:
+            self.require(revision.get("kind") == "user_edit" and bool(revision.get("authorization"))
+                         and bool(revision.get("instruction")), f"缺少用户修订确认记录：{block_id}")
+            self.require(sha256(current.encode("utf-8")) == revision["before_sha256"],
+                         f"用户修订前校验值不符：{block_id}")
+            before, after = revision["before"], revision["after"]
+            if self.require(bool(before) and current.count(before) == 1,
+                            f"用户修订原文不存在或不唯一：{block_id}"):
+                current = current.replace(before, after, 1)
+            self.require(sha256(current.encode("utf-8")) == revision["after_sha256"],
+                         f"用户修订后校验值不符：{block_id}")
+        return current
+
     def path(self, value):
         path = (self.root / value).resolve()
         if not path.is_relative_to(self.root):
@@ -396,6 +418,7 @@ class Audit:
                     before, after = change["before"], change["after"]
                     if self.require(bool(before) and before in expected, f"转换原文不存在或为空：{block_id}"):
                         expected = expected.replace(before, after)
+                expected = self.replay_user_revisions(block, expected)
                 target = self.path(block["target"])
                 active.add(target)
                 target_text = target.read_bytes().decode("utf-8")

@@ -32,11 +32,11 @@ python3 -m venv .venv
 
 ## 常用命令
 
-当前工作范围为新目录。原 v3.0 目录及同名入口文件已按2026年10月15日版本独立归档，和 `历史归档/`、`history/` 一并排除出当前设定的反向查询与链接检查；历史资料按需单独查阅，不同步维护旧导航。
+当前正式版本为 v4.0，工作范围为 `设定/`、`剧情/`、`创作工作台/`、`样章/` 及根目录的现行入口。原 v3.0 目录、同名入口文件和 `history/` 已统一收入 `历史归档/`；查阅当前内容时使用 `--exclude 历史归档`，历史资料按需单独查阅。现行内容与归档只保留各自范围内的链接，跨版本出处使用普通文字或行内代码记录。
 
 ```bash
 # 查找路径，再使用完整路径定位
-./wiki files '率土经纬仪'
+./wiki files '率土经纬仪' --exclude 历史归档
 ./wiki resolve '[[设定/大型装置与遗址/率土经纬仪#舆地更新与公开官道图]]' --json
 
 # 列出标题、块 ID 和行段
@@ -55,21 +55,21 @@ python3 -m venv .venv
 ./wiki links '设定/大型装置与遗址/率土经纬仪#关联查阅' --snippets --json
 
 # 反向：所有指向该文件的链接，包括指向其标题和块的链接
-./wiki backlinks '设定/大型装置与遗址/率土经纬仪' --exclude 历史归档 --exclude history --exclude 灼华_新版总设定与故事线大纲_v3.0 --exclude 灼华_新版总设定与故事线大纲_v3.0.md --snippets --json
+./wiki backlinks '设定/大型装置与遗址/率土经纬仪' --exclude 历史归档 --snippets --json
 
 # 精确反向：只找指向该标题的链接，不把整文件引用当作标题引用
-./wiki backlinks '设定/大型装置与遗址/率土经纬仪#舆地更新与公开官道图' --exclude 历史归档 --exclude history --exclude 灼华_新版总设定与故事线大纲_v3.0 --exclude 灼华_新版总设定与故事线大纲_v3.0.md --snippets --json
+./wiki backlinks '设定/大型装置与遗址/率土经纬仪#舆地更新与公开官道图' --exclude 历史归档 --snippets --json
 
 # 同页锚点需要明确源文件
 ./wiki resolve '[[#关联查阅]]' --source '设定/大型装置与遗址/率土经纬仪' --json
 
 # 链接完整性检查
-./wiki check --exclude 历史归档 --exclude history --exclude 灼华_新版总设定与故事线大纲_v3.0 --exclude 灼华_新版总设定与故事线大纲_v3.0.md --json
+./wiki check --exclude 历史归档 --json
 ```
 
 `links`、`backlinks` 保留重复引用，附上源文件、行号、列号、原始链接、别名、嵌入状态和目标行段。加 `--snippets` 会带上引用处的原文片段；要读取目标正文，再将目标路径和锚点交给 `read`。
 
-不加 `--exclude` 时扫描根目录下所有非隐藏 Markdown 文件，包括历史归档；默认跳过隐藏目录（如 `.git`、`.venv`、`.obsidian`）、`__pycache__` 和符号链接。`--exclude` 可重复，按根目录相对路径、目录前缀或通配模式筛选扫描范围。排除扫描不会禁止显式 `read`/`resolve` 到该路径，也不会使指向该路径的链接失效。
+不加 `--exclude` 时扫描根目录下所有非隐藏 Markdown 文件，包括历史归档；默认跳过隐藏目录（如 `.git`、`.venv`、`.obsidian`）、`__pycache__` 和符号链接。`--exclude` 可重复，按根目录相对路径、目录前缀或通配模式筛选扫描范围。排除扫描不会禁止显式 `read`/`resolve` 到该路径，也不会使指向该路径的链接失效。因此 `check` 通过只表示 Wikilink 可解析；版本隔离还需检查链接目标是否跨越归档边界，并检查普通 Markdown 链接和图片引用。
 
 失效链接仍出现在正向查询中，`target` 为 `null`，`error` 给出原因。文件级反向查询也保留指向本文件失效标题的引用；精确标题/块反向查询只返回成功定位到该片段的引用。
 
@@ -85,7 +85,7 @@ CLI 的 JSON 成功结果为 `{"root": "绝对查询根目录", "command": "命�
 PYTHONPATH=创作工作台/工具资源 .venv/bin/python - <<'PY'
 from wikilinks import Vault
 
-vault = Vault('.', exclude=('历史归档', 'history'))
+vault = Vault('.', exclude=('历史归档',))
 location = vault.resolve('设定/大型装置与遗址/率土经纬仪#舆地更新与公开官道图')
 print(location.record())
 print(vault.read('设定/大型装置与遗址/率土经纬仪#舆地更新与公开官道图')['text'])

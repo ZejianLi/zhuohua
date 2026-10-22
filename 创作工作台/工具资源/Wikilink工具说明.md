@@ -32,6 +32,8 @@ python3 -m venv .venv
 
 ## 常用命令
 
+当前工作范围为新目录。原 v3.0 目录及同名入口文件已按2026年10月15日版本独立归档，和 `历史归档/`、`history/` 一并排除出当前设定的反向查询与链接检查；历史资料按需单独查阅，不同步维护旧导航。
+
 ```bash
 # 查找路径，再使用完整路径定位
 ./wiki files '率土经纬仪'
@@ -53,16 +55,16 @@ python3 -m venv .venv
 ./wiki links '设定/大型装置与遗址/率土经纬仪#关联查阅' --snippets --json
 
 # 反向：所有指向该文件的链接，包括指向其标题和块的链接
-./wiki backlinks '设定/大型装置与遗址/率土经纬仪' --exclude 历史归档 --exclude history --snippets --json
+./wiki backlinks '设定/大型装置与遗址/率土经纬仪' --exclude 历史归档 --exclude history --exclude 灼华_新版总设定与故事线大纲_v3.0 --exclude 灼华_新版总设定与故事线大纲_v3.0.md --snippets --json
 
 # 精确反向：只找指向该标题的链接，不把整文件引用当作标题引用
-./wiki backlinks '设定/大型装置与遗址/率土经纬仪#舆地更新与公开官道图' --exclude 历史归档 --exclude history --snippets --json
+./wiki backlinks '设定/大型装置与遗址/率土经纬仪#舆地更新与公开官道图' --exclude 历史归档 --exclude history --exclude 灼华_新版总设定与故事线大纲_v3.0 --exclude 灼华_新版总设定与故事线大纲_v3.0.md --snippets --json
 
 # 同页锚点需要明确源文件
 ./wiki resolve '[[#关联查阅]]' --source '设定/大型装置与遗址/率土经纬仪' --json
 
 # 链接完整性检查
-./wiki check --exclude 历史归档 --exclude history --json
+./wiki check --exclude 历史归档 --exclude history --exclude 灼华_新版总设定与故事线大纲_v3.0 --exclude 灼华_新版总设定与故事线大纲_v3.0.md --json
 ```
 
 `links`、`backlinks` 保留重复引用，附上源文件、行号、列号、原始链接、别名、嵌入状态和目标行段。加 `--snippets` 会带上引用处的原文片段；要读取目标正文，再将目标路径和锚点交给 `read`。

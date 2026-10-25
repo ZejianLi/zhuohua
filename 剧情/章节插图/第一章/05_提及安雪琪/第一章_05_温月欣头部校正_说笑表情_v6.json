@@ -1,0 +1,57 @@
+{
+  "date": "2026-10-25",
+  "scene": "05",
+  "version": 6,
+  "status": "用户确认定稿",
+  "confirmed_date": "2026-10-25",
+  "confirmation": "这版可以，05就用v6定稿，更新记录，旧版保留。",
+  "use_case": "identity-preserve / precise-object-edit",
+  "source": "/root/.codex/generated_images/01a172a2-888a-7ad2-9c95-b841a866381a/exec-6565eaca-9cac-4502-bdc5-c7dfa1f47f62.png",
+  "references": [
+    "剧情/章节插图/第一章/05_提及安雪琪/第一章_05_v3底图自然羞恼与姐姐举右手_v5.png",
+    "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+  ],
+  "reference_details": [
+    {
+      "role": "edit_target",
+      "path": "剧情/章节插图/第一章/05_提及安雪琪/第一章_05_v3底图自然羞恼与姐姐举右手_v5.png",
+      "sha256": "cb3993325d64e4bb53d9e197c9f843ac3a2e58b1edcca855292aa3a2aa5812cb"
+    },
+    {
+      "role": "head_identity_reference",
+      "path": "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png",
+      "sha256": "1cea38e8afdf0dded9bf18b677273b7b1c10903a7abad6f010e6154464d30a41"
+    }
+  ],
+  "changes": [
+    "以05 v5为底图，仅校正画面左侧温月欣头部",
+    "面容依据温月欣头部彩色四视图v3定稿，修正与安雪琪混淆的问题",
+    "温月欣改为自然说笑、微张嘴、看向妹妹的表情"
+  ],
+  "preserve_requested": [
+    "温乐瑶及其表情和举拳动作",
+    "气泡内的安雪琪",
+    "温月欣身体、举右手动作、服饰与背包",
+    "庭院、光影与构图"
+  ],
+  "width": 1536,
+  "height": 1024,
+  "sha256": "4dc14f598012ea8ac2e0e58a143f052360d6f04f8f8e414a5f4d58839e55e408",
+  "prompt_file": "第一章_05_温月欣头部校正_说笑表情_v6.prompt.txt",
+  "formal_setting_modified": false,
+  "validation": {
+    "visual_check": "已目视核对头部身份、说笑表情与其余画面；生成编辑不保证非目标区域逐像素不变。",
+    "outside_head_sample_regions": {
+      "thought_bubble": {
+        "mean_absolute_channel_difference_0_255": 3.7566
+      },
+      "younger_sister": {
+        "mean_absolute_channel_difference_0_255": 5.3203
+      },
+      "lower_scene": {
+        "mean_absolute_channel_difference_0_255": 5.3642
+      }
+    }
+  },
+  "tool": "内置 imagegen"
+}

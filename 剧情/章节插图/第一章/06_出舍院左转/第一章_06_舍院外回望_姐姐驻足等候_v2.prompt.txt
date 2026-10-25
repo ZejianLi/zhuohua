@@ -1,0 +1,34 @@
+STEP 1 — Scene and gesture revision (input: scene 06 v1, Wen Yuexin head v3):
+
+Use case: identity-preserve / precise-object-edit.
+Asset type: chapter 1 scene 06 narrative illustration, version 2.
+Image 1 is the existing scene 06 illustration and the edit target: retain its residence exterior, red eaves, open courtyard gateway, wet stone path, peach blossoms, warm daylight, clothing, props and detailed semi-realistic Chinese fantasy style.
+Image 2 is the definitive head character sheet of the older sister Wen Yuexin. Use it only to preserve her recognizable facial identity and low gray-ribbon bun, not its gray clothing, white background or lettering.
+
+PRIMARY CHANGE:
+The sisters have ALREADY EXITED the residence courtyard. They pause just OUTSIDE its open gate. Wen Leyao lingers and looks back INTO THE COURTYARD, reluctant to leave. Wen Yuexin waits beside her and watches HER affectionately. Make the different gaze targets unmistakable: the younger sister looks at her old courtyard, while the older sister looks at the younger sister. They are NOT making mutual eye contact.
+
+COMPOSITION AND ACTION:
+Keep the open courtyard gate at frame right, with a readable glimpse of the residence inside. Adjust the two figures' placement and poses as necessary to make this emotional moment clear.
+Place younger Wen Leyao nearer the open gate, in the center-right foreground, with both booted feet fully outside the threshold. She has stopped on the outward path and turned her upper body and head back toward the open gateway at upper/right; her eyes clearly look PAST the gate into the familiar courtyard interior, not toward the older sister or the viewer. Show a natural rear-three-quarter or side view with enough profile to read her quiet wistful expression. Turn her torso together with her head so the pose is anatomically comfortable, without an extreme neck twist. Her expression is tender, lingering and reluctant to part, with softly drawn brows, a small closed mouth and a thoughtful gaze. No broad chatting smile, tears or melodramatic grief. Her hands relax naturally; remove the old pointing gesture and forward walking stride.
+Place older Wen Yuexin a short distance beside and slightly farther along the path, toward frame left, leaving the younger sister's view into the doorway clear. She has stopped to wait, body turned gently toward Wen Leyao. Her face and eyes look specifically at Wen Leyao with patient warmth and a subtle understanding smile. She is not walking off, not pulling her sister along and not looking into the courtyard herself. One hand may rest naturally on her backpack strap, with relaxed shoulders and a stable standing stance. They are not holding hands.
+Make it visually clear that both have left the gate and that Yuexin is giving Leyao time to look back.
+
+CHARACTER AND COSTUME CONTINUITY:
+Exactly the two sisters from Image 1, with the same adult proportions, recognizable identities, clothes and colors.
+Younger Wen Leyao: long loose silky black hair, ivory cross-collar blouse, dark teal fabric sash, layered wine-red short skirt, brown ankle boots, warm-white jade sect token at her anatomical RIGHT waist only if visible. One tiny pale-pink jade bell on a red cord at her anatomical LEFT ankle only if visible from this angle; never duplicate or move it to the right ankle. No backpack or shoulder straps on the younger sister.
+Older Wen Yuexin: use Image 2's rounded mature feminine face, slightly smaller warm-brown eyes, fuller natural pale lips, soft cheeks and jaw, cool fair skin, dark low bun with gray ribbon. Preserve Image 1's blue-gray short cape, ivory long patterned dress, dark teal sash, pale blue-gray embroidered shoes, white jade bracelet on her anatomical LEFT wrist. Only she carries the single tied moonwhite cloth backpack with broad fabric straps.
+The red travel cloak remains packed out of sight. Do not add a cloak, hood, bag, jewelry, flower hair ornament, staff or other prop.
+
+VISUAL INVARIANTS:
+Preserve Image 1's coherent architecture and intimate residence scale, original landscape 3:2 full-bleed composition at 1536 x 1024, morning lighting, lush plants, peach blossoms and moist stone. Show both complete figures from heads to shoes at a comfortable narrative scale. Keep the finely rendered semi-realistic style and natural anatomy, rather than a comic or ink-wash poster. No other people, thought bubbles, inset panels, writing, labels, titles, watermark or border. This is a quiet moment of looking back and waiting. Return one full edited illustration.
+
+STEP 2 — Correct the bell to the left ankle (input: Step 1 output only):
+
+Use case: precise-object-edit.
+Edit ONLY the ankle jewelry in this exact illustration. Preserve every other part of the image, especially both women's faces, expressions, poses, gazes, clothing, bag, doorway, courtyard, camera and lighting.
+
+The younger woman in the red skirt is viewed from behind, turned toward the open gate at frame right. The large pink bell currently hanging above the boot at FRAME RIGHT, approximately x=861,y=853 in this 1536x1024 image, is incorrectly attached to her ANATOMICAL RIGHT ankle.
+1. REMOVE that pink bell AND its red ankle string from the frame-right/nearer boot. Her anatomical right ankle must be bare above the unchanged brown boot, with NO cord, bell, charm or jewelry.
+2. Keep only ONE tiny pale-pink spherical jade bell tied with a thin red cord at her ANATOMICAL LEFT ankle, which is the farther boot at FRAME LEFT, approximately x=787,y=832. The existing small red detail at that left/far ankle can become the single subtle red cord and small pale-pink bell. Keep the bell naturally small and partly occluded if needed by the boot or viewing angle. Never put a bell on both ankles.
+Do not alter the legs, boots, feet positions, skirt, waist token, hands, faces, hair or anything above the ankles. Do not change the composition or redraw the figures. Return the same 1536x1024 full landscape image with only this small ankle-jewelry correction. No text or watermarks.

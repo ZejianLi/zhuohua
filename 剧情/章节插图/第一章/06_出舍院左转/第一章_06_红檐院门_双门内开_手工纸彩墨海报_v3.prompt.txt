@@ -1,0 +1,42 @@
+Use case: style-transfer.
+Generate a fresh chapter 1 scene 06 handmade-paper colour-ink poster directly from the single supplied ORIGINAL SCENE illustration, approved scene 06 v5. This is the only image input and the only source for the people, poses and architecture. Do not use or recreate any previously generated poster.
+
+PRIORITIES:
+1. Preserve BOTH sisters and their quiet interaction from the source.
+2. Clearly retain the RESIDENCE COURTYARD'S OPEN WOODEN GATE and its distinctive RED EAVES.
+3. Everything seen THROUGH THE OPEN GATE must be EMPTY WHITE HANDMADE PAPER.
+4. NO peach-blossom branches, trees, foliage, decorative flowers or floating petals.
+5. Wen Leyao's long hair must be lustrous JET BLACK.
+6. BOTH DOOR LEAVES must swing INWARD INTO THE COURTYARD, away from the outside viewer and away from the sisters.
+
+Style: minimalist handmade-paper illustration, Chinese colourful ink painting combined with simple matte acrylic/gouache-style color planes. Deliberately imperfect lively brush lines, dry-brush edges, subtle ink bleed and visible fine handmade paper fibers. Painterly and refined, restrained detail, not photorealistic, not glossy 3D, not vector geometry. Faces remain recognizable and carefully drawn within the same hand-painted medium.
+Palette: maximum FOUR pigments sampled from the original image; leave whites as unpainted white paper. Use dilution and exposed paper for tones, without a separately imposed named palette.
+
+THE GATE AND RED EAVES MUST REMAIN:
+Retain the recognizable structure of the courtyard entrance from the source at the LEFT and slightly behind the younger sister: warm wooden upright posts, lintel, open wooden door leaves with restrained lattice/panel detail and simple ring handles, the threshold, and a clearly visible RED EAVE FASCIA with a few red supporting brackets beneath a small suggestion of gray tiles.
+The gate must read as a coherent, substantial OPEN COURTYARD GATE, not merely two faint abstract lines. The red eaves are an important visual anchor and must be plainly visible above the gate, inside the poster canvas. Recompose and reduce the whole vignette as needed to fit them without cutting off the red eave.
+Render this architecture with simplified matte pigment planes and expressive broken ink brush edges. Enough structure to recognize the original gate, no dense photorealistic wood grain.
+CRITICAL: The opening bounded by the posts and open doors is PURE UNPAINTED WHITE PAPER. Erase all view into the courtyard: no house, window, roof, peach tree, steps, plants, landscape, sky, shadow-filled interior or distant objects visible through the gate. This empty white portal is intentional artistic negative space, NOT a closed white door or white wall. The door leaves stay open around the white void.
+Outside the gate and figures, leave broad white paper too. No surrounding courtyard walls or garden. At most, two small pale dry-brush strokes beneath the threshold can anchor the gate.
+
+MANDATORY DOUBLE-DOOR SWING GEOMETRY — 两扇门都朝院子里面打开:
+The camera and both women are OUTSIDE the courtyard. The courtyard is the far side of the threshold, behind the gate plane. Both wooden door leaves are hinged to the INNER COURTYARD SIDE of their respective posts and rotate AWAY FROM THE CAMERA into the courtyard. The left leaf and right leaf must BOTH open inward, approximately 55–75 degrees, with a clear open gap between them.
+For EACH leaf, keep its hinged vertical edge attached to its post, while its free vertical edge recedes DEEPER BEHIND the threshold into the white courtyard opening. In perspective, the leaves are foreshortened wooden planes reaching toward the far side of the entrance; both leaf bottom edges extend inward behind the threshold. Show enough jamb depth, edge thickness and hinge attachment to make this inward swing unambiguous. The door leaves never extend onto the exterior step, never project toward the women/viewer and never lie flat across the outside face of the gate. Do not mix one inward and one outward leaf. Do not close the gate or replace the open gap with a solid panel.
+Use the same wooden lattice/panel design, ring handles, gate posts and red eaves; change only the door-swing construction from any ambiguous source geometry. The empty space THROUGH and BETWEEN the inward-open leaves remains completely unpainted white paper, with no courtyard scenery. This inward-opening geometry takes priority over the door orientation in the original scene reference.
+
+PRESERVE THE TWO SISTERS:
+Keep Wen Leyao at frame left and Wen Yuexin at frame right, with the same faces, head angles, gaze directions, clothing, body proportions, near/knee-up framing, hands and relaxed posture as the source.
+Wen Leyao has paused outside and looks back LEFT toward the open gate with clear quiet reluctance: 不舍、眷恋、舍不得离开. Preserve her tender slightly sorrowful gaze and subtly drawn brows/lips. No smile, playful pout, anger, frightened surprise or new tears. Her hands stay softly resting in front, without a new gesture.
+Keep her ivory cross-collar blouse, dark cloth sash, short red layered skirt, waist pendant and existing tiny hair ornament. No red trailing skirt panel or travel cloak.
+Wen Yuexin watches her sister's face and waits patiently, one hand loosely holding the backpack strap, other arm relaxed. Preserve her mature rounded facial identity, gray-ribbon low bun, blue-gray short cape, ivory long dress, dark sash, white jade bangle on her anatomical LEFT wrist and the one pale cloth backpack she carries.
+Do not add a thought bubble, third person, words, changed gestures, new objects, new feet or full-body walking poses.
+
+WEN LEYAO'S HAIR:
+Keep her original long hairstyle, length, parting, small ornament, volume and face-framing shape, but make the hair a rich clean JET BLACK, 乌黑亮丽、柔顺有光泽. Dense black pigment with flowing silky locks and restrained cool-neutral reflected highlights following their curves. No brown cast, dusty gray hair, dry frizz, chalk-white streaks, plastic glare or metallic sheen. The gloss must be conveyed through elegant painted strokes consistent with the colour-ink medium. Do not change her face or expression. Yuexin's subdued low-bun hair stays distinct.
+
+NO BLOSSOM BRANCHES:
+Remove ALL peach branches, background trees, clusters of flowers and floating or scattered petals from the source. Do not add a decorative branch at the top or sides. The small existing personal hair ornament can stay; it must not grow into any branch or added floral decoration.
+
+FORMAT:
+Exact 3:4 portrait art poster on opaque WHITE handmade paper. One central, self-contained illustration of the sisters plus the open gate and red eaves. Keep the gate's red roof/eave, both heads, hands and visible clothing comfortably inside the canvas. White margins on all four sides, generous above and below. Lower garment edges may dissolve in understated broken brush strokes, preserving the original crop rather than inventing legs. Architecture, people and hair share the same hand-painted treatment.
+No text, title, label, seal, signature, watermark, logo, rectangular frame or mockup. No transparency. Return one complete newly generated poster.

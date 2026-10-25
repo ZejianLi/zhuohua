@@ -1,0 +1,25 @@
+Use case: style-transfer.
+Create chapter 1 poster 06 in the same handmade-paper Chinese colour-ink series.
+
+IMAGE 1 is the sole CONTENT / IDENTITY / EXPRESSION / POSE source and edit target: approved scene 06 v5, the younger sister Wen Leyao lingering outside the courtyard and looking back with reluctance, while the older sister Wen Yuexin watches her and waits.
+IMAGE 2 is STYLE ONLY: poster 05. Match its white handmade paper, colour-ink and matte gouache/acrylic brushwork, delicate painted faces, limited palette and white negative space. Do NOT transfer its thought bubble, An Xueqi portrait, raised fist, raised index finger or cheerful teasing expressions into this quiet scene.
+
+Style: minimalist handmade-paper illustration, Chinese colourful ink painting combined with simple matte acrylic/gouache-style color planes. Deliberately imperfect lively brush lines, dry-brush edges, subtle ink bleed and visible fine handmade paper fibers. Painterly and refined, restrained detail, not photorealistic, not glossy 3D, not vector geometry. Face remains recognizable and carefully drawn within the same hand-painted medium.
+Palette: maximum FOUR pigments sampled from the original image; leave whites as unpainted white paper. Select the limited pigments from IMAGE 1 itself, using dilution and exposed paper for tonal variety; do not impose a separate named palette.
+
+PRESERVE THE APPROVED MOMENT:
+Wen Leyao remains at frame left, Wen Yuexin at frame right. Preserve their exact facial identities, head angles, gaze directions, relaxed shoulders, arms and hands, clothing and relationship from IMAGE 1.
+Leyao's face carries quiet 不舍、眷恋、舍不得离开: a tender, wistful, slightly sorrowful gaze directed back toward the courtyard at frame left, subtle tension in the brows and lips. Keep her source expression and natural small mouth, not a smile, playful pout, angry scowl or blank surprise. Her hands remain loosely resting in front as in the source, with no staged pose.
+Yuexin watches Leyao's face patiently with quiet affection, head gently turned toward her sister, one hand holding her pack strap and the other arm resting down. Keep her rounded slightly mature facial identity, gray-ribbon low bun, blue-gray short cape, long ivory patterned dress, dark sash, white jade bangle at her anatomical LEFT wrist and the single pale cloth backpack.
+Preserve Leyao's ivory cross-collar blouse, dark cloth sash, short red layered skirt and existing waist token and small hair ornament. Keep the skirt short, no trailing red cloth or cloak. No new items or extra people.
+
+SPECIFIC HAIR CHANGE — WEN LEYAO ONLY:
+Make the younger sister's long hair distinctly deeper, lustrous JET BLACK, 乌黑亮丽、柔顺有光泽. Keep the exact source hairstyle, length, volume, parting, small ornament and face-framing shape. Paint rich ink-black masses with clean silky strands and a few flowing, softly controlled cool-neutral highlights that follow the hair's curvature. The hair should feel healthy, smooth and luminous even in a hand-painted medium. Remove the source's brown cast and avoid faded gray, reddish-brown hair, dull dusty texture, coarse scratchy strands or chalk-white streaks. Use paper and diluted existing pigment for highlights; do not introduce a fifth pigment. Natural painterly sheen, not plastic or metallic 3D gloss. Do not change her face, skin or expression to achieve the hair adjustment. Yuexin's low-bun hair retains its original more subdued appearance.
+
+BACKGROUND AND PAPER:
+Mainly retain the TWO SISTERS and one small elegant PEACH-BLOSSOM BRANCH beside/above them, derived from the source. Leave ample gaps around the blossoms, with only a few floating petals. Remove the fully rendered residence, roofs, courtyard vegetation, mountain scenery, paving and dense shadows. Behind and around the figures use broad white handmade-paper negative space.
+To preserve the meaning of Leyao looking back, optionally keep only two or three very pale incomplete dry-brush strokes at far left suggesting the edge of the open courtyard gate; they must dissolve into paper and remain much quieter than the figures. No complete building or room, no filled beige backdrop, no landscape wash, no frame. Absolutely no thought bubble or portrait cameo.
+
+COMPOSITION:
+Exact portrait width:height 3:4. Center a self-contained painterly vignette with calm white margins on all four sides and especially above/below. Retain the source's near / knee-up framing, relaxed body relationship and readable faces, with lower garment edges softly finishing in brushwork against paper. Do not invent walking legs, new feet, ankle ornaments or full-body poses beyond the source crop. The two figures and their interaction are the focus. Keep all heads, hands, visible skirts, bag and branch inside the poster, painted vignette roughly within 80% of canvas width and 70% of height.
+Use the same hand-painted medium for skin, lustrous black hair, clothes and blossoms. No photographic cutout look. No writing, titles, labels, seals, signatures, watermarks, logos, borders or mockup. Opaque white paper background, not transparent. Return one vertical art poster.

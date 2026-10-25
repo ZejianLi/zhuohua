@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-25",
+  "scene": "05",
+  "variant": "手工纸彩墨海报",
+  "version": 1,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "use_case": "style-transfer",
+  "source": "/root/.codex/generated_images/01a172a2-888a-7ad2-9c95-b841a866381a/exec-5b44f7d5-4e1d-4d83-963b-ba15847e9b12.png",
+  "references": [
+    "剧情/章节插图/第一章/05_提及安雪琪/第一章_05_温月欣头部校正_说笑表情_v6.png",
+    "剧情/章节插图/第一章/04_石阶系桃夭铃/第一章_04_左侧机位系桃夭铃_手工纸彩墨海报_v1.png"
+  ],
+  "reference_details": [
+    {
+      "role": "content_identity_pose",
+      "path": "剧情/章节插图/第一章/05_提及安雪琪/第一章_05_温月欣头部校正_说笑表情_v6.png",
+      "sha256": "4dc14f598012ea8ac2e0e58a143f052360d6f04f8f8e414a5f4d58839e55e408"
+    },
+    {
+      "role": "style_only",
+      "path": "剧情/章节插图/第一章/04_石阶系桃夭铃/第一章_04_左侧机位系桃夭铃_手工纸彩墨海报_v1.png",
+      "sha256": "ae3b4c0a75a4f2a64a036d546880779b11f31ee82df2c76c6ed0b20d200eebcb"
+    }
+  ],
+  "changes": [
+    "以05原场景v6定稿为内容，04手工纸彩墨海报v1仅作风格参考",
+    "保留温乐瑶、温月欣、安雪琪气泡及旁侧桃花枝，去除院落建筑与景物背景",
+    "中国彩墨结合哑光丙烯或水粉色块，干笔、微晕染及手工纸纤维质感",
+    "采用用户删去具体色名后的配色要求：从原图提取不超过四种颜料，白色由纸白呈现",
+    "改为3:4竖幅，人物、气泡与桃花枝以外大面积留白"
+  ],
+  "width": 1086,
+  "height": 1448,
+  "aspect_ratio": "3:4",
+  "sha256": "90427fa63b1e42443d547d342bab04bc3f9349f8d054097e38af152a1a92ef39",
+  "prompt_file": "第一章_05_提及安雪琪_手工纸彩墨海报_v1.prompt.txt",
+  "original_scene_final_version": 6,
+  "original_scene_final_modified": false,
+  "formal_setting_modified": false,
+  "validation": "已目视核对两人身份和互动、气泡及其中安雪琪、桃花枝、纸白背景、彩墨质感与3:4竖幅。"
+}

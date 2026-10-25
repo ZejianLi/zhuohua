@@ -1,0 +1,44 @@
+{
+  "date": "2026-10-25",
+  "scene": "06",
+  "variant": "手工纸彩墨海报",
+  "version": 1,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "use_case": "style-transfer",
+  "user_request": "06也这样处理，注意温乐瑶头发要乌黑亮丽一点",
+  "source": "/root/.codex/generated_images/01a172a2-888a-7ad2-9c95-b841a866381a/exec-8592e08a-67cc-4031-8a86-6536adf84bb2.png",
+  "references": [
+    "剧情/章节插图/第一章/06_出舍院左转/第一章_06_舍院外不舍回望_自然姿态_全新生成_v5.png",
+    "剧情/章节插图/第一章/05_提及安雪琪/第一章_05_提及安雪琪_手工纸彩墨海报_v1.png"
+  ],
+  "reference_details": [
+    {
+      "role": "content_identity_expression_pose",
+      "path": "剧情/章节插图/第一章/06_出舍院左转/第一章_06_舍院外不舍回望_自然姿态_全新生成_v5.png",
+      "sha256": "c7a95a8c7c2f189bb9e4c3866e1c71c098be67d42966774d121e51257007a3d2"
+    },
+    {
+      "role": "style_only",
+      "path": "剧情/章节插图/第一章/05_提及安雪琪/第一章_05_提及安雪琪_手工纸彩墨海报_v1.png",
+      "sha256": "90427fa63b1e42443d547d342bab04bc3f9349f8d054097e38af152a1a92ef39"
+    }
+  ],
+  "changes": [
+    "以06原场景v5定稿为内容，以05手工纸彩墨海报v1仅作风格参考",
+    "保留温乐瑶不舍回望、温月欣注视等候的表情、视线及自然姿态",
+    "温乐瑶长发加深为乌黑，增加顺着发丝的柔和光泽，保留发型与发饰",
+    "简化院落背景为手工纸白底，仅留淡门框笔触与桃花枝",
+    "沿用彩墨、哑光色块、干笔与纸纤维质感，从原图提取不超过四种颜料，白色来自纸白",
+    "改为3:4竖幅，保留原图近景，不新增脚部姿态"
+  ],
+  "width": 1086,
+  "height": 1448,
+  "aspect_ratio": "3:4",
+  "sha256": "4c9ab9909e5c73486d05e87da26c6a7ad35cc3cbf9381a30c209ce68af393931",
+  "prompt_file": "第一章_06_舍院外回望_乌黑亮发_手工纸彩墨海报_v1.prompt.txt",
+  "original_scene_final_version": 5,
+  "original_scene_final_modified": false,
+  "formal_setting_modified": false,
+  "validation": "已目视核对两人表情、视线与姿态、温乐瑶乌黑亮发、纸白背景、淡院门及桃花枝；未带入05的气泡与举拳动作。"
+}

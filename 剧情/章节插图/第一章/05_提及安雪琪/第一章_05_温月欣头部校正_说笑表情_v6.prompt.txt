@@ -1,0 +1,16 @@
+Use case: identity-preserve / precise-object-edit.
+Asset type: chapter 1 scene 05 narrative illustration, version 6.
+Edit Image 1 locally. Image 1 is the ONLY full-scene edit target. Image 2 is the definitive head character sheet for Wen Yuexin, used ONLY as a facial identity and hair reference, not as a scene or clothing reference.
+
+PRIMARY REQUEST:
+Correct ONLY the head of the older sister Wen Yuexin, the full-size woman at FRAME LEFT wearing a blue-gray short cape over a moonwhite long dress, carrying a pale backpack and holding her right index finger up. Her present face has drifted toward An Xueqi's face. Redraw Wen Yuexin's head to faithfully match the woman in Image 2, while giving her a natural amused, speaking-and-smiling expression.
+
+IDENTITY:
+Match Image 2's softly rounded, gently mature feminine face, smooth fuller cheeks and soft jaw, slightly smaller warm brown eyes, natural eyebrows, gently rounded nose, and slightly fuller lips with a natural pale lip color. She has cool fair skin, a bare-faced natural appearance, dark hair with restrained highlights, a low bun tied with a gray ribbon and a few soft face-framing strands. Match the facial anatomy and recognizable identity across the reference head views. Do not borrow the sharp chin, narrower cheek planes or facial proportions of the person inside the thought bubble.
+
+EXPRESSION AND LOCAL INTEGRATION:
+Wen Yuexin is chatting and lightly teasing her younger sister, naturally saying something with a warm amused smile. Let the corners of her lips lift, her lips part slightly mid-speech, her cheeks lift gently and her eyes hold a relaxed laughing warmth. Her eyes look toward her younger sister at frame right. This is an easy conversational smile, not an exaggerated laugh, grimace, seductive smirk or blank closed-mouth portrait. Keep the original head location, head size, three-quarter turn, gaze direction toward her sister and natural attachment to the neck. Preserve the existing low-bun hairstyle and gray ribbon arrangement as much as possible, refining only within the head area to agree with the head reference. Match the target scene's light, soft painterly rendering, line quality and colors.
+
+STRICT INVARIANTS:
+Change only Wen Yuexin's head, including facial features and expression. Preserve the rest of Image 1 unchanged: the younger sister Wen Leyao at frame right, her face, embarrassed annoyed expression, hair and raised fist; the entire thought bubble and An Xueqi portrait at upper left; Wen Yuexin's raised right hand and index finger, lowered left hand and white jade bracelet; both bodies, poses, body proportions, outfits, waist tokens, shoes, backpack and straps, bell, all background architecture, peach blossoms, courtyard paving, lighting, camera, scale and framing.
+Do not redraw the whole scene. Do not copy the reference sheet's gray collar or background into the scene. No new people, objects, lettering, speech text, watermarks or captions. Preserve the existing 1536 x 1024 landscape composition. Return a single edited full illustration.

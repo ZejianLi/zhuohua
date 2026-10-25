@@ -1,0 +1,12 @@
+Use case: precise-object-edit.
+Correct ONLY the extra exterior door-like panel on the RIGHT side of the gate in this new image. Preserve the two women, faces, expressions, hair, clothing, poses, white empty doorway, red eaves and every other part.
+
+This 1086 x 1448 image currently appears to have THREE wooden leaves/panels:
+A. The correct LEFT inward-open door, inside the entrance at approximately x=125–185.
+B. The correct RIGHT inward-open door, the narrow foreshortened panel immediately LEFT of the right jamb, approximately x=366–415, receding into the blank courtyard.
+C. An erroneous ADDITIONAL wide lattice door-like panel OUTSIDE/RIGHT of the right jamb, approximately x=440–550 from y=255 down toward the younger woman's head. This exterior panel projects toward the viewer and makes the gate geometry wrong.
+
+KEEP A and B, which are the ONLY TWO door leaves. Both must remain hinged to the inner sides of their respective jambs and angle away from the viewer behind the threshold into the courtyard. Keep the original handles on these two real leaves.
+REMOVE C completely: delete that extra exterior lattice panel, its projecting top/free edge and any extra hinge or handle belonging to it. Restore only a plain pale plaster/wood upright gate-pier surface and white paper where the extra panel wrongly stood. The right gatepost can have simple vertical structural wood, but absolutely no additional rectangular lattice panel, hinged slab, side window or third door.
+Do not remove or close the correct narrow RIGHT inward-open door B inside the portal. Maintain an open, empty white-paper gap between A and B. No interior scenery and no peach branches.
+Everything else stays unchanged, including red roof, painted textures, composition, both women and Wen Leyao's lustrous black hair. No text. Return the full same-size 3:4 poster with exactly two inward-opening door leaves.

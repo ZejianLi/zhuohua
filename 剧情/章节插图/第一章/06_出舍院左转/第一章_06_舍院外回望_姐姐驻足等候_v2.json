@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-25",
+  "scene": "06",
+  "version": 2,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "source": "/root/.codex/generated_images/01a172a2-888a-7ad2-9c95-b841a866381a/exec-2eb39a63-524b-4a25-8db1-0eb79e63fa9c.png",
+  "references": [
+    "剧情/章节插图/第一章/06_出舍院左转/第一章_06_姐姐背行囊出门左转_v1.png",
+    "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+  ],
+  "reference_details": [
+    {
+      "role": "edit_target",
+      "path": "剧情/章节插图/第一章/06_出舍院左转/第一章_06_姐姐背行囊出门左转_v1.png",
+      "sha256": "312225eb89ff6dd43cbd64089a9c63e999367f71a7a35d64d986d2700daa9ee7"
+    },
+    {
+      "role": "head_identity_reference",
+      "path": "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png",
+      "sha256": "1cea38e8afdf0dded9bf18b677273b7b1c10903a7abad6f010e6154464d30a41"
+    }
+  ],
+  "changes": [
+    "姐妹已走出舍院，在敞开的院门外停步",
+    "温乐瑶依依不舍回望院内；温月欣在旁边看着妹妹，驻足等候",
+    "保持温月欣背月白行囊及既有服饰，头部身份参考温月欣v3定稿",
+    "第二步仅修正桃夭铃：移除右踝铃与红绳，左踝保留一枚淡粉玉铃"
+  ],
+  "generation_steps": [
+    {
+      "step": 1,
+      "source": "/root/.codex/generated_images/01a172a2-888a-7ad2-9c95-b841a866381a/exec-95a96b95-7523-4110-bae8-d9dcf8e4da90.png",
+      "inputs": [
+        "剧情/章节插图/第一章/06_出舍院左转/第一章_06_姐姐背行囊出门左转_v1.png",
+        "设定/人物/温月欣/视觉设定/头部设定/定稿/温月欣_头部设定_彩色四视图_v3.png"
+      ],
+      "saved_output": "剧情/章节插图/第一章/06_出舍院左转/历史版本/第一章_06_舍院外回望_首轮铃位待修_v2.png",
+      "sha256": "ae03574e2918f62fcdf9aad3a3b746d429c79405b5a23d791ed9f007ed418d28",
+      "status": "过程图，右踝误生铃，已由第二步修正"
+    },
+    {
+      "step": 2,
+      "source": "/root/.codex/generated_images/01a172a2-888a-7ad2-9c95-b841a866381a/exec-2eb39a63-524b-4a25-8db1-0eb79e63fa9c.png",
+      "inputs": [
+        "剧情/章节插图/第一章/06_出舍院左转/历史版本/第一章_06_舍院外回望_首轮铃位待修_v2.png"
+      ],
+      "saved_output": "剧情/章节插图/第一章/06_出舍院左转/第一章_06_舍院外回望_姐姐驻足等候_v2.png",
+      "sha256": "504e3458dd02068a6df564a9b4a5af6967ffd328b9270c2f453c6d00d6ca7e16",
+      "status": "当前待用户确认"
+    }
+  ],
+  "width": 1536,
+  "height": 1024,
+  "sha256": "504e3458dd02068a6df564a9b4a5af6967ffd328b9270c2f453c6d00d6ca7e16",
+  "prompt_file": "第一章_06_舍院外回望_姐姐驻足等候_v2.prompt.txt",
+  "style": "精致半写实国风，横幅3:2，沿用06 v1舍院外景",
+  "formal_setting_modified": false,
+  "validation": "已目视核对：温乐瑶望向院内，温月欣看着妹妹等候；两人均在门外，行囊由温月欣背负，桃夭铃在温乐瑶左踝。"
+}

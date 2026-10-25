@@ -1,0 +1,36 @@
+STEP 1 — Entirely new composition using only the five original design references:
+
+Use case: illustration-story.
+Create a COMPLETELY NEW chapter 1 scene 06 narrative illustration from the five original design references supplied. All five inputs are source designs, NOT scene drafts or edit targets. Do not use, copy, or reconstruct any previous scene 06 illustration, version 1 through 4. Develop a fresh composition from the story described below.
+
+STORY — THE ESSENTIAL MOMENT:
+温乐瑶和温月欣已经出了舍院。温乐瑶忽然停下，依依不舍地回头望向敞开院门里面，脸上明确是不舍、留恋，舍不得离开自己住过的地方。温月欣在她旁边停下来，安静地等她，目光温柔地落在妹妹身上。两个人的姿势自然、放松，是日常生活中临行时的短暂停步。
+The younger sister is emotionally reluctant to leave home and looks back INTO the courtyard. The older sister patiently watches HER and waits. This distinction of eyelines must be obvious; they are not exchanging a cheerful glance.
+
+REFERENCE ROLES:
+1. Wen Leyao official first-chapter character design: her recognizable face, long silky black hair, adult proportions and INNER OUTFIT. Use the warm ivory cross-collar padded blouse, dark teal fabric sash, layered dark wine-red skirt and dark-brown ankle boots. The red fur-edged travel cloak in the alternate figure is packed and must not appear.
+2. Wen Yuexin official first-chapter character design: her ivory long floral-patterned dress, muted blue-gray short cape, dark teal sash, pale blue-gray embroidered shoes, plain white jade bangle at her anatomical LEFT wrist and gray-ribbon low bun.
+3. Wen Yuexin official head sheet: prioritize her soft rounded slightly mature face, slightly smaller warm brown eyes, naturally fuller pale lips, cool fair skin and dark hair tied into a low bun. Her face must remain distinct from Wen Leyao.
+4. One moonwhite tied cloth backpack with broad cloth straps. Only the older sister Wen Yuexin carries it. Wen Leyao carries no backpack.
+5. Empty residence architecture design: reference the modest warm timber, pale plaster, gray tiles, red eaves, wood latticework, peach tree and stonework. This reference depicts a room opening from within the courtyard: use its architectural vocabulary to establish an OUTER COURTYARD EXIT, not merely the bedroom door. Through the open courtyard gate show a small glimpse of the courtyard, familiar peach tree and residence inside. Do not copy any labels from reference sheets.
+
+FRESH CAMERA AND SPATIAL STAGING:
+A candid, eye-level medium-wide two-person shot from outside the courtyard, angled across the path. Put the open courtyard gateway in the LEFT background, with its interior visible. The path leads outward toward the RIGHT foreground. Both sisters have already crossed the gate and stand on the exterior path. Wen Leyao is nearest the gateway, center-left. Wen Yuexin stands comfortably beside her toward center-right, a small half-step farther along the path.
+Choose a gentle three-quarter FRONT / SIDE view so Wen Leyao's facial emotion is clearly readable as she glances back left toward the courtyard. Do not hide her expression in a rear view. The head and torso turn together only as far as is comfortable, no extreme over-the-shoulder neck twist. Her weight settles naturally after stopping, feet securely on the ground, knees relaxed, arms resting easily with open relaxed fingers. No clenched fists, pointing hand, hands deliberately behind the back, model pose, protruding hip, crossed legs, stretched neck or exaggerated arch. Make her look like someone who stopped spontaneously because she cannot quite leave yet.
+Wen Yuexin turns naturally toward her sister without blocking the view into the gate. She waits at ease, shoulders relaxed, one hand loosely touching a backpack strap if natural, the other resting by her side. Her eyes are directed at Wen Leyao's face. Give her quiet understanding, not a broad cheerful or teasing smile. Do not have her pull Leyao away.
+
+WEN LEYAO'S EXPRESSION IS THE EMOTIONAL FOCUS:
+Her eyes linger on the courtyard, with a tender, wistful, slightly heavy gaze. The inner brows lift subtly, the relaxed eyelids and faint tension around the mouth suggest she is holding a little sadness inside. Her lips rest softly together, mouth corners neutral to very slightly lowered. This is clear reluctance and attachment: 不舍、眷恋、舍不得走. NOT a smiling beauty portrait, not flirtation, excitement, anger, fear or blank surprise. No dramatic crying, tears running down the face or exaggerated pout. She is gazing at the place she is leaving, not smiling at the viewer or looking at her sister.
+Compose the women large enough that the expressions read clearly. Prefer a natural full-figure or near-full-figure narrative framing; prioritize expressive faces and relaxed anatomy over a grand landscape.
+
+CONTINUITY AND STYLE:
+Exactly two adult women. Preserve their identities, natural adult proportions and opaque clothing. Both wear their normal shoes. The jade sect token belongs on the wearer's anatomical RIGHT waist where visible. Wen Leyao has only one tiny pale-pink jade bell on a thin red cord at her anatomical LEFT ankle; never place it on the right ankle or duplicate it. It may be naturally occluded. Yuexin's white jade bangle stays on her anatomical LEFT wrist. The one moonwhite pack is secured on Yuexin's back with cloth straps and knots. The red travel cloak is inside the closed pack and completely invisible.
+A polished, delicate semi-realistic Chinese fantasy illustration, softly painted skin and hair, convincing cloth folds and relaxed hands. Gentle warm daylight, calm colors, intimate human scale, a few peach blossoms, natural stone path and quiet home atmosphere. Landscape 1536 x 1024, full bleed. No text, labels, title, watermark, inset panels, thought bubbles, white border or extra people. Produce one newly composed story illustration.
+
+STEP 2 — Correct only the skirt hem in the new Step 1 result:
+
+Use case: precise-object-edit.
+Edit ONLY the younger woman's red skirt below the waist in this newly generated illustration. Preserve exactly her face, wistful expression, gaze back into the courtyard, hair, blouse, waist sash, jade token, softly resting hands, relaxed pose and the older sister and entire composition.
+
+The wine-red layered wrap skirt has accidentally become an asymmetrical long skirt or train at frame left and behind her legs. Correct it to her established SHORT SKIRT: soft layered overlapping wine-red panels, a consistent natural above-knee hem all around, including sides and back. Keep the original skirt's color, discreet textile pattern, soft folds and the short front hem. Remove the very long red trailing fabric dropping from the frame-left / rear side of the skirt toward the lower image border. A short gently uneven overlap is fine, but no long back panel, train, cloak, cape or fabric extending down toward the ground. Restore only the small areas of natural background/leg revealed by removing the wrong long red cloth. Keep the skirt modest and opaque; no lifting the skirt, no revealing underwear, no changing the body shape or pose.
+Do not alter anything above the waist. Do not change either woman's expression, face, hands, hair or gaze. Do not change the courtyard, light, camera, or knee-up framing; do not extend the canvas or add feet/ankle ornaments outside the crop. Preserve the exact 1536 x 1024 composition. Return one full image with only the skirt hem corrected. No text.

@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-25",
+  "scene": "06",
+  "variant": "手工纸彩墨海报",
+  "version": 2,
+  "status": "待用户确认",
+  "tool": "内置 imagegen",
+  "use_case": "style-transfer",
+  "user_request": "忽略v1，重新生成，需要保留舍院的大门和红檐，门内景物留白，也不需要桃花枝。",
+  "source": "/root/.codex/generated_images/01a172a2-888a-7ad2-9c95-b841a866381a/exec-3d78999e-8dac-4fe9-8438-c4b76aeabef8.png",
+  "references": [
+    "剧情/章节插图/第一章/06_出舍院左转/第一章_06_舍院外不舍回望_自然姿态_全新生成_v5.png"
+  ],
+  "reference_details": [
+    {
+      "role": "sole_content_identity_expression_pose_architecture_source",
+      "path": "剧情/章节插图/第一章/06_出舍院左转/第一章_06_舍院外不舍回望_自然姿态_全新生成_v5.png",
+      "sha256": "c7a95a8c7c2f189bb9e4c3866e1c71c098be67d42966774d121e51257007a3d2"
+    }
+  ],
+  "previous_poster_used": false,
+  "excluded_poster_versions": [
+    1
+  ],
+  "changes": [
+    "忽略06海报v1，仅从06原场景v5定稿重新进行风格转换",
+    "保留舍院敞开的大门、门扇与红檐，门洞内景物全部留白",
+    "不画桃花枝、背景花树或飘落花瓣，人物原有微小发饰保留",
+    "保留温乐瑶不舍回望与温月欣在旁等候的神态和姿态",
+    "继续采用温乐瑶乌黑亮丽长发、手工纸彩墨和不超过四种原图颜料的要求"
+  ],
+  "width": 1086,
+  "height": 1448,
+  "aspect_ratio": "3:4",
+  "sha256": "072d6048253e30a7288952b95e4f844703ae37d3ac24ecf361d618247ec89f73",
+  "prompt_file": "第一章_06_红檐院门_门内留白_手工纸彩墨海报_v2.prompt.txt",
+  "original_scene_final_version": 5,
+  "original_scene_final_modified": false,
+  "formal_setting_modified": false,
+  "validation": "已目视核对敞开院门与红檐、门内纸白、无桃花枝、两人神态姿态及温乐瑶乌黑亮发。"
+}

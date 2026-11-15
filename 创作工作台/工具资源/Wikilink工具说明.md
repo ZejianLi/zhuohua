@@ -8,7 +8,7 @@
 
 ```bash
 python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements-wikilink.txt
+.venv/bin/python -m pip install -r 创作工作台/工具资源/requirements-wikilink.txt
 ```
 
 `./wiki` 会调用本仓库的 `.venv/bin/python`。也可以先 `source .venv/bin/activate`，或者直接运行：
@@ -17,7 +17,7 @@ python3 -m venv .venv
 .venv/bin/python 创作工作台/工具资源/wikilink_cli.py --help
 ```
 
-虚拟环境和 Python 字节码已在 `.gitignore` 中排除；依赖版本保存在根目录的 `requirements-wikilink.txt`，不提交整个环境。Python 官方说明：虚拟环境可以直接通过其解释器使用，不必激活，环境应在新机器上重新创建。[venv 文档](https://docs.python.org/3.12/library/venv.html)
+虚拟环境和 Python 字节码已在 `.gitignore` 中排除；依赖版本保存在 `创作工作台/工具资源/requirements-wikilink.txt`，不提交整个环境。Python 官方说明：虚拟环境可以直接通过其解释器使用，不必激活，环境应在新机器上重新创建。[venv 文档](https://docs.python.org/3.12/library/venv.html)
 
 ## 路径与定位约定
 
